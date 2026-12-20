@@ -54,4 +54,4 @@ What changes is which one costs more. Whoever rents usually struggles with the t
 
 A framework is tested where it is hardest to meet. The next chapter takes the five layers and the two dimensions to an industry that bills millions of customers, answers to a regulator and changes its catalog faster than any project can follow, and sets them against what that industry has already published about itself.
 
-[^pilares]: César Obach-Renner, *AgencyDomains: Architecture of the Agentive World*, chapter 5, "Trust Infrastructure", "The five pillars".
+[^pilares]: César Obach-Renner, *AgencyDomains: Agentive Architecture*, chapter 5, "Trust Infrastructure", "The five pillars".

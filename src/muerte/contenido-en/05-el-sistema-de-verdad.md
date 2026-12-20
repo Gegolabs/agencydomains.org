@@ -66,5 +66,5 @@ I have a close example that the pattern works outside finance, and I declare tha
 
 With the system of truth, the question of chapter 4 is answered: who vouches for it. But the board that asked it has others, and not all of them are about the truth of the records. They are about who acts, how far it decides on its own, how one knows it does it well and whether course can be changed. The next chapter orders them, and puts the system of truth in its place among them.
 
-[^agd]: César Obach-Renner, *AgencyDomains: Architecture of the Agentive World*, chapter 3, "Bounded Concerns Architecture", and chapter 5, "Trust Infrastructure".
-[^frontera]: César Obach-Renner, *AgencyDomains: Architecture of the Agentive World*, epilogue: the second item of open work, third-party verifiable audit without access to the system.
+[^agd]: César Obach-Renner, *AgencyDomains: Agentive Architecture*, chapter 3, "Bounded Concerns Architecture", and chapter 5, "Trust Infrastructure".
+[^frontera]: César Obach-Renner, *AgencyDomains: Agentive Architecture*, epilogue: the second item of open work, third-party verifiable audit without access to the system.

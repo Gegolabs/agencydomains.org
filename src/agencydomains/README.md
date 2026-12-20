@@ -1,6 +1,6 @@
 # AgencyDomains — fuente del libro
 
-Fuente en **Markdown** del libro *AgencyDomains · Arquitectura del Mundo Agentivo*.
+Fuente en **Markdown** del libro *AgencyDomains · Arquitectura Agentiva*.
 Publicado en <https://agencydomains.org>. Licencia: **GNU FDL v1.3**.
 
 ## Estructura
@@ -26,4 +26,4 @@ Erratas y mejoras vía *pull request* sobre los archivos de `contenido/`.
 Los artefactos de `_dist/` son **generados** — edita siempre la fuente.
 
 ---
-Editado por **GegoLabs** · GNU FDL v1.3.
+Editado por **Soveria Press** · GNU FDL v1.3.

@@ -3,7 +3,7 @@
 ### The Agentive World
 
 **Author:** César Obach-Renner
-**Publisher:** GegoLabs
+**Publisher:** Soveria Press
 **Edition:** First edition · August 2026 · v1.0
 **License:** GNU Free Documentation License v1.3
 
@@ -14,7 +14,7 @@
 > The protagonist and her organization are fictional composites.
 
 **How to cite:**
-Obach-Renner, César. *The Real-Time Enterprise: The Agentive World*. First edition v1.0. GegoLabs, 2026.
+Obach-Renner, César. *The Real-Time Enterprise: The Agentive World*. First edition v1.0. Soveria Press, 2026.
 
 ## The Trilogy
 
@@ -35,7 +35,7 @@ Where are we going? — **the destination.** For those who want to see the world
 on the other side of the transition: how people work, decide, and compete when
 the enterprise operates in real time — told in its four faces.
 
-**III · AURA — The Agentive Path**
+**III · AURA — Agentive Path**
 Which way? — **the route.** For those who have to make the crossing: leaders
 and advisors of the transformation. Its five specifications are standalone
 instruments for the agentive era — each one can be used separately, without

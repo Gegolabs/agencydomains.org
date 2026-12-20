@@ -8,4 +8,4 @@ Lo declaro por dos razones. La primera es honestidad: un libro hecho así no es 
 
 Yo corregí el texto y asumo cada línea.
 
-Publicado por Soveria Press.
+Publicado por [Soveria Press](https://press.soveria.ai/?ref=libro-muerte-del-software).
