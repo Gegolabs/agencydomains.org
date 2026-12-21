@@ -27,16 +27,18 @@ estado: v2.0 — segunda edición, la de la serie; referencias estables desde la
 
 ```
         LA MUERTE DEL SOFTWARE COMO LO CONOCEMOS
-     muere una forma de automatizar; sobrevive la verdad
+                 del software al agente
+   el software ahora es el agente; la verdad lo vuelve
+       adoptable. Todo se reemplaza, no todo a la vez
                           │
    ┌──────────────┬───────┴────────┬────────────────┐
    ▼              ▼                ▼                ▼
- LO QUE MUERE   LO QUE NACE      LO QUE SE PIERDE  LO QUE SOBREVIVE
- el negocio     cada cual su     la tranquilidad   el sistema de
- congelado en   sistema, que     comprada: muchos  verdad, con su
- un software    evoluciona con   lo usan y alguien contrato de seis
- (arrendado,    agentes          responde          propiedades
- licenciado o
+ LO QUE MUERE   LO QUE NACE      LO QUE SE PIERDE  LO QUE LO VUELVE
+ el negocio     el software es   la tranquilidad   ADOPTABLE
+ congelado en   el agente: cada  comprada: muchos  el sistema de la
+ un software    cual su sistema, lo usan y alguien verdad, con su
+ (arrendado,    que sus agentes  responde          contrato y sus
+ licenciado o   forman y cambian                   dos garantes
  a medida)
                           │
               LAS CINCO CAPAS DE CONTROL
@@ -46,7 +48,8 @@ estado: v2.0 — segunda edición, la de la serie; referencias estables desde la
 
 ## 2 · Lo que muere (capítulo 1)
 
-- Muere el **software como lo conocemos**: el negocio congelado en un software, descrito una vez y cambiado solo cuando alguien abre un proyecto, sea arrendado como servicio (SaaS), licenciado y operado en la propia infraestructura o nube, o desarrollado a medida. El SaaS es una variante, no la definición. No muere el núcleo que debe hacer siempre lo mismo, como el que tasa y factura; muere que el negocio entero quede congelado a su alrededor. Que el desarrollo a medida muera es la tesis del autor, y el cap. 7 dice qué la refutaría. «Construir», en el libro, no es el desarrollo a medida: es un sistema que sus agentes forman y cambian a medida que el trabajo llega, sin proyecto. No muere todo el software.
+- Muere el **software como lo conocemos**: el negocio congelado en un software, descrito una vez y cambiado solo cuando alguien abre un proyecto, sea arrendado como servicio (SaaS), licenciado y operado en la propia infraestructura o nube, o desarrollado a medida. El SaaS es una variante, no la definición. No muere todo a la vez: se reemplaza también el núcleo que debe hacer siempre lo mismo, como el que tasa y factura, y cuándo le toca depende de cada caso; a lo que haga ese trabajo, hoy o mañana, se le exige el mismo contrato de verdad. Que el desarrollo a medida muera es la tesis del autor, y el cap. 7 dice qué la refutaría. «Construir», en el libro, no es el desarrollo a medida: es un sistema que sus agentes forman y cambian a medida que el trabajo llega, sin proyecto. No muere todo el software: el software pasa a ser el agente.
+- **La tesis**: **el software ahora es el agente**. **Transición**: *el sistema es el software con un agente que lo atiende*. **Destino**: *el software es el agente*. El libro dibuja la **visión pura**, el destino; los matices de implementación (el orden, los estados intermedios, la advertencia contra el **fundamentalismo agentivo**) viven en *AURA* y *AgencyDomains*. El **sistema de la verdad** es lo que vuelve la tesis adoptable a escala.
 - Señales públicas que el libro cita: la venta masiva de acciones de software de febrero de 2026 (Forrester estimó más de un billón de dólares borrados en siete días) y la réplica de Klarna, que consolidó sus datos en una base propia en lugar de reemplazar su software por un modelo de lenguaje.
 - El libro trata la **segunda fase** que describió Satya Nadella: la primera colapsa la interfaz (la tesis de *AgencyDomains*); la segunda, con la lógica ya en la capa de agentes, reemplaza los sistemas de debajo y la forma de tenerlos: descritos una vez y cambiados por proyecto.
 - La causa no es una moda: el costo de construir y cambiar software cayó, y sigue cayendo. Además, un agente puede abordar parte del **trabajo que nunca se especificó**, que el software nunca pudo.
@@ -60,12 +63,13 @@ estado: v2.0 — segunda edición, la de la serie; referencias estables desde la
 
 ## 4 · Lo que nace (capítulo 3)
 
+- **El software es el agente**: en la **lectura agentiva**, nadie programa el sistema de antemano; el agente atiende el trabajo y cristaliza lo que se repite en piezas propias. Es lo que nace.
 - **Cada cual su sistema**: una **plantilla que cobra vida** se instala completa y su dueño la evoluciona con IA hasta que deja de ser la plantilla. Decide el cliente; el sistema se adapta.
 - Los agentes hacen dos trabajos distintos: **construir y cambiar** el sistema, y **operarlo**. Al operar, trabajan sobre las reglas del negocio: lo determinista queda en flujos definidos y el agente aborda lo no especificado.
 - La pieza de partida de un Botlet (el **proto-Botlet** de *AgencyDomains*) la escribe quien mantiene el catálogo: la **Fábrica** de la propia organización, que es como *AURA* llama a sus agentes forjando las piezas con que trabajan, o un proveedor. Solo el catálogo ajeno crea dependencia. Un agente que forja para el catálogo no le construye el Botlet a nadie: el Botlet es del agente que adopta la pieza.
 - Los **estándares** de cada industria separan un sistema propio de un callejón sin salida: en telecomunicaciones, los del TM Forum; en banca, BIAN e ISO 20022; en seguros, ACORD; en salud, HL7 FHIR; en electricidad, el CIM de la IEC; en aerolíneas, ONE Order de IATA.
 - El costo de que el agente atienda el trabajo **no está medido**: la **escalera** de tres peldaños (Botlet, Agentlet y cognición plena) dice dónde debería bajar, no cuánto. Los modelos de decisión que prometen abaratar el peldaño del medio son cifras de un solo proveedor, sin medir y quizá subsidiadas.
-- **El determinismo** es el argumento más fuerte en contra: con las mismas entradas y el mismo proceso, las salidas deben ser las mismas, y el no determinismo del agente impide la confianza que la autonomía requiere. El libro lo concede: en lo inmediato, el determinismo salva el sistema de verdad, el núcleo que tasa y factura y se sigue comprando, fuera de toda probabilidad (capítulo 7); lo que no salva es el negocio congelado a su alrededor. En el trabajo que el agente atiende, la **capa determinista** son los Botlets, que el agente cristaliza cuando una tarea deja de necesitar juicio; el **Agentlet** es el peldaño probabilístico y confina la imprevisibilidad en piezas declaradas, con encargo, presupuesto y umbral; y la **confianza** la dan las capas de control (capítulo 6) y el contrato del sistema de verdad (capítulo 5).
+- **El determinismo** es el argumento más fuerte en contra: con las mismas entradas y el mismo proceso, las salidas deben ser las mismas, y el no determinismo del agente impide la confianza que la autonomía requiere. El libro lo concede en parte y lo responde de frente. En lo inmediato, el determinismo salva el núcleo que tasa y factura, que no se le entrega a ninguna probabilidad (capítulo 7); lo que no salva es el negocio congelado a su alrededor. El determinismo no tiene que venir de un programa escrito de antemano: lo que se repite, el agente lo convierte en piezas fijas y deterministas, los **Botlets**, que son suyas, y esa es la **capa determinista** del trabajo que atiende. El **Agentlet** es el peldaño probabilístico y confina la imprevisibilidad en piezas declaradas, con encargo, presupuesto y umbral; y la **confianza** la dan las capas de control (capítulo 6) y el contrato del sistema de la verdad (capítulo 5). Cuando el núcleo se reemplace, y cuándo depende de cada caso, lo que lo reemplace será igual de determinista y cumplirá el mismo contrato.
 
 ## 5 · Lo que se pierde (capítulo 4)
 
@@ -124,13 +128,15 @@ Las capas valen para **cualquier solución, se compre o se construya**. El libro
 - La brecha más cercana al problema del libro (mide la evidencia sobre la IA, no la verdad de los registros): según la encuesta del TM Forum y el IBM Institute for Business Value a 130 directivos de operadores, sin Latinoamérica, el 72 % confía en operar su IA de forma confiable, el 18 % puede producir evidencia que un tercero revise y el 14 % tiene las dos cosas.
 - El argumento contrario se presenta con fuerza: los proveedores de suites ya incorporan agentes auditables, y construir puede parecer más caro en consumo de IA. El libro sostiene que las cinco capas piden lo mismo a toda forma de solución.
 
-## 9 · Qué muere, qué nace y qué sobrevive (epílogo)
+## 9 · Qué muere, qué nace y qué lo vuelve adoptable (epílogo)
 
-El epílogo cuenta primero la historia entera de corrido, para quien llega por primera vez, y después lo que un directorio puede decidir el lunes:
+El epílogo cuenta primero la historia entera de corrido, para quien llega por primera vez: muere el negocio congelado; el software ahora es el agente; se pierde la tranquilidad comprada; y el sistema de la verdad, con su contrato y sus dos garantes, es lo que vuelve adoptable a escala que el software sea el agente. Todo se reemplaza, no todo a la vez. Después, lo que un directorio puede decidir el lunes:
 
 1. Preguntar por la verdad antes que por el producto: qué registros sostiene un sistema y quién da fe de que son verdad.
 2. Pedirle a toda oferta las cinco capas de control, con la misma vara, y para cada una quién la opera y cómo se vuelve atrás.
 3. Exigir evidencia, no confianza: lo que no se puede mostrar a un tercero no cuenta como control.
+
+El libro dibuja la **visión pura**; cómo se llega lo cuentan *AURA* (el camino) y *AgencyDomains* (la arquitectura).
 
 ## 10 · Reglas de uso para agentes (MUST)
 

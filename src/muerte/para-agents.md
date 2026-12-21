@@ -27,16 +27,18 @@ status: v2.0 — second edition, the series edition; references stable from v1.0
 
 ```
           THE DEATH OF SOFTWARE AS WE KNOW IT
-     a way of automating dies; the truth survives
+                 from software to agent
+     software is now the agent; truth makes it
+     adoptable. Everything is replaced, not at once
                           │
    ┌──────────────┬───────┴────────┬────────────────┐
    ▼              ▼                ▼                ▼
- WHAT DIES      WHAT IS BORN     WHAT IS LOST     WHAT SURVIVES
- the business   to each their    bought peace     the system of
- frozen in a    own system,      of mind: many    truth, with its
- piece of       evolved with     use it and       contract of six
- software       agents           someone answers  properties
- (rented,
+ WHAT DIES      WHAT IS BORN     WHAT IS LOST      WHAT MAKES IT
+ the business   software is      bought peace      ADOPTABLE
+ frozen in a    the agent: to    of mind: many     the system of
+ piece of       each their own   use it and        truth, with its
+ software       system, shaped   someone answers   contract and its
+ (rented,       by its agents                      two guarantors
  licensed or
  custom-built)
                           │
@@ -47,7 +49,8 @@ status: v2.0 — second edition, the series edition; references stable from v1.0
 
 ## 2 · What dies (chapter 1)
 
-- What dies is **software as we know it**: the business frozen in a piece of software, described once and changed only when someone opens a project, whether rented as a service (SaaS), licensed and operated on one's own infrastructure or cloud, or custom-built. SaaS is a variant, not the definition. The core that must always do the same thing, like the one that rates and bills, does not die; what dies is the whole business staying frozen around it. That custom development dies is the author's thesis, and ch. 7 says what would refute it. "Building", in the book, is not custom development: it is a system that its agents shape and change as the work arrives, with no project. Not all software dies.
+- What dies is **software as we know it**: the business frozen in a piece of software, described once and changed only when someone opens a project, whether rented as a service (SaaS), licensed and operated on one's own infrastructure or cloud, or custom-built. SaaS is a variant, not the definition. Not everything dies at once: the core that must always do the same thing, like the one that rates and bills, is replaced too, and when its turn comes depends on each case; whatever does that work, today or tomorrow, is asked for the same truth contract. That custom development dies is the author's thesis, and ch. 7 says what would refute it. "Building", in the book, is not custom development: it is a system that its agents shape and change as the work arrives, with no project. Not all software dies: software becomes the agent.
+- **The thesis**: **software is now the agent**. **Transition**: *the system is software with an agent attending to it*. **Destination**: *software is the agent*. The book draws the **pure vision**, the destination; the nuances of implementation (the order, the intermediate states, the warning against **agentive fundamentalism**) live in *AURA* and *AgencyDomains*. The **system of truth** is what makes the thesis adoptable at scale.
 - Public signals the book cites: the software stock sell-off of February 2026 (Forrester estimated over a trillion dollars erased in seven days) and Klarna's rejoinder, which consolidated its data in a database of its own instead of replacing its software with a language model.
 - The book deals with the **second phase** Satya Nadella described: the first collapses the interface (the thesis of *AgencyDomains*); the second, with the logic already in the agent layer, replaces the systems underneath and the way of holding them: described once and changed by project.
 - The cause is not a fashion: the cost of building and changing software fell, and keeps falling. Besides, an agent can take on part of the **work that was never specified**, which software never could.
@@ -61,12 +64,13 @@ status: v2.0 — second edition, the series edition; references stable from v1.0
 
 ## 4 · What is born (chapter 3)
 
+- **Software is the agent**: in the **agentive reading**, nobody programs the system in advance; the agent attends to the work and crystallizes what repeats into pieces of its own. That is what is born.
 - **To each their own system**: a **template that comes to life** is installed whole and its owner evolves it with AI until it stops being the template. The customer decides; the system adapts.
 - Agents do two distinct jobs: **building and changing** the system, and **operating** it. When operating, they work on top of the business rules: what is deterministic stays in defined flows and the agent takes on what was not specified.
 - The starting piece of a Botlet (the **proto-Botlet** of *AgencyDomains*) is written by whoever maintains the catalog: the organization's own **Factory**, which is what *AURA* calls its agents forging the pieces they work with, or a vendor. Only someone else's catalog creates a dependency. An agent that forges for the catalog builds nobody's Botlet: the Botlet belongs to the agent that adopts the piece.
 - Each industry's **standards** separate a system of one's own from a dead end: in telecommunications, TM Forum's; in banking, BIAN and ISO 20022; in insurance, ACORD; in health, HL7 FHIR; in electricity, the IEC's CIM; in airlines, IATA's ONE Order.
 - The cost of having the agent attend to the work **is not measured**: the three-rung **ladder** (Botlet, Agentlet and full Cognition) says where it should come down, not by how much. The decision models that promise to make the middle rung cheaper are a single vendor's figures, unmeasured and perhaps subsidized.
-- **Determinism** is the strongest argument against: with the same inputs and the same process, the outputs must be the same, and the agent's non-determinism prevents the trust autonomy requires. The book concedes it: in the immediate term, determinism saves the system of truth, the core that rates and bills and is still bought, outside any probability (chapter 7); what it does not save is the business frozen around it. In the work the agent attends to, the **deterministic layer** is the Botlets, which the agent crystallizes when a task stops needing judgment; the **Agentlet** is the probabilistic rung and confines unpredictability in declared pieces, with a charter, a budget and a threshold; and **trust** is given by the control layers (chapter 6) and the contract of the system of truth (chapter 5).
+- **Determinism** is the strongest argument against: with the same inputs and the same process, the outputs must be the same, and the agent's non-determinism prevents the trust autonomy requires. The book concedes it in part and answers it head-on. In the immediate term, determinism saves the core that rates and bills, which is not handed to any probability (chapter 7); what it does not save is the business frozen around it. Determinism does not have to come from a program written in advance: what repeats, the agent turns into fixed, deterministic pieces, the **Botlets**, which are its own, and that is the **deterministic layer** of the work it attends to. The **Agentlet** is the probabilistic rung and confines unpredictability in declared pieces, with a charter, a budget and a threshold; and **trust** is given by the control layers (chapter 6) and the contract of the system of truth (chapter 5). When the core is replaced, and when depends on each case, whatever replaces it will be just as deterministic and will meet the same contract.
 
 ## 5 · What is lost (chapter 4)
 
@@ -125,13 +129,15 @@ The layers hold for **any solution, bought or built**. The book does not hold th
 - The gap closest to the book's problem (it measures the evidence about AI, not the truth of the records): according to the survey by TM Forum and the IBM Institute for Business Value of 130 operator leaders, without Latin America, 72% are confident they can operate their AI reliably, 18% can produce evidence a third party can review and 14% have both.
 - The counter-argument is presented forcefully: suite vendors already build in auditable agents, and building may appear more expensive in AI consumption. The book holds that the five layers ask the same of every form of solution.
 
-## 9 · What dies, what is born and what survives (epilogue)
+## 9 · What dies, what is born and what makes it adoptable (epilogue)
 
-The epilogue first tells the whole story in one go, for whoever arrives for the first time, and then what a board can decide on Monday:
+The epilogue first tells the whole story in one go, for whoever arrives for the first time: the frozen business dies; software is now the agent; bought peace of mind is lost; and the system of truth, with its contract and its two guarantors, is what makes the idea that software is the agent adoptable at scale. Everything is replaced, not all at once. Then, what a board can decide on Monday:
 
 1. Ask about the truth before asking about the product: which records a system holds and who vouches for their being true.
 2. Ask every offer for the five control layers, by the same yardstick, and for each one who operates it and how to go back.
 3. Demand evidence, not trust: what cannot be shown to a third party does not count as a control.
+
+The book draws the **pure vision**; how to get there is told by *AURA* (the path) and *AgencyDomains* (the architecture).
 
 ## 10 · Rules of use for agents (MUST)
 

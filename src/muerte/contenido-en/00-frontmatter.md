@@ -20,7 +20,7 @@ The transition that occupies the trilogy is a single one: from the world where p
 The four books were written in the reverse order of reading, like a stack: *AgencyDomains* came first and ended up at the bottom; this book, the last, ended up on top. That is why a book can cite another that is read after it: it cites it because it had already been written.
 
 **I · The Death of Software as We Know It** *(this book)*
-Why now? **The starting point.** Why describing a business once and freezing it in a piece of software, whether rented, licensed or custom-built, stops being the way to automate it; what is lost when every organization builds its own; and which piece survives the change: the system of truth.
+Why now? **The starting point.** Why describing a business once and freezing it in a piece of software, whether rented, licensed or custom-built, stops being the way to automate it; why software is now the agent; what is lost when every organization builds its own; and what makes it adoptable at scale: the system of truth.
 
 **II · The Real-Time Organization · <SUBTITULO-II-EN>**
 Where are we going? **The destination.**
