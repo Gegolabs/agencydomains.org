@@ -134,7 +134,7 @@ Toda comunicación entre componentes que viven **en el mismo AgencyDomain** — 
 
 #### ¿Cómo se comunican agentes distintos? — A2A entre AgencyDomains
 
-La **comunicación `A2A` entre AgencyDomains** es entre agentes que viven **en AgencyDomains distintos**. Esta modalidad requiere protocolos adicionales que la spec reconoce como necesarios pero no completamente normaliza en su versión 1.0. Los protocolos abiertos para `A2A` están en evolución — la industria está convergiendo hacia ciertas direcciones, pero el consenso completo no ha llegado. Lo que la spec sí define es que el `A2A` entre AgencyDomains requiere tres mecanismos: **descubrimiento** — cómo un AgencyDomain publica los agentes que ofrece para ser invocados externamente; **autenticación cruzada** — cómo dos AgencyDomains verifican identidad mutuamente; **resolución semántica** — cómo dos AgencyDomains que pueden tener glosarios distintos negocian el significado de tools y capabilities cuando interoperan.
+La **comunicación `A2A` entre AgencyDomains** es entre agentes que viven **en AgencyDomains distintos**. Esta modalidad requiere protocolos adicionales que la spec reconoce como necesarios pero no completamente normaliza en esta versión. Los protocolos abiertos para `A2A` están en evolución — la industria está convergiendo hacia ciertas direcciones, pero el consenso completo no ha llegado. Lo que la spec sí define es que el `A2A` entre AgencyDomains requiere tres mecanismos: **descubrimiento** — cómo un AgencyDomain publica los agentes que ofrece para ser invocados externamente; **autenticación cruzada** — cómo dos AgencyDomains verifican identidad mutuamente; **resolución semántica** — cómo dos AgencyDomains que pueden tener glosarios distintos negocian el significado de tools y capabilities cuando interoperan.
 
 La especificación normativa completa del `A2A` entre AgencyDomains — protocolo de descubrimiento, formato de mensajes federados, resolución de identidad — es **trabajo abierto**. Implementaciones de referencia pueden adoptar protocolos emergentes, por ejemplo `MCP` federado, o el protocolo `A2A` propuesto por **Google**. Cuando exista consenso de industria sobre un protocolo específico, una versión futura de esta spec lo incorporará como normativo. Por ahora, las implementaciones serias tratan el `A2A` entre AgencyDomains como capacidad emergente, no como spec consolidada.
 
@@ -152,7 +152,7 @@ La **federación** es el mecanismo formal mediante el cual múltiples AgencyDoma
 
 La federación habilita ecosistemas de agentes que cruzan límites organizacionales. Un AgencyDomain puede invocar agentes de otro AgencyDomain, intercambiar datos, coordinar operaciones — todo bajo modelos de confianza explícitos que cada participante establece. Esto extiende el modelo agentivo más allá de los límites de una organización individual y permite redes de cooperación que se asemejan más a internet abierta que a sistemas corporativos cerrados.
 
-La especificación normativa de federación es trabajo abierto. La versión 1.0 de la spec reconoce los mecanismos necesarios sin prescribir su implementación específica:
+La especificación normativa de federación es trabajo abierto. Esta versión de la spec reconoce los mecanismos necesarios sin prescribir su implementación específica:
 
 Un **protocolo de descubrimiento abierto** debe existir, posiblemente sobre DNS y bien-conocidos. Cuando un AgencyDomain quiere descubrir qué agentes ofrece otro AgencyDomain, debe poder consultar un endpoint estándar y obtener la lista. La spec no prescribe el formato exacto del endpoint — esa decisión depende del consenso de industria que aún no ha llegado.
 
@@ -255,7 +255,7 @@ Una implementación que pretenda llamarse **AgencyDomain conforme** a esta espec
 | Capa 3 distribuida (Botler central + edge) | **SHOULD** (cuando hay presencia física múltiple) |
 | Portabilidad entre plataformas conformes | **MUST** (Botlets contra primitivas canónicas, BD exportable, Trust Layer portable) |
 
-Una implementación que cumple todos los **MUST** es AgencyDomain conforme a la versión 1.0 de la spec. Una implementación que cumple los **MUST** y los **SHOULD** es lo que llamaríamos AgencyDomain de referencia — implementación ejemplar que la industria puede tomar como base. Las implementaciones que cumplen también los **MAY** son implementaciones de frontera, que típicamente lideran la evolución del campo.
+Una implementación que cumple todos los **MUST** es AgencyDomain conforme a la versión 2.0 de la spec. Una implementación que cumple los **MUST** y los **SHOULD** es lo que llamaríamos AgencyDomain de referencia — implementación ejemplar que la industria puede tomar como base. Las implementaciones que cumplen también los **MAY** son implementaciones de frontera, que típicamente lideran la evolución del campo.
 
 ### Implementaciones de referencia
 
@@ -267,7 +267,7 @@ Sobre la misma estructura canónica operan también implementaciones de producto
 
 Tres áreas de la especificación están en evolución activa y una versión futura del libro probablemente las normalizará con mayor detalle.
 
-La **federación** es la primera. Como mencionamos, el protocolo normativo aún no está consensuado por la industria. La versión 1.0 reconoce los mecanismos necesarios sin prescribirlos en detalle. Cuando el consenso llegue — probablemente en los próximos dos a tres años —, la spec lo incorporará.
+La **federación** es la primera. Como mencionamos, el protocolo normativo aún no está consensuado por la industria. Esta versión reconoce los mecanismos necesarios sin prescribirlos en detalle. Cuando el consenso llegue — probablemente en los próximos dos a tres años —, la spec lo incorporará.
 
 La **cognición agnóstica** es la segunda. La spec admite cognición no-LLM — simbólica, multimodal, híbrida. La implementación contemporánea es predominantemente LLM-céntrica. La extensión a otros sustratos cognitivos exige refinamiento de las interfaces entre Capa 2 y los demás componentes del AgencyDomain.
 

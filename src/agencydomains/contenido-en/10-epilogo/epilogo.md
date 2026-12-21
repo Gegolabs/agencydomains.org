@@ -2,7 +2,7 @@
 
 Every chapter of this book left horizons open. The architecture admits non-LLM cognition, but the contemporary implementation is LLM-centric. AgencyDomains federate, but the formal protocol has not yet been agreed upon. Trust Infrastructure has its five pillars, but its cryptographically verifiable external audit is work in progress. The eleventh link of the value chain is barely explored. Capabilities admit a marketplace, but the protocol is pending.
 
-These horizons are not omissions of the book. They are **frontiers of the field**. Any book that claimed to be definitive in a discipline barely three years into its formal existence would be dishonest: that claim would be false, and readers would detect it. This book does the opposite: it makes the frontiers explicit, names them, and leaves them as an invitation to the technical community to work on them. What the book delivers is **version 1.0** of the category — a starting point formalized with enough discipline that the industry can build on it. It is not a final destination.
+These horizons are not omissions of the book. They are **frontiers of the field**. Any book that claimed to be definitive in a discipline barely three years into its formal existence would be dishonest: that claim would be false, and readers would detect it. This book does the opposite: it makes the frontiers explicit, names them, and leaves them as an invitation to the technical community to work on them. What the book delivers is **a first version** of the category — a starting point formalized with enough discipline that the industry can build on it. It is not a final destination.
 
 This epilogue closes the book by returning to the live frontiers, naming the open work the community must take up, declaring what the book deliberately does not address, and arguing why the book's editorial bet — a shared category rather than closed intellectual property — serves the field, and its coiner, better.
 
@@ -17,7 +17,7 @@ Over nine chapters this book established a coherent set of formal constructs tha
 - **A canonical application** — real-time knowledge as the foundational case, replicable in any organization with a mature data warehouse.
 - **An operationalization** — Trust Infrastructure translated into policies, CRUDLEX, a chained append-only log, human approval, hallucination detection, tokenization: what separates the spec from the buildable guide.
 
-The book is **version 1.0**. Its claim is not to be exhaustive — it is to be **formal enough to be buildable**. Multiple areas remain open to evolution, and this epilogue names them explicitly.
+The book is **version 2.0**. Its claim is not to be exhaustive — it is to be **formal enough to be buildable**. Multiple areas remain open to evolution, and this epilogue names them explicitly.
 
 ## The four live frontiers
 

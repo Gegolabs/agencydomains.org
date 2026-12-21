@@ -623,7 +623,7 @@ It guarantees that the AgencyDomain is **real property of the client**, not of t
 - **Layer 2 → Layer 3 interface via `MCP`** — the Cognition commands the Botler (its muscle memory) within the same AgencyDomain. The Botler exposes `MCP` server(s); the Cognition is the client. **It is NOT `A2A`.**
 - **Intra-AgencyDomain coordination (via the `A2A` protocol)** — the transport between Botlers of the same AgencyDomain uses **the `A2A` protocol** (the protocol's proper name). One says "via the `A2A` protocol", **never "internal A2A"** — those Botlers are runtimes of the same agent, not two agents.
 - **Delegation between agents of the same AgencyDomain** — two distinct inhabitants, one within the remit the other delegated to it (§7 · Remit); they share the space's identity, Trust Layer, and log; transport, if used, via the `A2A` protocol. **It is NOT `A2A`** nor federation.
-- **`A2A` between AgencyDomains** — between agents that live in distinct AgencyDomains; it requires discovery, cross-authentication, and semantic resolution. Open spec at v1.0.
+- **`A2A` between AgencyDomains** — between agents that live in distinct AgencyDomains; it requires discovery, cross-authentication, and semantic resolution. Open spec in this version.
 
 ### Botlet
 

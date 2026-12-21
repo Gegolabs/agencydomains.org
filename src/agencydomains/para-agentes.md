@@ -623,7 +623,7 @@ Garantiza que el AgencyDomain es **propiedad real del cliente**, no del hosting.
 - **Interfaz Capa 2 → Capa 3 vía `MCP`** — la Cognición comanda al Botler (su memoria muscular) dentro del mismo AgencyDomain. El Botler expone servidor(es) `MCP`; la Cognición es el cliente. **NO es `A2A`.**
 - **Coordinación intra-AgencyDomain (vía el protocolo `A2A`)** — el transporte entre Botlers del mismo AgencyDomain usa **el protocolo `A2A`** (nombre propio del protocolo). Se dice "vía el protocolo `A2A`", **nunca "A2A interna"** — esos Botlers son runtimes del mismo agente, no dos agentes.
 - **Delegación entre agentes del mismo AgencyDomain** — dos habitantes distintos, uno dentro de las atribuciones que el otro le delegó (§7 · Atribuciones); comparten identidad, Trust Layer y log del espacio; transporte, si lo usa, vía el protocolo `A2A`. **NO es `A2A`** ni federación.
-- **`A2A` entre AgencyDomains** — entre agentes que viven en AgencyDomains distintos; exige descubrimiento, autenticación cruzada y resolución semántica. Spec abierta en v1.0.
+- **`A2A` entre AgencyDomains** — entre agentes que viven en AgencyDomains distintos; exige descubrimiento, autenticación cruzada y resolución semántica. Spec abierta en esta versión.
 
 ### Botlet
 
