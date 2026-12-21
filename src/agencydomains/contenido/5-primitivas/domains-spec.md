@@ -119,7 +119,7 @@ La fase de **decommissioning** es donde el AgencyDomain retira al agente. El est
 
 ### Comunicación entre agentes
 
-La spec reserva el término **A2A** (`agent-to-agent`) para la *relación* entre agentes, y un agente es un AgencyDomain. La relación A2A es, por tanto, **entre AgencyDomains** — entre agentes distintos, cada uno con su propia identidad y agencia. La comunicación dentro de un mismo AgencyDomain no es A2A en este sentido relacional: los componentes que la sostienen son runtimes del mismo agente, no agentes distintos. La spec distingue así dos planos: el plano **intra-AgencyDomain** (un agente comandando sus propios runtimes y memoria muscular) y el plano **A2A** (un agente invocando a otro agente). Cuando dentro de un AgencyDomain se usa el **protocolo `A2A`** como transporte entre runtimes, se dice **vía el protocolo `A2A`** — el nombre propio del protocolo —, nunca "A2A interna", para no atribuir agencia a runtimes que no la tienen.
+La spec reserva el término **A2A** (`agent-to-agent`) para la *relación* entre agentes que viven en **AgencyDomains distintos** — cada uno con su propia identidad y agencia, bajo dueños que pueden ser distintos —. Dentro de un mismo AgencyDomain la spec distingue dos planos más. El primero es el de los **runtimes de un mismo agente**: un agente comandando su memoria muscular o coordinando sus Botlers; ahí no hay dos agentes, y por eso no hay A2A. El segundo es la **delegación entre agentes del mismo AgencyDomain**: dos habitantes distintos, cada uno con identidad propia, uno de los cuales actúa dentro de las atribuciones que el otro le delegó (§8); comparten el modelo de identidad, el Trust Layer y el append-only log del espacio, y por eso tampoco es federación. Cuando cualquiera de esos dos planos usa el **protocolo `A2A`** como transporte, se dice **vía el protocolo `A2A`** — el nombre propio del protocolo —, nunca "A2A interna", para no confundir el transporte con la relación.
 
 #### ¿Cómo comanda la Cognición a su memoria muscular? — interfaz Capa 2 ↔ Capa 3
 
@@ -130,7 +130,7 @@ La **Cognición** (el agente `LLM`, Capa 2) comanda su propia memoria muscular �
 
 #### ¿Qué propiedades exige la comunicación intra-AgencyDomain?
 
-Toda comunicación entre componentes que viven **en el mismo AgencyDomain** — sea la interfaz Capa 2 → Capa 3 vía `MCP`, sea el transporte entre Botlers vía el protocolo `A2A` — satisface tres propiedades que la spec exige. La primera es **direccionabilidad uniforme** — cualquier componente del espacio puede ser invocado por su URI canónica, sin necesidad de descubrimiento ad hoc. La segunda es **tipado de mensajes** — los mensajes tienen schema declarativo verificable; quien emite declara el schema y quien recibe verifica que el mensaje lo cumple antes de procesarlo. La tercera es **trazabilidad** — toda invocación queda registrada en el append-only log con identidad de emisor y receptor. Si un componente invocó a otro, el sistema sabe quién, cuándo y con qué contenido.
+Toda comunicación entre componentes que viven **en el mismo AgencyDomain** — sea la interfaz Capa 2 → Capa 3 vía `MCP`, sea el transporte entre Botlers o la delegación entre agentes del espacio, vía el protocolo `A2A` — satisface tres propiedades que la spec exige. La primera es **direccionabilidad uniforme** — cualquier componente del espacio puede ser invocado por su URI canónica, sin necesidad de descubrimiento ad hoc. La segunda es **tipado de mensajes** — los mensajes tienen schema declarativo verificable; quien emite declara el schema y quien recibe verifica que el mensaje lo cumple antes de procesarlo. La tercera es **trazabilidad** — toda invocación queda registrada en el append-only log con identidad de emisor y receptor. Si un componente invocó a otro, el sistema sabe quién, cuándo y con qué contenido.
 
 #### ¿Cómo se comunican agentes distintos? — A2A entre AgencyDomains
 
@@ -247,7 +247,7 @@ Una implementación que pretenda llamarse **AgencyDomain conforme** a esta espec
 | Soporte de los tres regímenes | **SHOULD** (al menos uno; idealmente los tres con migración) |
 | Soporte de modos Tokens y Suscripción | **MUST** ambos |
 | Ciclo de vida completo del agente | **MUST** |
-| Comunicación intra-AgencyDomain (interfaz Capa 2 → Capa 3 vía `MCP`; coordinación entre runtimes vía el protocolo `A2A`) | **MUST** |
+| Comunicación intra-AgencyDomain (interfaz Capa 2 → Capa 3 vía `MCP`; coordinación entre runtimes y delegación entre agentes del espacio, vía el protocolo `A2A`) | **MUST** |
 | `A2A` entre AgencyDomains | **SHOULD** |
 | Federación | **MAY** (cuando la spec normativa esté disponible) |
 | Trust Infrastructure transversal | **MUST** |

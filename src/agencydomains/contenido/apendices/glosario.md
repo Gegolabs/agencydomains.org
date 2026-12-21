@@ -6,9 +6,9 @@
 
 ### A2A — Agent-to-Agent
 
-Nombre reservado para la **relación** entre AgencyDomains distintos (agentes distintos) — federación, trabajo abierto. La comunicación **dentro de** un mismo AgencyDomain no es "A2A interna": es **coordinación intra-AgencyDomain** entre Botlers del mismo agente, y cuando usa este transporte se dice **vía el protocolo `A2A`** (`A2A` como nombre propio del protocolo). La interfaz Capa 2 → Capa 3 (Cognición → Botler) no va por `A2A` sino por `MCP`.
+Nombre reservado para la **relación** entre agentes que viven en AgencyDomains distintos — federación, trabajo abierto. La comunicación **dentro de** un mismo AgencyDomain no es "A2A interna": es **coordinación intra-AgencyDomain** entre Botlers del mismo agente, o **delegación** entre agentes del mismo espacio, y cuando usa este transporte se dice **vía el protocolo `A2A`** (`A2A` como nombre propio del protocolo). La interfaz Capa 2 → Capa 3 (Cognición → Botler) no va por `A2A` sino por `MCP`.
 
-*Ver: Capítulo 4, sección "Capa 3 — Autonomía", Capítulo 5 §1; entradas **coordinación intra-AgencyDomain**, **MCP**.*
+*Ver: Capítulo 4, sección "Capa 3 — Autonomía", Capítulo 5 §1; entradas **coordinación intra-AgencyDomain**, **MCP**, **Atribuciones**.*
 
 ### AgencyDomain
 
@@ -347,7 +347,7 @@ Atributos de calidad de un Botlet declarados como propiedades estructuradas (no 
 
 ### coordinación intra-AgencyDomain
 
-Comunicación entre Botlers del **mismo** AgencyDomain — runtimes del mismo agente, no agentes distintos. Cuando usa este transporte se dice **vía el protocolo `A2A`**. No debe llamarse "A2A interna": `A2A` (la relación) se reserva para AgencyDomain ↔ AgencyDomain. La interfaz Cognición → Botler (Capa 2 → Capa 3) va por `MCP`.
+Comunicación dentro del **mismo** AgencyDomain: entre Botlers — runtimes del mismo agente — o entre agentes distintos del espacio, cuando uno actúa dentro de las atribuciones que el otro le delegó. Cuando usa este transporte se dice **vía el protocolo `A2A`**. No debe llamarse "A2A interna": `A2A` (la relación) se reserva para AgencyDomain ↔ AgencyDomain. La interfaz Cognición → Botler (Capa 2 → Capa 3) va por `MCP`.
 
 *Ver: Capítulo 5 §1; entradas **A2A**, **MCP**, **Capa 3 distribuida**.*
 

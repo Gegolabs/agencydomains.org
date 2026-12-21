@@ -407,7 +407,7 @@ Donde el agente vive. Vida persistente, ejecución continua, acción por iniciat
 - **Procesamiento proactivo**, **tareas asíncronas**, **monitoreo continuo**.
 - **Lets en ejecución** — dos especies hermanas: **Botlets** (memoria muscular, código no-LLM) y **Agentlets** (juicio de rutina empaquetado, inferencia acotada; §7).
 - **Botler** — runtime genérico que ejecuta los Lets de ambas especies. Invisible. **1 Proceso = 1 Botler + N Lets**.
-- **Coordinación intra-AgencyDomain (vía el protocolo `A2A`)** — comunicación entre runtimes del mismo agente. NO es `A2A` entre AgencyDomains.
+- **Coordinación intra-AgencyDomain (vía el protocolo `A2A`)** — comunicación entre runtimes del mismo agente y delegación entre agentes del mismo espacio. NO es `A2A` entre AgencyDomains.
 
 **Propiedad innegociable — Garantía de fallback (MUST)**: si un Botlet falla catastróficamente, la cognición ejecuta la tarea manualmente. **El proceso nunca se detiene.**
 
@@ -618,10 +618,11 @@ Garantiza que el AgencyDomain es **propiedad real del cliente**, no del hosting.
 
 #### Comunicación · interfaz Capa 2 ↔ Capa 3 vs `A2A`
 
-`A2A` (`agent-to-agent`) es nombre reservado para la **relación entre AgencyDomains distintos** — agentes distintos, cada uno con identidad y agencia; federación, trabajo abierto.
+`A2A` (`agent-to-agent`) es nombre reservado para la **relación entre AgencyDomains distintos** — agentes que viven en espacios distintos, cada uno con identidad y agencia; federación, trabajo abierto.
 
 - **Interfaz Capa 2 → Capa 3 vía `MCP`** — la Cognición comanda al Botler (su memoria muscular) dentro del mismo AgencyDomain. El Botler expone servidor(es) `MCP`; la Cognición es el cliente. **NO es `A2A`.**
 - **Coordinación intra-AgencyDomain (vía el protocolo `A2A`)** — el transporte entre Botlers del mismo AgencyDomain usa **el protocolo `A2A`** (nombre propio del protocolo). Se dice "vía el protocolo `A2A`", **nunca "A2A interna"** — esos Botlers son runtimes del mismo agente, no dos agentes.
+- **Delegación entre agentes del mismo AgencyDomain** — dos habitantes distintos, uno dentro de las atribuciones que el otro le delegó (§7 · Atribuciones); comparten identidad, Trust Layer y log del espacio; transporte, si lo usa, vía el protocolo `A2A`. **NO es `A2A`** ni federación.
 - **`A2A` entre AgencyDomains** — entre agentes que viven en AgencyDomains distintos; exige descubrimiento, autenticación cruzada y resolución semántica. Spec abierta en v1.0.
 
 ### Botlet
@@ -1136,7 +1137,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 
 ### A
 
-- **A2A — Agent-to-Agent** — nombre reservado a la **relación entre AgencyDomains distintos** (agentes distintos; federación). La comunicación dentro de un mismo AgencyDomain **no es "A2A interna"**: es **coordinación intra-AgencyDomain**, y cuando usa ese transporte se dice **vía el protocolo `A2A`**. La interfaz Capa 2 → Capa 3 va por `MCP`, no por `A2A`.
+- **A2A — Agent-to-Agent** — nombre reservado a la **relación entre agentes que viven en AgencyDomains distintos** (federación). La comunicación dentro de un mismo AgencyDomain **no es "A2A interna"**: es **coordinación intra-AgencyDomain** entre Botlers del mismo agente, o **delegación** entre agentes del mismo espacio, y cuando usa ese transporte se dice **vía el protocolo `A2A`**. La interfaz Capa 2 → Capa 3 va por `MCP`, no por `A2A`.
 - **AgencyDomain** — ámbito computacional con identidad propia donde habitan agentes autónomos y Botlets, **donde se alojan y ejecutan las Capabilities**, y donde viven los recursos que los sostienen. Unidad mínima de despliegue.
 - **Agente** — término paraguas que cubre tres miembros: el **Asistente** (Capa 2, reactivo), el **Agente Autónomo** (Capa 3, proactivo, habitante) y el **Agentlet** (Capa 3, empaquetado, pieza de catálogo). La distinción no es jerárquica.
 - **Agentlet** — **octava primitiva canónica**. Unidad empaquetada de Capa 3, hermana del Botlet, cuyo cuerpo invoca **inferencia acotada** dentro de un charter declarado en el spec. Casa de la tarea recurrente en forma pero interpretativa en cada instancia. **El Agente tiene agenda; el Agentlet tiene charter.** Instancia de un proto-Agentlet; hospedado por el Botler (`cognition_call`); fallback a la Cognición plena. Peldaño económico intermedio entre Botlet y Cognición.
@@ -1196,7 +1197,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 - **Conformed dimensions** — concepto de Kimball: dimensiones compartidas entre data marts que garantizan consistencia inter-marts.
 - **Continuidad de negocio operacional** — protocolos manuales para Botlet senior caído por causa exógena con cognición no disponible. Distinta y complementaria del fallback agéntico.
 - **Contrato declarativo de calidad** — atributos de calidad de un Botlet declarados como propiedades estructuradas: Frescura · SLA · Política de degradación · Audiencia · Política de refresh. Trust Infrastructure los audita uniformemente.
-- **coordinación intra-AgencyDomain** — comunicación entre runtimes (Botlers) del **mismo** AgencyDomain. **NO es "A2A interna"**: son runtimes del mismo agente, no agentes distintos. Cuando usa ese transporte se dice **vía el protocolo `A2A`**. Contraconcepto de `A2A` (relación entre AgencyDomains distintos).
+- **coordinación intra-AgencyDomain** — comunicación dentro del **mismo** AgencyDomain: entre runtimes (Botlers) del mismo agente, o entre agentes distintos del espacio cuando uno actúa dentro de las atribuciones que el otro le delegó. **NO es "A2A interna"**. Cuando usa ese transporte se dice **vía el protocolo `A2A`**. Contraconcepto de `A2A` (relación entre AgencyDomains distintos).
 - **CRUDLEX** — Create, Read, Update, Delete, List, Execute.
 - **Cuenta** — concepto comercial; puede poseer múltiples AgencyDomains.
 
