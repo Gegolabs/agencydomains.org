@@ -7,7 +7,7 @@
 
 ### Diecisiete preguntas para situar a una organización en los dos ejes
 
-Este libro es diagnóstico y no prescriptivo por decisión de diseño: dice dónde está una organización y qué significa estar ahí, y deja la prescripción al trabajo de consultoría que se apoya en ese diagnóstico. Este anexo es la consecuencia práctica de esa decisión — **el instrumento con que el diagnóstico se toma**.
+Este libro diagnostica y ordena, y no recomienda productos, inversiones ni plazos: dice dónde está una organización, qué significa estar ahí y en qué orden le conviene recorrer lo que le falta, y deja la prescripción al trabajo de consultoría que se apoya en ese diagnóstico. Este anexo es la consecuencia práctica de la primera mitad de esa decisión — **el instrumento con que el diagnóstico se toma**.
 
 Condensa en forma aplicable lo que los capítulos *IRIS* y *MOTOR* desarrollan con su fundamento: las preguntas diagnósticas de cada etapa y cada nivel, la regla para situarse, y la lectura del par. No sustituye a esos capítulos —el porqué de cada etapa vive allá— pero permite usarlos sin haberlos leído enteros.
 
@@ -108,7 +108,7 @@ Y una lectura que conviene decir en voz alta ante el comité: **una brecha grand
 
 ## La línea base — las cuatro medidas
 
-El par sitúa; estas cuatro medidas cuantifican lo que está en juego. Vienen del primer libro de la trilogía —*La Empresa en Tiempo Real*, donde cada una corresponde a una de las cuatro caras— y se pueden empezar a medir el lunes, aunque sea a mano. Su valor es doble: dan la línea base contra la cual se medirá el avance, y los números actuales suelen ser el argumento más persuasivo que habrá delante de una dirección.
+El par sitúa; estas cuatro medidas cuantifican lo que está en juego. Vienen del segundo libro de la serie —*La Organización en Tiempo Real*, donde cada una corresponde a una de las cuatro caras— y se pueden empezar a medir el lunes, aunque sea a mano. Su valor es doble: dan la línea base contra la cual se medirá el avance, y los números actuales suelen ser el argumento más persuasivo que habrá delante de una dirección.
 
 | Medida | ¿Cómo se toma a mano? |
 |---|---|
@@ -119,10 +119,11 @@ El par sitúa; estas cuatro medidas cuantifican lo que está en juego. Vienen de
 
 ## ¿Qué sigue al diagnóstico?
 
-El resultado abre tres caminos según dónde haya quedado el cuello, y cada uno tiene su instrumento en este mismo libro:
+El resultado abre caminos distintos según dónde haya quedado el cuello, y cada uno tiene su instrumento en este mismo libro:
 
 - **Si el problema es el gobierno del dato** — quién manda sobre el dato cuando quienes lo consumen son agentes y no personas —: el capítulo *Data Canon*.
 - **Si no se sabe cómo opera realmente la organización**, porque los procesos reales viven en la cabeza de la gente y no en la documentación: *Wingmap*, que los reconstruye desde los rastros digitales que la operación ya genera, sin entrevistas.
 - **Si hay que convertir el diagnóstico en un plan**: el capítulo *Casos de Uso* — de diagnóstico a cartera priorizada, con el marco por beneficiario y las dos estrategias canónicas de arranque, ilustrado con el inventario del Anexo B.
+- **Si hay que decidir en qué orden levantar todo lo demás**: *La Montaña* — el sendero que corresponde al dolor con que parte la organización, los cinco refugios en ese orden y el último tramo, el de la autoridad delegada.
 
-Lo que ninguno de los tres entrega es la voluntad de cruzar. Esa se construye en la conversación de dirección, y para eso está el primer libro de la trilogía.
+Lo que ninguno de ellos entrega es la voluntad de cruzar. Esa se construye en la conversación de dirección, y para eso está *La Organización en Tiempo Real*, el segundo libro de la serie.

@@ -7,7 +7,7 @@ La industria tecnológica debate entre dos futuros radicalmente distintos para l
 
 En el mundo **agéntico** (agentic), los agentes de IA se integran como herramientas complementarias. Los empleados siguen abriendo Excel, Salesforce, Power BI — ahora con copilotos que los ayudan a trabajar más rápido. Las interfaces tradicionales persisten; los agentes las potencian. Es evolución incremental.
 
-En el mundo **agentivo**, los agentes reemplazan completamente las interfaces tradicionales. Los empleados dejan de abrir aplicaciones — interactúan directamente con agentes que ejecutan tareas en su nombre. Las aplicaciones pueden seguir existiendo como infraestructura backend invisible, pero la interfaz ha colapsado. Es transformación fundamental.
+En el mundo **agentivo**, los agentes reemplazan completamente las interfaces tradicionales. Los empleados dejan de abrir aplicaciones — interactúan directamente con agentes que ejecutan tareas en su nombre. Las aplicaciones pueden seguir existiendo un tiempo como infraestructura backend invisible, hasta que también se reemplazan, pero la interfaz ha colapsado. Es transformación fundamental.
 
 La frontera entre ambos mundos es lo que llamamos **La Línea Nadella**: ¿sus empleados todavía abren aplicaciones para hacer su trabajo? Si la respuesta es sí, está en el mundo agéntico. Si la respuesta es no, ha cruzado hacia el mundo agentivo.
 
@@ -25,9 +25,9 @@ Las voces más disruptivas de la industria apuestan por el mundo agentivo. Satya
 
 **MOTOR** (Modelo de Madurez de Automatización Organizacional) mide el eje **HACER** — la trayectoria desde procesos ejecutados por humanos hasta ejecución autónoma orquestada mediante agentes de IA.
 
-Ambos modelos son **diagnósticos**: evalúan en qué nivel se encuentra una organización y qué significa ese nivel. No prescriben qué implementar — eso corresponde a la consultoría especializada. Son ortogonales: una organización puede estar alta en uno y baja en el otro. La madurez organizacional plena requiere avanzar en ambos ejes. AURA integra ambos ejes en una arquitectura de referencia que permite diagnosticar el estado completo de la transformación.
+Ambos modelos son **diagnósticos**: evalúan en qué nivel se encuentra una organización y qué significa ese nivel. No recomiendan productos, inversiones ni plazos — eso corresponde a la consultoría especializada. Son ortogonales: una organización puede estar alta en uno y baja en el otro. La madurez organizacional plena requiere avanzar en ambos ejes. AURA integra ambos ejes en una arquitectura de referencia que permite diagnosticar el estado completo de la transformación, y la completa con un itinerario que la ordena.
 
-> El mundo al otro lado de esta transición está retratado en *La Empresa en Tiempo Real*, y su arquitectura formal especificada en *AgencyDomains* — los volúmenes I y III de esta trilogía.
+> El mundo al otro lado de esta transición está retratado en *La Organización en Tiempo Real*, y su arquitectura formal especificada en *AgencyDomains* — los volúmenes II y IV de esta trilogía.
 
 ## El Estancamiento de la Industria
 
@@ -235,23 +235,23 @@ Cuatro conceptos convergen en AURA:
 
 AURA es la arquitectura que unifica estos cuatro conceptos en un marco de referencia accionable.
 
-![AURA, el mapa del camino — dos ejes de madurez, dos instrumentos de terreno, un marco de decisión](figuras/a01-camino-aura.png)
+![AURA, el mapa del camino — dos ejes de madurez, dos instrumentos de terreno, un marco de decisión y un itinerario](figuras/a01-camino-aura.png)
 
 ### Declaración de visión
-> **Las organizaciones transitan desde la empresa en línea — donde personas usan herramientas para acceder y entender datos — hacia la empresa en tiempo real — donde personas diseñan y gobiernan sistemas inteligentes que autónomamente detectan, interpretan, deciden y actúan sobre la información del negocio. AURA organiza esta transformación en dos ejes diagnósticos: IRIS mide la trayectoria del SABER (inteligencia organizacional); MOTOR mide la trayectoria del HACER (automatización organizacional). Juntos, dentro de AURA, diagnostican la transformación completa.**
+> **El tránsito va de la organización en línea — donde personas usan herramientas para acceder y entender datos — a la organización en tiempo real — donde personas diseñan y gobiernan sistemas inteligentes que autónomamente detectan, interpretan, deciden y actúan sobre la información del negocio. AURA diagnostica ese tránsito en dos ejes — IRIS mide la trayectoria del SABER (inteligencia organizacional); MOTOR, la del HACER (automatización organizacional) — y lo ordena en un itinerario, La Montaña, que lleva a la organización en tiempo real plena. AURA diagnostica y ordena; no recomienda productos, inversiones ni plazos.**
 
 AURA integra en una arquitectura unificada lo que múltiples actores de la industria están planteando por separado: Tableau y Cube en analytics agentivo, Salesforce y AtScale en arquitectura semántica para agentes, McKinsey y BCG en transformación de roles humanos, Gartner y WEF en gobernanza de autonomía, y Deloitte e Informatica en readiness de datos para agentes.
 
-**Lo que distingue a AURA** es que no se limita a una capa (tecnología, personas o gobernanza) sino que las integra como un sistema de transformación interdependiente — reconociendo que avanzar en una dimensión sin las otras produce pilotos exitosos pero no transformación real. Y se operacionaliza en dos modelos diagnósticos complementarios: IRIS para el eje del conocimiento y MOTOR para el eje de la ejecución.
+**Lo que distingue a AURA** es que no se limita a una capa (tecnología, personas o gobernanza) sino que las integra como un sistema de transformación interdependiente — reconociendo que avanzar en una dimensión sin las otras produce pilotos exitosos pero no transformación real. Y se operacionaliza en dos modelos diagnósticos complementarios — IRIS para el eje del conocimiento y MOTOR para el eje de la ejecución — y en un itinerario que ordena el recorrido.
 
 ### La naturaleza de la transición: coexistencia evolutiva
 Es importante ser honestos sobre cómo ocurre esta transformación en la práctica. No es "tirar todo y empezar de cero." Las organizaciones no saltan del paradigma actual al paradigma emergente de un día para otro.
 
-La realidad es un **modelo híbrido** donde la infraestructura existente (data warehouses, pipelines ETL, herramientas de BI) coexiste con las nuevas capacidades agentivas. La arquitectura tradicional sigue siendo válida para data warehousing histórico a gran escala, modelos analíticos altamente complejos que requieren pre-cálculo, pipelines con lógica de negocio muy específica, y requerimientos regulatorios de retención y linaje formal.
+La realidad, mientras dura la transición, es un **modelo híbrido** donde la infraestructura existente (data warehouses, pipelines ETL, herramientas de BI) coexiste con las nuevas capacidades agentivas. Mientras tanto, la arquitectura tradicional sigue siendo válida para data warehousing histórico a gran escala, modelos analíticos altamente complejos que requieren pre-cálculo, pipelines con lógica de negocio muy específica, y requerimientos regulatorios de retención y linaje formal.
 
 Lo que cambia es la proporción. En las etapas tempranas, el 90% es infraestructura estática y el agente es un asistente puntual. En las etapas avanzadas, el agente orquesta la mayor parte de las operaciones analíticas y la infraestructura estática se convierte en una fuente de datos más — robusta y gobernada, pero consumida por agentes, no por humanos.
 
-Esta coexistencia evolutiva es un principio fundamental de AURA y tiene una implicancia directa para IRIS: **cada nivel no invalida al anterior, sino que lo subsume.** Una organización en el Nivel IV de IRIS (etapas 7–8) no eliminó su data warehouse — lo integró en un fabric semántico que agentes consumen autónomamente. La empresa en línea no desaparece cuando emerge la empresa en tiempo real — se convierte en su cimiento.
+Esta coexistencia evolutiva es un principio fundamental de AURA y tiene una implicancia directa para IRIS: **cada nivel no invalida al anterior, sino que lo subsume.** Una organización en el Nivel IV de IRIS (etapas 7–8) no tiró de golpe su data warehouse — lo integró en un fabric semántico que agentes consumen autónomamente, y también lo reemplazará. La empresa en línea no desaparece cuando emerge la empresa en tiempo real — se convierte en su cimiento.
 
 ### Dimensiones de AURA
 | Dimensión | Trayectoria de transformación |
