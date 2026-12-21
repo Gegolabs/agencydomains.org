@@ -32,4 +32,4 @@ Hay que separar esto de otra cosa que también se necesita. Una organización qu
 
 La conversación con mi amigo me llevó a un nombre provisional. Le propuse mirarla como una caja negra: le metes cosas, sacas reportes, y su valor está en que lo que sale no es lo que alguien registró como quiso, sino algo que un proceso auditable garantiza. Él me corrigió: nadie quiere una caja negra. Lo que se necesita es algo que cualquiera pueda abrir y verificar.
 
-La llamé después base de verdades, por parentesco con la base de datos, pero la palabra «base» sugería una repisa. Terminé en el nombre que uso en el resto del libro, construido sobre un término que los arquitectos de sistemas ya usan. Un **sistema de registro** guarda la versión oficial de un dato. Lo que hace falta es un paso más: un **sistema de verdad**.
+La llamé después base de verdades, por parentesco con la base de datos, pero la palabra «base» sugería una repisa. Terminé en el nombre que uso en el resto del libro, construido sobre un término que los arquitectos de sistemas ya usan. Un **sistema de registro** guarda la versión oficial de un dato. Lo que hace falta es un paso más: un **sistema de la verdad**.

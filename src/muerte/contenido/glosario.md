@@ -39,19 +39,19 @@ Los términos de este libro, en una línea cada uno. El desarrollo de cada térm
 
 **sistema de registro** — El sistema que guarda la versión oficial de un dato. Su función sigue haciendo falta, la cumpla quien la cumpla, y el sistema de la verdad le agrega un contrato. *(Capítulos 4 y 5.)*
 
-**sistema de verdad** — Un sistema de registro que, además, garantiza que lo registrado es verdad, mediante un contrato con quienes lo usan y con dos garantes. Es siempre una pieza de tecnología, y la opera quien la usa. Es lo que vuelve adoptable a escala que el software sea el agente. *(Capítulo 5.)*
+**sistema de la verdad** — Un sistema de registro que, además, garantiza que lo registrado es verdad, mediante un contrato con quienes lo usan y con dos garantes. Es siempre una pieza de tecnología, y la opera quien la usa. Es lo que vuelve adoptable a escala que el software sea el agente. *(Capítulo 5.)*
 
 **dos garantes** — Lo que garantiza el contrato de un sistema de la verdad: la tecnología sobre la que corre, que cumple las seis propiedades y así permite auditar el registro, la haga quien la haga, y quien atestigua, un tercero independiente de quien registra, que provee el proceso de auditoría. Con solo el primero el registro se puede auditar, pero nadie lo audita; con solo el segundo se audita lo que pudo sobrescribirse. *(Capítulo 5.)*
 
-**contrato de verdad** — La promesa escrita, verificable y respaldada de un sistema de verdad, en el sentido técnico de acuerdo entre partes. Promete seis propiedades: no se borra, se corrige; el origen es trazable; es verificable por un tercero; es conciliable; habla un lenguaje común; y declara su grado de verdad. *(Capítulo 5.)*
+**contrato de verdad** — La promesa escrita, verificable y respaldada de un sistema de la verdad, en el sentido técnico de acuerdo entre partes. Promete seis propiedades: no se borra, se corrige; el origen es trazable; es verificable por un tercero; es conciliable; habla un lenguaje común; y declara su grado de verdad. *(Capítulo 5.)*
 
-**grado de verdad** — El estatus de cada asiento de un sistema de verdad: declarado por alguien, verificado contra su fuente o inferido. No es un nivel de calidad: la calidad exigible es una sola. *(Capítulo 5.)*
+**grado de verdad** — El estatus de cada asiento de un sistema de la verdad: declarado por alguien, verificado contra su fuente o inferido. No es un nivel de calidad: la calidad exigible es una sola. *(Capítulo 5.)*
 
 **quien atestigua** — El segundo garante del contrato: verifica los registros de forma independiente de quien registra. Puede ser un auditor humano o un proceso automático; nunca la misma organización que registra. *(Capítulos 4 y 5.)*
 
 **capas de control** — Las cinco capas que hacen confiable lo que se construye con agentes, cada una con la pregunta que responde: la verdad, la identidad y la autoridad, el movimiento, la medición y el criterio. No son las cuatro capas de la arquitectura de AgencyDomains. *(Capítulo 6.)*
 
-**la verdad (capa)** — La primera capa de control: el sistema de verdad, con sus dos garantes, para los registros de los que la organización responde ante otros. Responde si los números y los registros son correctos. *(Capítulo 6.)*
+**la verdad (capa)** — La primera capa de control: el sistema de la verdad, con sus dos garantes, para los registros de los que la organización responde ante otros. Responde si los números y los registros son correctos. *(Capítulo 6.)*
 
 **la identidad y la autoridad (capa)** — La segunda capa de control: cada agente con identidad propia, permisos y atribuciones explícitos y alguien en cuyo nombre actúa, y cada acto con una persona que responde por él. *(Capítulo 6.)*
 

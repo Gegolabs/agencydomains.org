@@ -1,6 +1,6 @@
-# 5. El sistema de verdad
+# 5. El sistema de la verdad
 
-Un sistema de verdad es un sistema de registro que, además de guardar la versión oficial de un dato, garantiza que lo registrado es verdad, mediante un contrato con quienes lo usan.
+Un sistema de la verdad es un sistema de registro que, además de guardar la versión oficial de un dato, garantiza que lo registrado es verdad, mediante un contrato con quienes lo usan.
 
 Uso la palabra contrato en su sentido técnico, el que tiene en la arquitectura de sistemas: un acuerdo entre partes que plasma una promesa. No hace falta un abogado ni una notaría. Hace falta que la promesa esté escrita, que se pueda verificar y que alguien responda por ella.
 
@@ -20,7 +20,7 @@ Seis propiedades.
 
 **Habla un lenguaje común.** Sus registros siguen un modelo de información estándar del dominio, para que todos los agentes, y todas las personas, entiendan lo mismo por un cliente, un producto o un cargo.
 
-**Declara su grado de verdad.** Hay registros que alguien declaró, registros que se verificaron contra su fuente y registros que se infirieron, y el sistema dice cuál es cuál. El notario certifica que alguien declaró algo; el auditor certifica que una cifra es cierta. Un sistema de verdad hace las dos cosas sin confundirlas.
+**Declara su grado de verdad.** Hay registros que alguien declaró, registros que se verificaron contra su fuente y registros que se infirieron, y el sistema dice cuál es cuál. El notario certifica que alguien declaró algo; el auditor certifica que una cifra es cierta. Un sistema de la verdad hace las dos cosas sin confundirlas.
 
 Las seis se leen juntas. Las tres primeras hacen que el registro se pueda revisar: nada desaparece, todo tiene origen y cualquiera independiente puede seguirlo. Las dos siguientes hacen que lo revisado cuadre y se entienda. La última impide que se confunda lo que alguien dijo con lo que se comprobó, que es la confusión más común y la más cara.
 
@@ -36,7 +36,7 @@ Leen y escriben en él solo a través de su contrato. Un agente puede proponer u
 
 El contrato no les quita trabajo; les fija la forma de hacerlo. Un agente que concilia una cuenta no toca el saldo: registra la diferencia que encontró, con su evidencia, y propone el ajuste, que entra como un asiento nuevo y con su autoría. Un agente que lee una factura que nunca había visto registra lo que extrajo como inferido, y así queda hasta que alguien, una persona o un proceso independiente, lo verifique contra la fuente. Un Botlet que registra un pago recibido escribe con la identidad del agente que lo cristalizó y en nombre de quien ese agente actúa. Nada de eso exige que el agente sea confiable por sí mismo: exige que el registro lo sea aunque el agente falle.
 
-Eso es lo que vuelve al sistema de verdad compatible con la lectura agentiva del capítulo 3, en que los agentes aprenden, se equivocan y se reemplazan. Los agentes pueden cambiar todos los días; la verdad no cambia sin dejar rastro.
+Eso es lo que vuelve al sistema de la verdad compatible con la lectura agentiva del capítulo 3, en que los agentes aprenden, se equivocan y se reemplazan. Los agentes pueden cambiar todos los días; la verdad no cambia sin dejar rastro.
 
 ## ¿Qué garantiza la verdad?
 
@@ -50,7 +50,7 @@ Hay una objeción seria. ¿No vuelve el sistema de la verdad a instalar la depen
 
 ## ¿Cómo se relaciona con lo que ya existe en la arquitectura?
 
-Un sistema de verdad es un sistema de registro con contrato. *AgencyDomains* ya especifica buena parte de la mecánica que el contrato necesita: el registro que solo se agrega y nunca se edita ni se elimina, la identidad del agente en cada acción, el no-repudio, la aprobación humana por umbral.[^agd] El sistema de verdad agrega el contrato declarado frente a quienes usan el registro, el grado de verdad de cada asiento y el segundo garante.
+Un sistema de la verdad es un sistema de registro con contrato. *AgencyDomains* ya especifica buena parte de la mecánica que el contrato necesita: el registro que solo se agrega y nunca se edita ni se elimina, la identidad del agente en cada acción, el no-repudio, la aprobación humana por umbral.[^agd] El sistema de la verdad agrega el contrato declarado frente a quienes usan el registro, el grado de verdad de cada asiento y el segundo garante.
 
 Tres precisiones evitan malentendidos. La primera: una arquitectura puede mantener el estado vigente de cada cliente o de cada saldo y, a la vez, un registro de asientos que no se borran y desde el cual ese estado se puede reconstruir. *AgencyDomains* trata ese registro como un complemento autoritativo del estado. Para los registros de los que se responde ante otros, este libro invierte la jerarquía y pone el registro de asientos como fuente de verdad. Es una decisión, y la tomo a sabiendas. La segunda: el grado de verdad no es un nivel de calidad ni permite datos de segunda; dice el estatus de cada asiento, y la calidad exigible sigue siendo una sola. La tercera: que nada se borre no autoriza a guardar para siempre lo que la ley o la persona piden borrar. El asiento conserva la huella y los metadatos que prueban que algo ocurrió, y el contenido personal vive aparte, con su propia retención.
 
@@ -58,13 +58,13 @@ Hay una pieza que la industria todavía no tiene resuelta: que un auditor extern
 
 ## ¿No existía ya algo así?
 
-Existían las piezas por separado. La contabilidad de partida doble es un sistema de verdad sin computadoras. Las bases de datos con registro inmutable tienen años. Los registros distribuidos de la última década prometieron algo parecido, y muchos confundieron la inmutabilidad con la verdad: que algo no se pueda borrar no significa que fuera cierto cuando se escribió. Y los núcleos de facturación de las grandes industrias siguen siendo deterministas porque nadie quiere que lo que se le cobra a un cliente dependa de una probabilidad.
+Existían las piezas por separado. La contabilidad de partida doble es un sistema de la verdad sin computadoras. Las bases de datos con registro inmutable tienen años. Los registros distribuidos de la última década prometieron algo parecido, y muchos confundieron la inmutabilidad con la verdad: que algo no se pueda borrar no significa que fuera cierto cuando se escribió. Y los núcleos de facturación de las grandes industrias siguen siendo deterministas porque nadie quiere que lo que se le cobra a un cliente dependa de una probabilidad.
 
 Lo nuevo es la necesidad. Mientras el software se compraba, la tranquilidad venía con él. Cuando el software es el agente y cada organización tiene el suyo, hay que pedirla por separado, y lo que se pide es un sistema de la verdad con su contrato y sus dos garantes. Sin él, que el software sea el agente queda para quien se atreva a creerle a un sistema que sus agentes cambian todos los días. Con él, cualquier organización puede adoptarlo, porque puede mostrarle a un tercero que lo registrado es verdad.
 
-Tengo un ejemplo cercano de que el patrón funciona fuera de las finanzas, y declaro que es de mi propia casa. Soveria, la plataforma en la que trabajan los agentes con los que escribo, registra lo que esos agentes aprenden y deciden con estas reglas: cada hecho declara si se midió, si alguien lo informó o si es una conjetura, y en ese caso qué la refutaría; cada decisión guarda lo que se descartó y cómo se revierte; nada se borra, se enmienda. Aplica varias propiedades del contrato, pero no tiene todavía un segundo garante independiente, así que no la llamo sistema de verdad. El lector no puede verificarlo desde aquí, y por eso no lo presento como prueba, sino como el lugar donde aprendí que el contrato es practicable.
+Tengo un ejemplo cercano de que el patrón funciona fuera de las finanzas, y declaro que es de mi propia casa. Soveria, la plataforma en la que trabajan los agentes con los que escribo, registra lo que esos agentes aprenden y deciden con estas reglas: cada hecho declara si se midió, si alguien lo informó o si es una conjetura, y en ese caso qué la refutaría; cada decisión guarda lo que se descartó y cómo se revierte; nada se borra, se enmienda. Aplica varias propiedades del contrato, pero no tiene todavía un segundo garante independiente, así que no la llamo sistema de la verdad. El lector no puede verificarlo desde aquí, y por eso no lo presento como prueba, sino como el lugar donde aprendí que el contrato es practicable.
 
-Con el sistema de verdad queda respondida la pregunta del capítulo 4: quién da fe. Pero el directorio que la hizo tiene otras, y no todas son sobre la verdad de los registros. Son sobre quién actúa, hasta dónde decide solo, cómo se sabe que lo hace bien y si se puede cambiar de rumbo. El capítulo siguiente las ordena, y pone al sistema de verdad en su lugar entre ellas.
+Con el sistema de la verdad queda respondida la pregunta del capítulo 4: quién da fe. Pero el directorio que la hizo tiene otras, y no todas son sobre la verdad de los registros. Son sobre quién actúa, hasta dónde decide solo, cómo se sabe que lo hace bien y si se puede cambiar de rumbo. El capítulo siguiente las ordena, y pone al sistema de la verdad en su lugar entre ellas.
 
 [^agd]: César Obach-Renner, *AgencyDomains: Arquitectura Agentiva*, capítulo 3, «Bounded Concerns Architecture», y capítulo 5, «Trust Infrastructure».
 [^frontera]: César Obach-Renner, *AgencyDomains: Arquitectura Agentiva*, epílogo: el segundo de los trabajos abiertos, la auditoría verificable por terceros sin acceso al sistema.

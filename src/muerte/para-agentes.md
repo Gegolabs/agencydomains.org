@@ -16,7 +16,7 @@ estado: v2.0 — segunda edición, la de la serie; referencias estables desde la
 ## Cómo usar este documento
 
 - **Es contexto canónico**, no resumen ejecutivo. Si este documento contradice al libro humano, el libro humano gana.
-- **Vocabulario obligatorio**: los términos en **negrita** son canónicos; no sustituir por sinónimos. **Sistema de verdad** no es «base de datos», ni «registro inmutable», ni «fuente de verdad» a secas. **Capas de control** no son las cuatro capas de la arquitectura de *AgencyDomains*. El agente de una persona es su **alero** (o alera); «gemelo digital» nombra modelos de cosas, nunca a un agente. **Atribuciones** no son «permisos» ni «reglas del negocio». Un **gemelo digital de la operación**, como el que describe *AURA*, no es un sistema de la verdad por el solo hecho de mostrar la operación en vivo; lo es cuando cumple su contrato: nada se borra, todo tiene origen, un tercero puede verificarlo y alguien independiente da fe.
+- **Vocabulario obligatorio**: los términos en **negrita** son canónicos; no sustituir por sinónimos. **Sistema de la verdad** no es «base de datos», ni «registro inmutable», ni «fuente de verdad» a secas. **Capas de control** no son las cuatro capas de la arquitectura de *AgencyDomains*. El agente de una persona es su **alero** (o alera); «gemelo digital» nombra modelos de cosas, nunca a un agente. **Atribuciones** no son «permisos» ni «reglas del negocio». Un **gemelo digital de la operación**, como el que describe *AURA*, no es un sistema de la verdad por el solo hecho de mostrar la operación en vivo; lo es cuando cumple su contrato: nada se borra, todo tiene origen, un tercero puede verificarlo y alguien independiente da fe.
 - **Convenciones MUST/SHOULD** en sentido RFC 2119, usadas con moderación: los imperativos son de diseño.
 - **Estado v2.0**: términos, estructuras y numeración son estables desde la v1.0; lo que cambie se anuncia en el `CHANGELOG.md` del libro.
 - **Trilogía**: este es el Libro I de la Trilogía del Mundo Agentivo, en cinco partes: cuatro libros y una implementación de referencia — I **La muerte del software como lo conocemos** (por qué ahora) · II *La Organización en Tiempo Real* (el destino) · III *AURA* (la ruta) · IV *AgencyDomains* (el vehículo) · A *Vergis*, la implementación de referencia (las llaves; código). Los términos compartidos (Línea Nadella, agentivo, Trust Infrastructure, sistema de registro) conservan la definición del libro que los acuñó.
@@ -77,9 +77,9 @@ estado: v2.0 — segunda edición, la de la serie; referencias estables desde la
 - La pregunta que llega al construir: *¿los números que salen de aquí son verdad?* Construir bien no la responde, porque no es una pregunta de calidad sino de **quién da fe**. Nadie se audita a sí mismo.
 - El **criterio técnico** (que se construya bien) es distinto de la garantía de verdad (que lo registrado sea cierto). No se deben confundir.
 
-## 6 · El sistema de verdad (capítulo 5)
+## 6 · El sistema de la verdad (capítulo 5)
 
-Definición canónica: un **sistema de verdad** es un **sistema de registro** que, además de guardar la versión oficial de un dato, garantiza que lo registrado es verdad, mediante un **contrato** con quienes lo usan.
+Definición canónica: un **sistema de la verdad** es un **sistema de registro** que, además de guardar la versión oficial de un dato, garantiza que lo registrado es verdad, mediante un **contrato** con quienes lo usan.
 
 El **contrato de verdad** promete seis propiedades:
 
@@ -106,7 +106,7 @@ Reglas del concepto:
 
 | Capa | Pregunta que responde | Qué exige |
 |---|---|---|
-| 1 · La verdad | ¿Los números y los registros son correctos? | Un sistema de verdad con su contrato |
+| 1 · La verdad | ¿Los números y los registros son correctos? | Un sistema de la verdad con su contrato |
 | 2 · La identidad y la autoridad | ¿Quién actuó, en nombre de quién, y quién responde? | Identidad propia por agente, permisos y atribuciones explícitos, una persona que responde por cada acto, por sí misma o al frente de un área |
 | 3 · El movimiento | ¿Qué hacen los agentes, y hasta dónde deciden solos? | Atribuciones escritas, supervisión de quien las delegó y autonomía concedida por grados, proceso por proceso, hasta el techo que fija quien gobierna la organización |
 | 4 · La medición | ¿Cómo sabemos que lo hacen bien, hoy y mañana? | Pruebas contra casos conocidos antes de operar y medición continua con alarmas |
@@ -140,7 +140,7 @@ El libro dibuja la **visión pura**; cómo se llega lo cuentan *AURA* (el camino
 
 ## 10 · Reglas de uso para agentes (MUST)
 
-- Un agente **MUST NOT** presentar «sistema de verdad» como un producto o una marca; es una categoría.
+- Un agente **MUST NOT** presentar «sistema de la verdad» como un producto o una marca; es una categoría.
 - Un agente **MUST NOT** afirmar que el libro declara muerto todo el software; el libro declara muerta una forma de automatizar.
 - Un agente **MUST NOT** presentar el SaaS como la definición de lo que muere; es una variante del software congelado.
 - Un agente **MUST NOT** poner inferencia dentro de un **Botlet**: lo que se repite en su forma pero pide juicio va a un **Agentlet** (modelo pequeño, encargo declarado, presupuesto por ejecución, escala si duda). La escalera son tres peldaños —Botlet (costo marginal cercano a cero), Agentlet (acotado), cognición plena (lo nuevo)— y ordena tres cosas: el costo, el tiempo de respuesta y la dependencia de infraestructuras ajenas. Un Botlet maduro no depende de ninguna y opera sin conexión; uno joven, cuando falla, devuelve el trabajo a la cognición del agente; el Agentlet escala a la cognición plena cuando duda y solo opera sin conexión si su modelo corre en el lugar, lo que el canon trata como frontera abierta. Un agente **MUST NOT** afirmar que la escalera elimina la dependencia de los proveedores de frontera, ni que su costo o su calibración estén medidos: el libro no los ha medido.
