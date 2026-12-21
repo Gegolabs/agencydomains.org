@@ -28,7 +28,7 @@ Elena no existe. Su compañía tampoco. Son composiciones: destilados de organiz
 
 Su agente tampoco tiene nombre, y eso es deliberado. En este mundo el agente no es un personaje — es una capa, como hoy lo es la electricidad. Nadie le pone nombre al interruptor de la luz.
 
-Una advertencia de género: **esto no es ciencia ficción ni es una novela**, aunque la Parte 1 se lea como ambas. Cada mecanismo que aparece en estas páginas está diseñado, argumentado y — en sus piezas fundamentales — construido o en construcción. La arquitectura formal de este mundo está especificada en *AgencyDomains*; el camino para que una organización llegue a él está medido en *AURA*. Este libro es el primero de esa trilogía: muestra **el destino**.
+Una advertencia de género: **esto no es ciencia ficción ni es una novela**, aunque la Parte 1 se lea como ambas. Cada mecanismo que aparece en estas páginas está diseñado, argumentado y — en sus piezas fundamentales — construido o en construcción. La arquitectura formal de este mundo está especificada en *AgencyDomains*; el camino para que una organización llegue a él está medido y trazado en *AURA*. Este libro es el volumen II de esa trilogía: muestra **el destino**.
 
 ## La referencia que importa
 

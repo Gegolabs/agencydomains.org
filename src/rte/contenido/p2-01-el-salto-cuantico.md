@@ -45,9 +45,9 @@ Al otro lado de la línea, el ejecutivo conversa directamente con un agente que 
 
 Porque el efecto profundo no es la velocidad — es lo que la velocidad libera. Cuando preguntar es gratis, las organizaciones descubren que pueden preguntar cosas que antes no se preguntaban, y descubren que **las preguntas no formuladas contenían los insights más valiosos**. La pregunta del bloqueo de las 7:00 era exactamente eso: una pregunta que ningún reporte podía contener, porque su coyuntura no había existido nunca — y aun así tuvo respuesta antes del siguiente sorbo. El ejecutivo deja de tener que elegir qué preguntar: explora, refina y profundiza en una conversación continua con su negocio. Esa libertad cognitiva — no el dashboard más rápido — es el beneficio que esta cara le entrega a la dirección.
 
-## Lo que no desaparece
+## Lo que no desaparece de golpe
 
-Una precisión que baja la ansiedad de cualquier comité: esta cara **no exige botar la inversión existente**. El almacén de datos no desaparece — sigue siendo donde los datos viven, se modelan y se gobiernan; lo que cambia es quién lo consume: ya no solo el tablero humano, también el agente. Los analistas no desaparecen — su trabajo sube de nivel: de construir reportes específicos a diseñar la capa de significado sobre la cual los agentes razonan sin alucinar. Lo que desaparece es la cola: el proyecto de semanas entre la pregunta y la respuesta.
+Una precisión que baja la ansiedad de cualquier comité: esta cara **no exige botar de un día para otro la inversión existente**. El almacén de datos no desaparece de golpe — sigue siendo donde los datos viven, se modelan y se gobiernan, hasta que también se reemplaza; lo que cambia es quién lo consume: ya no solo el tablero humano, también el agente. Los analistas no desaparecen — su trabajo sube de nivel: de construir reportes específicos a diseñar la capa de significado sobre la cual los agentes razonan sin alucinar. Lo que desaparece es la cola: el proyecto de semanas entre la pregunta y la respuesta.
 
 ## Lo que este libro no repite
 
