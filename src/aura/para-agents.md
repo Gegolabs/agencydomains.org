@@ -1,58 +1,63 @@
 ---
 title: AURA — Canonical manifesto for agents
-edition: First edition · v1.1 · August 2026
-canonical_source: libro-aura-v1.1 (human book, Spanish)
+edition: Second edition · v2.0 · <MES-EDICION>
+canonical_source: libro-aura-v2.0 (human book, Spanish)
 license: GFDL v1.3
 audience: agents that must diagnose organizational maturity and reason within the AURA framework
-status: v1.1 — first edition; references stable from this version
+status: v2.0 — second edition; stable references
 ---
 
 # AURA — Canonical manifesto for agents
 
-> Structured extract of the **v1.1 (first edition)** edition of the book *AURA: Agentive Path*. This document condenses the canonical vocabulary, the two diagnostic models (IRIS and MOTOR), the two instruments (Data Canon and Wingmap), and the decision framework (Use Cases). The human edition of the book additionally contains motivation, industry data, the full arguments of the paper-chapters, extended examples, and the illustrative portfolio of one hundred cases — all of that stays out of here.
+> Structured extract of the **v2.0 (second edition)** edition of the book *AURA: Agentive Path*. This document condenses the canonical vocabulary, the two diagnostic models (IRIS and MOTOR), the two instruments (Data Canon and Wingmap), the decision framework (Use Cases), and the itinerary (The Mountain). The human edition of the book additionally contains motivation, industry data, the full arguments of the paper-chapters, extended examples, and the illustrative portfolio of one hundred cases — all of that stays out of here.
 
-> AURA is **diagnostic, not prescriptive**. This manifesto makes it possible to *locate* an organization on its maturity trajectories and reason about its next step; it does not recommend products, investments, or timelines — that belongs to the consulting these models inform.
+> AURA **diagnoses and sequences**. This manifesto makes it possible to *locate* an organization on its maturity trajectories, and to reason about its next step and about the order of those that follow; it does not recommend products, investments, or timelines — that belongs to the consulting these models inform.
 
 ## How to use this document
 
 - **This is canonical context**, not an executive summary. Every definition, stage, level, and diagnostic question matters for reasoning within the framework.
-- **Mirror of v1.1** — the current edition of the book. If this document contradicts the human book, the human book wins. The canonical human book is currently in Spanish (libro-aura-v1.1); this manifesto mirrors it in English.
-- **The Diagnostic Instrument** (Annex A of the book, incorporated in v1.1) condenses the seventeen diagnostic questions of IRIS and MOTOR into applicable form, with the rule for placing yourself (your position is the last question answered "yes" with evidence) and the reading of the coordinate pair. It is published to be used, paid consulting work included, with attribution.
-- **Binding vocabulary**: terms in `code` and **bold** are canonical. Do not substitute synonyms. In particular: **agentive** ≠ **agentic** (see §2) — the distinction is one of thesis, not of style.
-- **MUST/SHOULD conventions** in the RFC 2119 sense, used sparingly: AURA diagnoses; its few imperatives are structural (sequentiality of levels, blocking pre-conditions, ROI honesty).
-- **v1.1 status**: the book is published as a first edition at agencydomains.org. From this version terms, structures, and numbering are stable: any change is announced in the book's `CHANGELOG.md`.
-- **Series**: AURA is Book III of the Agentive World trilogy, in five parts (so far) — *The Death of Software as We Know It* (the starting point; has its own manifesto) · *The Real-Time Enterprise* (the destination; it has its own manifesto) · **AURA** (the path) · *AgencyDomains* (the architecture; it has its own manifesto). Terms shared across the trilogy (the Nadella Line, agentive, real-time enterprise, Trust Infrastructure) are consistent between books.
+- **Mirror of v2.0** — the current edition of the book. If this document contradicts the human book, the human book wins. The canonical human book is currently in Spanish (libro-aura-v2.0); this manifesto mirrors it in English.
+- **The Diagnostic Instrument** (Annex A of the book) condenses the seventeen diagnostic questions of IRIS and MOTOR into applicable form, with the rule for placing yourself (your position is the last question answered "yes" with evidence) and the reading of the coordinate pair. It is published to be used, paid consulting work included, with attribution.
+- **Binding vocabulary**: terms in `code` and **bold** are canonical. Do not substitute synonyms. In particular: **agentive** ≠ **agentic** (see §2) — the distinction is one of thesis, not of style. The destination is called the **real-time organization**, and its counterpart the **online organization**; "real-time enterprise" and "online enterprise" are not used. A person's agent is their **wingman**, not their "digital twin", their "copilot", or their "assistant". What an agent may decide is its **remit**. **Digital twin** names only models of things — an operation, an organization, a market —, never an agent.
+- **MUST/SHOULD conventions** in the RFC 2119 sense, used sparingly: AURA diagnoses and sequences; its few imperatives are structural (sequentiality of levels, blocking pre-conditions, ROI honesty, authority is delegated and not transferred).
+- **v2.0 status**: the book is published as a second edition at agencydomains.org. Terms, structures, and numbering are stable: any change is announced in the book's `CHANGELOG.md`.
+- **Series**: this is Book III of the Agentive World Trilogy, in five parts: four books and a reference implementation — I *The Death of Software as We Know It* (the starting point) · II *The Real-Time Organization* (the destination) · III **AURA** (the route) · IV *AgencyDomains* (the vehicle) · A *Vergis*, the reference implementation (the keys; code). Each book has its own manifest. Shared terms (the Nadella Line, agentive, real-time organization, wingman, remit, Trust Infrastructure) keep the definition of their owning book, per the ownership map of the unified manifest.
 
 ---
 
 ## 1 · Panoramic view
 
 ```
-                          AURA
-        Agentive Unified Reference Architecture
-                            │
-        ┌───────────────────┼───────────────────┐
-        ▼                   ▼                   ▼
-   PART I · KNOWING    PART II · DOING     PART III · THE PORTFOLIO
-        │                   │                   │
-   IRIS (model,        MOTOR (model,       Use Cases (framework:
-   10 stages)          7 levels)           UC/VS · 3 dimensions ·
-        │                   │              Citizen/City/DUAL)
-   Data Canon          Wingmap                  │
-   (data               (process                 │
-   governance)         discovery)               │
-        │                   │                   │
-   where am I?        on what ground?      what do I do first?
+                                   AURA
+                 Agentive Unified Reference Architecture
+                                     │
+        ┌──────────────────┬─────────┴────────┬───────────────────┐
+        ▼                  ▼                  ▼                   ▼
+   PART I ·           PART II ·          PART III ·          PART IV ·
+   KNOWING            DOING              THE PORTFOLIO       THE ITINERARY
+        │                  │                  │                   │
+   IRIS (model,       MOTOR (model,      Use Cases           The Mountain
+   10 stages)         7 levels)          (framework:         (itinerary:
+        │                  │             UC/VS ·             5 refuges ·
+   Data Canon         Wingmap            3 dimensions ·      5 trails ·
+   (data              (process           Citizen/City/DUAL)  1 summit)
+   governance)        discovery)
+
+   The four questions:
+   where am I?              IRIS + MOTOR           (the diagnostic pair)
+   on what ground?          Data Canon + Wingmap   (the terrain)
+   what do I do first?      Use Cases              (the first step)
+   which way do I climb?    The Mountain           (the order of the rest)
 ```
 
 **The convergence** — four concepts unify in AURA:
 
 - **Organizational Intelligence** is the capability being measured — the *what*. (IRIS measures this axis: KNOWING.)
 - **Organizational Automation** is the capability to execute — the *who*. (MOTOR measures this axis: DOING.)
-- **Real-Time Enterprise** is the organizational outcome of both capabilities at maturity — the *what for*.
+- **Real-Time Organization** is the organizational outcome of both capabilities at maturity — the *what for*.
 - **Agentive AI** is the enabling mechanism — the *how*.
 
-**Vision statement:** organizations transition from the **online enterprise** — where people use tools to access and understand data — toward the **real-time enterprise** — where people design and govern intelligent systems that autonomously detect, interpret, decide, and act on business information. AURA organizes this transformation along two diagnostic axes; together they diagnose the full transformation.
+**Vision statement:** the transition runs from the **online organization** — where people use tools to access and understand data — to the **real-time organization** — where people design and govern intelligent systems that autonomously detect, interpret, decide, and act on business information. AURA diagnoses that transition along two axes and sequences it in an itinerary (The Mountain); it does not recommend products, investments, or timelines.
 
 ---
 
@@ -61,7 +66,7 @@ status: v1.1 — first edition; references stable from this version
 ### Agentic vs agentive
 
 - **Agentic**: agents complement existing applications. Employees still open Excel, Salesforce, Power BI — with copilots. Interfaces persist. **Incremental evolution.**
-- **Agentive**: agents replace traditional interfaces. Employees stop opening applications and interact with agents that execute on their behalf. Applications survive as invisible backend; the interface has collapsed. **Fundamental transformation.**
+- **Agentive**: agents replace traditional interfaces. Employees stop opening applications and interact with agents that execute on their behalf. Applications survive for a while as invisible backend, until they too are replaced; the interface has collapsed. **Fundamental transformation.**
 
 **The Nadella Line** — the boundary between the two worlds, formulated as a dividing question: *do your employees still open applications to do their work?* Yes → agentic world. No → agentive world.
 
@@ -71,14 +76,14 @@ status: v1.1 — first edition; references stable from this version
 
 Four ascending layers: **DATA** (raw records in systems) → **INFORMATION** (data with context and structure) → **KNOWLEDGE** (analysis, patterns, understanding) → **ACTION** (governed autonomous execution). The industry invested decades in the two lower layers; the information→knowledge leap is painfully slow and the knowledge→action leap practically nonexistent — not because of the technology but because **there are humans in the middle**.
 
-### Online enterprise vs real-time enterprise
+### Online organization vs real-time organization
 
-- **Online enterprise**: it *accesses* — up-to-date data, current dashboards — but depends on a human looking, interpreting, and deciding.
-- **Real-time enterprise**: it *reacts* — detects, interprets, decides, and acts continuously and autonomously.
+- **Online organization**: it *accesses* — up-to-date data, current dashboards — but depends on a human looking, interpreting, and deciding.
+- **Real-time organization**: it *reacts* — detects, interprets, decides, and acts continuously and autonomously. It begins at IRIS Stage 5 and is full at Stage 10; the full one is the summit of The Mountain (§9).
 
 ### The Quantum Leap
 
-The collapse of the cost of an analytical question **from weeks to seconds**. It dissolves the rationing of questions: analytical capacity becomes elastic, iteration replaces specification, the questions that were never asked get asked. It is the enabling condition for everything else and the boundary between foundations and the real-time enterprise (in IRIS: the 4→5 leap).
+The collapse of the cost of an analytical question **from weeks to seconds**. It dissolves the rationing of questions: analytical capacity becomes elastic, iteration replaces specification, the questions that were never asked get asked. It is the enabling condition for everything else and the boundary between foundations and the real-time organization (in IRIS: the 4→5 leap).
 
 ### The continuous-intelligence cycle
 
@@ -100,7 +105,7 @@ The critical change: the step from recommendation to action no longer waits for 
 
 ### Evolutionary coexistence
 
-AURA's fundamental principle: **each stage/level does not invalidate the previous one — it subsumes it.** The data warehouse does not die: it integrates as a source agents consume. The online enterprise does not disappear: it becomes the foundation of the real-time enterprise. The transformation is a hybrid model where the proportion changes, not a demolition.
+AURA's fundamental principle: **each stage/level does not invalidate the previous one — it subsumes it.** The data warehouse does not die at one stroke: it integrates as a source agents consume, and it is replaced too. The online organization does not disappear: it becomes the foundation of the real-time organization. While it lasts, the transformation is a hybrid model where the proportion changes, not a demolition at one stroke.
 
 ---
 
@@ -116,24 +121,24 @@ AURA's fundamental principle: **each stage/level does not invalidate the previou
 | 2 | **Systematized** | Orderly capture in defined systems | *Is there a defined system for capturing the business's key transactions, with consistent recording rules?* |
 | 3 | **Centralized** | Central repository with classic BI | *Is there a centralized data warehouse with dashboards that business users consult regularly?* |
 | 4 | **Modeled** | Semantic layer and governed definitions | *Do the business's key metrics have a single, governed definition shared by the whole organization?* |
-| 5 | **Accessible** | Free access on demand · start of the real-time enterprise | *Can a manager get an analytical answer that was not pre-built into a dashboard, in minutes instead of weeks?* |
+| 5 | **Accessible** | Free access on demand · start of the real-time organization | *Can a manager get an analytical answer that was not pre-built into a dashboard, in minutes instead of weeks?* |
 | 6 | **Contextual** | Contextual, adaptive information | *Can the system cross sources and enrich an answer with relevant context the user did not explicitly request?* |
 | 7 | **Proactive** | Information seeks out the user | *Do business owners receive relevant information before asking for it, with enough context to act?* |
 | 8 | **Bidirectional** | Governed autonomous action | *Are there agents executing operational actions autonomously with traceability, within rules that humans define and supervise?* |
 | 9 | **Coordinated** | Cross-domain coordination | *Do agents from different business areas communicate with each other to coordinate actions with consistent information?* |
-| 10 | **Orchestrated** | Self-managed ecosystem · full real-time enterprise | *Does the information ecosystem evolve autonomously — identifying gaps, improving models, and optimizing flows — with human supervision only at the strategic level?* |
+| 10 | **Orchestrated** | Self-managed ecosystem · full real-time organization | *Does the information ecosystem evolve autonomously — identifying gaps, improving models, and optimizing flows — with human supervision only at the strategic level?* |
 
 ### The 5 levels and the mapping to the Pyramid
 
 | Level | Stages | Pyramid layer | Trajectory |
 |---|---|---|---|
-| **I · Foundational** | 1–2 | DATA | Foundations (online enterprise) |
-| **II · Structured** | 3–4 | INFORMATION | Foundations (online enterprise) |
-| **III · Dynamic** | 5–6 | KNOWLEDGE | Real-time enterprise |
-| **IV · Active** | 7–8 | ACTION | Real-time enterprise |
-| **V · Intelligent** | 9–10 | ACTION | Real-time enterprise |
+| **I · Foundational** | 1–2 | DATA | Foundations (online organization) |
+| **II · Structured** | 3–4 | INFORMATION | Foundations (online organization) |
+| **III · Dynamic** | 5–6 | KNOWLEDGE | Real-time organization |
+| **IV · Active** | 7–8 | ACTION | Real-time organization |
+| **V · Intelligent** | 9–10 | ACTION | Real-time organization |
 
-**The Quantum Leap is the 4→5 leap** — the boundary between foundations and the real-time enterprise. The level boundaries are the leaps 2→3, 4→5, 6→7, and 8→9. The three leaps of greatest magnitude (Medium-High) are 4→5 (democratization of access), 7→8 (autonomous action), and 9→10 (self-management of the ecosystem).
+**The Quantum Leap is the 4→5 leap** — the boundary between foundations and the real-time organization. The level boundaries are the leaps 2→3, 4→5, 6→7, and 8→9. The three leaps of greatest magnitude (Medium-High) are 4→5 (democratization of access), 7→8 (autonomous action), and 9→10 (self-management of the ecosystem).
 
 ### The 6 assessment dimensions
 
@@ -149,7 +154,7 @@ Data & Architecture · Analytical Capabilities · People & Culture · Governance
 
 ## 4 · MOTOR — the DOING axis
 
-**MOTOR (Organizational Automation Maturity Model)** measures the degree of process automation in **7 levels**. Its fundamental question: **who executes the work in your organization — humans, assisted humans, or autonomous agents?** It is diagnostic, not prescriptive.
+**MOTOR (Organizational Automation Maturity Model)** measures the degree of process automation in **7 levels**. Its fundamental question: **who executes the work in your organization — humans, assisted humans, or autonomous agents?** It is diagnostic: it does not recommend products, investments, or timelines.
 
 ### The 7 levels
 
@@ -205,9 +210,10 @@ Data & Architecture · Analytical Capabilities · People & Culture · Governance
 
 ### Rules of use (MUST)
 
-- **Sequentiality**: levels cannot be skipped. Operating at Level 4 without Level 2's governance generates risk, not value.
+- **Sequentiality**: levels cannot be skipped. Operating at Level 4 without Level 2's governance generates risk, not value. Sequentiality governs the route, not the ceiling.
 - **The overall level is set by the lowest dimension** (same bottleneck rules as IRIS; dimensions: Infrastructure & Agents · Operational Autonomy · People & Culture · Governance · Digital Twins · Business Value).
 - **Sweet Spot**: Level 4 (Analyst) maximizes the return/risk/investment balance and will be the competitive baseline toward 2030. The book's market-distribution estimates are referential.
+- **Authority is delegated, not transferred** (MUST): the authority of Levels 6 and 7 is delegated, within a **remit** set by whoever governs the organization (its owners and, through them, its board); all the authority that consists in deciding and operating can be delegated; whoever delegates it can review and withdraw it; an agent can delegate to another, and nobody delegates more than they received. **Answering** before the law and before third parties always stays with people; **rendering account** is done by each link to whoever delegated to it. The ceiling is set by whoever governs; the pace, by evidence.
 
 ---
 
@@ -218,9 +224,9 @@ IRIS and MOTOR are **orthogonal**: an organization can be high on one and low on
 - **Knows everything, does it manually** (high IRIS, low MOTOR): impeccable dashboards, bottlenecked decisions.
 - **Doesn't know, but automates blindly** (high MOTOR, low IRIS): speed without direction — the risk quadrant.
 - **Doesn't know, doesn't do**: the starting point.
-- **Knows everything and executes on its own**: the destination — the real-time enterprise governed by people.
+- **Knows everything and executes on its own**: the destination — the real-time organization, governed by people: they set their agents' remit and answer for what is decided.
 
-**A complete AURA diagnosis has three components:** IRIS position + MOTOR position + Citizen/City/DUAL priority mix for the roadmap (§8).
+**A complete AURA diagnosis has three components:** IRIS position + MOTOR position + Citizen/City/DUAL priority mix for the roadmap (§8). The pain that chooses the trail of The Mountain (§9) is not a component of the diagnosis: whoever leads names it, after the diagnosis.
 
 ---
 
@@ -273,7 +279,7 @@ Proprietary data turns out to be the bulk of the value, not the margin · gaps w
 
 ## 7 · Wingmap — agentive discovery (instrument of DOING)
 
-**Definition.** A technique for agentive discovery of operational intelligence: an AI agent with **read** access to corporate digital channels (email, messaging, repositories, calendars, transactional systems) reconstructs, **with no interviews or workshops**, **two living, connected maps**: the process map (how the work is executed) and the information-flow graph (which data originates where, who transforms it, where it travels). It operates first in passive mode (observation) and, under conditions, in active mode (**Wingworking**: the user operates via the agent).
+**Definition.** A technique for agentive discovery of operational intelligence: an AI agent with **read** access to corporate digital channels (email, messaging, repositories, calendars, transactional systems) reconstructs, **with no interviews or workshops**, **two living, connected maps**: the process map (how the work is executed) and the information-flow graph (which data originates where, who transforms it, where it travels). It ordinarily operates first in passive mode (observation) and, under conditions, in active mode (**Wingworking**: the user operates via the agent); a person can enter active mode directly through individual, voluntary delegation.
 
 **Hypothesis (three chained components):** (1) actionable organizational intelligence is not obtained by asking — executors cannot articulate in the abstract what they execute in the concrete (tacit knowledge, saturated BAU, politically situated description); (2) it can be reconstructed by observing the digital traces the organization already generates; (3) the reconstruction must be **dual** — process *and* information flow.
 
@@ -283,7 +289,7 @@ Proprietary data turns out to be the bulk of the value, not the margin · gaps w
 2. **Two planes, not one** — omitting either of the two maps breaks the value proposition.
 3. **Common traceability to evidence** — every claim cites the raw document it was inferred from; without traceability, the output is indistinguishable from a plausible hallucination.
 4. **Distributed validation in operational roles** — the process ambassador validates processes; the operational data owner validates flows. Not a central committee.
-5. **Passive mode before active** — active mode only in domains where passive mode has already proven value. Inverting the order produces abandonment.
+5. **Passive mode before active, except by one's own choice** — by default, active mode enters a domain after passive mode has proven value. The only inverse entry is individual, voluntary delegation: whoever wants to work with their wingman starts there, and the discovery of their domain is postponed, not skipped. Nobody enters active mode by mandate; imposing it produces abandonment.
 6. **Produce substrate, not consume requirements** — the output is a persistent, validated model that multiple destinations consume (data specs, BPM, prompts for operational agents, briefings).
 
 ### The phases (MUST: sequential; pre-conditions are blocking)
@@ -293,7 +299,7 @@ Proprietary data turns out to be the bulk of the value, not the margin · gaps w
 - **Phase 2 — Inference**: 3–5 candidate process maps + 5–10 candidate cross-role flows, with traceable evidence and per-element confidence.
 - **Phase 3 — Dual validation**: 60–90 min sessions; first-deployment thresholds: **70%** of process maps and **60%** of flows validated without major correction; if not reached in two iterations, diagnosis and sponsor decision.
 - **Phase 4 — Maintenance**: the graphs live. Key metric: **graph latency** (latest relevant event ↔ current version) under the agreed threshold (typical: 24–72 h).
-- **Phase 5 (optional) — Selective active mode**: produces a library of deterministic bots, governed with DevOps discipline.
+- **Phase 5 (optional) — Selective active mode**: by choice, never by mandate, one domain at a time; produces a library of deterministic bots, governed with DevOps discipline, once passive mode has identified the stable pattern.
 
 ### Zones of non-applicability (declare before deploying)
 
@@ -357,7 +363,50 @@ It was born in local government but is generic (banking: customer/compliance; he
 
 ---
 
-## 9 · Canonical glossary (alphabetical)
+## 9 · The Mountain — the itinerary
+
+It answers the fourth question of the path: **which way do I climb?** Thesis: **what has to be built is the same for every organization; what changes is the order, and the order is decided by the pain.** The itinerary does not repeat the diagnosis: it sequences it. IRIS and MOTOR set how high each refuge can be built today, and their rules still hold inside it.
+
+### The five refuges (one per pillar)
+
+| Pillar | Refuge | What is left standing? | Rests on |
+|---|---|---|---|
+| People | **Delegation** | Each person delegates to their wingman | Wingworking · MOTOR 2→3 |
+| Systems | **Factory** | Agents forge, with no people on the line, the pieces they work with | *The Death of Software as We Know It* · *AgencyDomains* |
+| Data | **Knowledge** | The organization asks and an agent answers | Data Canon · IRIS 4→5 |
+| Government | **Coordination** | Who decides what, and the commitments | The General Staff of *The Real-Time Organization* |
+| Processes | **Lookout** | The real work, in view | Wingmap, passive mode |
+
+A refuge is a capability left standing, not a maturity level. At each refuge you stay as long as you need, and at the first one, in depth.
+
+### The five trails (one per pain)
+
+| Pain | Route | Character |
+|---|---|---|
+| “Everything is done by hand” | Delegation → Factory → Knowledge → Coordination → Lookout | The fast one |
+| “Our systems fell behind” | Factory → Knowledge → Coordination → Lookout → Delegation | The ambitious one |
+| “We decide blind” | Knowledge → Coordination → Lookout → Delegation → Factory | The prudent one |
+| “Bureaucracy weighs on us” | Coordination → Lookout → Delegation → Factory → Knowledge | The radical one |
+| “Everyone their own way” | Lookout → Delegation → Factory → Knowledge → Coordination | The discreet one |
+
+The trail is chosen **by context and not by ideology**; if the organization recognizes itself in two pains, the one that hurts whoever decides most weighs more. Only the government trail starts by mandate; whatever touches each person's work is rolled out by mode. Whoever sets out delegating builds the Lookout before the high camp: it is postponed, not skipped.
+
+### Rules (MUST)
+
+- **Diagnose first**: IRIS and MOTOR say where the organization stands; the itinerary does not replace them.
+- **Climb in slices**: one process end to end along the complete trail before opening the next, with a **common data model** from the first slice that touches the Knowledge refuge.
+- **The gear**: every trail sets out with the **workshop** (a basic factory with people on the line) and the **Trust Infrastructure**. What separates the workshop from the Factory is evidence, not tools.
+- **The high camp**: the five refuges standing for at least one process sustain the **digital twin of the operation** (MOTOR's Descriptive DT, plus how work travels and who may touch what); for that process, the threshold of Level 4. From there comes the evidence with which the dial is opened.
+- **The last stretch is one of delegated authority**: authority is delegated, not transferred (§4). It opens little by little through three milestones — approving only the exceptions, reordering the posts, agents deciding within their remit while people audit —, and each opening goes through the **shadow** first. It advances with evidence, not with budget.
+- **The summit** is the full real-time organization (IRIS Stage 10). Autonomy reaches as far as those who govern the organization set it.
+
+### What it does not claim
+
+No one has traveled any trail to the summit: orders, hazards, and characters are working hypotheses. Falsifiers: reaching the high camp without one of the five refuges; that the order does not matter; that the last stretch turns out short for whoever arrives with their refuges standing. The correspondences with IRIS and MOTOR are readings of the itinerary, not claims of those models.
+
+---
+
+## 10 · Canonical glossary (alphabetical)
 
 - **Agency problem** — (Jensen & Meckling, 1976) structural conflict: whoever manages someone else's resources tends to present their management in the way that favors them most. The governance critique of Data Mesh derives from here.
 - **Agent Marketplace** — ecosystem where agent capabilities are acquired or traded between organizations. Signal of the MOTOR 4→5 transition.
@@ -365,48 +414,64 @@ It was born in local government but is generic (banking: customer/compliance; he
 - **Agentic Infrastructure** — protocols and services that allow multiple agents to communicate, coordinate, and execute autonomously. Signal of the MOTOR 3→4 transition.
 - **Agentive** — world where agents replace the interfaces; fundamental transformation. The book's central thesis lives on this horizon.
 - **Agentive era** — state of the art in which AI systems autonomously execute schema mapping, entity resolution, transformation, and pipeline maintenance at a scale impracticable for human teams.
-- **AURA** — Agentive Unified Reference Architecture: two diagnostic axes (IRIS · MOTOR) + instruments (Data Canon · Wingmap) + decision framework (Use Cases).
+- **AURA** — Agentive Unified Reference Architecture: two diagnostic axes (IRIS · MOTOR) + instruments (Data Canon · Wingmap) + decision framework (Use Cases) + itinerary (The Mountain). It diagnoses and sequences; it does not recommend products, investments, or timelines.
 - **Autonomous Organization** — agents manage processes and people with objective metrics and simulation on the Organizational DT. Signal of the MOTOR 5→6 transition.
 - **Autopilot** — autonomous 24/7 operation with human intervention only on exceptions. Defining characteristic of MOTOR Level 4.
 - **BYOA (Bring Your Own Agent)** — MOTOR Level 1 pattern: each employee picks their own AI tool with no coordination.
 - **Canon (the)** — central, non-discretionary body to which everything conforms: adopted standards + survivorship rules + quality policy. No domain can redefine it.
 - **Canon authority (the)** — *thin* central body that safeguards the canon (reporting semantics, survivorship rules, quality policy, agentive calibration). It ratifies; it does not operate.
+- **Ceiling** — how far the agents' autonomy can reach in an organization. Those who govern it set it, by decision.
 - **Citizen / City / DUAL** — classification by beneficiary of the impact: external audience / internal audience / both.
 - **Data Canon** — data-governance pattern: Data Fabric + Mesh governance principles anchored to a central canon; semantics adopted from standards; board-grade quality policy; conformance federation by domain.
 - **Data Fabric** — integration layer with active metadata, inferred transformation, and a semantic layer; the technical underpinning the agentive era amplifies.
 - **Data Mesh** — Dehghani's pattern (2019–2022): domain ownership, data as a product, self-serve platform, federated governance. Data Canon does not refute it: it dates it.
-- **Digital Twin (DT)** — synchronized digital model of a system, organization, or ecosystem. Transversal indicator of MOTOR maturity: **Descriptive** (L4) → **Predictive/Prescriptive** (L5) → **Organizational** (L6) → **Ecosystem** (L7).
-- **Evolutionary coexistence** — each stage/level subsumes the previous one; prior infrastructure becomes foundation, not legacy.
+- **Delegated authority** — the authority with which an agent decides: it is delegated, not transferred; whoever delegates it can review and withdraw it; answering stays with people. It is that of MOTOR Levels 6 and 7 and the last stretch of The Mountain.
+- **Dial** — how much an agent decides today. It opens on evidence, below the ceiling, and can be closed at any time.
+- **Digital Twin (DT)** — synchronized digital model of a system, organization, or ecosystem. Transversal indicator of MOTOR maturity: **Descriptive** (L4) → **Predictive/Prescriptive** (L5) → **Organizational** (L6) → **Ecosystem** (L7). It always names a model of something, never an agent. The Descriptive twin describes; the others simulate.
+- **Digital twin of the operation** — the model of the operation, synchronized in real time, that agents consult as a source of truth: MOTOR's Descriptive DT plus how work travels and who may touch what. It names a model, never an agent.
+- **Evolutionary coexistence** — each stage/level subsumes the previous one; prior infrastructure becomes foundation while the transition lasts, not a legacy thrown out at one stroke.
+- **Factory** — the systems refuge: the organization's agents forging, with no people on the line, the pieces they work with. Seen from the organization, a software factory of its own. Not the "agent factories" of the operating model.
 - **Federated conformance groups** — network of lightweight groups, one per domain/layer, tied to their standards forum: gap triage, upstream liaison, modeling of non-agency-critical proprietary data.
 - **Graph latency** — Wingmap maintenance metric: the temporal distance between the latest relevant observed event and the current version of the graph.
+- **High camp** — the point of The Mountain where the five trails meet: the five refuges standing sustain the digital twin of the operation. For that process, the threshold of MOTOR Level 4.
 - **IRIS** — Organizational Intelligence Maturity Model: 10 stages, 5 levels, the KNOWING axis.
 - **Medallion (Bronze/Silver/Gold)** — the three lakehouse zones: faithful raws · conformed to the canon · selective materialized products.
+- **Milestone** — each of the three steps of the last stretch of The Mountain: approving only the exceptions, reordering the posts, and agents deciding within their remit while people audit.
 - **Moat** — sustainable competitive advantage; in MOTOR it emerges at Level 5 with proprietary data feeding prediction.
 - **MOTOR** — Organizational Automation Maturity Model: 7 levels, the DOING axis.
+- **Mountain (The)** — AURA's sixth specification: the itinerary of five refuges, five trails, and one summit. The order is decided by the pain.
 - **Nadella Line (the)** — dividing question between the agentic and agentive worlds: *do your employees still open applications to do their work?*
-- **Online enterprise** — accesses up-to-date information but depends on humans to interpret and act.
+- **Online organization** — accesses up-to-date information but depends on humans to interpret and act.
 - **Organizational intelligence** — the capability to transform data into knowledge and action continuously and autonomously (all four layers of the Pyramid, not just the first two).
-- **Quantum Leap (the)** — collapse of the cost of an analytical question from weeks to seconds. In IRIS, the 4→5 leap: the boundary between foundations and the real-time enterprise.
+- **Quantum Leap (the)** — collapse of the cost of an analytical question from weeks to seconds. In IRIS, the 4→5 leap: the boundary between foundations and the real-time organization.
 - **Quick Win** — use case with high visibility, low complexity, and fast ROI (typically <6 months); generates momentum in early transitions.
-- **Real-time enterprise** — detects, interprets, decides, and acts continuously and autonomously, under human governance.
+- **Real-time organization** — detects, interprets, decides, and acts continuously and autonomously, under human governance: people set their agents' remit and answer for what is decided. It begins at IRIS Stage 5 and is full at Stage 10; the full one is the summit of The Mountain.
+- **Refuge** — a capability left built in a pillar: Delegation, Factory, Knowledge, Coordination, Lookout.
+- **Remit** — what an agent may decide on its own, how far, and in which cases it must raise the decision. It is set as for a post; with it, whoever governs the organization puts a ceiling on autonomy. In *AgencyDomains*, a primitive of the architecture.
+- **Shadow** — operating in parallel, with no effect, until what the agents do matches what the people do. The gate before withdrawing a human job or opening the dial.
 - **Shadow AI** — unmanaged AI use without governance, compliance, or visibility. Defining state of MOTOR Level 1.
 - **Social Agentic** — ecosystem where agents from different organizations collaborate with verifiable identities. Signal of the MOTOR 6→7 transition.
 - **Standard mosaic (the)** — the assembled corporate standard: external standards per layer + a proprietary model for the core no standards body covers.
+- **Summit** — the full real-time organization (IRIS Stage 10).
 - **Survivorship rules** — pre-specified rules (part of the canon) that decide which value prevails in the golden record when multiple sources disagree.
 - **Sweet Spot** — the level where the return/risk/investment balance is maximized. In MOTOR: Level 4. In the portfolio: the current level + 1.
+- **Trail** — the order in which an organization travels the refuges; its pain decides it.
 - **Trust Infrastructure** — trust technologies (tokenization, anti-prompt-injection, audit trails, automatic compliance) that make governed, auditable AI use possible. Signal of the MOTOR 1→2 transition. (Term shared with *AgencyDomains*, where it is the transversal axis of the architecture.)
 - **Use Case (UC)** — atomic block of the portfolio: a specific, bounded, reusable capability.
 - **Value Pyramid (the (Data) Value Pyramid)** — DATA → INFORMATION → KNOWLEDGE → ACTION.
 - **Value Solution (VS)** — strategic configuration: integrated UCs that solve a complete business problem before a decision-maker.
+- **Wingman** — a person's agent: it works with them and receives the tasks they delegate to it. Not equated with the Botler, which is a runtime, nor with the Assistant, which is a mode, of *AgencyDomains*. *The Real-Time Organization* defines it.
 - **Wingmap** — agentive discovery technique: two living, connected maps (process + information flow) reconstructed from digital traces, with no interviews.
-- **Wingworking** — human-AI collaboration methodology (César Obach): the human as pilot (strategic decisions, validation), the agent as wingman (delegated tactical execution). Signal of the MOTOR 2→3 transition and the active mode of Wingmap.
+- **Wingworking** — human-AI collaboration methodology (César Obach): the human as pilot (strategic decisions, validation), the agent as their **wingman** (delegated tactical execution). Signal of the MOTOR 2→3 transition and active mode of Wingmap.
+- **Workshop** — the gear any trail sets out with: a basic factory with people on the line, plus the Trust Infrastructure.
 
 ---
 
-## 10 · Relation to the trilogy
+## 11 · Relation to the trilogy
 
-- ***AgencyDomains* — the architecture** (Book IV of the map, published at agencydomains.org): the primitives, the layers, the Trust Infrastructure of the destination. It has its own canonical manifesto for agents; for architectural terms (AgencyDomain, Botlet, Capability, Facet), that manifesto rules.
-- ***The Real-Time Enterprise* — the destination** (Book II): what the world looks like once the transition is behind us, told in its four faces — The Quantum Leap · Postchat · The General Staff · The Watch.
+- ***The Death of Software as We Know It* — the starting point** (Book I): why bought software stops being the answer, why software becomes the agent, and what makes it adoptable — the system of truth. It has its own manifesto.
+- ***The Real-Time Organization* — the destination** (Book II): what the world looks like once the transition is behind us, told in its four faces — The Quantum Leap · Postchat · The General Staff · The Watch. It owns "wingman".
 - ***AURA* — the path** (this book): where the organization stands, what trajectory lies ahead, in what order to travel it, and with what instruments.
+- ***AgencyDomains* — the architecture** (Book IV, published at agencydomains.org): the primitives, the layers, the Trust Infrastructure of the destination. It has its own canonical manifesto for agents; for architectural terms (AgencyDomain, Botlet, Capability, Facet, remit as a primitive), that manifesto governs.
 
-Cross-reading rule: AURA diagnoses and prepares; AgencyDomains specifies the destination. An organization mature on both AURA axes ends up operating the architecture AgencyDomains describes.
+Cross-reading rule: AURA diagnoses and sequences; *The Real-Time Organization* describes the destination and *AgencyDomains* specifies its architecture. An organization that reaches the summit of The Mountain ends up operating the architecture *AgencyDomains* describes.

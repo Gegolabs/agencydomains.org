@@ -7,7 +7,7 @@
 
 ### Seventeen questions to place an organization on the two axes
 
-This book is diagnostic and not prescriptive by design: it says where an organization stands and what standing there means, and leaves prescription to the consulting work that builds on that diagnosis. This annex is the practical consequence of that decision — **the instrument with which the diagnosis is taken**.
+This book diagnoses and sequences, and does not recommend products, investments, or timelines: it says where an organization stands, what standing there means, and in what order it pays to cover what is missing, and leaves prescription to the consulting work that builds on that diagnosis. This annex is the practical consequence of the first half of that decision — **the instrument with which the diagnosis is taken**.
 
 It condenses into applicable form what the *IRIS* and *MOTOR* chapters develop with their full rationale: the diagnostic questions of every stage and every level, the rule for placing yourself, and the reading of the pair. It does not replace those chapters — the *why* of each stage lives there — but it allows them to be used without having been read end to end.
 
@@ -38,7 +38,7 @@ It condenses into applicable form what the *IRIS* and *MOTOR* chapters develop w
 
 Here the **foundations** end. An organization at stage 4 has its data house in order — and its analytical exploitation still depends on technical intermediaries.
 
-> **The border — the Quantum Leap.** The step from stage 4 to 5 separates two worlds. Up to here, the **online enterprise**: the data is current, and someone has to look at it, interpret it, and decide. From here on, the **real-time enterprise**: the system detects, interprets, decides, and acts. It is also where the crossing of the **Nadella Line** **begins** — stages 1 through 4 are better tools for the same processes; from stage 5, the processes themselves begin to be transformed.
+> **The border — the Quantum Leap.** The step from stage 4 to 5 separates two worlds. Up to here, the **online organization**: the data is current, and someone has to look at it, interpret it, and decide. From here on, the **real-time organization**: the system detects, interprets, decides, and acts. It is also where the crossing of the **Nadella Line** **begins** — stages 1 through 4 are better tools for the same processes; from stage 5, the processes themselves begin to be transformed.
 
 | # | Stage | Diagnostic question |
 |:--:|---|---|
@@ -100,7 +100,7 @@ The diagnosis is not a stage or a level: **it is the pair**. That is where the f
 | **High knowing · low doing** | Impeccable dashboards and bottled-up decisions. The organization *sees* and does not *act*: the information arrives, and someone still has to look, interpret, and order. | On the doing axis — governance before delegation. Data has stopped being the excuse. |
 | **High doing · low knowing** | Blind automation: fast processes over data nobody governs. It is the pair that produces damage fastest, because it scales errors efficiently. | On knowing: without stage 4 — single, governed definitions — every autonomous process scales errors instead of results. |
 | **Both low** | The honest starting point of most. It is not bad news: it is the only position from which one can plan without self-deception. | In the foundations, in parallel — stages 1 to 4 of knowing, and on doing, the step from level 1 to 2: governance. No agent pilot before that. |
-| **Both high** | A real-time enterprise in operation. The advantage is no longer technological: it is one of coordination and governance. | In architecture and trust — the terrain of *AgencyDomains*. |
+| **Both high** | A real-time organization in operation. The advantage is no longer technological: it is one of coordination and governance. | In architecture and trust — the terrain of *AgencyDomains*. |
 
 And one reading worth saying out loud before the committee: **a large gap between the two axes almost always names an organizational problem, not a technical one** — an area that bought autonomy without governance, or an impeccable data team nobody bought the action from.
 
@@ -108,7 +108,7 @@ And one reading worth saying out loud before the committee: **a large gap betwee
 
 ## The baseline — the four measures
 
-The pair places you; these four measures quantify what is at stake. They come from the first book of the trilogy — *The Real-Time Enterprise*, where each corresponds to one of the four faces — and can start being measured on Monday, even by hand. Their value is twofold: they give the baseline against which progress will be measured, and the current numbers are usually the most persuasive argument available in front of a leadership team.
+The pair places you; these four measures quantify what is at stake. They come from the second book of the series — *The Real-Time Organization*, where each corresponds to one of the four faces — and can start being measured on Monday, even by hand. Their value is twofold: they give the baseline against which progress will be measured, and the current numbers are usually the most persuasive argument available in front of a leadership team.
 
 | Measure | How is it taken by hand? |
 |---|---|
@@ -119,10 +119,11 @@ The pair places you; these four measures quantify what is at stake. They come fr
 
 ## What follows the diagnosis?
 
-The result opens three paths depending on where the bottleneck landed, and each has its instrument in this same book:
+The result opens different paths depending on where the bottleneck landed, and each has its instrument in this same book:
 
 - **If the problem is data governance** — who rules over the data when the consumers are agents and not people —: the *Data Canon* chapter.
 - **If it is not known how the organization really operates**, because the real processes live in people's heads and not in the documentation: *Wingmap*, which reconstructs them from the digital traces the operation already produces, without interviews.
 - **If the diagnosis must become a plan**: the *Use Cases* chapter — from diagnosis to prioritized portfolio, with the beneficiary framework and the two canonical starting strategies, illustrated with the inventory in Annex B.
+- **If what remains is to decide in what order to build everything else**: *The Mountain* — the trail that matches the pain the organization starts from, the five refuges in that order, and the last stretch, that of delegated authority.
 
-What none of the three delivers is the will to cross. That is built in the leadership conversation, and that is what the first book of the trilogy is for.
+What none of them delivers is the will to cross. That is built in the leadership conversation, and that is what *The Real-Time Organization*, the second book of the series, is for.

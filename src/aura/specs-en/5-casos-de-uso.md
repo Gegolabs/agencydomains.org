@@ -120,4 +120,4 @@ The pyramid speaks for itself: a third of the portfolio is executable at the ear
 5. **Attack the current level + 1.** Quick wins at the present level for momentum; the sweet spot one level up for traction; the rest of the portfolio as a declared horizon.
 6. **Declare ROI honestly.** Referential until the baseline is validated; social value on its own terms.
 
-The portfolio is the instrument that closes the AURA path: the vision defines the destination, IRIS and MOTOR locate the organization, Data Canon and Wingmap prepare the terrain — and the portfolio decides, with discipline, the next step.
+The portfolio is the instrument that takes the first step of the AURA path: the vision defines the destination, IRIS and MOTOR locate the organization, Data Canon and Wingmap prepare the terrain, and the portfolio decides, with discipline, the next step. The order of all the steps that come after it is drawn by *The Mountain*.

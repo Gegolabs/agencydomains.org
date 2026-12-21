@@ -7,7 +7,7 @@ The technology industry is debating between two radically different futures for 
 
 In the **agentic** world, AI agents are integrated as complementary tools. Employees keep opening Excel, Salesforce, Power BI — now with copilots that help them work faster. Traditional interfaces persist; agents enhance them. It is incremental evolution.
 
-In the **agentive** world, agents completely replace traditional interfaces. Employees stop opening applications — they interact directly with agents that execute tasks on their behalf. Applications may continue to exist as invisible backend infrastructure, but the interface has collapsed. It is fundamental transformation.
+In the **agentive** world, agents completely replace traditional interfaces. Employees stop opening applications — they interact directly with agents that execute tasks on their behalf. Applications may continue to exist for a while as invisible backend infrastructure, until they too are replaced, but the interface has collapsed. It is fundamental transformation.
 
 The frontier between the two worlds is what we call **the Nadella Line**: do your employees still open applications to do their work? If the answer is yes, you are in the agentic world. If the answer is no, you have crossed into the agentive world.
 
@@ -21,13 +21,13 @@ The industry's most disruptive voices are betting on the agentive world. Satya N
 
 **The transformation this book traverses is set on the agentive horizon.** To navigate that transformation, ultraBASE has developed **AURA** — an agentive enterprise architecture that organizes the transformation along two complementary maturity axes:
 
-**IRIS** (Organizational Intelligence Maturity Model) measures the **KNOWING** axis — an organization's trajectory from fragmented data to a self-managing intelligence ecosystem. From the online enterprise — which accesses up-to-date information but depends on humans to act — to the real-time enterprise — where intelligent systems detect, interpret, decide, and act autonomously.
+**IRIS** (Organizational Intelligence Maturity Model) measures the **KNOWING** axis — an organization's trajectory from fragmented data to a self-managing intelligence ecosystem. From the online organization — which accesses up-to-date information but depends on humans to act — to the real-time organization — where intelligent systems detect, interpret, decide, and act autonomously.
 
 **MOTOR** (Organizational Automation Maturity Model) measures the **DOING** axis — the trajectory from processes executed by humans to autonomous execution orchestrated through AI agents.
 
-Both models are **diagnostic**: they assess what level an organization is at and what that level means. They do not prescribe what to implement — that is the province of specialized consulting. They are orthogonal: an organization can be high on one and low on the other. Full organizational maturity requires advancing along both axes. AURA integrates both axes into a reference architecture that makes it possible to diagnose the complete state of the transformation.
+Both models are **diagnostic**: they assess what level an organization is at and what that level means. They do not recommend products, investments, or timelines — that is the province of specialized consulting. They are orthogonal: an organization can be high on one and low on the other. Full organizational maturity requires advancing along both axes. AURA integrates both axes into a reference architecture that makes it possible to diagnose the complete state of the transformation, and completes it with an itinerary that sequences it.
 
-> The world on the other side of this transition is portrayed in *The Real-Time Enterprise*, and its formal architecture specified in *AgencyDomains* — volumes I and III of this trilogy.
+> The world on the other side of this transition is portrayed in *The Real-Time Organization*, and its formal architecture specified in *AgencyDomains* — volumes II and IV of this trilogy.
 
 ## The Industry's Stagnation
 
@@ -67,7 +67,7 @@ For 30 years, the information management paradigm was **"people go to the data"*
 
 As [Tellius](https://www.tellius.com/resources/blog/agentic-analytics-explained-from-questions-to-autonomous-action) describes it: *"Dashboards still tell you what happened, but rarely why — and never what to do next."* [Superwise](https://superwise.ai/blog/ai-agents-beyond-dashboards/) puts it bluntly: the industry is moving "beyond dashboards" because *"BI was built for a slower business environment — that assumption no longer holds true."*
 
-Agentive AI inverts that flow: **"intelligence goes to the people — and acts on their behalf."** A system of agents monitors, interprets, decides, and executes within the limits the organization has defined, and escalates to a human only when warranted. This inversion marks the frontier between two fundamentally different kinds of organization — the **online enterprise** and the **real-time enterprise** — the same distinction fixed further below on the continuous-intelligence cycle (Perceive → Interpret → Decide → Act → Learn).
+Agentive AI inverts that flow: **"intelligence goes to the people — and acts on their behalf."** A system of agents monitors, interprets, decides, and executes within the limits the organization has defined, and escalates to a human only when warranted. This inversion marks the frontier between two fundamentally different kinds of organization — the **online organization** and the **real-time organization** — the same distinction fixed further below on the continuous-intelligence cycle (Perceive → Interpret → Decide → Act → Learn).
 
 [Tableau](https://www.tableau.com/agentic-analytics) articulates this as the move from traditional BI to "agentic analytics," where AI doesn't just visualize data but activates it. [Cube](https://cube.dev/blog/why-agentic-analytics-is-the-new-modern-analytics) declares it openly: *"The modern data stack is beginning to show its age."* [BCG](https://www.bcg.com/publications/2025/agentic-ai-industrial-goods-driving-change) takes it to the operational plane, describing how agentive AI orchestrates actions across the entire value chain, "closing the loop between insight and execution."
 
@@ -217,10 +217,10 @@ The scale of the problem is significant: according to [MindStudio](https://www.m
 
 ## AURA: The Map of the Path
 
-### Online enterprise vs. real-time enterprise
-The preceding sections laid out the distinction; it is time to fix it as the axis of the trajectory: the **online enterprise** *accesses* — up-to-date data, current dashboards — but depends on a human to look, interpret, and decide; the **real-time enterprise** *reacts*: it runs the full continuous-intelligence cycle, waiting for no one.
+### Online organization vs. real-time organization
+The preceding sections laid out the distinction; it is time to fix it as the axis of the trajectory: the **online organization** *accesses* — up-to-date data, current dashboards — but depends on a human to look, interpret, and decide; the **real-time organization** *reacts*: it runs the full continuous-intelligence cycle, waiting for no one.
 
-IRIS maps this trajectory: stages 1–4 build the **foundations** — the infrastructure of the online enterprise; stages 5–10 build the **real-time enterprise**. **The Quantum Leap** — the collapse of the cost of the analytical question — is the frontier between the two trajectories.
+IRIS maps this trajectory: stages 1–4 build the **foundations** — the infrastructure of the online organization; stages 5–10 build the **real-time organization**. **The Quantum Leap** — the collapse of the cost of the analytical question — is the frontier between the two trajectories.
 
 And the Nadella Line maps naturally onto this trajectory: the foundations (stages 1–4) are inherently agentic — they are built with tools and copilots. From Stage 5 onward, the organization becomes progressively agentive — agents detect, interpret, and act autonomously.
 
@@ -230,28 +230,28 @@ Four concepts converge in AURA:
 
 **Organizational Intelligence** is the capability being measured — the *what*. (IRIS measures this axis: KNOWING.)
 **Organizational Automation** is the capability to execute — the *who*. (MOTOR measures this axis: DOING.)
-**Real-Time Enterprise** is the organizational outcome of both capabilities at maturity — the *what for*.
+**Real-Time Organization** is the organizational outcome of both capabilities at maturity — the *what for*.
 **Agentive AI** is the enabling mechanism that makes the transformation possible — the *how*.
 
 AURA is the architecture that unifies these four concepts into an actionable reference framework.
 
-![AURA, the map of the path — two maturity axes, two field instruments, one decision framework](figuras/a01-camino-aura.png)
+![AURA, the map of the path — two maturity axes, two field instruments, one decision framework, and one itinerary](figuras/a01-camino-aura.png)
 
 ### Vision statement
-> **Organizations are moving from the online enterprise — where people use tools to access and understand data — to the real-time enterprise — where people design and govern intelligent systems that autonomously detect, interpret, decide, and act on business information. AURA organizes this transformation along two diagnostic axes: IRIS measures the KNOWING trajectory (organizational intelligence); MOTOR measures the DOING trajectory (organizational automation). Together, within AURA, they diagnose the complete transformation.**
+> **The transition runs from the online organization — where people use tools to access and understand data — to the real-time organization — where people design and govern intelligent systems that autonomously detect, interpret, decide, and act on business information. AURA diagnoses that transition along two axes — IRIS measures the KNOWING trajectory (organizational intelligence); MOTOR, the DOING trajectory (organizational automation) — and sequences it in an itinerary, The Mountain, that leads to the full real-time organization. AURA diagnoses and sequences; it does not recommend products, investments, or timelines.**
 
 AURA integrates into a unified architecture what multiple industry players are proposing separately: Tableau and Cube on agentive analytics, Salesforce and AtScale on semantic architecture for agents, McKinsey and BCG on the transformation of human roles, Gartner and WEF on autonomy governance, and Deloitte and Informatica on data readiness for agents.
 
-**What sets AURA apart** is that it is not confined to a single layer (technology, people, or governance) but integrates them as an interdependent transformation system — recognizing that advancing in one dimension without the others produces successful pilots but no real transformation. And it is operationalized in two complementary diagnostic models: IRIS for the knowledge axis and MOTOR for the execution axis.
+**What sets AURA apart** is that it is not confined to a single layer (technology, people, or governance) but integrates them as an interdependent transformation system — recognizing that advancing in one dimension without the others produces successful pilots but no real transformation. And it is operationalized in two complementary diagnostic models — IRIS for the knowledge axis and MOTOR for the execution axis — and in an itinerary that sequences the route.
 
 ### The nature of the transition: evolutionary coexistence
 It is important to be honest about how this transformation happens in practice. It is not "throw everything out and start from scratch." Organizations do not jump from the current paradigm to the emerging one overnight.
 
-The reality is a **hybrid model** in which existing infrastructure (data warehouses, ETL pipelines, BI tools) coexists with the new agentive capabilities. Traditional architecture remains valid for large-scale historical data warehousing, highly complex analytical models that require pre-computation, pipelines with very specific business logic, and regulatory requirements for retention and formal lineage.
+The reality, while the transition lasts, is a **hybrid model** in which existing infrastructure (data warehouses, ETL pipelines, BI tools) coexists with the new agentive capabilities. Meanwhile, traditional architecture remains valid for large-scale historical data warehousing, highly complex analytical models that require pre-computation, pipelines with very specific business logic, and regulatory requirements for retention and formal lineage.
 
 What changes is the proportion. In the early stages, 90% is static infrastructure and the agent is an occasional assistant. In the advanced stages, the agent orchestrates most analytical operations and the static infrastructure becomes one more data source — robust and governed, but consumed by agents, not by humans.
 
-This evolutionary coexistence is a fundamental principle of AURA and has a direct implication for IRIS: **each level does not invalidate the previous one — it subsumes it.** An organization at IRIS stages 7–8 did not eliminate its data warehouse — it integrated it into a semantic layer — a *fabric* — that agents consume autonomously. The online enterprise does not disappear when the real-time enterprise emerges — it becomes its foundation.
+This evolutionary coexistence is a fundamental principle of AURA and has a direct implication for IRIS: **each level does not invalidate the previous one — it subsumes it.** An organization at IRIS stages 7–8 did not throw out its data warehouse at one stroke — it integrated it into a semantic layer — a *fabric* — that agents consume autonomously, and it will replace it too. The online organization does not disappear when the real-time organization emerges — it becomes its foundation.
 
 ### Dimensions of AURA
 | Dimension | Transformation trajectory |
@@ -263,7 +263,7 @@ This evolutionary coexistence is a fundamental principle of AURA and has a direc
 | **Operating Model** | Data competency centers → agent factories → ecosystem orchestration |
 | **Business Value** | Insights for deciding → autonomous actions under supervision → self-optimizing business |
 
-Each dimension progresses through the Value Pyramid: from organizations focused on the Data layer (accumulating and structuring), through Information (contextualizing and visualizing), then Knowledge (analyzing and understanding in real time), to Action (executing autonomously within governed frameworks). This progression marks the path from the foundations (online enterprise) to the real-time enterprise — the trajectory that IRIS operationalizes in its 10 stages, complemented by MOTOR, which measures the degree of automation of the processes that execute that action.
+Each dimension progresses through the Value Pyramid: from organizations focused on the Data layer (accumulating and structuring), through Information (contextualizing and visualizing), then Knowledge (analyzing and understanding in real time), to Action (executing autonomously within governed frameworks). This progression marks the path from the foundations (online organization) to the real-time organization — the trajectory that IRIS operationalizes in its 10 stages, complemented by MOTOR, which measures the degree of automation of the processes that execute that action.
 
 ## Main Sources
 | Source | Topic | Link |

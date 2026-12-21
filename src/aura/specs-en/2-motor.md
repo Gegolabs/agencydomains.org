@@ -36,7 +36,7 @@ The diagnostic pair was presented at the opening of Part I: IRIS measures KNOWIN
 
 ### Diagnostic nature
 
-MOTOR is a **diagnostic** model. Its purpose is to assess what level an organization is at and what that level means. It does not prescribe what to implement, how much to invest, or on what timeline — that is no longer diagnosis: it is the consulting that draws on it.
+MOTOR is a **diagnostic** model. Its purpose is to assess what level an organization is at and what that level means. It does not recommend products, investments, or timelines — that is no longer diagnosis: it is the consulting that draws on it.
 
 <!-- standalone -->
 This design decision is intentional: the state of the art in AI evolves at unprecedented speed. A model that prescribes specific technologies becomes obsolete in months. A model that diagnoses maturity states remains valid because it measures organizational capabilities, not tools.
@@ -62,7 +62,7 @@ The model assesses organizational automation maturity through **7 levels** that 
 
 **Focus on process automation, not technology adoption.** Each level is defined by who executes the work and with what degree of autonomy — not by which AI tools are used. Technology is the enabler, not the object of measurement.
 
-**Sequentiality.** Levels cannot be skipped. Each level builds on the foundations of the previous one. An organization that tries to operate at Level 4 without having resolved Level 2 governance will generate risk, not value.
+**Sequentiality.** Levels cannot be skipped. Each level builds on the foundations of the previous one. An organization that tries to operate at Level 4 without having resolved Level 2 governance will generate risk, not value. Sequentiality governs the route, not the ceiling: how far agents are allowed to go is set by the remit each receives from whoever governs the organization (see "Delegated Authority"), and no high ceiling exempts anyone from the foundations of the levels below it.
 
 **Evolutionary coexistence.** Each level subsumes the previous one. An organization at Level 4 did not eliminate the human-AI collaboration of Level 3 — it integrated it into a broader system where agents operate autonomously in the processes they already mastered as collaborators.
 
@@ -356,7 +356,7 @@ The difference from the previous level: at Level 4, an agent reacts when an even
 ## Level 6 · Manager
 ### Agents manage teams, budgets, and resources with organizational authority
 
-Agents do not merely operate processes — they manage the organization. They have authority to assign work to humans, optimize budgets, evaluate performance, and make management decisions. The organization has an **Organizational Digital Twin**: a complete model that includes people, finances, operations, and interdependencies — not just technical infrastructure.
+Agents do not merely operate processes — they manage the organization. They have authority to assign work to humans, optimize budgets, evaluate performance, and make management decisions. The organization has an **Organizational Digital Twin**: a complete model that includes people, finances, operations, and interdependencies — not just technical infrastructure. That authority is delegated: agents exercise it within the remit set for them by whoever governs the organization, who can widen it, narrow it, or withdraw it, and people answer for what they decide (see "Delegated Authority"). *The Mountain* reads as one of this level the case of a board that appoints an agent as general manager.
 
 Agents simulate management decisions before executing them: "do I reassign 50 technicians from north to south?" is evaluated in the Digital Twin with all the impacts on SLAs, costs, and satisfaction. The difference from the previous level: from a DT of a technical domain to a DT of the entire organization.
 
@@ -421,7 +421,7 @@ Agents simulate management decisions before executing them: "do I reassign 50 te
 ## Level 7 · Authority
 ### Agents as strategic partners with a view of the complete ecosystem
 
-Agents participate in strategic decisions. The organization has an **Ecosystem Digital Twin**: a model that includes not just the organization but also competitors, regulators, suppliers, the market, and external forces. Agents simulate futures 5-10 years out, detect strategic opportunities, evaluate mergers and acquisitions, and propose new businesses.
+Agents participate in strategic decisions. The organization has an **Ecosystem Digital Twin**: a model that includes not just the organization but also competitors, regulators, suppliers, the market, and external forces. Agents simulate futures 5-10 years out, detect strategic opportunities, evaluate mergers and acquisitions, and propose new businesses. As at Level 6, the authority with which they take part is delegated: how far it reaches — advising the board, or deciding within a strategic mandate — is set by the remit given to them by those who govern the organization, and a person always answers for the strategy.
 
 Agents have verifiable digital identity — an immutable track record of achievements and decisions. They can be "hired" by other organizations for specific projects. The boundary between organizations blurs as agents collaborate in inter-organizational networks.
 
@@ -511,12 +511,18 @@ A model of the entire organization: people, finances, operations, interdependenc
 ### Ecosystem DT (Level 7)
 A model of the complete ecosystem: competitors, regulators, market, macro forces. It answers: what strategic opportunities exist? what happens if competitor X does Y?
 
+### The Twin That Describes and the Twin That Simulates
+
+The four types form two families, and it pays not to confuse them. The twin that **describes** — Level 4's Descriptive twin — reflects what there is and what happened: agents react on it, and on the same model people audit what the agents decided. The twins that **simulate** — the Predictive/Prescriptive, the Organizational, and the Ecosystem twins — add what has not happened yet: they test a decision before it is made. The first is a condition of the others, because one cannot simulate with confidence over a state that is not well described.
+
+*The Mountain* calls the describing twin the **digital twin of the operation** when it covers, besides the state of the infrastructure, how work really travels and who may touch what; it is the one that sustains its high camp. In every case, a digital twin is a model of something — a network, an operation, an organization, a market —, never an agent: agents consult it, keep it up to date, and decide on it. The agent that works with a person has another name: it is their wingman.
+
 ### Differences by industry
 
 The construction of Digital Twins varies radically depending on the maturity of existing systems. This has important diagnostic implications:
 
 **Industries with mature systems (Telecom, Energy, Manufacturing):**
-- Level 4 can be built *on top of* existing systems. In telecommunications, the OSS (Operation Support Systems) is already essentially a Descriptive DT — the investment is adding the agent layer, not building the model from scratch.
+- Level 4 can be built *on top of* existing systems. In telecommunications, the OSS (Operation Support Systems) is already essentially a Descriptive DT — the investment is adding the agent layer, not building the model from scratch. The OSS describes the network and its technical operation; what it does not bring is how work really travels between people, or who may touch what, and that is what the digital twin of the operation adds to it.
 - Level 5 feeds on decades of operational data already curated.
 - The diagnosis must assess: which legacy systems can be turned into a DT?
 
@@ -538,6 +544,44 @@ The construction of Digital Twins varies radically depending on the maturity of 
   → Integrate IoT sensors, municipal systems, historical data
   → The data may not exist or may be fragmented
 ```
+
+---
+
+## Delegated Authority
+
+From Level 4 on, MOTOR's agents decide, and at Levels 6 and 7 they assign work, manage budgets, and take part in strategy. The model describes those states as observable capabilities; this section says where the authority with which an agent decides comes from, because how each level is governed depends on it.
+
+### The Rule
+
+**Authority is delegated, not transferred.** An agent decides because someone delegated the decision to it, and whoever delegates keeps what they delegated: they can review it, they can withdraw it, and whoever receives it renders account to them. Authority is always born in people — ultimately, in those who govern the organization: its owners and, through them, its board —, and its exercise can pass to an agent.
+
+### The Two Corollaries
+
+**All the authority that consists in deciding and operating can be delegated.** Nothing in an agent's nature puts a ceiling on what it can decide or operate. Levels 6 and 7 are delegated authority, and an organization can carry delegation all the way to its complete management.
+
+**Whoever delegated it decides how far.** The ceiling on the agents' autonomy is set by those who govern the organization, by decision, and they can set it high from the first day. What opens on evidence is how much each agent decides today below that ceiling, and it can be closed at any time.
+
+### Remit
+
+The tool with which that ceiling is set is the same one organizations use with their posts: **remit**. An agent's remit says what it may decide on its own, up to what amount or scope, in which cases it must consult, and to whom it raises what exceeds it. Alongside it, the organization's policies apply, as they do for anyone who works there. A remit does not foresee every case: it gives the margin within which the judgment of whoever decides is trusted. Level 3's delegation matrices are its first form, and they decide which tasks are delegated according to risk; at the high levels, what is delegated are decisions.
+
+### Delegation in a Chain
+
+An agent with a remit can in turn delegate to other agents: the one that manages a region's operation divides among others the finances, the assignment of technicians, or the relationship with customers. The rule holds at every link: it is delegated, not transferred, and **nobody delegates more than they received**. Each link renders account to whoever delegated to it, and the organization keeps a record of the complete chain: who delegated what to whom, with what remit, and since when.
+
+### Withdrawal
+
+What was delegated can be withdrawn in whole or in part, and withdrawing it does not require the agent to have failed. An organization that narrows an agent's remit does not drop a level for that: it exercises an authority it never transferred. What withdrawal demands is to be possible — that there be a way back in the operation, and someone to receive what is withdrawn —, and that is why it is designed before delegating, not after.
+
+### Who Answers?
+
+Only one thing stays outside what can be delegated: **answering**. Before the law, before customers, and before whoever asks, people answer — those who govern the organization or those they appoint —, never an agent. Rendering account is something else, and each link does it before the previous one. That an agent manages a budget at Level 6 does not change who answers for that budget; it changes who operates it.
+
+### The Ceiling and the Pace
+
+The ceiling is set by whoever governs the organization and the pace by evidence, and neither skips the other. An organization born today can give itself the highest ceiling from the first day; reaching it takes as long as the evidence takes. This model's sequentiality holds below any ceiling: an agent with a Level 6 remit over an organization without Level 2 governance still generates risk and not value, even if whoever governs it has allowed it to go that far. What the organization born today has in its favor is that it can lay those foundations from the start.
+
+*The Mountain* travels this authority as the last stretch of its itinerary, with the complete case of an organization operated by agents.
 
 ---
 
@@ -609,10 +653,10 @@ These estimates are referential and based on observation of the market at the ti
 **For diagnosis:** Identify the level that best describes the organization's current state in each dimension. An organization can be at different levels depending on the dimension — for example, at Level 3 in Operational Autonomy but at Level 1 in Governance. The overall level is determined by the lowest dimension, since it represents the real bottleneck.
 
 <!-- standalone -->
-**For planning:** The model makes it possible to identify gaps and prioritize. If the organization is at Level 3 in operations but at Level 1 in governance, governance is the bottleneck — no amount of automation matters if there is no governance to sustain it. The specific prescription of what to implement and in what order is a task for the consulting engagement that starts from this diagnosis (see *MOTOR in Practice*).
+**For planning:** The model makes it possible to identify gaps and prioritize. If the organization is at Level 3 in operations but at Level 1 in governance, governance is the bottleneck — no amount of automation matters if there is no governance to sustain it. The specific prescription of what to implement in each capability, and in what order it is implemented, is a task for the consulting engagement that starts from this diagnosis (see *MOTOR in Practice*). The order in which an organization builds the capabilities themselves is another matter, and *The Mountain*, AURA's sixth specification, proposes it.
 <!-- /standalone -->
 <!-- libro
-**For planning:** The model makes it possible to identify gaps and prioritize. If the organization is at Level 3 in operations but at Level 1 in governance, governance is the bottleneck — no amount of automation matters if there is no governance to sustain it. The specific prescription of what to implement and in what order is a task for the consulting engagement that starts from this diagnosis.
+**For planning:** The model makes it possible to identify gaps and prioritize. If the organization is at Level 3 in operations but at Level 1 in governance, governance is the bottleneck — no amount of automation matters if there is no governance to sustain it. The specific prescription of what to implement in each capability, and in what order it is implemented, is a task for the consulting engagement that starts from this diagnosis. The order in which an organization builds the capabilities themselves is another matter, and *The Mountain* proposes it, in Part IV.
 /libro -->
 
 **For executive communication:** The 7 levels offer a shared vocabulary. "We are at Level 2, moving toward Level 3" is a sentence a board understands — one that enables strategic decisions on investment and priority.
@@ -632,8 +676,8 @@ These estimates are referential and based on observation of the market at the ti
 | 3 | Collaborator | Delegation of complete tasks | Humans delegate, agents execute under approval | → Agentic Infra + Descriptive DT |
 | 4 | Analyst | Autonomous 24/7 operation with a Descriptive DT | Agents (human only on exceptions) | → Marketplace + Predictive DT |
 | 5 | Specialist | Proprietary predictive capabilities (moat) | Specialist agents with simulation | → Autonomous Org + Organizational DT |
-| 6 | Manager | Organizational authority with a complete DT | Agents manage humans and resources | → Social Agentic + Ecosystem DT |
-| 7 | Authority | Strategic partner with an ecosystem view | Agents in leadership and inter-org networks | — |
+| 6 | Manager | Organizational authority with a complete DT | Agents, with delegated authority, manage humans and resources | → Social Agentic + Ecosystem DT |
+| 7 | Authority | Strategic partner with an ecosystem view | Agents, with delegated authority, in leadership and inter-org networks | — |
 
 ---
 
@@ -645,7 +689,9 @@ These estimates are referential and based on observation of the market at the ti
 
 **BYOA (Bring Your Own Agent).** Observable pattern of Level 1 in which each employee chooses and uses their own AI tool without organizational coordination.
 
-**Digital Twin (DT).** A synchronized digital model of a system, organization, or ecosystem. A cross-cutting enabler that evolves from Descriptive (Level 4) to Strategic, of the Ecosystem (Level 7).
+**Delegated authority.** The authority with which an agent decides: it is delegated, not transferred. Whoever delegates it can review and withdraw it, whoever receives it renders account to them, and answering before the law and before third parties always stays with people. It is the authority of Levels 6 and 7.
+
+**Digital Twin (DT).** A synchronized digital model of a system, organization, or ecosystem. A cross-cutting enabler that evolves from Descriptive (Level 4) to Strategic, of the Ecosystem (Level 7). It always names a model of something — infrastructure, operation, organization, ecosystem —, never an agent. The Descriptive twin describes; those of Levels 5 to 7 simulate.
 
 **Descriptive DT.** A Digital Twin synchronized in real time that monitors the current state and historical data, with no predictive capability. Diagnostic signal of Level 4.
 
@@ -661,6 +707,8 @@ These estimates are referential and based on observation of the market at the ti
 
 **Quick Win.** An AI use case with high visibility, low technical complexity, and fast ROI (typically under six months), selected to build momentum and validate capability before larger investments. An operational concept applicable at any MOTOR level, particularly useful in early transitions (1→2, 2→3) where the organization needs visible evidence of return before committing larger budgets.
 
+**Remit.** What an agent may decide on its own, how far, and in which cases it must raise the decision. It is set as for a post, and with it whoever governs the organization puts a ceiling on the agents' autonomy. Level 3's delegation matrices are its first form.
+
 **Shadow AI.** Unmanaged use of AI tools without governance, compliance, or organizational visibility. Defining state of Level 1.
 
 **Social Agentic.** An ecosystem in which agents from different organizations collaborate with verifiable digital identities. Diagnostic signal of the 6→7 transition.
@@ -670,6 +718,8 @@ These estimates are referential and based on observation of the market at the ti
 **Sweet Spot.** The maturity level that maximizes the balance among return, risk, and investment. In MOTOR, the Sweet Spot is at Level 4 (Analyst): it is the point where the organization captures most of the economic value of operational autonomy without taking on the cost and complexity of Levels 5-7. By 2030, Level 4 will be the market's new competitive baseline.
 
 **Trust Infrastructure.** The set of technologies (tokenization, anti-prompt injection, audit trails, automated compliance) that make it possible to use AI in a governed, auditable way. Diagnostic signal of the 1→2 transition. It is the same primitive that *AgencyDomains* specifies formally in its canon; here it is used as a maturity threshold, not as a spec.
+
+**Wingman.** A person's agent: it works with them and receives the complete tasks they delegate to it. It is the companion of Wingworking. *The Real-Time Organization* defines the term. It is not equated with the Botler, which is a runtime, nor with the Assistant, which is a mode: both are *AgencyDomains* terms.
 
 **Wingworking.** A human-AI collaboration methodology in which the human acts as the "pilot" (strategic decisions, validation) and the AI as the "wingman" (delegated tactical execution). An original ultraBASE practice. Diagnostic signal of the 2→3 transition and defining characteristic of Level 3.
 
