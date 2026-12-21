@@ -4,7 +4,7 @@
 
 ## Las cuatro caras, consolidadas
 
-El argumento del libro cabe ahora en su marco completo. La **empresa en tiempo real** es la que dejó de usar personas como infraestructura, y esa disolución se vive en cuatro caras:
+El argumento del libro cabe ahora en su marco completo. La **organización en tiempo real** es la que dejó de usar personas como infraestructura, y esa disolución se vive en cuatro caras:
 
 | Cara | Disuelve a la persona como… | Su medida | Capítulos |
 |---|---|---|---|
@@ -41,4 +41,4 @@ Y un dividendo que ninguna métrica captura del todo: **el final del día existe
 
 El paradigma del canal no fue un error: fue la mejor respuesta de su época. Pero las épocas se miden por la tecnología con que coordinan el trabajo — y la época que usaba personas como infraestructura acaba de terminar.
 
-La empresa opera en tiempo real. La comunicación viene a ti. Las personas están en el borde. Lo demás es transición — y la transición tiene mapa.
+La organización opera en tiempo real. La comunicación viene a ti. Las personas están en el borde. Lo demás es transición — y la transición tiene mapa.

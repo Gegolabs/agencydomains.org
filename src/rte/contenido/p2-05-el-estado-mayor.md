@@ -6,7 +6,7 @@
 
 Hay una fracción de la jornada directiva que no es dirección. Inventaríala en tu propia agenda: la reunión de estatus donde diez personas se enteran de lo que tres ya sabían; el reporte que consolida lo que otros reportes ya decían; la minuta que alguien reconstruye de memoria; la persecución del acuse, del avance, del "¿quedamos en algo?". Nada de eso es juicio, liderazgo ni criterio — es **coordinación mecánica**: mover información entre personas para que la organización no se desincronice. Es trabajo de cable, ejecutado por la gente más cara de la casa.
 
-La tercera cara de la empresa en tiempo real disuelve exactamente esa fracción, y su pregunta es la del inventario:
+La tercera cara de la organización en tiempo real disuelve exactamente esa fracción, y su pregunta es la del inventario:
 
 > **¿Qué fracción del tiempo directivo de tu organización es puro transporte de información?**
 

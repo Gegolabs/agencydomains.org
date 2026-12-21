@@ -10,7 +10,7 @@ Antes de desarmar nada, conviene tener enunciada la pregunta que separa el mundo
 
 La llamamos la **Línea Nadella** — por Satya Nadella, el primer gran ejecutivo de la industria en apostar públicamente a que la respuesta va a ser *no*: que las aplicaciones de negocio colapsarán en una capa que los agentes operan. A un lado de la línea, la inteligencia artificial te ayuda a usar tus herramientas — copilotos dentro de las aplicaciones de siempre. Al otro lado, el agente *es* la interfaz: tú expresas intenciones, y las aplicaciones dejan de ser el lugar donde el trabajo ocurre. Todo el martes de Elena transcurre al otro lado de la línea; este libro entero es el retrato de ese lado. Quién apuesta a cada orilla, y la arquitectura que vuelve operable la respuesta *no*, es materia de *AgencyDomains*.
 
-Esta primera cara de la empresa en tiempo real — el conocimiento que responde en segundos — es donde la línea deja de ser abstracción y se vuelve experimentable. Por eso abre el comentario.
+Esta primera cara de la organización en tiempo real — el conocimiento que responde en segundos — es donde la línea deja de ser abstracción y se vuelve experimentable. Por eso abre el comentario.
 
 ## La intención reemplaza a la operación
 

@@ -1,15 +1,15 @@
-# La Empresa en Tiempo Real — Mundo Agentivo
+# La Organización en Tiempo Real — Mundo Agentivo
 
 ### Libro II de la trilogía del Mundo Agentivo
 
 **Autor:** César Obach-Renner · **Editor:** Soveria Press
-**Edición:** Primera edición · v1.0 · Agosto 2026
-*(Slug técnico del libro: `rte`.)*
+**Edición:** Segunda edición · v2.0 · <MES-EDICION>
+*(Slug técnico del libro: `rte`, de su primer título. Se conserva en la carpeta, en las etiquetas `rte-vX.Y` y en las anclas del vocabulario.)*
 
 ## Composición
 
 Un libro, dos partes — la película muestra; el comentario, reestructurado
-sobre las **cuatro caras** de la empresa en tiempo real, explica:
+sobre las **cuatro caras** de la organización en tiempo real, explica:
 
 ```
 Prefacio                      la película que nadie filmó · cómo leer (2 partes)
@@ -25,7 +25,7 @@ PARTE 2 · EL COMENTARIO
                               memoria colectiva · ciclo cerrado)
   Cap 6 · La guardia          cara 4 — la disponibilidad (representación)
   Cap 7 · La puerta           el modo agentivo (transversal)
-  Cap 8 · La convergencia     la organización inteligente
+  Cap 8 · La convergencia     la organización inteligente · la autoridad delegada
   Conclusión                  el marco de cuatro caras + la agenda ejecutiva
 Glosario · Referencias
 ```
@@ -36,11 +36,13 @@ cocina); la re-arquitectura de caras viene del cluster `tres-caras` (docs
 009–011). Build oneside — sin páginas en blanco.
 
 **Builds** (`_build/`): `build-pdf.sh` (ES PDF) · `build-web.sh` (ES web) ·
-`build-en.sh` (EN MD+PDF+web). Distribuibles: `EmpresaTiempoReal-vX.Y-es.*`
-(ES) · `RealTimeEnterprise-vX.Y-en.*` (EN). Rutas de publicación:
-`/real-time-enterprise/` (EN, default) · `/es/empresa-tiempo-real/` (ES).
+`build-en.sh` (EN MD+PDF+web). Distribuibles: `OrganizacionTiempoReal-vX.Y-es.*`
+(ES) · `RealTimeOrganization-vX.Y-en.*` (EN). Rutas de publicación:
+`/real-time-organization/` (EN, default) · `/es/organizacion-tiempo-real/` (ES).
+Las direcciones y los nombres de archivo anteriores redirigen a estos desde el
+router del borde (`.github/functions/router.js.in`).
 
-## Pendientes hacia v1.1+
+## Pendientes hacia v2.1+
 
 - Revisión humana de estilo de la edición EN (traducción de agentes).
 - Figura propia de las cuatro caras (candidata: f06).
