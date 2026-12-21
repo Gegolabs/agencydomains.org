@@ -16,7 +16,7 @@ estado: v1.2.1 — primera edición, revisión 2.1; referencias estables desde l
 ## Cómo usar este documento
 
 - **Es contexto canónico**, no resumen ejecutivo. Cada definición y propiedad importa para razonar dentro del framework.
-- **Serie**: AgencyDomains es el Libro IV de la trilogía del Mundo Agentivo, en cinco partes (por ahora) — *La muerte del software como lo conocemos* (el punto de partida; manifiesto propio) · *La Organización en Tiempo Real* (el destino; manifiesto propio) · *AURA* (el camino; manifiesto propio) · **AgencyDomains** (la arquitectura). Los términos compartidos (la Línea Nadella, agentivo, organización en tiempo real, Trust Infrastructure) son consistentes entre libros.
+- **Serie**: este es el Libro IV de la Trilogía del Mundo Agentivo, en cinco partes: cuatro libros y una implementación de referencia — I *La muerte del software como lo conocemos* (el punto de partida) · II *La Organización en Tiempo Real* (el destino) · III *AURA* (la ruta) · IV **AgencyDomains** (el vehículo) · A *Vergis*, la implementación de referencia (las llaves; código). Cada libro tiene su manifiesto propio. Los términos compartidos (la Línea Nadella, agentivo, organización en tiempo real, alero, atribuciones, Trust Infrastructure) conservan la definición del libro dueño, según el mapa de propiedad del manifiesto unificado.
 - **Espejo de v1.2.1** — la edición vigente del libro. Si este documento contradice al libro humano, el libro humano gana.
 - **Vocabulario obligatorio**: los términos en `código` y **negrita** son canónicos. No sustituir por sinónimos.
 - **Convenciones MUST/SHOULD**: la spec usa esos verbos en sentido RFC 2119.
@@ -113,8 +113,8 @@ Evolución incremental      Aplicaciones sobreviven
 
 ### Organización en línea vs Organización en tiempo real
 
-- **Organización en línea** — datos actualizados al segundo, dashboards al día, pero **depende de humanos** para mirar, interpretar y decidir.
-- **Organización en tiempo real** — **detecta, interpreta, decide y actúa** de forma continua y autónoma, dentro de marcos gobernados. Producto del cruce de la Línea Nadella.
+- **Organización en línea** — datos actualizados al segundo, dashboards al día, pero **depende de personas** para mirar, interpretar y decidir.
+- **Organización en tiempo real** — **detecta, interpreta, decide y actúa** de forma continua y autónoma, dentro de las atribuciones que les fijan a sus agentes quienes la gobiernan. Producto del cruce de la Línea Nadella. Destino de la serie (*La Organización en Tiempo Real*).
 
 ### Tres ejes de cambio profundo
 
@@ -896,6 +896,37 @@ La **exploración libre** sigue **FUERA** del proto-Botlet de información (un B
 - Catálogo público de Facetas disponibles para el AgencyDomain (SHOULD).
 - Heurísticas de invocación documentadas para la cognición (SHOULD).
 
+### Atribuciones · novena primitiva canónica
+
+**Lo que un agente puede decidir por delegación**: qué decide solo, hasta dónde, en qué casos eleva la decisión y a quién. Se fijan como las de un cargo; no prevén cada caso: dan el margen dentro del cual se confía en el juicio del agente.
+
+> *La autoridad se delega, no se transfiere.*
+
+**Cinco propiedades**: (1) **origen** — toda atribución nombra a quien la delegó, persona o agente; (2) **cadena** — sube eslabón por eslabón hasta **quien gobierna la organización** (sus dueños y, por ellos, su directorio), que fija el techo en las políticas raíz del componente Identity; (3) **monotonía** — nadie delega más de lo que recibió: las atribuciones efectivas son la intersección con las de cada eslabón anterior (la regla que CRUDLEX y la composición de políticas ya aplican a permisos y políticas, §10); (4) **revocabilidad** — quien delegó revisa, limita o retira, sin redeploy, con efecto en la evaluación siguiente y alcance a toda la rama; lo hecho queda registrado; retirar atribuciones no es decommissioning; (5) **una persona que responde** — ante la ley y ante terceros responden solo personas, nunca un agente; la cadena la nombra.
+
+**Techo y ritmo**: la autonomía no tiene techo propio; tiene el que fija quien gobierna la organización, que puede delegar **toda la autoridad que consiste en decidir y operar**. El ritmo al que se abre lo fija la evidencia.
+
+**Cadena**: cada eslabón declara quién delega · en quién · alcance · vigencia · a quién se eleva lo que exceda · qué persona responde. Delegar es una atribución. Un agente con esa atribución puede pedir aprovisionamiento de agentes, que nacen con las atribuciones que les delega. Encima de un agente está **quien le delegó**; en el origen, una persona. Lo que excede las atribuciones se **eleva** a quien delegó; si es un agente, decide dentro de las suyas o eleva a su vez; termina, a lo sumo, en una persona (protocolo de aprobación del §10).
+
+**Rendir cuentas ≠ responder**: rinde cuentas cada eslabón ante quien le delegó (registro consultable por rama, dashboards de gobernanza); responde ante terceros solo una persona.
+
+| Pieza | ¿Qué responde? |
+|---|---|
+| Políticas | ¿Qué reglas rigen para todo el que opera en la organización, agente o persona? |
+| CRUDLEX | ¿Qué operaciones sobre qué recursos? |
+| Aprobación | ¿Qué se detiene hasta que alguien autorice? (el aprobador lo fijan las atribuciones) |
+| Validación (Pilar 3) | ¿Es correcto lo que va a hacer? |
+| Charter | ¿Qué tarea fija ejecuta un Agentlet? |
+| **Atribuciones** | ¿Le corresponde decidirlo, por delegación de quién, ante quién rinde cuentas, quién responde? |
+
+**Un permiso habilita; una atribución faculta. Validar no es autorizar.** **El Agente tiene agenda y atribuciones; el Agentlet tiene charter** (cabe en las atribuciones de su agente; no recibe ni delega). El **Botler** no tiene atribuciones (sin agencia); los Lets actúan con las del agente que los engendró. El **alero** es el primer eslabón de la cadena de una persona.
+
+**Relación con la Trust Infrastructure**: Gobernanza (son la respuesta a «¿quién decide qué puede hacer el agente?»; registro de IA) · Auditoría (actos de delegación, cambios y retiros en el log; cadena y persona que responde en cada traza) · Validación (compuerta distinta, se suma) · Resiliencia (encima del agente, quien le delegó) · Transparencia (dashboards con la cadena).
+
+**Propiedades exigidas**: atribuciones declaradas para todo agente habitante (MUST) · origen nombrado (MUST) · cadena trazable hasta quien gobierna la organización (MUST) · monotonía por intersección (MUST) · evaluación antes de ejecutar (MUST) · delegar exige la atribución de delegar (MUST) · retiro sin redeploy con alcance a la rama (MUST) · elevación a quien delegó (MUST) · delegación, cambios y retiros en el log; cadena en cada traza (MUST) · persona que responde nombrada (MUST) · registro de IA con delegante y responsable (MUST) · distinción atribuciones / políticas / permisos / charter en API y documentación (MUST) · consulta por rama (SHOULD) · dashboards con la cadena (SHOULD) · aprovisionamiento pedido por un agente (MAY).
+
+**Frontera**: cadena entre AgencyDomains (sobre la federación, abierta) · apertura por evidencia (trust scoring) · representación ante la ley (de cada jurisdicción, no de la arquitectura).
+
 ### Las tres fases evolutivas del agente
 
 1. **Especializados** — un agente por dominio. Fase actual del mercado (inicios 2026).
@@ -1146,12 +1177,14 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 - **Agentivo (Mundo Agentivo)** — agentes como interfaz única. Transformación fundamental.
 - **AgentNation** — AgencyDomain público con modelo de ciudadanía agentiva.
 - **Agent First** — principio rector: experiencia del agente prima sobre la del humano.
+- **Alero (o alera)** — el agente de una persona: actúa en su nombre con atribuciones que nunca exceden las suyas. Rol, no modo ni primitiva; opera en los dos modos. No es el Botler ni el Asistente. EN *wingman*. Lo define *La Organización en Tiempo Real*.
 - **Append-only log** — registro inmutable, encadenado criptográficamente.
-- **Aprobación humana** — autorización antes de ejecutar operación crítica.
+- **Aprobación humana** — autorización antes de ejecutar operación crítica; el aprobador lo fijan las atribuciones.
 - **Arquetipo estratégico** — patrón de posicionamiento en el espacio cobertura × profundidad de la cadena de valor. Cuatro canónicos: Plataforma integral (cobertura amplia; Core en su eslabón nativo y Plataforma en los adyacentes) · Especialista vertical (cobertura focal, profundidad Core) · Infraestructura de dominio (cobertura zonal, Core en varios eslabones) · Proveedor de sustrato (cobertura mínima, profundidad Infraestructura).
 - **Arquitectura Agentiva** — diseño técnico que materializa el Mundo Agentivo. Cuatro capas (Interacción, Cognición, Autonomía, Acceso), gobernadas por Trust Infrastructure transversal y ordenadas por el principio Agent First.
 - **Asistente** — agente reactivo, sin Botlets, sin vida persistente. Capa 2.
 - **Atención** — uno de los **tres tiempos del agente**. Tiempo en que el agente interactúa con usuarios o eventos en tiempo real. Capa 1 activa, camino crítico, prioritario.
+- **Atribuciones** — **novena primitiva canónica**. Lo que un agente puede decidir por delegación. Origen · cadena hasta quien gobierna la organización · monotonía (nadie delega más de lo que recibió) · revocables · una persona que responde. El Agente tiene agenda y atribuciones; el Agentlet tiene charter.
 - **Auditoría** — Pilar 2 de Trust Infrastructure. Reconstruir después del hecho **qué hizo el agente, cuándo, por qué y sobre qué datos**. Mecanismo central: append-only log; lo completan trace, lineage e identity tagging.
 
 ### B
@@ -1174,6 +1207,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 
 ### C
 
+- **Cadena de delegación** — sucesión de actos de delegación de la que salen las atribuciones de un agente; el log y el registro de IA la guardan; encima de un agente, quien le delegó; en el origen, una persona.
 - **Cadena de valor de IA** — modelo bidimensional 11 eslabones × 4 profundidades.
 - **Capa 1 — Interacción** — interfaz humano-IA con tres regímenes de GUI.
 - **Capa 2 — Cognición** — cerebro del agente.
@@ -1192,7 +1226,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 - **Catálogo común** — los proto-Botlets se acumulan en catálogos compartidos con efectos de red. Modos: contrato privado · códice propietario · catálogo público abierto · acuerdo soberano.
 - **Captura (familia de)** — familia de manifestación cuya dirección va **del mundo al Let**: registra algo que antes no estaba en el sistema (una medición, una respuesta, un archivo ingerido). Deja un **registro**; cada práctica le pone nombre (intento, lectura, asiento). La retroalimentación inmediata sobre lo capturado es parte de la captura, no actuación. Proto-Botlet de referencia: **Daftar**.
 - **Cluster** — instancias del mismo AgencyDomain compartiendo carga.
-- **códice propietario** — catálogo privado de proto-Botlets, Capabilities y patrones que un implementador cura sobre la implementación de referencia pública, refinado por sus casos reales. Uno de los cuatro modos de pertenencia a una comunidad de catálogo. El runtime es común; el códice es propio (encapsula la ventaja competitiva). Instancia canónica: **ucodex** (Grupo Ultra).
+- **códice propietario** — catálogo privado de proto-Botlets, Capabilities y patrones que un implementador cura sobre la implementación de referencia pública, refinado por sus casos reales. Uno de los cuatro modos de pertenencia a una comunidad de catálogo. El runtime es común; el códice es propio (encapsula la ventaja competitiva). Una organización que cura su propio catálogo, alimentado por sus agentes forjadores, tiene un códice propietario. Instancia canónica: **ucodex** (Grupo Ultra).
 - **Conector** — saber **acceder a sistemas fuente** (conexión con poder de ejecución; NO saber cognitivo). **Capa 4 · Acceso.** La API legacy traída al Mundo Agentivo se convierte en Conector, no en Capability.
 - **Conformed dimensions** — concepto de Kimball: dimensiones compartidas entre data marts que garantizan consistencia inter-marts.
 - **Continuidad de negocio operacional** — protocolos manuales para Botlet senior caído por causa exógena con cognición no disponible. Distinta y complementaria del fallback agéntico.
@@ -1211,12 +1245,11 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 ### E
 
 - **Edge computing** — distribución de Capa 3 cerca del proceso físico.
-- **Organización en línea** — datos actualizados al día, depende de humanos para interpretar.
-- **Organización en tiempo real** — detecta, interpreta, decide y actúa autónomamente.
 - **Eslabón** — capa funcional de la cadena de valor (1 a 11).
 
 ### F
 
+- **Fábrica** — los agentes de una organización forjando las piezas con que trabajan; los forjadores alimentan el códice propietario de la organización. Definida en *AURA* («La Montaña»). No es la *fábrica de interrupciones* de *La Organización en Tiempo Real*.
 - **Faceta** — **sexta primitiva canónica**. Componente atómico reusable de Capa 1: pizarra, catálogo-selector, calendario, mapa, slider, drag-and-drop. Instrumento que la cognición invoca durante conversación o que los Botlets de presentación ensamblan. **NO es un Botlet** (Capa 1 vs Capa 3 · efímera vs persistente · sin fallback agéntico vs con).
 - **Familias de manifestación** — las cuatro especializaciones del género **manifestación** por **dirección del efecto**: información (del Let al humano: representa) · captura (del mundo al Let: registra) · actuación (del Let a un sistema: cambia, y el Let cierra el lazo) · decisión (resuelve). Primitivas de dirección, no de dominio: un Let interactivo compone información y captura («comunicación» se evaluó y se descartó). No hay subtipos de Botler por familia.
 - **feature** — operación interna que una Capability expone (equivalente de *feature/operation/skill/method*). Test Capability vs feature: independencia operativa + identidad cognitiva + reusabilidad; si falla uno → es feature de la Capability contenedora.
@@ -1228,6 +1261,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 - **Garantía de fallback agéntico** — la cognición ejecuta cuando el Botlet falla. **El proceso nunca se detiene.** **Lo que produce la madurez del Botlet.**
 - **Generaciones del Botlet — G1/G2/G3** — modelo evolutivo del nacimiento del código del Botlet. **G1**: configura proto-Botlets pre-forjados (no escribe el cuerpo). **G2**: co-escribe el proto-Botlet. **G3**: genera el código completo (asintótico). Cambia el alcance de la Ingeniería, no la arquitectura. La capacidad G3 se gasta mejor produciendo reutilización G1; para un platafórmico, G1 es terminal por diseño.
 - **Gateway empresarial de IA** — Core en Runtime+Firewall+Observabilidad+Herramientas+Integraciones.
+- **Gemelo digital del mundo físico** — modelo sincronizado de un sistema físico sobre el que el agente simula antes de actuar. Patrón del mundo de carbono. No es el gemelo digital de la operación de *AURA* (MOTOR, nivel 4), que describe. Ninguno nombra a un agente.
 - **Gobernanza** — Pilar 1 de Trust Infrastructure.
 - **GUI on-the-fly** — Régimen 2 de Capa 1. Superficie gráfica adaptada a la tarea, vive lo que dura la tarea.
 - **GUI persistente como Botlet de fachada** — Régimen 3 de Capa 1. Superficie estable de un Botlet de fachada (Capa 3, típicamente seed) para roles operativos repetitivos.
@@ -1271,6 +1305,8 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 ### O
 
 - **Observabilidad** — eslabón 8 de la cadena de valor: la capa que **observa, mide y retroalimenta** el sistema de IA en producción. Su pregunta: *¿cómo funciona?* Sin ella, los agentes son cajas negras.
+- **Organización en línea** — datos al día, depende de personas para interpretar.
+- **Organización en tiempo real** — detecta, interpreta, decide y actúa dentro de las atribuciones que le fijan quienes la gobiernan. Destino de la serie.
 
 ### P
 
@@ -1314,7 +1350,6 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 - **Transparencia** — Pilar 5 de Trust Infrastructure. Entender en tiempo real **qué está haciendo el agente y por qué**, con detalle para intervenir. Conecta los otros cuatro pilares.
 - **Tres tiempos del agente** — marco temporal canónico: **Preparación** (mise en place, batch / off-peak), **Atención** (camino crítico, tiempo real), **Ingeniería** (puente, mediano plazo). La topología paralela describe DÓNDE; los tres tiempos describen CUÁNDO.
 - **Trust Infrastructure** — cinco pilares: Gobernanza, Auditoría, Validación, Resiliencia, Transparencia.
-- **Twin digital** — gemelo digital. Patrón para mundo de carbono.
 
 ### U
 

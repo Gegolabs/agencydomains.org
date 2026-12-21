@@ -64,6 +64,12 @@ La distinción definitoria entre Agéntico y Agentivo: *¿el humano abre aplicac
 
 *Ver: Capítulo 1, sección "Lo que separa la línea — Agéntico y Agentivo en detalle", Capítulo 2.*
 
+### Alero (o alera)
+
+El agente de una persona: trabaja con ella, recibe las tareas que ella le delega y actúa en su nombre con atribuciones que nunca exceden las suyas. Es un rol, no un modo ni una primitiva: opera como Asistente cuando ella le habla y como Agente Autónomo cuando trabaja sin que lo mire. No es el **Botler**, que es el runtime sin agencia donde corren sus Botlets, ni el **Asistente**, que es un modo. En inglés, *wingman*. El término lo define *La Organización en Tiempo Real*.
+
+*Ver: Capítulo 5 §5 y §8; entradas **Asistente**, **Agente Autónomo**, **Atribuciones**.*
+
 ### Append-only log
 
 Registro inmutable, encadenado criptográficamente, de toda acción del agente. Componente central del pilar de Auditoría de Trust Infrastructure. Formato y propiedades canónicas en Capítulo 8, sección "Formato del append-only log".
@@ -102,6 +108,12 @@ Modo del agente: reactivo, responde cuando se le solicita, sin Botlets propios, 
 Uno de los **tres tiempos del agente** (Cap 4). Tiempo en que el agente interactúa con usuarios o eventos en tiempo real. Capa 1 activa, conversación viva, ejecución de Botlets que sostienen operación, escalamientos cuando corresponde. Camino crítico — donde la organización siente al agente, donde el SLA importa, donde el costo del error se materializa. Régimen prioritario; métricas: satisfacción, latencia, tasa de resolución sin escalamiento.
 
 *Ver: Capítulo 4, sección "Los tres tiempos del agente".*
+
+### Atribuciones
+
+**Novena primitiva canónica.** Lo que un agente puede decidir por delegación: qué decide solo, hasta dónde, en qué casos eleva la decisión y a quién. Se fijan como las de un cargo. Tienen origen (quien las delegó, persona o agente), forman cadena hasta quien gobierna la organización — que fija su techo en las políticas raíz —, son monótonas (nadie delega más de lo que recibió: las efectivas son la intersección con las de cada eslabón anterior), son revocables (quien delegó las limita o retira sin redeploy, con alcance a toda la rama) y tienen una persona que responde ante terceros. Cada eslabón rinde cuentas ante quien le delegó. No son una categoría de políticas ni un nivel de CRUDLEX: son el acto de delegación del que esas piezas toman su origen. **El Agente tiene agenda y atribuciones; el Agentlet tiene charter.**
+
+*Ver: Capítulo 5 §8; Capítulo 8; entradas **Cadena de delegación**, **CRUDLEX**, **Aprobación humana**, **Agentlet**.*
 
 ### Auditoría
 
@@ -209,6 +221,12 @@ Patrón configurable de la Capa 2 mediante el cual el cliente sustituye el prove
 
 ## C
 
+### Cadena de delegación
+
+La sucesión de actos de delegación de la que salen las atribuciones de un agente: de quien gobierna la organización a un agente, y de ese agente a otros. Cada eslabón declara quién delega, en quién, qué alcance, por cuánto tiempo, a quién se eleva lo que exceda y qué persona responde; el append-only log y el registro de IA la guardan completa. Encima de un agente está quien le delegó; en el origen de toda cadena, una persona.
+
+*Ver: Capítulo 5 §8; entrada **Atribuciones**.*
+
 ### Cadena de derivación
 
 Relación estructural `casos de uso documentados → Botlets necesarios → proto-Botlets requeridos del catálogo`. Cada caso requiere cero, uno o varios Botlets (algunos los resuelve la cognición sin Botlet); cada Botlet es instancia de un proto-Botlet. Propiedad exigida: todo Botlet conforme MUST poder trazarse en esta cadena, y el append-only log registra el proto-Botlet de origen de cada Botlet instanciado.
@@ -287,9 +305,9 @@ Grupo de instancias del **mismo** AgencyDomain que comparten carga operativa. Di
 
 ### códice propietario
 
-Catálogo privado de proto-Botlets, Capabilities y patrones que un implementador cura sobre la implementación de referencia pública, refinado por sus casos reales. Es uno de los cuatro modos de pertenencia a una comunidad de catálogo. El runtime es común (la implementación de referencia); el códice es propio — encapsula la ventaja competitiva de cada implementador. Instancia canónica: **ucodex**, el códice del Grupo Ultra.
+Catálogo privado de proto-Botlets, Capabilities y patrones que un implementador cura sobre la implementación de referencia pública, refinado por sus casos reales. Es uno de los cuatro modos de pertenencia a una comunidad de catálogo. El runtime es común (la implementación de referencia); el códice es propio — encapsula la ventaja competitiva de cada implementador. Una organización que cura su propio catálogo — el que alimentan sus agentes forjadores — tiene un códice propietario. Instancia canónica: **ucodex**, el códice del Grupo Ultra.
 
-*Ver: Capítulo 9; entradas **Catálogo común / efectos de red**, **proto-Botlet**, **ucodex**.*
+*Ver: Capítulo 9; entradas **Catálogo común / efectos de red**, **proto-Botlet**, **ucodex**, **Fábrica**.*
 
 ### Conector
 
@@ -399,18 +417,6 @@ Distribución de la Capa 3 (Autonomía) a dispositivos cerca del proceso físico
 
 *Ver: Capítulo 6 §3.*
 
-### Organización en línea
-
-Organización con sus datos actualizados en tiempo real, dashboards al día, información accesible — pero que **depende de humanos** para mirar, interpretar y decidir. Ciclo clásico, optimizado.
-
-*Ver: Capítulo 2, sección "Del ciclo clásico al ciclo de inteligencia continua".*
-
-### Organización en tiempo real
-
-Organización que **detecta, interpreta, decide y actúa** de forma continua y autónoma, dentro de marcos gobernados. Ciclo agentivo. Producto del cruce de la Línea Nadella.
-
-*Ver: Capítulo 2, sección "Del ciclo clásico al ciclo de inteligencia continua".*
-
 ### Eslabón
 
 Capa funcional secuencial de la cadena de valor de IA. La especificación canónica define **once eslabones**:
@@ -420,6 +426,12 @@ Capa funcional secuencial de la cadena de valor de IA. La especificación canón
 *Ver: Capítulo 6 §1.*
 
 ## F
+
+### Fábrica
+
+Los agentes de una organización forjando, sin personas en la línea, las piezas con que trabajan: cada uno las suyas, en su Preparación, y los **agentes forjadores** también para el códice propietario de la organización. No produce agentes ni aplicaciones: produce proto-Botlets y proto-Agentlets, que el agente que los adopta hace suyos. Es el refugio de los sistemas del itinerario de *AURA* («La Montaña»), donde se define. No es la *fábrica de interrupciones* de *La Organización en Tiempo Real*, que nombra un canal que expone a las personas a un flujo y les deja el filtrado. Tampoco son las «fábricas de agentes» del modelo operativo (Capítulo 2), que nombran equipos que producen agentes.
+
+*Ver: Capítulo 2; Capítulo 5 §2; Capítulo 9; entradas **códice propietario**, **proto-Botlet**, **Preparación**.*
 
 ### Faceta
 
@@ -468,6 +480,12 @@ Propiedad innegociable de los Lets conformes a esta especificación: si un Botle
 Categoría arquitectónica que combina Core en Runtime + Firewall + Observabilidad + Herramientas + Integraciones, con extensión Plataforma en Acceso. Función única: **conectar y controlar simultáneamente** la operación de agentes empresariales. Materialización de la Capa 4 (Acceso) sobre los eslabones de mercado.
 
 *Ver: Capítulo 6 §1.*
+
+### Gemelo digital del mundo físico (digital twin)
+
+Modelo que refleja en tiempo real el estado de un sistema físico. Patrón canónico para que agentes operen sobre el mundo de carbono: el agente actúa sobre el gemelo, simula en él el efecto de una decisión, y el gemelo propaga al mundo físico cuando es seguro. No es el **gemelo digital de la operación** de *AURA* (MOTOR, nivel 4), que describe la operación de una organización y no simula. Ninguno de los dos nombra a un agente.
+
+*Ver: Capítulo 6 §3.*
 
 ### Generaciones del Botlet — G1/G2/G3
 
@@ -625,6 +643,18 @@ Eslabón 8 de la cadena de valor de IA: la capa que **observa, mide y retroalime
 
 *Ver: Capítulo 6 §2 (deep-dive del eslabón).*
 
+### Organización en línea
+
+Organización con sus datos actualizados en tiempo real, dashboards al día, información accesible — pero que **depende de personas** para mirar, interpretar y decidir. Ciclo clásico, optimizado.
+
+*Ver: Capítulo 2, sección "Del ciclo clásico al ciclo de inteligencia continua".*
+
+### Organización en tiempo real
+
+Organización que **detecta, interpreta, decide y actúa** de forma continua y autónoma, dentro de las atribuciones que les fijan a sus agentes quienes la gobiernan. Ciclo agentivo. Producto del cruce de la Línea Nadella. Es el destino de la serie: *La Organización en Tiempo Real* lo retrata, y *AURA* llama cumbre a su forma plena.
+
+*Ver: Capítulo 2, sección "Del ciclo clásico al ciclo de inteligencia continua"; entrada **Atribuciones**.*
+
 ## P
 
 ### Patrón tripartito — Cloud + Cliente + Local
@@ -748,7 +778,7 @@ Eslabón 6 de la cadena de valor: ambiente operativo donde los agentes viven y o
 
 ### Salto Cuántico
 
-Umbral habilitado por el colapso del costo de la pregunta analítica: cuando preguntarle a los datos deja de ser caro, lento o mediado por un humano, la organización cruza de **organización en línea** (datos al día pero dependiente de humanos para mirar, interpretar y decidir) a **organización en tiempo real** (detecta, interpreta, decide y actúa de forma continua y autónoma). No es una mejora incremental de BI sino un cambio de régimen operativo — la frontera empresa-en-línea → empresa-en-tiempo-real.
+Umbral habilitado por el colapso del costo de la pregunta analítica: cuando preguntarle a los datos deja de ser caro, lento o mediado por un humano, la organización cruza de **organización en línea** (datos al día pero dependiente de humanos para mirar, interpretar y decidir) a **organización en tiempo real** (detecta, interpreta, decide y actúa de forma continua y autónoma). No es una mejora incremental de BI sino un cambio de régimen operativo — la frontera organización-en-línea → organización-en-tiempo-real.
 
 *Ver: Capítulo 2, sección "Del ciclo clásico al ciclo de inteligencia continua"; entradas **Organización en línea**, **Organización en tiempo real**.*
 
@@ -832,15 +862,9 @@ Marco temporal canónico del agente: **Preparación** (mise en place — refina 
 
 ### Trust Infrastructure
 
-Conjunto de propiedades transversales que permiten a una organización confiar en que sus agentes operen con autonomía sin perder control. Cinco pilares: Gobernanza, Auditoría, Validación, Resiliencia, Transparencia.
+Conjunto de propiedades transversales que permiten a una organización confiar en que sus agentes operen con autonomía sin perder control. Cinco pilares: Gobernanza, Auditoría, Validación, Resiliencia, Transparencia. No son los cinco pilares del itinerario de *AURA*, que nombran sobre qué se sostiene una organización.
 
 *Ver: Capítulo 5 §4.*
-
-### Twin digital (Digital twin)
-
-Gemelo digital que refleja en tiempo real el estado de un sistema físico. Patrón canónico para que agentes operen sobre el mundo de carbono — el agente actúa sobre el twin; el twin propaga al mundo físico cuando es seguro.
-
-*Ver: Capítulo 6 §3.*
 
 ## U
 
