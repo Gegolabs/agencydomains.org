@@ -397,13 +397,13 @@ Distribución de la Capa 3 (Autonomía) a dispositivos cerca del proceso físico
 
 *Ver: Capítulo 6 §3.*
 
-### Empresa en línea
+### Organización en línea
 
 Organización con sus datos actualizados en tiempo real, dashboards al día, información accesible — pero que **depende de humanos** para mirar, interpretar y decidir. Ciclo clásico, optimizado.
 
 *Ver: Capítulo 2, sección "Del ciclo clásico al ciclo de inteligencia continua".*
 
-### Empresa en tiempo real
+### Organización en tiempo real
 
 Organización que **detecta, interpreta, decide y actúa** de forma continua y autónoma, dentro de marcos gobernados. Ciclo agentivo. Producto del cruce de la Línea Nadella.
 
@@ -561,7 +561,7 @@ Umbral conceptual que separa el Mundo Agéntico del Mundo Agentivo. Pregunta div
 
 Origen del nombre: Satya Nadella en BG2 podcast (diciembre 2024) — *"La noción de que las aplicaciones de negocio existen, probablemente es donde todo colapsará, en la era de los agentes."*
 
-La formulación canónica es la de este libro; cada volumen de la trilogía la conjuga a su audiencia: en segunda persona en *La Empresa en Tiempo Real* («¿todavía abres aplicaciones para hacer tu trabajo?») y en la voz del directivo en *AURA* («¿sus empleados todavía abren aplicaciones para hacer su trabajo?»). Las tres son equivalentes oficiales.
+La formulación canónica es la de este libro; cada volumen de la trilogía la conjuga a su audiencia: en segunda persona en *La Organización en Tiempo Real* («¿todavía abres aplicaciones para hacer tu trabajo?») y en la voz del directivo en *AURA* («¿sus empleados todavía abren aplicaciones para hacer su trabajo?»). Las tres son equivalentes oficiales.
 
 *Ver: Capítulo 1.*
 
@@ -746,9 +746,9 @@ Eslabón 6 de la cadena de valor: ambiente operativo donde los agentes viven y o
 
 ### Salto Cuántico
 
-Umbral habilitado por el colapso del costo de la pregunta analítica: cuando preguntarle a los datos deja de ser caro, lento o mediado por un humano, la organización cruza de **empresa en línea** (datos al día pero dependiente de humanos para mirar, interpretar y decidir) a **empresa en tiempo real** (detecta, interpreta, decide y actúa de forma continua y autónoma). No es una mejora incremental de BI sino un cambio de régimen operativo — la frontera empresa-en-línea → empresa-en-tiempo-real.
+Umbral habilitado por el colapso del costo de la pregunta analítica: cuando preguntarle a los datos deja de ser caro, lento o mediado por un humano, la organización cruza de **organización en línea** (datos al día pero dependiente de humanos para mirar, interpretar y decidir) a **organización en tiempo real** (detecta, interpreta, decide y actúa de forma continua y autónoma). No es una mejora incremental de BI sino un cambio de régimen operativo — la frontera empresa-en-línea → empresa-en-tiempo-real.
 
-*Ver: Capítulo 2, sección "Del ciclo clásico al ciclo de inteligencia continua"; entradas **Empresa en línea**, **Empresa en tiempo real**.*
+*Ver: Capítulo 2, sección "Del ciclo clásico al ciclo de inteligencia continua"; entradas **Organización en línea**, **Organización en tiempo real**.*
 
 ### Sandbox
 
@@ -786,7 +786,7 @@ Habitat humano físico. La palabra carga corporeidad: oficina, escritorio, hogar
 
 Régimen de la manifestación del Botlet. Atributo declarado, dos valores: **discreta** (el Botlet se manifiesta en pulsos: despierta por schedule/trigger/evento, actúa, descansa) y **continua** (se manifiesta sostenido: vive persistente). `temporalidad: continua` ⟺ vida persistente de Capa 3 (el Botler sostiene la ejecución mientras viva). El "tiempo real" no se elige en un canal de entrega (`push`) sino dando al Botlet temporalidad continua, lo que obliga al runtime persistente. Un reporte (snapshot) y un dashboard vivo son la misma manifestación bajo distinta temporalidad → un único runtime.
 
-*Ver: entradas **manifestación**, **Empresa en tiempo real**.*
+*Ver: entradas **manifestación**, **Organización en tiempo real**.*
 
 ### Tokenización
 

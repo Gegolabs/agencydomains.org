@@ -92,7 +92,7 @@ En las **etapas tempranas**, típicamente noventa por ciento del trabajo agentiv
 
 > *La Línea Nadella separa al mundo donde dominan los Asistentes del mundo donde dominan los Agentes Autónomos.*
 
-Esta progresión es lo que el Capítulo 2 describió como la transición de la **empresa en línea** a la **empresa en tiempo real**. Una organización que vive con noventa por ciento de Asistentes es empresa en línea — humanos asistidos por IA que esperan ser invocados. Una organización que vive con setenta por ciento de Agentes Autónomos es empresa en tiempo real — sistemas que operan autónomamente con humanos gobernando el conjunto.
+Esta progresión es lo que el Capítulo 2 describió como la transición de la **organización en línea** a la **organización en tiempo real**. Una organización que vive con noventa por ciento de Asistentes es organización en línea — humanos asistidos por IA que esperan ser invocados. Una organización que vive con setenta por ciento de Agentes Autónomos es organización en tiempo real — sistemas que operan autónomamente con humanos gobernando el conjunto.
 
 ### ¿Cómo identificar el modo correcto?
 
