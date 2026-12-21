@@ -1,0 +1,145 @@
+## Remit
+
+Every organization with more than a handful of people has, written down or not, a matrix of remits. The treasurer approves payments up to a certain amount; above it, the finance manager signs; above him, the general manager; and whatever exceeds the general manager goes to the board. Nobody signs beyond their limit. Whoever delegated a remit can narrow it or withdraw it whenever they want. Each one renders account to whoever gave them theirs, and before a judge, a bank, or a customer the organization is represented by people with names, who answer for what was done in its name. No serious auditor starts anywhere else: before looking at a transaction, they ask who had the remit to authorize it.
+
+Organizations long ago solved how to govern someone else's judgment. They did not do it by foreseeing every decision, but by setting a margin within which whoever decides is trusted, and a path for whatever falls outside that margin. The agents this book describes judge: they interpret, decide, act. The natural thing is to govern them with the same mechanism.
+
+The pieces of governance this chapter has already presented answer precise questions. Policies say which rules apply; CRUDLEX, which operations the agent can execute on which resources; approval, what is held before it executes; validation, whether what the agent is about to do is correct. None of them answers whose authority the agent decides with, how far it was given, to whom the agent renders account, and who answers for it. When an agent delegates to another agent — the orchestrator that distributes work among specialists, the agent that manages an entire operation with the agents it needs —, those questions stop being context and become architecture.
+
+This section formalizes **Remit** as the **ninth canonical primitive**: what an agent may decide by delegation.
+
+> *Authority is delegated, not transferred.*
+
+### Definition
+
+An agent's **remit** is what it may decide by delegation: what it decides on its own, how far, in which cases it raises the decision, and to whom. It is set as for a post. It does not foresee every case: it gives the margin within which the judgment of whoever decides is trusted.
+
+Five properties define a conformant remit.
+
+The first is that **it has an origin**. Every remit names whoever delegated it — a person or an agent —, and no agent operates with an anonymous remit or one implicit in its code.
+
+The second is that **it forms a chain**. Whoever delegated to an agent may in turn have received what they delegate, and the chain rises link by link up to whoever governs the organization. An agent without a chain up to that origin has no remit: it has access.
+
+The third is that **it is monotonic**: nobody delegates more than they received. What a link may decide is, at most, what the previous link may decide.
+
+The fourth is that **it is revocable**. Since authority is delegated and not transferred, whoever delegated it keeps it: they can review what was done with it, limit it, or withdraw it, whenever they want.
+
+The fifth is that **it has a person who answers**. Before the law and before third parties, a person always answers, never an agent; the chain names that person.
+
+### Where does it come from? — whoever governs the organization
+
+Every chain of remits starts in the same place: with **whoever governs the organization**, that is, its owners and, through them, its board. In the AgencyDomain model that origin has a seat: the **root policies** of the Identity component, the ones no agent can contravene (§1). Whoever governs sets in them the ceiling of every remit in the space, and names the people who answer.
+
+An agent's autonomy has no ceiling of its own. It has the one set for it by whoever governs the organization. Nothing in the nature of an agent limits what it can decide or operate, and that is why the spec admits delegating **all the authority that consists in deciding and operating**: an organization can have its agents decide only the routine, or have one of them manage it entirely. The architecture is the same in both cases; what changes is the remit.
+
+Ceiling and pace are different things. The ceiling is set by whoever governs; the pace at which it opens is set by the evidence of how each agent decides. Neither skips the other. An organization born today can give itself the highest ceiling from the first day; coming to exercise it takes as long as the evidence takes.
+
+### The delegation chain
+
+<!-- FIG:g53-cadena-atribuciones -->
+![Remit · the delegation chain](figuras/g53-cadena-atribuciones.png)
+
+The shortest chain has one link: a person who delegates to her **wingman**, the agent that works with her, tasks she could do herself. The wingman's remit never exceeds that of its person.
+
+The longest runs through an entire organization. Whoever governs an organization appoints an agent as general manager and sets its remit: to operate the whole organization. That agent in turn delegates to others — one handles finance, another operations, another the relationship with customers —, each with a remit that does not exceed that of whoever gave it, and each can delegate part of its remit to more specialized agents. The board does what every board does: it sets the mandate, asks for account, audits, and can change the general manager's remit or withdraw it.
+
+Each link of the chain is an act of delegation with six data: who delegates, to whom, what scope it grants, for how long, to whom whatever exceeds that scope is raised, and which person answers. The six are declared — with the same declarative format as the policies of Chapter 8 — and each act of delegation, each change, and each withdrawal are recorded in the append-only log and in the AI registry of the space. From that record comes, for any action, the complete chain: which agent acted, under which remit, received from whom, up to the person at the origin.
+
+Delegating is, in turn, part of a remit. An agent only delegates if its remit includes delegating, and only within it. The same holds for requesting new agents: an agent whose remit allows it can ask the AgencyDomain to provision the ones it needs, and the new agent is born with the remit delegated to it by whoever requested it (§1, lifecycle).
+
+Above an agent, then, there is not necessarily a person: there is **whoever delegated to it**. At the origin of every chain, a person.
+
+### Nobody delegates more than they received
+
+The rule already holds in this book for two of its pieces, and Chapter 8 states it for each one. For permissions: in CRUDLEX, "the agent cannot exceed the permissions of whoever invokes it", and the effective permission is the intersection of the user, agent, and context dimensions. For policies: the agent's policy "**inherits** the restrictions of those above it and can only **add** restrictions, not remove them" — hierarchical composition with descending monotonicity.
+
+Remit extends the same rule to the whole chain. The effective remit of a link is the intersection of its own with that of each previous link, up to the root policies. An agent that received the remit to approve payments up to one hundred thousand can delegate to another the remit to approve up to fifty thousand; not up to two hundred thousand, even if its declaration attempts it.
+
+The intersection is evaluated when the agent is about to act, not when the remit was delegated to it: it is the same property of **policy before execution** that Layer 4 demands. A practical consequence follows: when a higher link loses part of its remit, every link that depends on it loses it at the next action, without anyone touching their configuration.
+
+### Withdrawal
+
+Whoever delegated can limit or withdraw what they delegated at any time. Withdrawal is executed like any policy change: without redeploy, effective at the next evaluation, and it stays in the append-only log with the identity of whoever did it. Through the intersection, it reaches the whole branch that depended on what was withdrawn.
+
+What was already done is not undone by withdrawing the remit under which it was done: it stays recorded, with the remit that covered it at that moment, and it is corrected — if it has to be corrected — the way any operation is corrected, with its reversal or its compensation.
+
+Withdrawing a remit is not withdrawing the agent. An agent without a remit still exists, with its identity, its state, and its history, and it can receive another. The withdrawal of the agent is its decommissioning (§1), which closes its lifecycle.
+
+### Rendering account and answering
+
+They are two different things, and the spec separates them.
+
+**Rendering account** is done by each link to whoever delegated to it. The finance agent renders account to the general manager that delegated to it; the general manager, to the board. Rendering account requires that whoever delegated can see what was done with what they delegated: the record is queried by branch — everything done under a remit that comes from a link —, and the governance dashboards of the Transparency pillar show each delegator what its delegates are doing.
+
+**Answering** — before the law, before customers, before whoever asks — is done only by people: those who govern the organization or those they appoint. Never an agent. That is why every chain names the person who answers, and the identity tagging of each action allows reaching that person. The spec does not set who legally represents an organization: each country requires that, and representation stays with the people the law designates.
+
+When a case exceeds an agent's remit, the agent **raises** it to whoever delegated to it. If whoever delegated to it is an agent, it decides within its own remit or raises in turn. The raising ends, at most, with a person. When whoever must authorize is a person, the raising takes the form of the human approval protocol of Chapter 8; when the remit designates as approver the agent that delegated, the protocol is the same, under the identity of that agent.
+
+### Remit and the pieces that already govern the agent
+
+Remit is not a sixth category of policies, nor one more level of CRUDLEX. It is the act of delegation from which those pieces take their origin. It is expressed with what the canon already has — the agent's specific policy, its CRUDLEX level, its approval triggers — and it adds what those pieces do not carry: where it comes from, through which chain, until when, to whom whatever exceeds it is raised, and who answers.
+
+| Piece | What question does it answer? | Whose is it? |
+|---|---|---|
+| **Policies** | Which rules apply to everyone who operates in the organization? | The organization's. They apply to agents and people alike |
+| **CRUDLEX** | Which operations can the agent execute, on which resources? | The permission system's, per user, agent, and context |
+| **Approval** | Which operation is held until someone authorizes it? | The protocol's; the approver is set by the remit |
+| **Validation** | Is what the agent is about to do or say correct? | Pillar 3 of the Trust Infrastructure |
+| **Charter** | Which fixed task does a catalog piece execute? | The Agentlet's; set by the agent that spawns it |
+| **Remit** | Is it the agent's to decide, by delegation from whom, to whom does it render account, and who answers? | The agent's, by delegation from whoever gave it |
+
+Two distinctions deserve one line each. **A permission enables; a remit empowers.** An agent can have Execute permission over a bank transfer and a remit to decide it on its own up to a certain amount; above that, the transfer is still executable, but it is no longer the agent's to decide. **Validating is not authorizing.** A decision can be within the agent's remit and be incorrect — validation holds it —, or be correct and exceed its remit — the raising holds it —. Both gates are passed before acting.
+
+With the other primitives the relationship is direct. **The Agent has an agenda and a remit; the Agentlet has a charter.** The agent that spawns an Agentlet sets for it a charter that fits within its own remit, and the Agentlet neither receives a remit nor delegates one: it executes within its agent's. **The Botler has no remit, because it has no agency**: it hosts and executes the agent's Lets, and what those Lets do they do under the remit of the agent that spawned them. Among the generic context the Botler hands each Let — identity, Capability catalog, AgencyDomain policies — that remit travels too. **Assistant and Autonomous Agent** both have a remit, in both modes; in the first the person conversing is in the loop, in the second they are not, and that is why the Autonomous Agent's remit is declared with more care.
+
+### Remit and the Trust Infrastructure
+
+Remit runs through the five pillars.
+
+In **Governance** it is the answer to the pillar's question — who decides what the agent may do, under which conditions? —: whoever governs the organization and, by delegation, each link of the chain. The AI registry inventories it.
+
+In **Audit**, the append-only log records each act of delegation, each change, and each withdrawal, and each action carries the chain its remit comes from and the person who answers. The lineage of a decision thus includes, besides the reasoning, the authority with which it was made.
+
+In **Validation**, nothing changes: validation checks what the agent is about to do, within or outside its remit. The two gates add up.
+
+In **Resilience**, the agent is still the fallback of its Lets, and above the agent is whoever delegated to it. Whatever cognition does not resolve, or whatever exceeds the remit, is raised along the chain, and the process does not stop: it waits for the decision that belongs to another link.
+
+In **Transparency**, the governance dashboards show the chain: who delegated what to whom, what was done with it, where a case was raised. It is what lets each link render account, and whoever delegated widen or narrow, on evidence, what it delegated.
+
+### Conformance
+
+An implementation conformant to this specification must satisfy, for remit:
+
+| Requirement | Level |
+|---|---|
+| Every inhabitant agent operates with a declared remit, not one implicit in code | **MUST** |
+| Every remit names whoever delegated it, person or agent | **MUST** |
+| Traceable chain from every remit up to whoever governs the organization, whose ceiling lives in the root policies | **MUST** |
+| Monotonicity of the chain: the effective remit is the intersection with that of each previous link | **MUST** |
+| Evaluation of the remit before executing, together with policies and CRUDLEX | **MUST** |
+| Delegating requires a remit that includes delegating | **MUST** |
+| Withdrawal and limitation without redeploy, effective at the next evaluation and reaching the whole branch | **MUST** |
+| Raising to whoever delegated of every case that exceeds the remit | **MUST** |
+| Every act of delegation, change, and withdrawal in the append-only log; the chain in every action trace | **MUST** |
+| A person who answers, named in every chain and reachable from identity tagging | **MUST** |
+| AI registry with who delegated and who answers for each agent | **MUST** |
+| Explicit distinction between remit, policies, permissions, and charter in API and documentation | **MUST** |
+| Query of the record by branch, for each link's rendering of account | **SHOULD** |
+| Governance dashboards that show the delegation chain | **SHOULD** |
+| Provisioning of agents requested by an agent within its remit | **MAY** |
+
+### Evolution frontier
+
+Three areas of remit are in active evolution.
+
+The **chain across AgencyDomains** is the first. A chain can cross from one AgencyDomain to another — between two spaces of the same organization, or between organizations —, and then it travels over federation, which is open work (§1). The spec already sets that, in the face of contradictory policies, priority belongs to the receiving AgencyDomain; how a remit delegated in the sender is recognized in the receiver, and how account is rendered across the boundary, are questions without a general answer in this version.
+
+**Opening on evidence** is the second. The pace at which a remit opens is set by the evidence of how each agent decides, and agent trust scoring (§4, evolution frontier) is its natural candidate. Until those metrics mature, opening is the decision of whoever delegates, supported by shadow operation and by the audit of what was decided.
+
+**Representation before the law** is the third, and it does not belong to the architecture. Which person can represent an organization, and which acts of an agent bind the organization before third parties, is set by each jurisdiction. The spec requires that the chain name whoever answers; it does not decide who can be that person.
+
+---
+
+With Remit, the roster of formal constructions of this chapter closes — **nine canonical primitives**: AgencyDomain, Botlet, proto-Botlet, Agentlet, Capability, Trust Infrastructure, the Assistant vs Autonomous Agent distinction, the Facet, and Remit. Whoever has followed Chapters 4 and 5 holds the complete constructive vocabulary with which the agentive category can be reasoned about and built — from the computational space that contains it all to the three-rung ladder by which work finds its natural cost, and the chain through which authority reaches, delegated, each agent.
+
+Chapter 6 shifts the gaze from the individual system to the market. It allows whoever builds or invests to answer with discipline the question of where each actor — one's own or someone else's — competes, and why the same link in the chain can be a hotly contested zone or still-open territory.

@@ -1,26 +1,27 @@
 ---
 título: AgencyDomains — Manifiesto canónico para agentes
-edición: Primera edición · v1.2.1 · Octubre 2026
-fuente_canónica: libro-agency_domains-v1.2.1 (libro humano)
+edición: Segunda edición · v2.0 · <MES-EDICION>
+fuente_canónica: libro-agency_domains-v2.0 (libro humano)
 licencia: GFDL v1.3
 audiencia: agentes que deben razonar dentro del framework
-estado: v1.2.1 — primera edición, revisión 2.1; referencias estables desde la v1.0
+estado: v2.0 — segunda edición; referencias estables desde la v1.0
 ---
 
 # AgencyDomains — Manifiesto canónico para agentes
 
-> Extracto estructurado de la edición **v1.2.1 (primera edición, revisión 2.1)** del libro *AgencyDomains: Arquitectura Agentiva*. Este documento condensa el vocabulario canónico, las construcciones formales y las propiedades exigidas. La versión humana del libro contiene además motivación, datos de industria, ejemplos extendidos y derivaciones — todo eso queda fuera de aquí.
+> Extracto estructurado de la edición **v2.0 (segunda edición)** del libro *AgencyDomains: Arquitectura Agentiva*. Este documento condensa el vocabulario canónico, las construcciones formales y las propiedades exigidas. La versión humana del libro contiene además motivación, datos de industria, ejemplos extendidos y derivaciones — todo eso queda fuera de aquí.
 
 > Este canon contiene la **estructura y el vocabulario** del Mundo Agentivo: definiciones, primitivas, propiedades exigidas, separaciones canónicas. **No contiene métodos para implementar ni catálogos operacionales** — esos viven en cuerpos complementarios. La implementación de referencia pública es **AgencyDomains.org**, materializada en **Vergis**, diseñada para que cualquier desarrollador o estudiante pueda descargarla, leerla, ejecutarla y aprender cómo el canon se traduce en sistemas vivos. Otros implementadores (productos comerciales, códices propietarios) ofrecen sus propios cuerpos complementarios sobre la misma estructura canónica.
 
 ## Cómo usar este documento
 
 - **Es contexto canónico**, no resumen ejecutivo. Cada definición y propiedad importa para razonar dentro del framework.
-- **Serie**: AgencyDomains es el Libro IV de la trilogía del Mundo Agentivo, en cinco partes (por ahora) — *La muerte del software como lo conocemos* (el punto de partida; manifiesto propio) · *La Empresa en Tiempo Real* (el destino; manifiesto propio) · *AURA* (el camino; manifiesto propio) · **AgencyDomains** (la arquitectura). Los términos compartidos (la Línea Nadella, agentivo, empresa en tiempo real, Trust Infrastructure) son consistentes entre libros.
-- **Espejo de v1.2.1** — la edición vigente del libro. Si este documento contradice al libro humano, el libro humano gana.
+- **Serie**: este es el Libro IV de la Trilogía del Mundo Agentivo, en cinco partes: cuatro libros y una implementación de referencia — I *La muerte del software como lo conocemos* (el punto de partida) · II *La Organización en Tiempo Real* (el destino) · III *AURA* (la ruta) · IV **AgencyDomains** (el vehículo) · A *Vergis*, la implementación de referencia (las llaves; código). Cada libro tiene su manifiesto propio. Los términos compartidos (la Línea Nadella, agentivo, organización en tiempo real, alero, atribuciones, Trust Infrastructure) conservan la definición del libro dueño, según el mapa de propiedad del manifiesto unificado.
+- **Espejo de v2.0** — la edición vigente del libro. Si este documento contradice al libro humano, el libro humano gana.
 - **Vocabulario obligatorio**: los términos en `código` y **negrita** son canónicos. No sustituir por sinónimos.
 - **Convenciones MUST/SHOULD**: la spec usa esos verbos en sentido RFC 2119.
-- **Estado v1.2.1**: el libro está publicado como primera edición (v1.0, agosto de 2026; revisiones v1.1 y v1.2, septiembre; v1.2.1, octubre) en agencydomains.org. Desde esta versión los términos, las estructuras y la numeración son estables: lo que cambie se anunciará en el `CHANGELOG.md` del libro.
+- **Estado v2.0**: el libro está publicado en segunda edición (<MES-EDICION>), coordinada con la de los otros tres libros de la serie; la primera fue la v1.0 (agosto de 2026), con revisiones hasta la v1.2.1 (octubre). Los términos, las estructuras y la numeración son estables desde la v1.0: lo que cambie se anuncia en el `CHANGELOG.md` del libro.
+- **Cambios v2.0 vs v1.2.1**: el canon gana la **novena primitiva, Atribuciones** (§7): lo que un agente puede decidir por delegación, con origen en quien gobierna la organización, cadena entre agentes, monotonía («nadie delega más de lo que recibió»), retiro, rendición de cuentas por eslabón y una persona que responde ante terceros; encima de un agente está quien le delegó; el registro guarda la cadena. Se nombra la **delegación entre agentes de un mismo AgencyDomain**. Vocabulario de la serie: **organización en línea / en tiempo real**, *La Organización en Tiempo Real*, **alero**, **gemelo digital del mundo físico**, **Fábrica** y **códice propietario** de la organización. Invariante ES/EN.
 - **Cambios v1.2.1 vs v1.2**: se hace explícito, con un destacado en el Cap 5 §2, que **los Botlets son del agente** — su memoria muscular, hecha por el agente que atiende el flujo y no por otro para que el agente la use —; un catálogo de proto-Botlets ajenos es un punto de partida que el agente adopta y hace suyo. Invariante ES/EN.
 - **Cambios v1.2 vs v1.1**: la manifestación tiene **cuatro familias por dirección del efecto** — **información** (del Let al humano: representa) · **captura** (del mundo al Let: registra algo que antes no estaba en el sistema) · **actuación** (del Let a un sistema: cambia, y el Let cierra el lazo) · **decisión** (resuelve) —, con la prueba de pertenencia *¿qué había en el sistema antes y después del Let?*; un Let interactivo compone información y captura («comunicación» no es primitiva). **Daftar** entra al Cap 9 como segundo proto-Botlet de Vergis y proto-Botlet de referencia de captura (Vergis 0.27.0). Invariante ES/EN.
 - **Cambios v1.1 vs v1.0**: el canon gana **las tres pruebas del Botlet** — minion (¿se ejecuta o se aplica?) · especialidad (`RISC` contra `CISC`: una especialidad por unidad) · vida (¿ciclo de vida o solo versión?) — como prueba de identidad de la primitiva (Cap 5 §2, glosario). Confirman «un Botlet por `PI`» y fijan que Mira es el proto-Botlet, no el Botlet. Sin cambios de estructura.
@@ -56,10 +57,10 @@ estado: v1.2.1 — primera edición, revisión 2.1; referencias estables desde l
                           ▼
                    LAS PRIMITIVAS
                           │
-   ┌──────────┬───────────┼───────────┬──────────┐
-AgencyDomain Botlet    Capability   Trust    Asistente
-+ proto-     + Agentlet (Capa 2 ·    Infra    vs Agente
-Botlet       (Lets:     Conector ·            Autónomo
+   ┌──────────┬───────────┼───────────┬──────────┬────────────┐
+AgencyDomain Botlet    Capability   Trust    Asistente    Atribuciones
++ proto-     + Agentlet (Capa 2 ·    Infra    vs Agente    (la delegación
+Botlet       (Lets:     Conector ·            Autónomo     en cadena)
 (pre-forjado)manifest./ Plantilla)            + Faceta
              temporal.)
                           │
@@ -79,9 +80,9 @@ Botlet       (Lets:     Conector ·            Autónomo
                     continuidad operacional)
 ```
 
-**Las ocho primitivas canónicas**: **AgencyDomain** · **Botlet** · **proto-Botlet** · **Agentlet** · **Capability** · **Trust Infrastructure** (eje transversal) · **Asistente vs Agente Autónomo** · **Faceta**. El **proto-Botlet** es la pieza pre-forjada que el agente configura para instanciar un Botlet; el **Agentlet** es la unidad hermana del Botlet con inferencia acotada; la **Faceta** es la primitiva atómica de la Capa 1.
+**Las nueve primitivas canónicas**: **AgencyDomain** · **Botlet** · **proto-Botlet** · **Agentlet** · **Capability** · **Trust Infrastructure** (eje transversal) · **Asistente vs Agente Autónomo** · **Faceta** · **Atribuciones**. El **proto-Botlet** es la pieza pre-forjada que el agente configura para instanciar un Botlet; el **Agentlet** es la unidad hermana del Botlet con inferencia acotada; la **Faceta** es la primitiva atómica de la Capa 1; las **Atribuciones** son lo que un agente puede decidir por delegación.
 
-> **Nota de numeración**: cuando el canon rotula la Faceta como *sexta primitiva*, el proto-Botlet como *séptima primitiva* y el Agentlet como *octava primitiva*, el ordinal indica el **orden de incorporación al canon** (Faceta en v0.3, proto-Botlet en v0.4, Agentlet en v0.6), **no** la posición en esta lista.
+> **Nota de numeración**: cuando el canon rotula la Faceta como *sexta primitiva*, el proto-Botlet como *séptima primitiva*, el Agentlet como *octava primitiva* y las Atribuciones como *novena primitiva*, el ordinal indica el **orden de incorporación al canon** (Faceta en v0.3, proto-Botlet en v0.4, Agentlet en v0.6, Atribuciones en v2.0), **no** la posición en esta lista.
 
 **Capa pre-agentiva (BCA)**: cartografía del estado *previo* al cruce de la Línea Nadella. Tres capas (Presentation · Business Logic · Domain), siete separaciones estructurales (la séptima, canónica: Procedural / Agentic), con mapping explícito a cómo migra cada celda al Mundo Agentivo.
 
@@ -111,10 +112,10 @@ Evolución incremental      Aplicaciones sobreviven
 - **Agéntico** — agentes son herramientas complementarias que extienden las aplicaciones existentes. Los humanos siguen abriendo aplicaciones. Las interfaces tradicionales persisten; los agentes las potencian.
 - **Agentivo (Mundo Agentivo)** — agentes como interfaz única. Las aplicaciones colapsan. El humano deja de abrir aplicaciones; conversa con agentes que tienen acceso a sistemas y datos.
 
-### Empresa en línea vs Empresa en tiempo real
+### Organización en línea vs Organización en tiempo real
 
-- **Empresa en línea** — datos actualizados al segundo, dashboards al día, pero **depende de humanos** para mirar, interpretar y decidir.
-- **Empresa en tiempo real** — **detecta, interpreta, decide y actúa** de forma continua y autónoma, dentro de marcos gobernados. Producto del cruce de la Línea Nadella.
+- **Organización en línea** — datos actualizados al segundo, dashboards al día, pero **depende de personas** para mirar, interpretar y decidir.
+- **Organización en tiempo real** — **detecta, interpreta, decide y actúa** de forma continua y autónoma, dentro de las atribuciones que les fijan a sus agentes quienes la gobiernan. Producto del cruce de la Línea Nadella. Destino de la serie (*La Organización en Tiempo Real*).
 
 ### Tres ejes de cambio profundo
 
@@ -134,6 +135,8 @@ Etapa 2 (Adopción):     Asistente 70%  ████████████░�
 Etapa 3 (Madurez):      Asistente 50%  █████████░░░░░░░░░  Agente Autónomo 50%
 Etapa 4 (Avanzada):     Asistente 30%  █████░░░░░░░░░░░░░  Agente Autónomo 70%
 ```
+
+Las proporciones describen lo que el campo observa, no un techo: cuánto puede decidir un Agente Autónomo lo fijan sus **atribuciones**, y su techo lo fija quien gobierna la organización.
 
 ---
 
@@ -405,7 +408,7 @@ Donde el agente vive. Vida persistente, ejecución continua, acción por iniciat
 - **Procesamiento proactivo**, **tareas asíncronas**, **monitoreo continuo**.
 - **Lets en ejecución** — dos especies hermanas: **Botlets** (memoria muscular, código no-LLM) y **Agentlets** (juicio de rutina empaquetado, inferencia acotada; §7).
 - **Botler** — runtime genérico que ejecuta los Lets de ambas especies. Invisible. **1 Proceso = 1 Botler + N Lets**.
-- **Coordinación intra-AgencyDomain (vía el protocolo `A2A`)** — comunicación entre runtimes del mismo agente. NO es `A2A` entre AgencyDomains.
+- **Coordinación intra-AgencyDomain (vía el protocolo `A2A`)** — comunicación entre runtimes del mismo agente y delegación entre agentes del mismo espacio. NO es `A2A` entre AgencyDomains.
 
 **Propiedad innegociable — Garantía de fallback (MUST)**: si un Botlet falla catastróficamente, la cognición ejecuta la tarea manualmente. **El proceso nunca se detiene.**
 
@@ -450,7 +453,7 @@ Donde la cognición se convierte en acción real. Toda decisión MUST pasar por 
 
 | Pilar | Mecanismos canónicos | Capas principales |
 |---|---|---|
-| **Gobernanza** | Políticas configurables · CRUDLEX · aprobación humana · registro de IA | Capa 4 (principal), transversal |
+| **Gobernanza** | Atribuciones · políticas configurables · CRUDLEX · aprobación humana · registro de IA | Capa 4 (principal), transversal |
 | **Auditoría** | Append-only log · trace de cada acción · lineage de decisiones · identity tagging por acción | Capa 4 (principal), transversal |
 | **Validación** | Detección de alucinaciones · validación de respuestas · prompt injection prevention · DLP · tokenización | Capa 2 (parcial) + Capa 3 (inferencia acotada de Agentlets) + Capa 4 (principal) |
 | **Resiliencia** | Garantía de fallback · manejo de errores · sandboxing · circuit breakers · rate limiting | Capa 3 (principal), transversal |
@@ -536,8 +539,8 @@ La direccionabilidad sostiene dos cosas: `A2A` (un agente invoca a otro por su U
 
 Anatomía interna de un AgencyDomain conforme:
 
-1. **Identity** — URI canónica, credenciales con las que se autentica frente a sistemas externos, políticas raíz que ningún agente puede contravenir.
-2. **Agents** — colección de agentes del espacio; cada uno con sus Capabilities asignadas, sus Botlets en ejecución y su estado persistente.
+1. **Identity** — URI canónica, credenciales con las que se autentica frente a sistemas externos, políticas raíz que ningún agente puede contravenir (las fija quien gobierna la organización; son el techo de toda atribución).
+2. **Agents** — colección de agentes del espacio; cada uno con sus Capabilities asignadas, sus atribuciones, sus Botlets en ejecución y su estado persistente.
 3. **Capabilities Registry** — árbol de Capabilities disponibles para los agentes del espacio (saber-hacer compartido, invocable según rol).
 4. **Tools Registry** — colección de tools que la Capa 4 expone hacia el exterior (la interfaz por la que el AgencyDomain toca sistemas externos).
 5. **Trust Layer** — gobernanza y auditoría transversales: políticas, append-only log, mecanismos de validación.
@@ -607,20 +610,21 @@ Garantiza que el AgencyDomain es **propiedad real del cliente**, no del hosting.
 
 #### Ciclo de vida del agente — seis fases canónicas (cada transición → append-only log del Trust Layer)
 
-1. **Provisioning** — el AgencyDomain crea el agente: asigna identidad, asocia las Capabilities iniciales, lo registra en el espacio. Nace cuando la fase termina con éxito; si falla (credenciales, conflicto de nombre, cuota), nunca llega a existir.
+1. **Provisioning** — el AgencyDomain crea el agente, a pedido de una persona o de un agente con la atribución de pedirlo: asigna identidad, asocia las Capabilities iniciales y las atribuciones que le delega quien lo pidió, lo registra en el espacio. Nace cuando la fase termina con éxito; si falla (credenciales, conflicto de nombre, cuota), nunca llega a existir.
 2. **Bootstrap** — entra en operación: carga su estado persistente si existe (recupera contexto tras hibernación o reinicio), establece bindings con cognición y tools, verifica disponibilidad de Capabilities.
 3. **Operación reactiva** — modo Asistente, Capa 2 activa. Responde a solicitudes del humano; entre solicitudes queda pasivo (sin cómputo activo).
-4. **Operación proactiva** — modo Agente Autónomo, Capa 3 activa. Persigue objetivos en background, monitorea eventos, ejecuta Botlets, escala al humano ante umbrales; Pattern Recognition genera y mantiene Botlets. Materializa *"la inteligencia va hacia las personas y actúa en su nombre"*.
+4. **Operación proactiva** — modo Agente Autónomo, Capa 3 activa. Persigue objetivos en background, monitorea eventos, ejecuta Botlets, eleva a quien le delegó lo que excede sus atribuciones; Pattern Recognition genera y mantiene Botlets. Materializa *"la inteligencia va hacia las personas y actúa en su nombre"*.
 5. **Hibernación** — pausa persistente: estado guardado, sin cómputo activo. Preserva contexto sin gastar recursos (ej.: agente que hiberna fuera de horario hábil y se reactiva al día siguiente).
 6. **Decommissioning** — el AgencyDomain retira al agente: estado archivado o eliminado según política, Capabilities liberadas, identidad registrada en el log histórico. Cierra el ciclo formalmente — "decommissioned" ≠ "olvidado": el registro permite reconstruir auditablemente que el agente existió, qué hizo y por qué dejó de existir.
 
 #### Comunicación · interfaz Capa 2 ↔ Capa 3 vs `A2A`
 
-`A2A` (`agent-to-agent`) es nombre reservado para la **relación entre AgencyDomains distintos** — agentes distintos, cada uno con identidad y agencia; federación, trabajo abierto.
+`A2A` (`agent-to-agent`) es nombre reservado para la **relación entre AgencyDomains distintos** — agentes que viven en espacios distintos, cada uno con identidad y agencia; federación, trabajo abierto.
 
 - **Interfaz Capa 2 → Capa 3 vía `MCP`** — la Cognición comanda al Botler (su memoria muscular) dentro del mismo AgencyDomain. El Botler expone servidor(es) `MCP`; la Cognición es el cliente. **NO es `A2A`.**
 - **Coordinación intra-AgencyDomain (vía el protocolo `A2A`)** — el transporte entre Botlers del mismo AgencyDomain usa **el protocolo `A2A`** (nombre propio del protocolo). Se dice "vía el protocolo `A2A`", **nunca "A2A interna"** — esos Botlers son runtimes del mismo agente, no dos agentes.
-- **`A2A` entre AgencyDomains** — entre agentes que viven en AgencyDomains distintos; exige descubrimiento, autenticación cruzada y resolución semántica. Spec abierta en v1.0.
+- **Delegación entre agentes del mismo AgencyDomain** — dos habitantes distintos, uno dentro de las atribuciones que el otro le delegó (§7 · Atribuciones); comparten identidad, Trust Layer y log del espacio; transporte, si lo usa, vía el protocolo `A2A`. **NO es `A2A`** ni federación.
+- **`A2A` entre AgencyDomains** — entre agentes que viven en AgencyDomains distintos; exige descubrimiento, autenticación cruzada y resolución semántica. Spec abierta en esta versión.
 
 ### Botlet
 
@@ -698,7 +702,7 @@ Propiedad estructural exigida: todo Botlet conforme **MUST** poder trazarse en e
 | **`discreta`** | En pulsos: despierta por schedule/trigger/evento, actúa, descansa | El Botler invoca o agenda; el Botlet no vive entre pulsos |
 | **`continua`** | Sostenida: vive persistente | El Botler sostiene la ejecución mientras el Botlet viva |
 
-`temporalidad: continua` ⟺ vida persistente de Capa 3 (MUST: runtime persistente que la sostenga). **El "tiempo real" no se elige en un canal de entrega** (`push`); se elige dando al Botlet **temporalidad continua**, lo que obliga al runtime persistente. Conecta con *Empresa en línea ≠ Empresa en tiempo real*: puntos del continuo de temporalidad. Un reporte (snapshot) y un dashboard vivo son la **misma manifestación bajo distinta temporalidad** → un único runtime (se construye el caso continua; los simples son configuraciones degeneradas).
+`temporalidad: continua` ⟺ vida persistente de Capa 3 (MUST: runtime persistente que la sostenga). **El "tiempo real" no se elige en un canal de entrega** (`push`); se elige dando al Botlet **temporalidad continua**, lo que obliga al runtime persistente. Conecta con *Organización en línea ≠ Organización en tiempo real*: puntos del continuo de temporalidad. Un reporte (snapshot) y un dashboard vivo son la **misma manifestación bajo distinta temporalidad** → un único runtime (se construye el caso continua; los simples son configuraciones degeneradas).
 
 #### Código fuente vs spec · dos superficies · un Botlet por `PI`
 
@@ -721,7 +725,7 @@ Propiedad estructural exigida: todo Botlet conforme **MUST** poder trazarse en e
 
 > *El Botlet es memoria muscular. El Agentlet es juicio de rutina empaquetado. La Cognición se reserva para lo genuinamente nuevo.*
 
-**El género tiene nombre propio — los Lets**: el Botler hospeda **Lets** — Botlets y Agentlets, sus dos especies. El nombre deriva del sufijo `-let` de la familia; vocabulario normado (como Botler), no una novena primitiva; descriptivamente, la unidad empaquetada de Capa 3. El aparato compartido se predica del género (proto-/instancia, catálogos y efectos de red, spec vs código fuente, manifestación, temporalidad, contrato declarativo de calidad, cadena de derivación, append-only log, verbos de operación); las garantías diferenciales, de cada especie. Relación canónica: **1 Proceso = 1 Botler + N Lets**.
+**El género tiene nombre propio — los Lets**: el Botler hospeda **Lets** — Botlets y Agentlets, sus dos especies. El nombre deriva del sufijo `-let` de la familia; vocabulario normado (como Botler), no una primitiva; descriptivamente, la unidad empaquetada de Capa 3. El aparato compartido se predica del género (proto-/instancia, catálogos y efectos de red, spec vs código fuente, manifestación, temporalidad, contrato declarativo de calidad, cadena de derivación, append-only log, verbos de operación); las garantías diferenciales, de cada especie. Relación canónica: **1 Proceso = 1 Botler + N Lets**.
 
 **Agentlet vs Botlet** (lo diferencial; todo lo demás es idéntico por género):
 
@@ -746,7 +750,7 @@ Propiedad estructural exigida: todo Botlet conforme **MUST** poder trazarse en e
 | Agenda | Persigue objetivos; decide qué hacer | Charter fijo declarado en el spec |
 | Cognición | Plena (bindings, árbol completo, multi-LLM) | Acotada (modelo dimensionado, Capabilities del spec) |
 | Engendra | Genera y regenera Botlets y Agentlets | No engendra nada; es mantenido |
-| Fallback | *Es* el fallback (encima, solo el humano) | Escala a la Cognición vía el Botler |
+| Fallback | *Es* el fallback (encima, quien le delegó; en el origen, una persona) | Escala a la Cognición vía el Botler |
 | Gobernanza | Ejerce los cinco pilares (MUST) | Puntos de control del handle del Botler |
 
 **El Botler como tutor único (MUST)**: el Agentlet no trae runtime propio. El handle controlado gana un tercer punto de control — **`cognition_call`** — junto a `capability_call` y `log`: la única vía del cuerpo al modelo. Toda su inferencia queda así medida, presupuestada, **validada** (el Pilar 3 gana sede en Capa 3) y auditada en el mismo append-only log. La segregación por perfil de recursos es rol de despliegue (pools), nunca runtime paralelo por especie. Las dos relaciones cubren a las dos especies por igual: el **agente** engendra y mantiene (padre); el **Botler** hospeda y ejecuta (mayordomo).
@@ -893,10 +897,41 @@ La **exploración libre** sigue **FUERA** del proto-Botlet de información (un B
 - Catálogo público de Facetas disponibles para el AgencyDomain (SHOULD).
 - Heurísticas de invocación documentadas para la cognición (SHOULD).
 
+### Atribuciones · novena primitiva canónica
+
+**Lo que un agente puede decidir por delegación**: qué decide solo, hasta dónde, en qué casos eleva la decisión y a quién. Se fijan como las de un cargo; no prevén cada caso: dan el margen dentro del cual se confía en el juicio del agente.
+
+> *La autoridad se delega, no se transfiere.*
+
+**Cinco propiedades**: (1) **origen** — toda atribución nombra a quien la delegó, persona o agente; (2) **cadena** — sube eslabón por eslabón hasta **quien gobierna la organización** (sus dueños y, por ellos, su directorio), que fija el techo en las políticas raíz del componente Identity; (3) **monotonía** — nadie delega más de lo que recibió: las atribuciones efectivas son la intersección con las de cada eslabón anterior (la regla que CRUDLEX y la composición de políticas ya aplican a permisos y políticas, §10); (4) **revocabilidad** — quien delegó revisa, limita o retira, sin redeploy, con efecto en la evaluación siguiente y alcance a toda la rama; lo hecho queda registrado; retirar atribuciones no es decommissioning; (5) **una persona que responde** — ante la ley y ante terceros responden solo personas, nunca un agente; la cadena la nombra.
+
+**Techo y ritmo**: la autonomía no tiene techo propio; tiene el que fija quien gobierna la organización, que puede delegar **toda la autoridad que consiste en decidir y operar**. El ritmo al que se abre lo fija la evidencia.
+
+**Cadena**: cada eslabón declara quién delega · en quién · alcance · vigencia · a quién se eleva lo que exceda · qué persona responde. Delegar es una atribución. Un agente con esa atribución puede pedir aprovisionamiento de agentes, que nacen con las atribuciones que les delega. Encima de un agente está **quien le delegó**; en el origen, una persona. Lo que excede las atribuciones se **eleva** a quien delegó; si es un agente, decide dentro de las suyas o eleva a su vez; termina, a lo sumo, en una persona (protocolo de aprobación del §10).
+
+**Rendir cuentas ≠ responder**: rinde cuentas cada eslabón ante quien le delegó (registro consultable por rama, dashboards de gobernanza); responde ante terceros solo una persona.
+
+| Pieza | ¿Qué responde? |
+|---|---|
+| Políticas | ¿Qué reglas rigen para todo el que opera en la organización, agente o persona? |
+| CRUDLEX | ¿Qué operaciones sobre qué recursos? |
+| Aprobación | ¿Qué se detiene hasta que alguien autorice? (el aprobador lo fijan las atribuciones) |
+| Validación (Pilar 3) | ¿Es correcto lo que va a hacer? |
+| Charter | ¿Qué tarea fija ejecuta un Agentlet? |
+| **Atribuciones** | ¿Le corresponde decidirlo, por delegación de quién, ante quién rinde cuentas, quién responde? |
+
+**Un permiso habilita; una atribución faculta. Validar no es autorizar.** **El Agente tiene agenda y atribuciones; el Agentlet tiene charter** (cabe en las atribuciones de su agente; no recibe ni delega). El **Botler** no tiene atribuciones (sin agencia); los Lets actúan con las del agente que los engendró. El **alero** es el primer eslabón de la cadena de una persona.
+
+**Relación con la Trust Infrastructure**: Gobernanza (son la respuesta a «¿quién decide qué puede hacer el agente?»; registro de IA) · Auditoría (actos de delegación, cambios y retiros en el log; cadena y persona que responde en cada traza) · Validación (compuerta distinta, se suma) · Resiliencia (encima del agente, quien le delegó) · Transparencia (dashboards con la cadena).
+
+**Propiedades exigidas**: atribuciones declaradas para todo agente habitante (MUST) · origen nombrado (MUST) · cadena trazable hasta quien gobierna la organización (MUST) · monotonía por intersección (MUST) · evaluación antes de ejecutar (MUST) · delegar exige la atribución de delegar (MUST) · retiro sin redeploy con alcance a la rama (MUST) · elevación a quien delegó (MUST) · delegación, cambios y retiros en el log; cadena en cada traza (MUST) · persona que responde nombrada (MUST) · registro de IA con delegante y responsable (MUST) · distinción atribuciones / políticas / permisos / charter en API y documentación (MUST) · consulta por rama (SHOULD) · dashboards con la cadena (SHOULD) · aprovisionamiento pedido por un agente (MAY).
+
+**Frontera**: cadena entre AgencyDomains (sobre la federación, abierta) · apertura por evidencia (trust scoring) · representación ante la ley (de cada jurisdicción, no de la arquitectura).
+
 ### Las tres fases evolutivas del agente
 
 1. **Especializados** — un agente por dominio. Fase actual del mercado (inicios 2026).
-2. **Orquestadores** — un agente coordina múltiples especialistas.
+2. **Orquestadores** — un agente coordina múltiples especialistas y les delega atribuciones.
 3. **Multiespecialistas** — expertise profundo multi-dominio en un único agente. Fase futura.
 
 **La arquitectura es la misma en las tres fases.**
@@ -961,7 +996,7 @@ Una implementación completa de Observabilidad para sistemas agentivos cubre sei
 
 ### Mundo de carbono · MEO
 
-- **Mundo de carbono** — eslabón 11 extendido al mundo físico (IoT, procesos industriales). Patrones: edge computing, twin digital.
+- **Mundo de carbono** — eslabón 11 extendido al mundo físico (IoT, procesos industriales). Patrones: edge computing, gemelo digital del mundo físico (simula; distinto del gemelo digital de la operación de *AURA*, que describe).
 - **Cuatro sub-categorías del Entorno** (madurez decreciente, regulación creciente):
   1. **Sistemas empresariales tradicionales** — ERPs/CRMs/DBMS legacy; digitales pero institucionales; la más madura (integración: Zapier · Make · Workato · MuleSoft, aún mayormente agentic, no autónoma).
   2. **Mundo físico industrial** — manufactura y energía (SCADA · MES · PLCs · sensores); mayor valor capturable y más conservadora (regulación de seguridad de planta).
@@ -1009,7 +1044,7 @@ Medallion → Kimball: **Bronze** = Source (crudo) · **Silver** = ETL (limpio/c
 
 ### CRUDLEX
 
-Modelo canónico de permisos granulares: **C**reate, **R**ead, **U**pdate, **D**elete, **L**ist, **E**xecute. Aplicable por usuario, agente y contexto.
+Modelo canónico de permisos granulares: **C**reate, **R**ead, **U**pdate, **D**elete, **L**ist, **E**xecute. Aplicable por usuario, agente y contexto. En una cadena de delegación, la dimensión «usuario» es la de quien delegó, y la intersección se aplica eslabón por eslabón: nadie delega más de lo que recibió.
 
 **Niveles preconfigurados** (nivel → CRUDLEX habilitado):
 
@@ -1042,7 +1077,7 @@ Registro inmutable, encadenado criptográficamente, de toda acción. Componente 
 
 ### Aprobación humana
 
-Detiene una operación y solicita autorización antes de ejecutar. Disparada por: **política explícita**, **umbral**, **incertidumbre del agente**.
+Detiene una operación y solicita autorización antes de ejecutar. Disparada por: **política explícita**, **umbral**, **incertidumbre del agente**. El aprobador lo fijan las atribuciones: quien delegó o quien esa persona designe; la aprobación declarada humana la da una persona.
 
 ### Validación canónica (Pilar 3)
 
@@ -1134,7 +1169,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 
 ### A
 
-- **A2A — Agent-to-Agent** — nombre reservado a la **relación entre AgencyDomains distintos** (agentes distintos; federación). La comunicación dentro de un mismo AgencyDomain **no es "A2A interna"**: es **coordinación intra-AgencyDomain**, y cuando usa ese transporte se dice **vía el protocolo `A2A`**. La interfaz Capa 2 → Capa 3 va por `MCP`, no por `A2A`.
+- **A2A — Agent-to-Agent** — nombre reservado a la **relación entre agentes que viven en AgencyDomains distintos** (federación). La comunicación dentro de un mismo AgencyDomain **no es "A2A interna"**: es **coordinación intra-AgencyDomain** entre Botlers del mismo agente, o **delegación** entre agentes del mismo espacio, y cuando usa ese transporte se dice **vía el protocolo `A2A`**. La interfaz Capa 2 → Capa 3 va por `MCP`, no por `A2A`.
 - **AgencyDomain** — ámbito computacional con identidad propia donde habitan agentes autónomos y Botlets, **donde se alojan y ejecutan las Capabilities**, y donde viven los recursos que los sostienen. Unidad mínima de despliegue.
 - **Agente** — término paraguas que cubre tres miembros: el **Asistente** (Capa 2, reactivo), el **Agente Autónomo** (Capa 3, proactivo, habitante) y el **Agentlet** (Capa 3, empaquetado, pieza de catálogo). La distinción no es jerárquica.
 - **Agentlet** — **octava primitiva canónica**. Unidad empaquetada de Capa 3, hermana del Botlet, cuyo cuerpo invoca **inferencia acotada** dentro de un charter declarado en el spec. Casa de la tarea recurrente en forma pero interpretativa en cada instancia. **El Agente tiene agenda; el Agentlet tiene charter.** Instancia de un proto-Agentlet; hospedado por el Botler (`cognition_call`); fallback a la Cognición plena. Peldaño económico intermedio entre Botlet y Cognición.
@@ -1143,12 +1178,14 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 - **Agentivo (Mundo Agentivo)** — agentes como interfaz única. Transformación fundamental.
 - **AgentNation** — AgencyDomain público con modelo de ciudadanía agentiva.
 - **Agent First** — principio rector: experiencia del agente prima sobre la del humano.
+- **Alero (o alera)** — el agente de una persona: actúa en su nombre con atribuciones que nunca exceden las suyas. Rol, no modo ni primitiva; opera en los dos modos. No es el Botler ni el Asistente. EN *wingman*. Lo define *La Organización en Tiempo Real*.
 - **Append-only log** — registro inmutable, encadenado criptográficamente.
-- **Aprobación humana** — autorización antes de ejecutar operación crítica.
+- **Aprobación humana** — autorización antes de ejecutar operación crítica; el aprobador lo fijan las atribuciones.
 - **Arquetipo estratégico** — patrón de posicionamiento en el espacio cobertura × profundidad de la cadena de valor. Cuatro canónicos: Plataforma integral (cobertura amplia; Core en su eslabón nativo y Plataforma en los adyacentes) · Especialista vertical (cobertura focal, profundidad Core) · Infraestructura de dominio (cobertura zonal, Core en varios eslabones) · Proveedor de sustrato (cobertura mínima, profundidad Infraestructura).
 - **Arquitectura Agentiva** — diseño técnico que materializa el Mundo Agentivo. Cuatro capas (Interacción, Cognición, Autonomía, Acceso), gobernadas por Trust Infrastructure transversal y ordenadas por el principio Agent First.
 - **Asistente** — agente reactivo, sin Botlets, sin vida persistente. Capa 2.
 - **Atención** — uno de los **tres tiempos del agente**. Tiempo en que el agente interactúa con usuarios o eventos en tiempo real. Capa 1 activa, camino crítico, prioritario.
+- **Atribuciones** — **novena primitiva canónica**. Lo que un agente puede decidir por delegación. Origen · cadena hasta quien gobierna la organización · monotonía (nadie delega más de lo que recibió) · revocables · una persona que responde. El Agente tiene agenda y atribuciones; el Agentlet tiene charter.
 - **Auditoría** — Pilar 2 de Trust Infrastructure. Reconstruir después del hecho **qué hizo el agente, cuándo, por qué y sobre qué datos**. Mecanismo central: append-only log; lo completan trace, lineage e identity tagging.
 
 ### B
@@ -1171,6 +1208,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 
 ### C
 
+- **Cadena de delegación** — sucesión de actos de delegación de la que salen las atribuciones de un agente; el log y el registro de IA la guardan; encima de un agente, quien le delegó; en el origen, una persona.
 - **Cadena de valor de IA** — modelo bidimensional 11 eslabones × 4 profundidades.
 - **Capa 1 — Interacción** — interfaz humano-IA con tres regímenes de GUI.
 - **Capa 2 — Cognición** — cerebro del agente.
@@ -1189,12 +1227,12 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 - **Catálogo común** — los proto-Botlets se acumulan en catálogos compartidos con efectos de red. Modos: contrato privado · códice propietario · catálogo público abierto · acuerdo soberano.
 - **Captura (familia de)** — familia de manifestación cuya dirección va **del mundo al Let**: registra algo que antes no estaba en el sistema (una medición, una respuesta, un archivo ingerido). Deja un **registro**; cada práctica le pone nombre (intento, lectura, asiento). La retroalimentación inmediata sobre lo capturado es parte de la captura, no actuación. Proto-Botlet de referencia: **Daftar**.
 - **Cluster** — instancias del mismo AgencyDomain compartiendo carga.
-- **códice propietario** — catálogo privado de proto-Botlets, Capabilities y patrones que un implementador cura sobre la implementación de referencia pública, refinado por sus casos reales. Uno de los cuatro modos de pertenencia a una comunidad de catálogo. El runtime es común; el códice es propio (encapsula la ventaja competitiva). Instancia canónica: **ucodex** (Grupo Ultra).
+- **códice propietario** — catálogo privado de proto-Botlets, Capabilities y patrones que un implementador cura sobre la implementación de referencia pública, refinado por sus casos reales. Uno de los cuatro modos de pertenencia a una comunidad de catálogo. El runtime es común; el códice es propio (encapsula la ventaja competitiva). Una organización que cura su propio catálogo, alimentado por sus agentes forjadores, tiene un códice propietario. Instancia canónica: **ucodex** (Grupo Ultra).
 - **Conector** — saber **acceder a sistemas fuente** (conexión con poder de ejecución; NO saber cognitivo). **Capa 4 · Acceso.** La API legacy traída al Mundo Agentivo se convierte en Conector, no en Capability.
 - **Conformed dimensions** — concepto de Kimball: dimensiones compartidas entre data marts que garantizan consistencia inter-marts.
 - **Continuidad de negocio operacional** — protocolos manuales para Botlet senior caído por causa exógena con cognición no disponible. Distinta y complementaria del fallback agéntico.
 - **Contrato declarativo de calidad** — atributos de calidad de un Botlet declarados como propiedades estructuradas: Frescura · SLA · Política de degradación · Audiencia · Política de refresh. Trust Infrastructure los audita uniformemente.
-- **coordinación intra-AgencyDomain** — comunicación entre runtimes (Botlers) del **mismo** AgencyDomain. **NO es "A2A interna"**: son runtimes del mismo agente, no agentes distintos. Cuando usa ese transporte se dice **vía el protocolo `A2A`**. Contraconcepto de `A2A` (relación entre AgencyDomains distintos).
+- **coordinación intra-AgencyDomain** — comunicación dentro del **mismo** AgencyDomain: entre runtimes (Botlers) del mismo agente, o entre agentes distintos del espacio cuando uno actúa dentro de las atribuciones que el otro le delegó. **NO es "A2A interna"**. Cuando usa ese transporte se dice **vía el protocolo `A2A`**. Contraconcepto de `A2A` (relación entre AgencyDomains distintos).
 - **CRUDLEX** — Create, Read, Update, Delete, List, Execute.
 - **Cuenta** — concepto comercial; puede poseer múltiples AgencyDomains.
 
@@ -1208,12 +1246,11 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 ### E
 
 - **Edge computing** — distribución de Capa 3 cerca del proceso físico.
-- **Empresa en línea** — datos actualizados al día, depende de humanos para interpretar.
-- **Empresa en tiempo real** — detecta, interpreta, decide y actúa autónomamente.
 - **Eslabón** — capa funcional de la cadena de valor (1 a 11).
 
 ### F
 
+- **Fábrica** — los agentes de una organización forjando las piezas con que trabajan; los forjadores alimentan el códice propietario de la organización. Definida en *AURA* («La Montaña»). No es la *fábrica de interrupciones* de *La Organización en Tiempo Real*.
 - **Faceta** — **sexta primitiva canónica**. Componente atómico reusable de Capa 1: pizarra, catálogo-selector, calendario, mapa, slider, drag-and-drop. Instrumento que la cognición invoca durante conversación o que los Botlets de presentación ensamblan. **NO es un Botlet** (Capa 1 vs Capa 3 · efímera vs persistente · sin fallback agéntico vs con).
 - **Familias de manifestación** — las cuatro especializaciones del género **manifestación** por **dirección del efecto**: información (del Let al humano: representa) · captura (del mundo al Let: registra) · actuación (del Let a un sistema: cambia, y el Let cierra el lazo) · decisión (resuelve). Primitivas de dirección, no de dominio: un Let interactivo compone información y captura («comunicación» se evaluó y se descartó). No hay subtipos de Botler por familia.
 - **feature** — operación interna que una Capability expone (equivalente de *feature/operation/skill/method*). Test Capability vs feature: independencia operativa + identidad cognitiva + reusabilidad; si falla uno → es feature de la Capability contenedora.
@@ -1225,6 +1262,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 - **Garantía de fallback agéntico** — la cognición ejecuta cuando el Botlet falla. **El proceso nunca se detiene.** **Lo que produce la madurez del Botlet.**
 - **Generaciones del Botlet — G1/G2/G3** — modelo evolutivo del nacimiento del código del Botlet. **G1**: configura proto-Botlets pre-forjados (no escribe el cuerpo). **G2**: co-escribe el proto-Botlet. **G3**: genera el código completo (asintótico). Cambia el alcance de la Ingeniería, no la arquitectura. La capacidad G3 se gasta mejor produciendo reutilización G1; para un platafórmico, G1 es terminal por diseño.
 - **Gateway empresarial de IA** — Core en Runtime+Firewall+Observabilidad+Herramientas+Integraciones.
+- **Gemelo digital del mundo físico** — modelo sincronizado de un sistema físico sobre el que el agente simula antes de actuar. Patrón del mundo de carbono. No es el gemelo digital de la operación de *AURA* (MOTOR, nivel 4), que describe. Ninguno nombra a un agente.
 - **Gobernanza** — Pilar 1 de Trust Infrastructure.
 - **GUI on-the-fly** — Régimen 2 de Capa 1. Superficie gráfica adaptada a la tarea, vive lo que dura la tarea.
 - **GUI persistente como Botlet de fachada** — Régimen 3 de Capa 1. Superficie estable de un Botlet de fachada (Capa 3, típicamente seed) para roles operativos repetitivos.
@@ -1252,7 +1290,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 
 - **LLM** — Large Language Model.
 - **Let (plural: Lets)** — **nombre propio del género** de las piezas empaquetadas que el Botler hospeda y ejecuta; vocabulario normado (como Botler), no primitiva. Descriptivamente: la unidad empaquetada de Capa 3. Dos especies: **Botlet** (código no-LLM) y **Agentlet** (inferencia acotada). El aparato compartido se predica del género; las garantías diferenciales, de cada especie. Invariante ES/EN. Relación canónica: **1 Proceso = 1 Botler + N Lets**.
-- **Línea Nadella** — umbral entre Mundo Agéntico y Mundo Agentivo. *¿El humano abre aplicaciones para hacer su trabajo?* (formulación canónica; *La Empresa en Tiempo Real* la conjuga en segunda persona y *AURA* en la voz del directivo — las tres son equivalentes oficiales).
+- **Línea Nadella** — umbral entre Mundo Agéntico y Mundo Agentivo. *¿El humano abre aplicaciones para hacer su trabajo?* (formulación canónica; *La Organización en Tiempo Real* la conjuga en segunda persona y *AURA* en la voz del directivo — las tres son equivalentes oficiales).
 
 ### M
 
@@ -1268,6 +1306,8 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 ### O
 
 - **Observabilidad** — eslabón 8 de la cadena de valor: la capa que **observa, mide y retroalimenta** el sistema de IA en producción. Su pregunta: *¿cómo funciona?* Sin ella, los agentes son cajas negras.
+- **Organización en línea** — datos al día, depende de personas para interpretar.
+- **Organización en tiempo real** — detecta, interpreta, decide y actúa dentro de las atribuciones que le fijan quienes la gobiernan. Destino de la serie.
 
 ### P
 
@@ -1295,7 +1335,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 
 ### S
 
-- **Salto Cuántico** — umbral habilitado por el colapso del costo de la pregunta analítica: cuando preguntarle a los datos deja de ser caro, lento o mediado por un humano, la organización cruza de **empresa en línea** a **empresa en tiempo real**. Cambio de régimen operativo, no mejora incremental de BI.
+- **Salto Cuántico** — umbral habilitado por el colapso del costo de la pregunta analítica: cuando preguntarle a los datos deja de ser caro, lento o mediado por un humano, la organización cruza de **organización en línea** a **organización en tiempo real**. Cambio de régimen operativo, no mejora incremental de BI.
 - **Sandbox** — aislamiento de ejecución de Botlets. Cuatro estrategias: procesos+seccomp, contenedores, WASM, MicroVMs.
 - **Señalética** — dashboards pasivos sin requerir interacción.
 - **SME — subject-matter expert** — experto humano cuyo saber se transfiere al agente en la construcción de Capabilities. Workshop inicial y validación ALFA del Wingtraining.
@@ -1311,7 +1351,6 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 - **Transparencia** — Pilar 5 de Trust Infrastructure. Entender en tiempo real **qué está haciendo el agente y por qué**, con detalle para intervenir. Conecta los otros cuatro pilares.
 - **Tres tiempos del agente** — marco temporal canónico: **Preparación** (mise en place, batch / off-peak), **Atención** (camino crítico, tiempo real), **Ingeniería** (puente, mediano plazo). La topología paralela describe DÓNDE; los tres tiempos describen CUÁNDO.
 - **Trust Infrastructure** — cinco pilares: Gobernanza, Auditoría, Validación, Resiliencia, Transparencia.
-- **Twin digital** — gemelo digital. Patrón para mundo de carbono.
 
 ### U
 
@@ -1354,7 +1393,7 @@ La arquitectura es **agnóstica a productos**. Admite múltiples implementacione
 | Componente del catálogo | proto-Botlet platafórmico de operación informativa | **Mira** |
 | Componente del catálogo | proto-Botlet platafórmico de **captura** (evaluador de instrumentos) | **Daftar** |
 
-- **Botler** es un **tipo** (constructo normado de la spec de Botlets — no una de las ocho primitivas). Cualquier runtime de Capa 3 conforme *es un* Botler.
+- **Botler** es un **tipo** (constructo normado de la spec de Botlets — no una de las nueve primitivas). Cualquier runtime de Capa 3 conforme *es un* Botler.
 - **Vergis**, **Mira** y **Daftar** son **nombres propios** de instancias (mismo cajón que Soveria, Agentia, ultraPRO).
 - Categoría de Vergis: **Meta-Cognitive Platform** — administra la **economía de la cognición** (G1 músculo pre-forjado vs fallback de cognición fresca, ciclo `95/4/1`, maduración junior→senior, cristalización). **NO se abrevia a "MCP"** — esa sigla nombra el Model Context Protocol. El descriptor se usa deletreado.
 

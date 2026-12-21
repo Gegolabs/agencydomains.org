@@ -1,6 +1,6 @@
 # Chapter 5 · Primitives
 
-The four layers of Chapter 4 are the architectural answer to the paradigm, but they do not stand on their own: they need reusable pieces to populate them. This chapter delivers those pieces — the **canonical technical primitives** of the Agentive World. Each section formalizes one: the **AgencyDomain** (§1), the **Botlet** with its **proto-Botlet** (§2), the **Capability** (§3), the **Trust Infrastructure** (§4), the **Assistant vs Autonomous Agent** distinction (§5), the **Facet** (§6), and the **Agentlet** (§7).
+The four layers of Chapter 4 are the architectural answer to the paradigm, but they do not stand on their own: they need reusable pieces to populate them. This chapter delivers those pieces — the **canonical technical primitives** of the Agentive World. Each section formalizes one: the **AgencyDomain** (§1), the **Botlet** with its **proto-Botlet** (§2), the **Capability** (§3), the **Trust Infrastructure** (§4), the **Assistant vs Autonomous Agent** distinction (§5), the **Facet** (§6), the **Agentlet** (§7) and **Remit** (§8).
 
 ## AgencyDomains
 
@@ -66,7 +66,7 @@ Addressability matters for two operational reasons. First, it is the basis of A2
 
 The internal structure of a conformant AgencyDomain follows a canonical model that the spec defines with precision (figure above).
 
-Each component of the model has its specific role. **Identity** maintains the information that identifies the space to the world: its canonical URI, the credentials with which it authenticates to external systems, the root policies that no agent may contravene. **Agents** is the collection of agents that live in the space, each with its assigned Capabilities, its running Botlets, and its persistent state. **Capabilities Registry** is the tree of capabilities available to the agents of the space — shared know-how that agents can invoke according to their role. **Tools Registry** is the collection of tools that Layer 4 exposes outward — the interface through which the AgencyDomain touches external systems. **Trust Layer** exercises cross-cutting governance and audit — policies, append-only log, validation mechanisms. **Cognition Bindings** are the bindings to the cognitive resource — which model provider the AgencyDomain invokes, under what credentials, with what usage policies.
+Each component of the model has its specific role. **Identity** maintains the information that identifies the space to the world: its canonical URI, the credentials with which it authenticates to external systems, the root policies that no agent may contravene — set by whoever governs the organization the space serves, and with them the ceiling of the remit of every agent that inhabits it (§8). **Agents** is the collection of agents that live in the space, each with its assigned Capabilities, its remit, its running Botlets, and its persistent state. **Capabilities Registry** is the tree of capabilities available to the agents of the space — shared know-how that agents can invoke according to their role. **Tools Registry** is the collection of tools that Layer 4 exposes outward — the interface through which the AgencyDomain touches external systems. **Trust Layer** exercises cross-cutting governance and audit — policies, append-only log, validation mechanisms. **Cognition Bindings** are the bindings to the cognitive resource — which model provider the AgencyDomain invokes, under what credentials, with what usage policies.
 
 The notion of **Account** is a commercial concept superimposed on the technical model. An Account may own multiple AgencyDomains. The spec treats the Account as an opaque entity; each implementation defines its specific semantics — a client company, a federated organization, an individual user. The distinction between AgencyDomain (technical) and Account (commercial) matters because it allows the technical model to evolve without the commercial model needing a rewrite each time.
 
@@ -105,13 +105,13 @@ The role of Botlets in the cognitive economy deserves particular emphasis. In fi
 
 An AgencyDomain conformant to the spec manages the complete life cycle of each agent that inhabits it. The cycle has six canonical phases, and each transition between phases is recorded in the Trust Layer's append-only log.
 
-The **provisioning** phase is where the AgencyDomain creates the agent. It assigns identity, associates the initial Capabilities the agent may invoke, registers the agent in the space. The agent is born, in system terms, when this phase completes successfully. If the phase fails — by credential error, by name conflict, by quota restrictions —, the agent never comes to exist.
+The **provisioning** phase is where the AgencyDomain creates the agent, at the request of a person or of an agent whose remit allows it; the new agent is born with the remit delegated to it by whoever requested it (§8). It assigns identity, associates the initial Capabilities the agent may invoke, registers the agent in the space. The agent is born, in system terms, when this phase completes successfully. If the phase fails — by credential error, by name conflict, by quota restrictions —, the agent never comes to exist.
 
 The **bootstrap** phase is where the agent enters operation. It loads its persistent state if it exists — if the agent had been hibernated or restarted, it recovers its prior context. It establishes bindings with the cognition and the tools it will use. It verifies that its Capabilities are available. After bootstrap, the agent is ready to respond or to operate proactively, according to its mode.
 
 The **reactive operation** phase corresponds to the agent operating in Assistant mode. Layer 2 active. The agent responds to human requests: each request arrives, the agent processes it by invoking cognition and possibly Capabilities, returns a response. Between requests, the agent is passive — it consumes no active compute, executes nothing. This phase is the most frequent in systems that operate primarily with Assistants.
 
-The **proactive operation** phase corresponds to the agent operating in Autonomous Agent mode. Layer 3 active. The agent pursues goals in the background, monitors events, executes Botlets when appropriate, escalates to the human when thresholds demand it. Pattern Recognition generates and maintains Botlets as the agent identifies repetitive patterns. This phase is where the model *"intelligence goes to people and acts on their behalf"* materializes — the agent is active continuously, the human intervenes only when necessary.
+The **proactive operation** phase corresponds to the agent operating in Autonomous Agent mode. Layer 3 active. The agent pursues goals in the background, monitors events, executes Botlets when appropriate, raises to whoever delegated to it whatever exceeds its remit (§8). Pattern Recognition generates and maintains Botlets as the agent identifies repetitive patterns. This phase is where the model *"intelligence goes to people and acts on their behalf"* materializes — the agent is active continuously, the human intervenes only when necessary.
 
 The **hibernation** phase is where the agent is left paused but persistent. State saved. It consumes no active compute. This phase is useful when an agent need not operate for extended periods — a support agent that only operates during business hours, for example, hibernates overnight and reactivates with the start of the next day. Hibernation preserves the context without spending resources.
 
@@ -119,7 +119,7 @@ The **decommissioning** phase is where the AgencyDomain retires the agent. The a
 
 ### Communication between agents
 
-The spec reserves the term **A2A** (`agent-to-agent`) for the *relation* between agents, and an agent is an AgencyDomain. The A2A relation is, therefore, **between AgencyDomains** — between distinct agents, each with its own identity and agency. Communication within a single AgencyDomain is not A2A in this relational sense: the components that sustain it are runtimes of the same agent, not distinct agents. The spec thus distinguishes two planes: the **intra-AgencyDomain** plane (an agent commanding its own runtimes and muscle memory) and the **A2A** plane (an agent invoking another agent). When the **`A2A` protocol** is used within an AgencyDomain as transport between runtimes, one says **via the `A2A` protocol** — the proper name of the protocol —, never "internal A2A", so as not to attribute agency to runtimes that do not have it.
+The spec reserves the term **A2A** (`agent-to-agent`) for the *relation* between agents that live in **distinct AgencyDomains** — each with its own identity and agency, under owners who may be different —. Within a single AgencyDomain the spec distinguishes two more planes. The first is that of the **runtimes of a single agent**: an agent commanding its muscle memory or coordinating its Botlers; there are not two agents there, and so there is no A2A. The second is **delegation between agents of the same AgencyDomain**: two distinct inhabitants, each with its own identity, one of which acts within the remit the other delegated to it (§8); they share the space's identity model, Trust Layer, and append-only log, and so it is not federation either. When either of those two planes uses the **`A2A` protocol** as transport, one says **via the `A2A` protocol** — the proper name of the protocol —, never "internal A2A", so as not to confuse the transport with the relation.
 
 #### How does the Cognition command its muscle memory? — Layer 2 ↔ Layer 3 interface
 
@@ -130,11 +130,11 @@ The **Cognition** (the `LLM` agent, Layer 2) commands its own muscle memory — 
 
 #### What properties does intra-AgencyDomain communication require?
 
-All communication between components that live **in the same AgencyDomain** — be it the Layer 2 → Layer 3 interface via `MCP`, be it the transport between Botlers via the `A2A` protocol — satisfies three properties the spec requires. The first is **uniform addressability** — any component of the space can be invoked by its canonical URI, with no need for ad hoc discovery. The second is **message typing** — messages have a declarative, verifiable schema; the sender declares the schema and the receiver verifies that the message complies with it before processing it. The third is **traceability** — every invocation is recorded in the append-only log with the identity of sender and receiver. If a component invoked another, the system knows who, when, and with what content.
+All communication between components that live **in the same AgencyDomain** — be it the Layer 2 → Layer 3 interface via `MCP`, be it the transport between Botlers or the delegation between agents of the space, via the `A2A` protocol — satisfies three properties the spec requires. The first is **uniform addressability** — any component of the space can be invoked by its canonical URI, with no need for ad hoc discovery. The second is **message typing** — messages have a declarative, verifiable schema; the sender declares the schema and the receiver verifies that the message complies with it before processing it. The third is **traceability** — every invocation is recorded in the append-only log with the identity of sender and receiver. If a component invoked another, the system knows who, when, and with what content.
 
 #### How do distinct agents communicate? — A2A between AgencyDomains
 
-**`A2A` communication between AgencyDomains** is between agents that live **in distinct AgencyDomains**. This modality requires additional protocols that the spec recognizes as necessary but does not fully normalize in its version 1.0. The open protocols for `A2A` are in evolution — the industry is converging toward certain directions, but full consensus has not arrived. What the spec does define is that `A2A` between AgencyDomains requires three mechanisms: **discovery** — how an AgencyDomain publishes the agents it offers to be invoked externally; **cross-authentication** — how two AgencyDomains verify each other's identity; **semantic resolution** — how two AgencyDomains that may have distinct glossaries negotiate the meaning of tools and capabilities when they interoperate.
+**`A2A` communication between AgencyDomains** is between agents that live **in distinct AgencyDomains**. This modality requires additional protocols that the spec recognizes as necessary but does not fully normalize in this version. The open protocols for `A2A` are in evolution — the industry is converging toward certain directions, but full consensus has not arrived. What the spec does define is that `A2A` between AgencyDomains requires three mechanisms: **discovery** — how an AgencyDomain publishes the agents it offers to be invoked externally; **cross-authentication** — how two AgencyDomains verify each other's identity; **semantic resolution** — how two AgencyDomains that may have distinct glossaries negotiate the meaning of tools and capabilities when they interoperate.
 
 The complete normative specification of `A2A` between AgencyDomains — discovery protocol, federated message format, identity resolution — is **open work**. Reference implementations may adopt emerging protocols, for example federated `MCP`, or the `A2A` protocol proposed by **Google**. When there is industry consensus on a specific protocol, a future version of this spec will incorporate it as normative. For now, serious implementations treat `A2A` between AgencyDomains as an emerging capability, not as consolidated spec.
 
@@ -152,7 +152,7 @@ The complete normative specification of `A2A` between AgencyDomains — discover
 
 Federation enables ecosystems of agents that cross organizational boundaries. An AgencyDomain can invoke agents from another AgencyDomain, exchange data, coordinate operations — all under explicit trust models that each participant establishes. This extends the agentive model beyond the boundaries of an individual organization and allows cooperation networks that resemble the open internet more than closed corporate systems.
 
-The normative specification of federation is open work. Version 1.0 of the spec recognizes the necessary mechanisms without prescribing their specific implementation:
+The normative specification of federation is open work. This version of the spec recognizes the necessary mechanisms without prescribing their specific implementation:
 
 An **open discovery protocol** must exist, possibly over DNS and well-knowns. When an AgencyDomain wants to discover what agents another AgencyDomain offers, it must be able to query a standard endpoint and obtain the list. The spec does not prescribe the exact format of the endpoint — that decision depends on the industry consensus that has not yet arrived.
 
@@ -247,7 +247,7 @@ An implementation that intends to call itself **conformant AgencyDomain** to thi
 | Support for the three regimes | **SHOULD** (at least one; ideally all three with migration) |
 | Support for Tokens and Subscription modes | **MUST** both |
 | Complete agent life cycle | **MUST** |
-| Intra-AgencyDomain communication (Layer 2 → Layer 3 interface via `MCP`; coordination between runtimes via the `A2A` protocol) | **MUST** |
+| Intra-AgencyDomain communication (Layer 2 → Layer 3 interface via `MCP`; coordination between runtimes and delegation between agents of the space, via the `A2A` protocol) | **MUST** |
 | `A2A` between AgencyDomains | **SHOULD** |
 | Federation | **MAY** (when the normative spec is available) |
 | Cross-cutting Trust Infrastructure | **MUST** |
@@ -255,7 +255,7 @@ An implementation that intends to call itself **conformant AgencyDomain** to thi
 | Distributed Layer 3 (central + edge Botler) | **SHOULD** (when there is multiple physical presence) |
 | Portability across conformant platforms | **MUST** (Botlets against canonical primitives, exportable DB, portable Trust Layer) |
 
-An implementation that meets all the **MUST**s is an AgencyDomain conformant to version 1.0 of the spec. An implementation that meets the **MUST**s and the **SHOULD**s is what we would call a reference AgencyDomain — an exemplary implementation the industry can take as a base. Implementations that also meet the **MAY**s are frontier implementations, which typically lead the evolution of the field.
+An implementation that meets all the **MUST**s is an AgencyDomain conformant to version 2.0 of the spec. An implementation that meets the **MUST**s and the **SHOULD**s is what we would call a reference AgencyDomain — an exemplary implementation the industry can take as a base. Implementations that also meet the **MAY**s are frontier implementations, which typically lead the evolution of the field.
 
 ### Reference implementations
 
@@ -267,7 +267,7 @@ On the same canonical structure, product implementations in complementary regime
 
 Three areas of the specification are under active evolution and a future version of the book will probably normalize them in greater detail.
 
-**Federation** is the first. As we mentioned, the normative protocol is not yet agreed upon by the industry. Version 1.0 recognizes the necessary mechanisms without prescribing them in detail. When consensus arrives — probably within the next two to three years —, the spec will incorporate it.
+**Federation** is the first. As we mentioned, the normative protocol is not yet agreed upon by the industry. This version recognizes the necessary mechanisms without prescribing them in detail. When consensus arrives — probably within the next two to three years —, the spec will incorporate it.
 
 **Agnostic cognition** is the second. The spec admits non-LLM cognition — symbolic, multimodal, hybrid. The contemporary implementation is predominantly LLM-centric. The extension to other cognitive substrates requires refinement of the interfaces between Layer 2 and the rest of the AgencyDomain's components.
 

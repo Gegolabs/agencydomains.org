@@ -40,7 +40,7 @@ The second direction of the rule also describes a **natural trajectory**: there 
 | **Offline** | Senior reliably operable offline | Only with an edge-resident model, declared in the spec |
 | **Fallback** | Cognition executes manually | Escalates to full Cognition |
 
-What the table does **not** contain matters as much as what it does: proto-/instance, catalogs, spec, manifestation, temporality, quality contract, derivation chain, log, operation verbs, hosting by the Botler, genesis by the agent — all of that is identical, because it is predicated of the genus and not of the species. The spec calls the genus by its proper name: the **Lets** — the Botler hosts Lets; the Botlet and the Agentlet are its two species. The name derives from the family's own morphology and is, like Botler, normed vocabulary of the canon — not a ninth primitive. The canonical runtime relation is stated in its general form — **1 Process = 1 Botler + N Lets** — and each context instantiates it to the species at hand.
+What the table does **not** contain matters as much as what it does: proto-/instance, catalogs, spec, manifestation, temporality, quality contract, derivation chain, log, operation verbs, hosting by the Botler, genesis by the agent — all of that is identical, because it is predicated of the genus and not of the species. The spec calls the genus by its proper name: the **Lets** — the Botler hosts Lets; the Botlet and the Agentlet are its two species. The name derives from the family's own morphology and is, like Botler, normed vocabulary of the canon — not a primitive. The canonical runtime relation is stated in its general form — **1 Process = 1 Botler + N Lets** — and each context instantiates it to the species at hand.
 
 ### Agentlet vs Agent — agenda vs charter
 
@@ -55,7 +55,7 @@ The border fits in one line: **the Agent has an agenda; the Agentlet has a chart
 | **Agenda** | Pursues goals; decides what to do and when | Fixed charter declared in the spec |
 | **Cognition** | Full: its own bindings, complete Capability tree, multi-LLM | Bounded: sized model, the Capabilities the spec declares |
 | **Engenders** | Generates and regenerates Botlets and Agentlets | Engenders nothing; it is maintained |
-| **Fallback** | *Is* the fallback — above it, only the human | Escalates to Cognition via the Botler |
+| **Fallback** | *Is* the fallback — above it, whoever delegated to it; at the origin of the chain, a person | Escalates to Cognition via the Botler |
 | **Governance** | Exercises the five Trust Infrastructure pillars (MUST) | Governed through the control points of the Botler's handle |
 
 The **border test** protects the category from bleeding upward. Three questions; any answer on the side of autonomy means the piece is an Agent, not an Agentlet:
@@ -163,9 +163,3 @@ Three active areas of evolution of the Agentlet deserve mention in closing.
 **Confidence calibration** is the second. The Agentlet's escalation to full Cognition depends on the Agentlet itself estimating when its verdict does not reach the threshold — an open problem of statistical calibration. While it matures, conservative implementations compensate with low thresholds: over-escalating costs tokens; under-escalating costs trust.
 
 **Assisted crystallization** is the third. The automatic detection of deterministic cores inside Agentlet charters — the Agentlet → Botlet trajectory of the smuggling rule — is today a judgment of cognition in its Preparation time. Its formalization as an inverse Pattern Recognition mechanism (detecting what *stopped* needing judgment) is open work.
-
----
-
-With the Agentlet, the roster of formal constructions of this chapter closes — **eight canonical primitives**: AgencyDomain, Botlet, proto-Botlet, Agentlet, Capability, Trust Infrastructure, the Assistant vs Autonomous Agent distinction, and the Facet. Whoever has followed Chapters 4 and 5 holds the complete constructive vocabulary with which the agentive category can be reasoned about and built — from the computational space that contains it all to the three-rung ladder by which work finds its natural cost.
-
-Chapter 6 shifts the gaze from the individual system to the market. It allows whoever builds or invests to answer with discipline the question of where each actor — one's own or someone else's — competes, and why the same link in the chain can be a hotly contested zone or still-open territory.

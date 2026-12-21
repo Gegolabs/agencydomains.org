@@ -103,7 +103,7 @@ For an organization that has a reasonable Kimball architecture and wants to add 
 
 **Stage four** is **gradual onboarding**. Start with a limited data domain — finance, sales, or a specific one — where the quality of the model is high and the users are sophisticated. Expand to more domains only after validating that the agent delivers value without hallucinating. Patience is key — saturating the agent with all of the organization's data from the start guarantees that the first users lose trust due to incorrect answers. The project has to earn credibility before expanding.
 
-**Stage five** is **evolution to the real-time enterprise**. Once the agent answers questions correctly over historical data, evolve toward having it act on the data: proactive alerts when it detects anomalies, execution of automatic corrective processes within governed limits, escalation to the human for above-threshold decisions. It is the transition from online enterprise to real-time enterprise described in Chapter 2. This stage is where the agentive system goes from being **better BI** to being **autonomous operation**.
+**Stage five** is **evolution to the real-time organization**. Once the agent answers questions correctly over historical data, evolve toward having it act on the data: proactive alerts when it detects anomalies, execution of automatic corrective processes within governed limits, escalation to the human for above-threshold decisions. It is the transition from online organization to real-time organization described in Chapter 2. This stage is where the agentive system goes from being **better BI** to being **autonomous operation**.
 
 ## Why does this case qualify as a canonical application?
 

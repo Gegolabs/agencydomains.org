@@ -8,7 +8,7 @@
 |---|---|---|
 | Gartner | Predicciones agentes en apps empresariales (40% para 2026) | [gartner.com](https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025) |
 | Gartner | Cancelación de proyectos agentivos (>40% antes de 2027) | [gartner.com](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) |
-| McKinsey | Organización agentiva y rediseño de roles (75% para 2030) | [mckinsey.com](https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/the-organization-blog/rethink-management-and-talent-for-agentic-ai) |
+| McKinsey | *The agentic organization* y rediseño de roles (75% para 2030) | [mckinsey.com](https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/the-organization-blog/rethink-management-and-talent-for-agentic-ai) |
 | McKinsey | State of AI 2025 | [mckinsey.com](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai) |
 | BCG | AI at Work 2025 — gobernanza y roles | [bcg.com](https://www.bcg.com/publications/2025/ai-at-work-momentum-builds-but-gaps-remain) |
 | BCG | Cómo cambia el trabajo en la era agentiva | [bcg.com](https://www.bcg.com/publications/2025/as-ai-changes-work-ceos-must-change-how-work-happens) |
@@ -51,7 +51,7 @@
 | Superwise | Más allá de los dashboards | [superwise.ai](https://superwise.ai/blog/ai-agents-beyond-dashboards/) |
 | AtScale | Semantic layer para agentes IA | [atscale.com](https://www.atscale.com/blog/semantic-layers-agentic-ai/) |
 | ThoughtSpot | Agentic Semantic Layer | [thoughtspot.com](https://www.thoughtspot.com/blog/introducing-the-agentic-semantic-layer) |
-| Salesforce | Arquitectura de empresa agentiva (EKG) | [architect.salesforce.com](https://architect.salesforce.com/fundamentals/agentic-enterprise-it-architecture) |
+| Salesforce | Arquitectura para la *agentic enterprise* (EKG) | [architect.salesforce.com](https://architect.salesforce.com/fundamentals/agentic-enterprise-it-architecture) |
 | Databricks | Agentic BI: infraestructura + datos + semántica | [databricks.com](https://www.databricks.com/blog/delivering-agentic-bi-how-unify-infrastructure-data-and-semantics) |
 | Databricks | Medallion Architecture | [databricks.com](https://www.databricks.com/glossary/medallion-architecture) |
 | Informatica | Enterprise AI Agent Engineering | [informatica.com](https://www.informatica.com/resources/articles/enterprise-ai-agent-engineering.html) |

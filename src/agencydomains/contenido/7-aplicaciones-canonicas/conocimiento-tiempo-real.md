@@ -103,7 +103,7 @@ La **etapa tres** es aplicar **Trust Infrastructure** sobre el agente. Los cinco
 
 La **etapa cuatro** es **onboarding gradual**. Empezar con un dominio de datos limitado — finanzas, ventas, o uno específico — donde la calidad del modelo es alta y los usuarios son sofisticados. Expandir a más dominios solo después de validar que el agente entrega valor sin alucinar. La paciencia es clave — saturar todos los datos de la organización al agente desde el inicio garantiza que los primeros usuarios pierdan confianza por respuestas incorrectas. El proyecto tiene que ganar credibilidad antes de expandirse.
 
-La **etapa cinco** es **evolución a empresa en tiempo real**. Una vez que el agente responde preguntas correctamente sobre datos históricos, evolucionar hacia que actúe sobre los datos: alertas proactivas cuando detecta anomalías, ejecución de procesos correctivos automáticos dentro de límites gobernados, escalación al humano para decisiones sobre umbral. Es la transición de empresa en línea a empresa en tiempo real descrita en el Capítulo 2. Esta etapa es donde el sistema agentivo pasa de ser **mejor BI** a ser **operación autónoma**.
+La **etapa cinco** es **evolución a organización en tiempo real**. Una vez que el agente responde preguntas correctamente sobre datos históricos, evolucionar hacia que actúe sobre los datos: alertas proactivas cuando detecta anomalías, ejecución de procesos correctivos automáticos dentro de límites gobernados, escalación al humano para decisiones sobre umbral. Es la transición de organización en línea a organización en tiempo real descrita en el Capítulo 2. Esta etapa es donde el sistema agentivo pasa de ser **mejor BI** a ser **operación autónoma**.
 
 ## ¿Por qué este caso vale como aplicación canónica?
 

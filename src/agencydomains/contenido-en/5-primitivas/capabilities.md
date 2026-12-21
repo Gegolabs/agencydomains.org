@@ -181,7 +181,7 @@ This gives shape to a **Capabilities economy** analogous to the open-source soft
 
 The emergent economy has clear precedents. The software industry has had similar economies of specialized components for decades: compiled libraries sold or licensed, certified modules for specific frameworks, best-practice configurations that consultancies sell as assets. The Capabilities economy would be the natural evolution of those models to the agentive field.
 
-The normative specification of the **Capabilities Marketplace protocol** — package format, versioning model, signature system, charging model — is **open work** in version 1.0 of this book. Contemporary implementations may adopt ad-hoc packages; consolidation as an industry standard is pending. When consensus arrives, a future version of the book will incorporate it as normative spec.
+The normative specification of the **Capabilities Marketplace protocol** — package format, versioning model, signature system, charging model — is **open work** in this version of the book. Contemporary implementations may adopt ad-hoc packages; consolidation as an industry standard is pending. When consensus arrives, a future version of the book will incorporate it as normative spec.
 
 ### Locality and availability — operational classification of Connectors
 
@@ -335,6 +335,6 @@ Three active areas of evolution of the Capability primitive deserve mention.
 
 The **Capabilities marketplace** is the first. The normative protocol is not yet consolidated; when it is, version 2.0 of this book will incorporate it.
 
-**Cross-vertical Capabilities** are the second. How a Capability can be combined with multiple verticals without contradictions — an agent operating in finance for banking and for telecom simultaneously, for example — requires refinement of the inheritance mechanisms that version 1.0 of the spec describes.
+**Cross-vertical Capabilities** are the second. How a Capability can be combined with multiple verticals without contradictions — an agent operating in finance for banking and for telecom simultaneously, for example — requires refinement of the inheritance mechanisms that this version of the spec describes.
 
 **Capability auditing** is the third. How to certify that a Capability does what it says it does — that an *IFRS Compliance* Capability effectively reflects IFRS and not its informal approximation — is a governance problem that the field has not yet solved. The likely solutions will come from the side of traditional professional auditing adapted to the agentive context.
