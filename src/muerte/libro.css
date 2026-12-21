@@ -34,7 +34,9 @@ nav#TOC a::after { content: leader('.') target-counter(attr(href), page); }
 
 /* Portada: el tomo I de la pila (tela negra, letras en crema), a sangre */
 @page portada { margin: 0; background: linear-gradient(172deg, #2e2d2b 0%, #1d1c1b 55%, #141312 100%); @bottom-center { content: none; } }
-.portada { page: portada; break-after: page; position: relative; height: 279.4mm; color: #ece4d4; font-family: "STIX Two Text", serif; }
+/* El margen negativo anula el margen por omisión del body (8px), para que la portada quede a sangre y en la misma
+ * posición que las de los Libros II, III y IV (src/trilogia/portada/portada.css). */
+.portada { page: portada; break-after: page; position: relative; height: 279.4mm; margin: -8px -8px 0 -8px; line-height: normal; color: #ece4d4; font-family: "STIX Two Text", serif; }
 .portada p { text-align: left; margin: 0; }
 .p-banda { position: absolute; left: 0; right: 0; top: 18mm; height: 0; border-top: 0.6pt solid rgba(236,228,212,.35); border-bottom: 0.6pt solid rgba(236,228,212,.35); padding-top: 1.6mm; }
 .p-banda-pie { top: auto; bottom: 18mm; }
@@ -47,9 +49,11 @@ nav#TOC a::after { content: leader('.') target-counter(attr(href), page); }
 .p-sub { font-size: 13.5pt; font-style: italic; line-height: 1.45; color: rgba(236,228,212,.8); }
 .p-pila { position: absolute; left: 28mm; bottom: 66mm; width: 46mm; }
 .p-l { display: block; height: 2.6mm; margin-bottom: 1.3mm; border-radius: 0.5mm; }
-.p-l1 { width: 42mm; margin-left: 2mm; background: #3a3936; border: 0.6pt solid #ece4d4; }
+.p-l1 { width: 42mm; margin-left: 2mm; background: #3a3936; }  /* algo más claro que en las otras portadas: aquí el fondo es del color del tomo */
 .p-l2 { width: 44mm; background: #d38f6d; }
 .p-l3 { width: 41mm; margin-left: 3mm; background: #7e9f81; }
 .p-l4 { width: 46mm; background: #846a9c; }
+/* El tomo propio, marcado como en las otras portadas de la serie. */
+.p-hl { height: 3.6mm; margin-top: 1mm; margin-bottom: 2.3mm; outline: 1.4pt solid #f6efe2; outline-offset: 0.7mm; }
 .p-autor { position: absolute; left: 28mm; bottom: 42mm; font-size: 15pt; letter-spacing: 0.6pt; color: #f3ecdf; }
 .p-sello { position: absolute; left: 28mm; bottom: 31mm; font-size: 9pt; letter-spacing: 1.4pt; text-transform: uppercase; color: rgba(236,228,212,.6); }
