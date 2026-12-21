@@ -1,6 +1,6 @@
-# Manifest de la edición inglesa del libro AURA v1.1 — orden de concatenación.
+# Manifest de la edición inglesa del libro AURA v2.0 — orden de concatenación.
 # Rutas relativas a la raíz del libro.
-# Las 5 specs componentes se incluyen POR REFERENCIA desde specs-en/ — nunca se copian.
+# Las 6 specs componentes se incluyen POR REFERENCIA desde specs-en/ — nunca se copian.
 # Sintaxis: ruta[|titulo=Rol en el libro]  (el título del rol reemplaza el primer H1 al ensamblar)
 contenido-en/00-frontmatter.md
 contenido-en/prefacio.md
@@ -13,6 +13,8 @@ specs-en/2-motor.md
 specs-en/4-wingmap.md
 contenido-en/intro-parte-portafolio.md
 specs-en/5-casos-de-uso.md
+contenido-en/intro-parte-itinerario.md
+specs-en/6-la-montana.md
 contenido-en/epilogo.md
 contenido-en/anexo-instrumento-diagnostico.md
 contenido-en/anexo-inventario-casos-uso.md

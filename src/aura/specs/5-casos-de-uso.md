@@ -120,4 +120,4 @@ La pirámide es elocuente: un tercio del portafolio es ejecutable en los niveles
 5. **Atacar el nivel actual + 1.** Quick wins del nivel vigente para el momentum; el sweet spot un nivel arriba para la tracción; el resto del portafolio como horizonte declarado.
 6. **Declarar el ROI con honestidad.** Referencial hasta validar línea base; valor social en sus propios términos.
 
-El portafolio es el instrumento que cierra el camino AURA: la visión define el destino, IRIS y MOTOR ubican a la organización, Data Canon y Wingmap preparan el terreno — y el portafolio decide, con disciplina, el siguiente paso.
+El portafolio es el instrumento que da el primer paso del camino AURA: la visión define el destino, IRIS y MOTOR ubican a la organización, Data Canon y Wingmap preparan el terreno, y el portafolio decide, con disciplina, el siguiente paso. El orden de todos los que vienen después lo dibuja *La Montaña*.
