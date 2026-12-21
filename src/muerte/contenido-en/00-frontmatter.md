@@ -1,6 +1,6 @@
 # The Death of Software as We Know It
 
-### What survives when every company builds its own system
+### From Software to Agent
 
 **Author:** César Obach-Renner\
 **Publisher:** Soveria Press\

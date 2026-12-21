@@ -1,6 +1,6 @@
 # La muerte del software como lo conocemos
 
-### Lo que sobrevive cuando cada empresa construye su propio sistema
+### Del software al agente
 
 **Autor:** César Obach-Renner\
 **Editor:** Soveria Press\
