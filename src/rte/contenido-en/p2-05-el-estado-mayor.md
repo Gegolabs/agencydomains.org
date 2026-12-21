@@ -6,13 +6,13 @@
 
 There is a fraction of the management day that is not management. Take inventory of it in your own calendar: the status meeting where ten people learn what three already knew; the report that consolidates what other reports already said; the minutes someone reconstructs from memory; the chasing of the acknowledgment, of the progress, of "did we agree on anything?" None of that is judgment, leadership, or discernment — it is **mechanical coordination**: moving information between people so the organization does not fall out of sync. It is wire-work, performed by the most expensive people in the house.
 
-The third face of the real-time enterprise dissolves exactly that fraction, and its question is the one from the inventory:
+The third face of the real-time organization dissolves exactly that fraction, and its question is the one from the inventory:
 
 > **What fraction of your organization's management time is pure information transport?**
 
 That fraction is your prize size.
 
-The name of the face comes from military history — from the Prussian corps of officers that, after the catastrophe of 1806, processed the dispatches from the field, kept the maps current, and prepared the options *so that the commander could decide*. The full story of that invention — and of how it became the middle management you inhabit — is told in chapter 8. Here the functional definition suffices: the **General Staff** of this world is the agent performing, for each person and for the whole organization, the trade of processing, coordinating, remembering, and pursuing — leaving judgment and signature exactly where they were.
+The name of the face comes from military history — from the Prussian corps of officers that, after the catastrophe of 1806, processed the dispatches from the field, kept the maps current, and prepared the options *so that the commander could decide*. The full story of that invention — and of how it became the middle management you inhabit — is told in chapter 8. Here the functional definition suffices: the **General Staff** of this world is the agent performing, for each person and for the whole organization, the trade of processing, coordinating, remembering, and pursuing — leaving judgment and signature with the command, which is where they were.
 
 Three mechanisms make it up.
 
@@ -30,11 +30,11 @@ In a channel, a message can go unanswered forever; follow-up is unpaid human lab
 
 ## What the General Staff does not touch
 
-The definition of the mechanism is also that of its boundary. The General Staff prepares the decision — it does not make it. It remembers the commitments — it does not contract them. It pursues closure — it does not sign. Everything that requires judgment, authority, or a given word remains in human hands, and chapter 8 will show that this boundary is not a concession: it is the entire design of the organization that emerges. One question is left hanging — what if a person's General Staff, besides processing the world for them, could *answer for them* when they are away? That is the fourth face, and it has the next chapter.
+The definition of the mechanism is also that of its boundary. The General Staff prepares the decision — it does not make it. It remembers the commitments — it does not contract them. It pursues closure — it does not sign. Everything that requires judgment, authority, or a given word stays with whoever holds the command: the person in charge, or the agent the organization gave a remit to decide. It is the boundary of a role, not of a species, and chapter 8 will show why it matters: separating whoever prepares from whoever decides is what allows decisions to be delegated without losing sight of who made them. One question is left hanging — what if a person's General Staff, besides processing the world for them, could *answer for them* when they are away? That is the fourth face, and it has the next chapter.
 
 > **The essentials**
 >
 > - A huge fraction of management time is not management: it is mechanical coordination — information transport between people. That fraction is this face's prize.
-> - The **General Staff** is the agent in the Prussian trade: it processes, coordinates, remembers, and pursues — so that the human decides.
+> - The **General Staff** is the agent in the Prussian trade: it processes, coordinates, remembers, and pursues — so that whoever holds the command decides.
 > - Its three mechanisms: **orchestrated decision** (the meeting disappears; so does the anchoring bias), **collective memory** (a graph, not a history), and **closed loop** (nothing goes unanswered).
-> - The boundary is the design: it prepares but does not decide, remembers but does not sign. Judgment and the word remain made of carbon.
+> - The boundary is the design: it prepares but does not decide, remembers but does not sign. Judgment and the word belong to whoever holds the command, and the organization decides who holds it.

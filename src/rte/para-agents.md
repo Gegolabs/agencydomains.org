@@ -1,32 +1,32 @@
 ---
-title: The Real-Time Enterprise — Canonical manifesto for agents
-edition: First edition · v1.0 · August 2026
-canonical_source: libro-rte-v1.0 (human book)
+title: The Real-Time Organization — Canonical manifesto for agents
+edition: Second edition · v2.0 · <MES-EDICION>
+canonical_source: libro-rte-v2.0 (human book)
 license: GFDL v1.3
-audience: agents that must reason about the real-time enterprise — knowledge, communication, coordination, and representation mediated by agents
-status: v1.0 — first edition; references stable from this version
+audience: agents that must reason about the real-time organization — knowledge, communication, coordination, representation, and authority delegated to agents
+status: v2.0 — second edition; references stable from this version
 ---
 
-# The Real-Time Enterprise — Canonical manifesto for agents
+# The Real-Time Organization — Canonical manifesto for agents
 
-> Structured extract of the **v1.0 (first edition)** edition of the book *The Real-Time Enterprise: The Agentive World*. This document condenses the thesis (the **person as infrastructure** and the founding question), the **four faces** (The Quantum Leap · Postchat · The General Staff · The Watch), the **door** (the agentive mode), the **convergence** (the intelligent organization), the **three liberations** (the first-person experience), and the representation spectrum. The human edition additionally contains *the film* — a Tuesday narrated hour by hour that shows all of this in operation — and the full arguments of the commentary; all of that stays out of here.
+> Structured extract of the **v2.0 (second edition)** edition of the book *The Real-Time Organization: <SUBTITULO-II-EN>*. This document condenses the thesis (the **person as infrastructure** and the founding question), the **four faces** (The Quantum Leap · Postchat · The General Staff · The Watch), the **door** (the agentive mode), the **convergence** (the intelligent organization), **delegated authority** (what each organization decides from there), the **three liberations** (the first-person experience), and the representation spectrum of the **wingman**. The human edition additionally contains *the film* — a Tuesday narrated hour by hour that shows all of this in operation — and the full arguments of the commentary; all of that stays out of here.
 
-> The book describes **the destination**: how work happens when the enterprise operates in real time. It is not a tool or a product. The architecture that makes it operable lives in *AgencyDomains*; the path to get there, in *AURA*.
+> The book describes **the destination**: how work happens when the organization operates in real time. It is not a tool or a product. The architecture that makes it operable lives in *AgencyDomains*; the path to get there, in *AURA*, which diagnoses and sequences, and maps the itinerary in *The Mountain*.
 
 ## How to use this document
 
 - **This is canonical context**, not an executive summary. If this document contradicts the human book, the human book wins.
 - **Binding vocabulary**: terms in **bold** are canonical; do not substitute synonyms. **Agentive** ≠ **agentic** (the distinction is one of thesis and lives in *AgencyDomains*). **Postchat** names the face of communication.
 - **MUST/SHOULD conventions** in the RFC 2119 sense, used sparingly: the imperatives are design imperatives (what a system claiming to be of this species must and must not do).
-- **v1.0 status**: terms, structures, and numbering are stable from this edition; any change is announced in the book's `CHANGELOG.md`.
-- **Series**: this is Book II of the Agentive World trilogy, in five parts (so far) — *The Death of Software as We Know It* (the starting point; has its own manifesto) · **The Real-Time Enterprise** (the destination) · *AURA* (the path; has its own canonical manifesto) · *AgencyDomains* (the architecture; has its own canonical manifesto). Terms shared across the trilogy (the Nadella Line, agentive, real-time enterprise, Trust Infrastructure) are consistent between books.
+- **v2.0 status**: terms, structures, and numbering are stable from this edition; any change is announced in the book's `CHANGELOG.md`.
+- **Series**: this is Book II of the Agentive World Trilogy, in five parts: four books and a reference implementation — I *The Death of Software as We Know It* (the starting point) · II **The Real-Time Organization** (the destination) · III *AURA* (the route) · IV *AgencyDomains* (the vehicle) · A *Vergis*, the reference implementation (the keys; code). Each book has its own manifest. Shared terms (the Nadella Line, agentive, real-time organization, wingman, remit, Trust Infrastructure) keep the definition of their owning book, per the ownership map of the unified manifest.
 
 ---
 
 ## 1 · Panoramic view
 
 ```
-                 THE REAL-TIME ENTERPRISE
+                THE REAL-TIME ORGANIZATION
        the organization that stopped using people
                    as infrastructure
                           │
@@ -50,13 +50,16 @@ status: v1.0 — first edition; references stable from this version
      THE CONVERGENCE: the intelligent organization
         carbon authority · silicon transport
                  people at the edge
+                          ▼
+   THE DELEGATED AUTHORITY: the dial opens from there
+  delegated, not transferred · answering is not delegated
 ```
 
 **The founding question:** if an AI agent can answer the business question in seconds, carry each message to whoever should receive it in their version and at their moment, coordinate and pursue without tiring, and speak for its user when they are away — **what exactly do we need people to be the infrastructure for?** The book's answer: for nothing but the inertia of the previous paradigm.
 
 **The person as infrastructure** — the invisible job the era dissolves, in four forms: wire between the data and the decision · wire for messages · wire for management · perpetual guard (the always-on endpoint). The first three are intermediation (someone in the middle); the fourth is forced availability (someone on call with no shift).
 
-**The three liberations** (the first-person experience): from the tools (protects **flow**) · from the channels (protects **attention**) · from availability (protects **time**). The sequence is not skipped: the first installs the agent as interface, the second gives it the context, the third capitalizes it as representation. The faces are the liberations seen from the enterprise.
+**The three liberations** (the first-person experience): from the tools (protects **flow**) · from the channels (protects **attention**) · from availability (protects **time**). The sequence is not skipped: the first installs the agent as interface, the second gives it the context, the third capitalizes it as representation. The faces are the liberations seen from the organization.
 
 ---
 
@@ -121,7 +124,7 @@ Canonical answer to the dehumanization objection: the agent absorbs **transactio
 ## 4 · Face 3 — The General Staff (coordination without human relays)
 
 - **The managerial wire**: a huge fraction of management time is not management but mechanical coordination — status meetings, relay reports, chasing acknowledgments. **The face's question: what fraction of your organization's management time is pure information transport?** That fraction is the prize size.
-- The name comes from the Prussian corps (1806) that processed the war so that the commander could decide. The agentive **General Staff** processes, coordinates, remembers, and pursues — judgment and signature remain human.
+- The name comes from the Prussian corps (1806) that processed the war so that the commander could decide. The agentive **General Staff** processes, coordinates, remembers, and pursues; judgment and signature stay with whoever holds the command: a person, or an agent with a remit to decide.
 - **Its three mechanisms** (5–7 of the canonical inventory):
   - **Orchestrated decision** — replaces the room with a process: common **framing** → **individual consultation** → **synthesis** → **second round** if there is dissent → **final package** to the decision-maker. Everyone weighs in when they can think; nobody sees the others' positions before giving their own (**the anchoring bias disappears**). Informational and decision meetings do not get shorter: they disappear. The genuinely human ones survive.
   - **Collective memory** — a **knowledge graph** (decisions, commitments, precedents, relationships), not a searchable history. Whoever contradicts a prior decision receives the precedent; whoever joins receives the state of the world.
@@ -133,7 +136,7 @@ Canonical answer to the dehumanization objection: the agent absorbs **transactio
 
 ## 5 · Face 4 — The Watch (representation and availability)
 
-**Thesis**: the assistant and the "digital twin" are not two systems — they are **two interfaces of a single agent** that matures. The internal one mediates between the user and the systems; the external one answers to third parties on their behalf. Representation cannot be bought: **it is cultivated** — every month of mediation is the dataset of future representation. Postponing the second liberation postpones the third.
+**Thesis**: the assistant that serves and the double that represents are not two systems — they are **two interfaces of a single agent** that matures: the person's **wingman**. The internal one mediates between the user and the systems; the external one answers to third parties on their behalf. Representation cannot be bought: **it is cultivated** — every month of mediation is the dataset of future representation. Postponing the second liberation postpones the third. **Tasks** are delegated to the wingman from day one; the **word** before third parties comes with maturity.
 
 **The maturity spectrum (non-negotiable order, no skipping):**
 
@@ -142,11 +145,11 @@ Canonical answer to the dehumanization objection: the agent absorbs **transactio
 | **Assistant** | Helps within the task | The person, on every interaction |
 | **Mediator** | Takes on the full communications and coordination logistics | The person decides; the agent transports |
 | **Representative in consultation** | Answers for its user: positions, conditions, criteria | The agent informs; the final word is the person's |
-| **Representative with delegation** | Decides and executes within explicit parameters | The agent, within the framework; the person reviews and can revert |
+| **Representative with delegation** | Decides and executes within its **remit** | The wingman, within its remit; the person reviews and can revert |
 
 The mark of the mature representative is knowing **what is not its place** ("that is a commitment he made himself and would not delegate his word on").
 
-**Accountability rules:** whoever delegates answers for it — as with a subordinate. Delegation requires a prior framework: explicit limits, complete traceability of every action taken on another's behalf, escalation by default in the face of ambiguity. **Delegation without a framework isn't maturity — it's negligence with a friendly interface.** Perfect fidelity is not the goal: one hundred percent honesty about the limits is.
+**Accountability rules:** whoever delegates answers for it — as with a subordinate. Delegation requires a **remit** set in advance: explicit limits, complete traceability of every action taken on another's behalf, escalation by default in the face of ambiguity. **Delegation without a remit isn't maturity — it's negligence with a friendly interface.** The fourth stage has no ceiling of its own: it reaches as far as the remit the person sets for it, within the one she herself received. Perfect fidelity is not the goal: one hundred percent honesty about the limits is.
 
 **Privacy from your own agent:** the perimeter of what the agent knows about its user is decided by the person, not the system, and is declared in the moment — whatever is marked **"off the record"** does not enter the model the agent holds of them, *verifiably*, nor what their representative knows, says, or uses. A faithful representative is not the one that knows everything about you: it is the one that knows exactly what you decided it should know.
 
@@ -171,9 +174,11 @@ The mark of the mature representative is knowing **what is not its place** ("tha
 
 **Why flat organizations failed** (holacracy, Valve, Spotify): **they removed the routing nodes without replacing the protocol**. They took out layers; the limitation remained intact. Result: orphaned decisions, information with no addressee.
 
-**The intelligent organization does the opposite**: it removes no layer of authority — **it replaces the entire protocol**. *Transmission* layers of silicon; leadership, judgment, signature, and mentorship intact and made of carbon. What dissolves is **mechanical intermediation**: the layer that required not judgment but bandwidth, and charged for it in people. **People remain at the edge — which is where the action is** (independent convergence with Dorsey, *From Hierarchy to Intelligence*, Block, 2026).
+**The intelligent organization does the opposite**: it removes no layer of authority — **it replaces the entire protocol**. *Transmission* layers of silicon; leadership, judgment, signature, and mentorship in the organization's command. What dissolves is **mechanical intermediation**: the layer that required not judgment but bandwidth, and charged for it in people. **People remain at the edge — where authority is born and where the action is** (independent convergence with Jack Dorsey and Roelof Botha, *From Hierarchy to Intelligence*, Block, 2026).
 
-It is not a fifth face: it is what the enterprise **becomes** when the four faces operate together.
+It is not a fifth face: it is what the organization **becomes** when the four faces operate together, and the point from which the dial opens.
+
+**Delegated authority** (close of chapter 8). The rule: **authority is delegated, not transferred**; whoever delegates can review and withdraw what was delegated, and whoever receives it renders account to them. Corollaries: (a) **all the authority that consists in deciding and operating** can be delegated; (b) **whoever delegated it decides how far**: the ceiling is set by those who govern the organization (its owners and, through them, its board) and the pace by evidence. The tool is **remit**: what an agent decides on its own, how far, and in which cases it raises the decision; alongside it, the organization's policies apply. Only people **answer** before the law and before third parties; each link **renders account** to whoever delegated to it. Canonical case: a person constitutes an organization, chairs its board, and appoints an agent as general manager with a remit to run it whole; representation before the law stays with a person; the general manager delegates to other agents, and nobody delegates more than they received; the board sets the mandate, asks for account, audits, and can change the general manager's remit or remove it. The **dial** — how much an agent decides today — opens on evidence, below the ceiling; the summit is the **full real-time organization**. The General Staff's boundary still holds, as that of a role.
 
 ---
 
@@ -186,18 +191,19 @@ It is not a fifth face: it is what the enterprise **becomes** when the four face
 | **The General Staff** | wire for management | fraction of management time in transport | (it aggregates: lived by the organization) |
 | **The Watch** | perpetual guard | the hour at which the day truly ends | availability → time |
 
-**Executive agenda (canonical order):** (1) adopt the faces' measures → (2) classify your infrastructure (factory or absorber?) → (3) audit the mechanical intermediation (that fraction is the prize) → (4) deploy by mode, not by mandate → (5) diagnose maturity and terrain with *AURA* (IRIS · MOTOR · Data Canon · Wingmap · Use Cases); for the architecture, *AgencyDomains*.
+**Executive agenda (canonical order):** (1) adopt the faces' measures → (2) classify your infrastructure (factory or absorber?) → (3) audit the mechanical intermediation (that fraction is the prize) → (4) deploy by mode, not by mandate (coordination, which the whole organization lives, is decided by whoever leads it) → (5) diagnose maturity and terrain, and choose a trail, with *AURA* (IRIS · MOTOR · Data Canon · Wingmap · Use Cases · The Mountain); for the architecture, *AgencyDomains* → (6) set your agents' remit and decide how far you open the dial.
 
 ---
 
 ## 9 · Rules of use for agents (MUST)
 
-- **MUST** use the canonical names: the book is **The Real-Time Enterprise**; **Postchat** names the face of communication; the convergence is **the intelligent organization**.
+- **MUST** use the canonical names: the book is **The Real-Time Organization**; the destination is **the real-time organization**; **Postchat** names the face of communication; the convergence of the four faces is **the intelligent organization**, the point from which the dial opens; a person's agent is their **wingman**; what an agent may decide is its **remit**. "Digital twin" names models of things, never an agent.
 - **MUST** distinguish the two species: a copilot inside the channel is NOT Postchat — it is the factory with help. Do not present channel improvements as Postchat.
 - **MUST** respect the rules of the agora: do not listen except on explicit human invocation; do not incorporate anything from the agora into the organizational model unless a human brings it in.
 - **MUST** honor "off the record": whatever is declared off does not enter the user's model or their representation, verifiably.
-- **MUST** respect the order of the representation spectrum: do not offer delegation without months of prior mediation; in the face of ambiguity, escalate.
-- **MUST** respect the General Staff's boundary: prepare without deciding, remember without contracting, pursue without signing.
+- **MUST** respect the order of the representation spectrum: a wingman takes on tasks from day one, but does not speak for its person before third parties without months of prior mediation; when in doubt, escalate.
+- **MUST** respect the General Staff's boundary as that of a role: the agent that prepares decisions prepares them without making them, remembers without contracting, and pursues without signing. Only an agent given a remit to decide decides, and only within it.
+- **MUST** act only within the remit received and never delegate more than was received. Authority is delegated, not transferred: whoever delegated it can review, limit, or withdraw it, and each link renders account to them. No agent answers before the law or before third parties: people do.
 - **MUST** treat attention as a budget: interrupt only on genuine urgency; everything else waits for the briefing.
 - **SHOULD** measure in the faces' measures — time-to-answer, protected hours, transport fraction, real closing hour — not in messages processed or in *engagement*.
 - **SHOULD** present adoption as an optional, reversible mode — never as the removal of existing tools.
