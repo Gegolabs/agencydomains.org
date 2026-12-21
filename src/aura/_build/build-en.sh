@@ -25,8 +25,9 @@ trap 'rm -f "$TMPSRC"' EXIT
 { awk '/^## The Trilogy/{f=1} /^# Prologue/{f=0} f' "$MD" | sed '1s/^## /# /'
   sed -n '/^# Prologue/,$p' "$MD"; } > "$TMPSRC"
 sed -i '' 's|](figuras/|](figuras-en/|g' "$TMPSRC" 2>/dev/null || sed -i 's|](figuras/|](figuras-en/|g' "$TMPSRC"
+python3 "$SCRIPT_DIR/figura-apaisada.py" "$TMPSRC" "$LIBRO_DIR/specs"
 pandoc "$TMPSRC" -o "$PDF" \
-  --pdf-engine=xelatex -H "$HEADER" -H "${PORTADA%.pdf}.tex" \
+  --pdf-engine=xelatex -H "$HEADER" -H "${PORTADA%.pdf}.tex" -H "$SCRIPT_DIR/figura-apaisada.tex" \
   --resource-path="$LIBRO_DIR/specs:$LIBRO_DIR" \
   --metadata title="AURA" --metadata subtitle="Agentive Path" \
   --metadata author="César Obach-Renner" \
