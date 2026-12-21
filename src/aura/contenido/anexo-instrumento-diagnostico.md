@@ -38,7 +38,7 @@ Modelo **IRIS**: diez etapas, de datos fragmentados a un ecosistema de inteligen
 
 Aquí terminan los **fundamentos**. Una organización en la etapa 4 tiene su casa de datos en orden — y su explotación analítica sigue dependiendo de intermediarios técnicos.
 
-> **La frontera — el Salto Cuántico.** El paso de la etapa 4 a la 5 separa dos mundos. Hasta aquí, la **empresa en línea**: los datos están al día, y alguien tiene que mirarlos, interpretarlos y decidir. De aquí en adelante, la **empresa en tiempo real**: el sistema detecta, interpreta, decide y actúa. Es también donde **comienza a cruzarse** la **Línea Nadella** — las etapas 1 a 4 son mejores herramientas para los mismos procesos; desde la 5, los procesos mismos empiezan a transformarse.
+> **La frontera — el Salto Cuántico.** El paso de la etapa 4 a la 5 separa dos mundos. Hasta aquí, la **organización en línea**: los datos están al día, y alguien tiene que mirarlos, interpretarlos y decidir. De aquí en adelante, la **organización en tiempo real**: el sistema detecta, interpreta, decide y actúa. Es también donde **comienza a cruzarse** la **Línea Nadella** — las etapas 1 a 4 son mejores herramientas para los mismos procesos; desde la 5, los procesos mismos empiezan a transformarse.
 
 | # | Etapa | Pregunta diagnóstica |
 |:--:|---|---|
@@ -100,7 +100,7 @@ El diagnóstico no es una etapa ni un nivel: **es el par**. Ahí está el hallaz
 | **Saber alto · hacer bajo** | Dashboards impecables y decisiones embotelladas. La organización *ve* y no *actúa*: la información llega, y todavía hace falta que alguien mire, interprete y ordene. | En el eje del hacer — la gobernanza antes que la delegación. Los datos dejaron de ser la excusa. |
 | **Hacer alto · saber bajo** | Automatización ciega: procesos veloces sobre datos que nadie gobierna. Es el par que más rápido produce daño, porque escala los errores con eficiencia. | En el saber: sin la etapa 4 —definiciones únicas y gobernadas— cada proceso autónomo escala errores en lugar de resultados. |
 | **Ambos bajos** | El punto de partida honesto de la mayoría. No es mala noticia: es la única posición desde la cual se puede planificar sin autoengaño. | En los fundamentos, en paralelo — etapas 1 a 4 del saber, y en el hacer el paso del nivel 1 al 2: la gobernanza. Ningún piloto de agentes antes de eso. |
-| **Ambos altos** | Empresa en tiempo real en operación. La ventaja ya no es tecnológica: es de coordinación y de gobierno. | En la arquitectura y en la confianza — el terreno de *AgencyDomains*. |
+| **Ambos altos** | Organización en tiempo real en operación. La ventaja ya no es tecnológica: es de coordinación y de gobierno. | En la arquitectura y en la confianza — el terreno de *AgencyDomains*. |
 
 Y una lectura que conviene decir en voz alta ante el comité: **una brecha grande entre los dos ejes casi siempre nombra un problema organizacional, no técnico** — un área que compró autonomía sin gobernanza, o un equipo de datos impecable al que nadie le compró la acción.
 

@@ -21,7 +21,7 @@ estado: v1.1 — primera edición; referencias estables desde esta versión
 - **Vocabulario obligatorio**: los términos en `código` y **negrita** son canónicos. No sustituir por sinónimos. En particular: **agentivo** ≠ **agéntico** (ver §2) — la distinción es de tesis, no de estilo.
 - **Convenciones MUST/SHOULD** en sentido RFC 2119, usadas con moderación: AURA diagnostica; sus pocos imperativos son estructurales (secuencialidad de niveles, pre-condiciones bloqueantes, honestidad del ROI).
 - **Estado v1.1**: el libro está publicado como primera edición en agencydomains.org. Desde esta versión los términos, las estructuras y la numeración son estables: lo que cambie se anunciará en el `CHANGELOG.md` del libro.
-- **Serie**: AURA es el Libro III de la trilogía del Mundo Agentivo, en cinco partes (por ahora) — *La muerte del software como lo conocemos* (el punto de partida; manifiesto propio) · *La Empresa en Tiempo Real* (el destino; manifiesto propio) · **AURA** (el camino) · *AgencyDomains* (la arquitectura; manifiesto propio). Los términos compartidos (la Línea Nadella, agentivo, empresa en tiempo real, Trust Infrastructure) son consistentes entre libros.
+- **Serie**: AURA es el Libro III de la trilogía del Mundo Agentivo, en cinco partes (por ahora) — *La muerte del software como lo conocemos* (el punto de partida; manifiesto propio) · *La Organización en Tiempo Real* (el destino; manifiesto propio) · **AURA** (el camino) · *AgencyDomains* (la arquitectura; manifiesto propio). Los términos compartidos (la Línea Nadella, agentivo, organización en tiempo real, Trust Infrastructure) son consistentes entre libros.
 
 ---
 
@@ -49,10 +49,10 @@ estado: v1.1 — primera edición; referencias estables desde esta versión
 
 - **Inteligencia Organizacional** es la capacidad que se mide — el *qué*. (IRIS mide este eje: el SABER.)
 - **Automatización Organizacional** es la capacidad de ejecutar — el *quién*. (MOTOR mide este eje: el HACER.)
-- **Empresa en Tiempo Real** es el resultado organizacional de ambas capacidades maduras — el *para qué*.
+- **Organización en Tiempo Real** es el resultado organizacional de ambas capacidades maduras — el *para qué*.
 - **IA Agentiva** es el mecanismo habilitador — el *cómo*.
 
-**Declaración de visión:** las organizaciones transitan desde la **empresa en línea** — donde personas usan herramientas para acceder y entender datos — hacia la **empresa en tiempo real** — donde personas diseñan y gobiernan sistemas inteligentes que autónomamente detectan, interpretan, deciden y actúan sobre la información del negocio. AURA organiza esta transformación en dos ejes diagnósticos; juntos diagnostican la transformación completa.
+**Declaración de visión:** las organizaciones transitan desde la **organización en línea** — donde personas usan herramientas para acceder y entender datos — hacia la **organización en tiempo real** — donde personas diseñan y gobiernan sistemas inteligentes que autónomamente detectan, interpretan, deciden y actúan sobre la información del negocio. AURA organiza esta transformación en dos ejes diagnósticos; juntos diagnostican la transformación completa.
 
 ---
 
@@ -71,14 +71,14 @@ estado: v1.1 — primera edición; referencias estables desde esta versión
 
 Cuatro capas ascendentes: **DATOS** (registros crudos en sistemas) → **INFORMACIÓN** (datos con contexto y estructura) → **CONOCIMIENTO** (análisis, patrones, comprensión) → **ACCIÓN** (ejecución autónoma gobernada). La industria invirtió décadas en las dos capas inferiores; el salto información→conocimiento es dolorosamente lento y el salto conocimiento→acción prácticamente inexistente — no por la tecnología sino porque **hay humanos en el medio**.
 
-### Empresa en línea vs empresa en tiempo real
+### Organización en línea vs organización en tiempo real
 
-- **Empresa en línea**: *accede* — datos actualizados, dashboards al día — pero depende de que un humano mire, interprete y decida.
-- **Empresa en tiempo real**: *reacciona* — detecta, interpreta, decide y actúa de forma continua y autónoma.
+- **Organización en línea**: *accede* — datos actualizados, dashboards al día — pero depende de que un humano mire, interprete y decida.
+- **Organización en tiempo real**: *reacciona* — detecta, interpreta, decide y actúa de forma continua y autónoma.
 
 ### El Salto Cuántico
 
-El colapso del costo de una pregunta analítica **de semanas a segundos**. Disuelve el racionamiento de preguntas: la capacidad analítica se vuelve elástica, la iteración reemplaza a la especificación, las preguntas que nunca se hacían se hacen. Es condición habilitante de todo lo demás y la frontera entre fundamentos y empresa en tiempo real (en IRIS: salto 4→5).
+El colapso del costo de una pregunta analítica **de semanas a segundos**. Disuelve el racionamiento de preguntas: la capacidad analítica se vuelve elástica, la iteración reemplaza a la especificación, las preguntas que nunca se hacían se hacen. Es condición habilitante de todo lo demás y la frontera entre fundamentos y organización en tiempo real (en IRIS: salto 4→5).
 
 ### El ciclo de inteligencia continua
 
@@ -100,7 +100,7 @@ El cambio crítico: el paso de recomendación a acción ya no espera a un humano
 
 ### Coexistencia evolutiva
 
-Principio fundamental de AURA: **cada etapa/nivel no invalida al anterior — lo subsume.** El data warehouse no muere: se integra como fuente que los agentes consumen. La empresa en línea no desaparece: se convierte en el cimiento de la empresa en tiempo real. La transformación es un modelo híbrido donde cambia la proporción, no una demolición.
+Principio fundamental de AURA: **cada etapa/nivel no invalida al anterior — lo subsume.** El data warehouse no muere: se integra como fuente que los agentes consumen. La organización en línea no desaparece: se convierte en el cimiento de la organización en tiempo real. La transformación es un modelo híbrido donde cambia la proporción, no una demolición.
 
 ---
 
@@ -116,24 +116,24 @@ Principio fundamental de AURA: **cada etapa/nivel no invalida al anterior — lo
 | 2 | **Sistematizada** | Captura ordenada en sistemas definidos | *¿Hay un sistema definido para capturar las transacciones clave del negocio, con reglas de registro consistentes?* |
 | 3 | **Centralizada** | Repositorio central con BI clásico | *¿Existe un data warehouse centralizado con dashboards que los usuarios de negocio consultan regularmente?* |
 | 4 | **Modelada** | Capa semántica y definiciones gobernadas | *¿Las métricas clave del negocio tienen una definición única y gobernada que toda la organización comparte?* |
-| 5 | **Accesible** | Acceso libre bajo demanda · inicio de empresa en tiempo real | *¿Un gerente puede obtener una respuesta analítica que no estaba pre-construida en un dashboard, en minutos en lugar de semanas?* |
+| 5 | **Accesible** | Acceso libre bajo demanda · inicio de organización en tiempo real | *¿Un gerente puede obtener una respuesta analítica que no estaba pre-construida en un dashboard, en minutos en lugar de semanas?* |
 | 6 | **Contextual** | Información contextual y adaptativa | *¿El sistema es capaz de cruzar fuentes y enriquecer una respuesta con contexto relevante que el usuario no pidió explícitamente?* |
 | 7 | **Proactiva** | La información busca al usuario | *¿Los responsables de negocio reciben información relevante antes de pedirla, con contexto suficiente para actuar?* |
 | 8 | **Bidireccional** | Acción autónoma gobernada | *¿Existen agentes que ejecutan acciones operativas autónomamente con trazabilidad, dentro de reglas que los humanos definen y supervisan?* |
 | 9 | **Coordinada** | Coordinación cross-domain | *¿Los agentes de diferentes áreas del negocio se comunican entre sí para coordinar acciones con información consistente?* |
-| 10 | **Orquestada** | Ecosistema auto-gestionado · empresa en tiempo real plena | *¿El ecosistema de información evoluciona autónomamente — identificando gaps, mejorando modelos, y optimizando flujos — con supervisión humana solo a nivel estratégico?* |
+| 10 | **Orquestada** | Ecosistema auto-gestionado · organización en tiempo real plena | *¿El ecosistema de información evoluciona autónomamente — identificando gaps, mejorando modelos, y optimizando flujos — con supervisión humana solo a nivel estratégico?* |
 
 ### Los 5 niveles y el mapeo a la Pirámide
 
 | Nivel | Etapas | Capa de la Pirámide | Trayectoria |
 |---|---|---|---|
-| **I · Fundacional** | 1–2 | DATOS | Fundamentos (empresa en línea) |
-| **II · Estructurada** | 3–4 | INFORMACIÓN | Fundamentos (empresa en línea) |
-| **III · Dinámica** | 5–6 | CONOCIMIENTO | Empresa en tiempo real |
-| **IV · Activa** | 7–8 | ACCIÓN | Empresa en tiempo real |
-| **V · Inteligente** | 9–10 | ACCIÓN | Empresa en tiempo real |
+| **I · Fundacional** | 1–2 | DATOS | Fundamentos (organización en línea) |
+| **II · Estructurada** | 3–4 | INFORMACIÓN | Fundamentos (organización en línea) |
+| **III · Dinámica** | 5–6 | CONOCIMIENTO | Organización en tiempo real |
+| **IV · Activa** | 7–8 | ACCIÓN | Organización en tiempo real |
+| **V · Inteligente** | 9–10 | ACCIÓN | Organización en tiempo real |
 
-**El Salto Cuántico es el salto 4→5** — la frontera entre fundamentos y empresa en tiempo real. Las fronteras de nivel son los saltos 2→3, 4→5, 6→7 y 8→9. Los tres saltos de mayor magnitud (Medio-Alto) son 4→5 (democratización del acceso), 7→8 (acción autónoma) y 9→10 (auto-gestión del ecosistema).
+**El Salto Cuántico es el salto 4→5** — la frontera entre fundamentos y organización en tiempo real. Las fronteras de nivel son los saltos 2→3, 4→5, 6→7 y 8→9. Los tres saltos de mayor magnitud (Medio-Alto) son 4→5 (democratización del acceso), 7→8 (acción autónoma) y 9→10 (auto-gestión del ecosistema).
 
 ### Las 6 dimensiones de evaluación
 
@@ -218,7 +218,7 @@ IRIS y MOTOR son **ortogonales**: una organización puede estar alta en uno y ba
 - **Sabe todo, hace manual** (IRIS alto, MOTOR bajo): dashboards impecables, decisiones embotelladas.
 - **No sabe, pero automatiza a ciegas** (MOTOR alto, IRIS bajo): velocidad sin dirección — el cuadrante de riesgo.
 - **No sabe, no hace**: el punto de partida.
-- **Sabe todo y ejecuta solo**: el destino — la empresa en tiempo real gobernada por personas.
+- **Sabe todo y ejecuta solo**: el destino — la organización en tiempo real gobernada por personas.
 
 **Un diagnóstico AURA completo tiene tres componentes:** posición IRIS + posición MOTOR + mix de prioridad Citizen/City/DUAL para el roadmap (§8).
 
@@ -374,9 +374,9 @@ Nació en gobierno local pero es genérico (banca: cliente/compliance; salud: pa
 - **Data Fabric** — capa de integración con metadatos activos, transformación inferida y capa semántica; el sostén técnico que la era agentiva potencia.
 - **Data Mesh** — patrón de Dehghani (2019–2022): ownership por dominio, datos como producto, plataforma self-serve, gobierno federado. Data Canon no lo refuta: lo datea.
 - **Digital Twin (DT)** — modelo digital sincronizado de un sistema, organización o ecosistema. Indicador transversal de madurez MOTOR: **Descriptivo** (N4) → **Predictivo/Prescriptivo** (N5) → **Organizacional** (N6) → **del Ecosistema** (N7).
-- **El Salto Cuántico** — colapso del costo de la pregunta analítica de semanas a segundos. En IRIS, el salto 4→5: frontera entre fundamentos y empresa en tiempo real.
-- **Empresa en línea** — accede a información actualizada pero depende de humanos para interpretar y actuar.
-- **Empresa en tiempo real** — detecta, interpreta, decide y actúa de forma continua y autónoma, con gobernanza humana.
+- **El Salto Cuántico** — colapso del costo de la pregunta analítica de semanas a segundos. En IRIS, el salto 4→5: frontera entre fundamentos y organización en tiempo real.
+- **Organización en línea** — accede a información actualizada pero depende de humanos para interpretar y actuar.
+- **Organización en tiempo real** — detecta, interpreta, decide y actúa de forma continua y autónoma, con gobernanza humana.
 - **Era agentiva** — estado del arte en que sistemas de IA ejecutan autónomamente mapeo de esquemas, resolución de entidades, transformación y mantenimiento de pipelines a escala impracticable para equipos humanos.
 - **Estándar-mosaico** — el estándar corporativo ensamblado: estándares externos por capa + modelo propio para el core que ningún cuerpo cubre.
 - **Grupos federados de conformidad** — red de grupos ligeros, uno por dominio/capa, ligados a su foro de estándares: triaje de brechas, enlace río arriba, modelado del dato propietario no agency-crítico.
@@ -406,7 +406,7 @@ Nació en gobierno local pero es genérico (banca: cliente/compliance; salud: pa
 ## 10 · Relación con la trilogía
 
 - ***AgencyDomains* — la arquitectura** (Libro IV del mapa, publicado en agencydomains.org): las primitivas, las capas, la Trust Infrastructure del destino. Tiene su propio manifiesto canónico para agentes; ante términos arquitectónicos (AgencyDomain, Botlet, Capability, Faceta), ese manifiesto manda.
-- ***La Empresa en Tiempo Real* — el destino** (Libro II): cómo se ve el mundo cuando la transición quedó atrás, contado en sus cuatro caras — El salto cuántico · Postchat · El Estado Mayor · La guardia.
+- ***La Organización en Tiempo Real* — el destino** (Libro II): cómo se ve el mundo cuando la transición quedó atrás, contado en sus cuatro caras — El salto cuántico · Postchat · El Estado Mayor · La guardia.
 - ***AURA* — el camino** (este libro): dónde está parada la organización, qué trayectoria tiene por delante, en qué orden recorrerla y con qué instrumentos.
 
 Regla de lectura cruzada: AURA diagnostica y prepara; AgencyDomains especifica el destino. Una organización madura en ambos ejes de AURA termina operando la arquitectura que AgencyDomains describe.

@@ -21,7 +21,7 @@ Las voces más disruptivas de la industria apuestan por el mundo agentivo. Satya
 
 **La transformación que este libro recorre se sitúa en el horizonte agentivo.** Para navegar esa transformación, ultraBASE ha desarrollado **AURA** — una arquitectura empresarial agentiva que organiza la transformación en dos ejes de madurez complementarios:
 
-**IRIS** (Modelo de Madurez de Inteligencia Organizacional) mide el eje **SABER** — la trayectoria de una organización desde datos fragmentados hasta un ecosistema de inteligencia auto-gestionado. Desde la empresa en línea — que accede a información actualizada pero depende de humanos para actuar — hasta la empresa en tiempo real — donde sistemas inteligentes detectan, interpretan, deciden y actúan autónomamente.
+**IRIS** (Modelo de Madurez de Inteligencia Organizacional) mide el eje **SABER** — la trayectoria de una organización desde datos fragmentados hasta un ecosistema de inteligencia auto-gestionado. Desde la organización en línea — que accede a información actualizada pero depende de humanos para actuar — hasta la organización en tiempo real — donde sistemas inteligentes detectan, interpretan, deciden y actúan autónomamente.
 
 **MOTOR** (Modelo de Madurez de Automatización Organizacional) mide el eje **HACER** — la trayectoria desde procesos ejecutados por humanos hasta ejecución autónoma orquestada mediante agentes de IA.
 
@@ -67,7 +67,7 @@ Durante 30 años, el paradigma de gestión de información fue **"personas van h
 
 Como lo describe [Tellius](https://www.tellius.com/resources/blog/agentic-analytics-explained-from-questions-to-autonomous-action): *"Dashboards still tell you what happened, but rarely why — and never what to do next."* [Superwise](https://superwise.ai/blog/ai-agents-beyond-dashboards/) lo plantea de forma directa: la industria se está moviendo "beyond dashboards" porque *"BI was built for a slower business environment — that assumption no longer holds true."*
 
-La IA agentiva invierte ese flujo: **"la inteligencia va hacia las personas — y actúa en su nombre."** Un sistema de agentes monitorea, interpreta, decide y ejecuta dentro de los límites que la organización ha definido, y escala al humano solo cuando corresponde. Esta inversión marca la frontera entre dos tipos de organización fundamentalmente distintos — la **empresa en línea** y la **empresa en tiempo real** — la misma distinción que más abajo se fija sobre el ciclo de inteligencia continua (Percibir → Interpretar → Decidir → Actuar → Aprender).
+La IA agentiva invierte ese flujo: **"la inteligencia va hacia las personas — y actúa en su nombre."** Un sistema de agentes monitorea, interpreta, decide y ejecuta dentro de los límites que la organización ha definido, y escala al humano solo cuando corresponde. Esta inversión marca la frontera entre dos tipos de organización fundamentalmente distintos — la **organización en línea** y la **organización en tiempo real** — la misma distinción que más abajo se fija sobre el ciclo de inteligencia continua (Percibir → Interpretar → Decidir → Actuar → Aprender).
 
 [Tableau](https://www.tableau.com/agentic-analytics) lo articula como el paso de BI tradicional a "agentic analytics", donde la IA no solo visualiza datos sino que los activa. [Cube](https://cube.dev/blog/why-agentic-analytics-is-the-new-modern-analytics) lo declara abiertamente: *"The modern data stack is beginning to show its age."* [BCG](https://www.bcg.com/publications/2025/agentic-ai-industrial-goods-driving-change) lo lleva al plano operativo, describiendo cómo la IA agentiva orquesta acciones en toda la cadena de valor, "closing the loop between insight and execution."
 
@@ -217,10 +217,10 @@ La escala del problema es significativa: según [MindStudio](https://www.mindstu
 
 ## AURA: El Mapa del Camino
 
-### Empresa en línea vs. empresa en tiempo real
-Las secciones anteriores dejaron planteada la distinción; conviene ahora fijarla como el eje de la trayectoria: la **empresa en línea** *accede* — datos actualizados, dashboards al día — pero depende de que un humano mire, interprete y decida; la **empresa en tiempo real** *reacciona*: opera el ciclo de inteligencia continua completo, sin esperar a nadie.
+### Organización en línea vs. organización en tiempo real
+Las secciones anteriores dejaron planteada la distinción; conviene ahora fijarla como el eje de la trayectoria: la **organización en línea** *accede* — datos actualizados, dashboards al día — pero depende de que un humano mire, interprete y decida; la **organización en tiempo real** *reacciona*: opera el ciclo de inteligencia continua completo, sin esperar a nadie.
 
-IRIS mapea esta trayectoria: las etapas 1–4 construyen los **fundamentos** — la infraestructura de la empresa en línea; las etapas 5–10 construyen la **empresa en tiempo real**. **El Salto Cuántico** — el colapso del costo de la pregunta analítica — es la frontera entre ambas trayectorias.
+IRIS mapea esta trayectoria: las etapas 1–4 construyen los **fundamentos** — la infraestructura de la organización en línea; las etapas 5–10 construyen la **organización en tiempo real**. **El Salto Cuántico** — el colapso del costo de la pregunta analítica — es la frontera entre ambas trayectorias.
 
 Y La Línea Nadella se mapea naturalmente a esta trayectoria: los fundamentos (etapas 1–4) son inherentemente agénticos — se construyen con herramientas y copilotos. A partir de la Etapa 5, la organización se vuelve progresivamente agentiva — los agentes detectan, interpretan y actúan autónomamente.
 
@@ -230,7 +230,7 @@ Cuatro conceptos convergen en AURA:
 
 **Inteligencia Organizacional** es la capacidad que se mide — el *qué*. (IRIS mide este eje: el SABER.)
 **Automatización Organizacional** es la capacidad de ejecutar — el *quién*. (MOTOR mide este eje: el HACER.)
-**Empresa en Tiempo Real** es el resultado organizacional de ambas capacidades maduras — el *para qué*.
+**Organización en Tiempo Real** es el resultado organizacional de ambas capacidades maduras — el *para qué*.
 **IA Agentiva** es el mecanismo habilitador que hace posible la transformación — el *cómo*.
 
 AURA es la arquitectura que unifica estos cuatro conceptos en un marco de referencia accionable.
@@ -251,7 +251,7 @@ La realidad, mientras dura la transición, es un **modelo híbrido** donde la in
 
 Lo que cambia es la proporción. En las etapas tempranas, el 90% es infraestructura estática y el agente es un asistente puntual. En las etapas avanzadas, el agente orquesta la mayor parte de las operaciones analíticas y la infraestructura estática se convierte en una fuente de datos más — robusta y gobernada, pero consumida por agentes, no por humanos.
 
-Esta coexistencia evolutiva es un principio fundamental de AURA y tiene una implicancia directa para IRIS: **cada nivel no invalida al anterior, sino que lo subsume.** Una organización en el Nivel IV de IRIS (etapas 7–8) no tiró de golpe su data warehouse — lo integró en un fabric semántico que agentes consumen autónomamente, y también lo reemplazará. La empresa en línea no desaparece cuando emerge la empresa en tiempo real — se convierte en su cimiento.
+Esta coexistencia evolutiva es un principio fundamental de AURA y tiene una implicancia directa para IRIS: **cada nivel no invalida al anterior, sino que lo subsume.** Una organización en el Nivel IV de IRIS (etapas 7–8) no tiró de golpe su data warehouse — lo integró en un fabric semántico que agentes consumen autónomamente, y también lo reemplazará. La organización en línea no desaparece cuando emerge la organización en tiempo real — se convierte en su cimiento.
 
 ### Dimensiones de AURA
 | Dimensión | Trayectoria de transformación |
@@ -263,7 +263,7 @@ Esta coexistencia evolutiva es un principio fundamental de AURA y tiene una impl
 | **Modelo Operativo** | Centros de competencia de datos → fábricas de agentes → orquestación de ecosistemas |
 | **Valor de Negocio** | Insights para decidir → acciones autónomas con supervisión → negocio auto-optimizante |
 
-Cada dimensión progresa a través de la Pirámide del Valor: desde organizaciones enfocadas en la capa de Datos (acumular y estructurar), pasando por Información (contextualizar y visualizar), luego Conocimiento (analizar y comprender en tiempo real), hasta Acción (ejecutar autónomamente dentro de marcos gobernados). Esta progresión marca el camino de los fundamentos (empresa en línea) a la empresa en tiempo real — la trayectoria que IRIS operacionaliza en sus 10 etapas, complementada por MOTOR que mide el grado de automatización de los procesos que ejecutan esa acción.
+Cada dimensión progresa a través de la Pirámide del Valor: desde organizaciones enfocadas en la capa de Datos (acumular y estructurar), pasando por Información (contextualizar y visualizar), luego Conocimiento (analizar y comprender en tiempo real), hasta Acción (ejecutar autónomamente dentro de marcos gobernados). Esta progresión marca el camino de los fundamentos (organización en línea) a la organización en tiempo real — la trayectoria que IRIS operacionaliza en sus 10 etapas, complementada por MOTOR que mide el grado de automatización de los procesos que ejecutan esa acción.
 
 ## Fuentes Principales
 | Fuente | Tema | Link |

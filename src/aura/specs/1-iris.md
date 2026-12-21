@@ -39,20 +39,20 @@ Por eso hablamos de **inteligencia organizacional**: no se trata de qué tan bie
 El término que da nombre al eje quedó establecido en la Introducción: inteligencia organizacional es lo que se mide cuando el alcance cubre las cuatro capas de la Pirámide del Valor — no solo gestionar datos, sino generar conocimiento y actuar sobre él de forma continua y autónoma. IRIS operacionaliza esa capacidad, etapa por etapa.
 /libro -->
 
-### Empresa en Línea vs. Empresa en Tiempo Real
+### Organización en Línea vs. Organización en Tiempo Real
 
 <!-- standalone -->
 La distinción entre *acceder* a información en tiempo real y *reaccionar* en tiempo real es central para entender la trayectoria que este modelo mide.
 
-Una **empresa en línea** tiene sus datos actualizados, sus dashboards al día, su información accesible — pero depende de que un humano mire, interprete y decida. Una **empresa en tiempo real** no solo accede: detecta, interpreta, decide y actúa — de forma continua y autónoma.
+Una **organización en línea** tiene sus datos actualizados, sus dashboards al día, su información accesible — pero depende de que un humano mire, interprete y decida. Una **organización en tiempo real** no solo accede: detecta, interpreta, decide y actúa — de forma continua y autónoma.
 <!-- /standalone -->
 <!-- libro
-Recordando la distinción que la Introducción estableció — la empresa en línea accede; la empresa en tiempo real actúa — el modelo la operacionaliza así:
+Recordando la distinción que la Introducción estableció — la organización en línea accede; la organización en tiempo real actúa — el modelo la operacionaliza así:
 /libro -->
 
 Las etapas 1–4 del modelo construyen los **fundamentos**: desde datos fragmentados hasta un modelo semántico gobernado. La Etapa 4 (Modelada) completa la infraestructura de datos — integración, definiciones compartidas, gobernanza formal — pero la explotación analítica sigue dependiendo de intermediarios técnicos.
 
-Las etapas 5–10 construyen la **empresa en tiempo real**: desde acceso democrático sin intermediarios, pasando por información contextual y proactiva, sistemas que anticipan y actúan, hasta un ecosistema de inteligencia auto-gestionado. La Etapa 5 (Accesible) es donde el paradigma cambia — cualquier persona obtiene respuestas sin intermediarios — y la Etapa 10 (Orquestada) representa la empresa en tiempo real plena.
+Las etapas 5–10 construyen la **organización en tiempo real**: desde acceso democrático sin intermediarios, pasando por información contextual y proactiva, sistemas que anticipan y actúan, hasta un ecosistema de inteligencia auto-gestionado. La Etapa 5 (Accesible) es donde el paradigma cambia — cualquier persona obtiene respuestas sin intermediarios — y la Etapa 10 (Orquestada) representa la organización en tiempo real plena.
 
 **El Salto Cuántico** (salto 4→5) es la frontera entre ambos mundos. Y La Línea Nadella se mapea naturalmente: los fundamentos (1–4) son inherentemente agénticos — mejores herramientas para los mismos procesos. A partir de la Etapa 5, la trayectoria cruza progresivamente hacia lo agentivo — los procesos mismos se transforman.
 
@@ -63,11 +63,11 @@ Este modelo mide la trayectoria de una organización desde datos fragmentados ha
 
 **Inteligencia Organizacional** es la capacidad que se mide — el *qué*.
 **Automatización Organizacional** es la capacidad de ejecutar — el *quién* (la mide MOTOR, el modelo hermano).
-**Empresa en Tiempo Real** es el resultado organizacional de ambas capacidades maduras — el *para qué*.
+**Organización en Tiempo Real** es el resultado organizacional de ambas capacidades maduras — el *para qué*.
 **IA Agentiva** es el mecanismo habilitador que hace posible la transformación — el *cómo*.
 <!-- /standalone -->
 <!-- libro
-La convergencia de los cuatro conceptos — inteligencia organizacional, automatización organizacional, empresa en tiempo real e IA agentiva — quedó trazada en la Introducción; IRIS mide el primero.
+La convergencia de los cuatro conceptos — inteligencia organizacional, automatización organizacional, organización en tiempo real e IA agentiva — quedó trazada en la Introducción; IRIS mide el primero.
 /libro -->
 
 <!-- standalone -->
@@ -103,7 +103,7 @@ Esta decisión de diseño es intencional: el estado del arte en IA evoluciona a 
 
 El modelo evalúa la madurez de inteligencia organizacional a través de **10 etapas** que representan estadios progresivos en la capacidad de la organización de transformar datos en acción.
 
-Las etapas 1–4 construyen los **fundamentos** (empresa en línea); las etapas 5–10 construyen la **empresa en tiempo real**. Las 10 etapas se agrupan en **5 niveles** que ofrecen una vista simplificada para comunicación ejecutiva.
+Las etapas 1–4 construyen los **fundamentos** (organización en línea); las etapas 5–10 construyen la **organización en tiempo real**. Las 10 etapas se agrupan en **5 niveles** que ofrecen una vista simplificada para comunicación ejecutiva.
 
 ![El mapa IRIS — 10 etapas, 5 niveles, el mapeo a la Pirámide del Valor y El Salto Cuántico](figuras/a04-iris-mapa.png)
 
@@ -225,7 +225,7 @@ La Etapa 5 es el primer estado de la **organización en tiempo real** — el pri
 
 El valor se concentra en la capa de **CONOCIMIENTO** de la Pirámide del Valor — comprensión, patrones, análisis en tiempo real.
 
-**Salto 4→5 · Frontera de nivel (Estructurada → Dinámica) — El Salto Cuántico:** Este es el salto que cambia el paradigma. Representa la transición de un paradigma donde la información solo existe si alguien la pre-construyó a un paradigma donde se genera en tiempo real a partir de la necesidad. Es el punto donde el costo de una pregunta analítica colapsa de semanas a segundos. Esta es la frontera entre los **fundamentos** (empresa en línea) y la **empresa en tiempo real** — donde la IA agentiva habilita un cambio cualitativo en la relación entre la organización y su información.
+**Salto 4→5 · Frontera de nivel (Estructurada → Dinámica) — El Salto Cuántico:** Este es el salto que cambia el paradigma. Representa la transición de un paradigma donde la información solo existe si alguien la pre-construyó a un paradigma donde se genera en tiempo real a partir de la necesidad. Es el punto donde el costo de una pregunta analítica colapsa de semanas a segundos. Esta es la frontera entre los **fundamentos** (organización en línea) y la **organización en tiempo real** — donde la IA agentiva habilita un cambio cualitativo en la relación entre la organización y su información.
 
 **Características observables:**
 
@@ -244,7 +244,7 @@ El valor se concentra en la capa de **CONOCIMIENTO** de la Pirámide del Valor �
 
 **Flujo de información:** La información se adapta al contexto y fluye de forma diferente según quién la necesita, cuándo y para qué.
 
-La Etapa 6 profundiza la empresa en tiempo real: ya no se trata solo de que la información esté disponible, sino de que el sistema *entienda* lo que la información significa en cada contexto.
+La Etapa 6 profundiza la organización en tiempo real: ya no se trata solo de que la información esté disponible, sino de que el sistema *entienda* lo que la información significa en cada contexto.
 
 Más allá de solo responder preguntas, la información se vuelve contextual y adaptativa. El mismo dato se presenta de forma diferente según el rol, el momento del ciclo de negocio, o la decisión que se está tomando. Los análisis no son estáticos — evolucionan, incorporan nuevas fuentes, y se ajustan a las necesidades cambiantes.
 
@@ -323,7 +323,7 @@ La clave de esta etapa no es la sofisticación de IA — es la **integración de
 
 El valor se concentra en la capa de **ACCIÓN** de la Pirámide del Valor — ejecución autónoma gobernada a escala organizacional.
 
-**Salto 8→9 · Frontera de nivel (Activa → Inteligente):** Es donde la inteligencia organizacional alcanza escala sistémica: los agentes que operaban en dominios independientes se coordinan entre sí. La información fluye a través de toda la organización, habilitando optimización cruzada. La empresa en tiempo real deja de ser una capacidad departamental para convertirse en una capacidad organizacional.
+**Salto 8→9 · Frontera de nivel (Activa → Inteligente):** Es donde la inteligencia organizacional alcanza escala sistémica: los agentes que operaban en dominios independientes se coordinan entre sí. La información fluye a través de toda la organización, habilitando optimización cruzada. La organización en tiempo real deja de ser una capacidad departamental para convertirse en una capacidad organizacional.
 
 **Características observables:**
 
@@ -344,7 +344,7 @@ El valor se concentra en la capa de **ACCIÓN** de la Pirámide del Valor — ej
 
 La etapa final representa un ecosistema de información que opera como un organismo inteligente. No solo los agentes operativos se coordinan entre sí — el sistema mismo optimiza sus propias capacidades: identifica gaps en la cobertura de datos, sugiere nuevos modelos semánticos, detecta ineficiencias en los flujos de información, y evoluciona su propia arquitectura dentro de marcos gobernados.
 
-La supervisión humana se eleva al plano estratégico: definir la dirección, los valores y los límites del ecosistema. Las decisiones tácticas y operativas fluyen autónomamente. La organización no "gestiona información" — es un organismo inteligente donde el conocimiento fluye, se genera y se actúa de forma continua. Es la **empresa en tiempo real** en su expresión plena: inteligencia organizacional operando a máxima capacidad. *La Montaña* toma esta etapa como su cumbre: la organización en tiempo real, que empieza en la Etapa 5, es plena aquí.
+La supervisión humana se eleva al plano estratégico: definir la dirección, los valores y los límites del ecosistema. Las decisiones tácticas y operativas fluyen autónomamente. La organización no "gestiona información" — es un organismo inteligente donde el conocimiento fluye, se genera y se actúa de forma continua. Es la **organización en tiempo real** en su expresión plena: inteligencia organizacional operando a máxima capacidad. *La Montaña* toma esta etapa como su cumbre: la organización en tiempo real, que empieza en la Etapa 5, es plena aquí.
 
 **Salto 9→10:** El sistema pasa de coordinarse a auto-gestionarse — evolucionando de forma autónoma dentro de marcos estratégicos.
 
@@ -378,12 +378,12 @@ Un principio de diseño del modelo es que los 9 saltos entre etapas representen 
 
 Los tres saltos marcados como **Medio-Alto** (4→5, 7→8, 9→10) corresponden a las transiciones más transformadoras: la democratización del acceso, la habilitación de acción autónoma, y la auto-gestión del ecosistema. Esta ligera asimetría es inherente a la naturaleza de la transformación — no todos los cambios son iguales, pero ningún salto es desproporcionadamente mayor que los demás.
 
-Los saltos 1→2 a 3→4 construyen los **fundamentos** de la empresa en línea. Los saltos 4→5 a 9→10 construyen la **empresa en tiempo real**. El Salto Cuántico (4→5) es la frontera entre ambas trayectorias.
+Los saltos 1→2 a 3→4 construyen los **fundamentos** de la organización en línea. Los saltos 4→5 a 9→10 construyen la **organización en tiempo real**. El Salto Cuántico (4→5) es la frontera entre ambas trayectorias.
 
 <!-- pagebreak -->
 ## Los 5 Niveles · Vista Simplificada
 
-Para comunicación ejecutiva y diagnóstico de alto nivel, las 10 etapas se agrupan en **5 niveles** que representan estadios cualitativamente distintos de inteligencia organizacional. Los niveles I–II corresponden a los **fundamentos** (empresa en línea); los niveles III–V corresponden a la **empresa en tiempo real**. La composición completa — etapas, niveles y mapeo a la Pirámide del Valor — es la del mapa IRIS presentado en «Estructura del Modelo».
+Para comunicación ejecutiva y diagnóstico de alto nivel, las 10 etapas se agrupan en **5 niveles** que representan estadios cualitativamente distintos de inteligencia organizacional. Los niveles I–II corresponden a los **fundamentos** (organización en línea); los niveles III–V corresponden a la **organización en tiempo real**. La composición completa — etapas, niveles y mapeo a la Pirámide del Valor — es la del mapa IRIS presentado en «Estructura del Modelo».
 
 ### Dimensiones de Evaluación por Nivel
 
@@ -404,7 +404,7 @@ Para comunicación ejecutiva y diagnóstico de alto nivel, las 10 etapas se agru
 
 **Para comunicación ejecutiva:** Usa los 5 niveles para conversaciones estratégicas ("estamos en nivel Estructurada, avanzando hacia Dinámica"). Usa las 10 etapas para diagnóstico táctico y seguimiento de progreso ("estamos en Etapa 4, el siguiente paso es democratizar el acceso").
 
-**Para entender la trayectoria:** Las etapas 1–4 construyen los fundamentos — la infraestructura de datos, gobernanza y semántica de negocio. Las etapas 5–10 construyen la empresa en tiempo real — desde acceso democrático hasta reacción autónoma orquestada. Identificar en qué lado de El Salto Cuántico se encuentra la organización es el primer diagnóstico estratégico: ¿están construyendo los fundamentos, o ya están transformando la forma en que operan con su información?
+**Para entender la trayectoria:** Las etapas 1–4 construyen los fundamentos — la infraestructura de datos, gobernanza y semántica de negocio. Las etapas 5–10 construyen la organización en tiempo real — desde acceso democrático hasta reacción autónoma orquestada. Identificar en qué lado de El Salto Cuántico se encuentra la organización es el primer diagnóstico estratégico: ¿están construyendo los fundamentos, o ya están transformando la forma en que operan con su información?
 
 ## Vista Rápida: Las 10 Etapas
 
@@ -416,12 +416,12 @@ Para comunicación ejecutiva y diagnóstico de alto nivel, las 10 etapas se agru
 | 2 | Sistematizada | Captura ordenada en sistemas definidos | Los datos se registran consistentemente pero se explotan manualmente |
 | 3 | Centralizada | Repositorio central con BI clásico | Datos consolidados → dashboards predefinidos → usuarios consumen |
 | 4 | Modelada | Capa semántica y definiciones gobernadas | Datos modelados con significado de negocio; análisis dentro del universo pre-construido |
-| 5 | Accesible | Acceso libre bajo demanda · inicio de empresa en tiempo real | Cualquiera pregunta, el sistema responde — sin intermediarios |
+| 5 | Accesible | Acceso libre bajo demanda · inicio de organización en tiempo real | Cualquiera pregunta, el sistema responde — sin intermediarios |
 | 6 | Contextual | Información contextual y adaptativa | La información se adapta al contexto; cruza fuentes; enriquece respuestas |
 | 7 | Proactiva | La información busca al usuario | Monitoreo continuo → detección → alerta contextualizada → humano decide |
 | 8 | Bidireccional | Acción autónoma gobernada | Agentes ejecutan acciones dentro de reglas; humanos supervisan resultados |
 | 9 | Coordinada | Coordinación cross-domain | Agentes de distintos dominios se comunican y optimizan entre sí |
-| 10 | Orquestada | Ecosistema auto-gestionado · empresa en tiempo real plena | El sistema evoluciona autónomamente; supervisión humana estratégica |
+| 10 | Orquestada | Ecosistema auto-gestionado · organización en tiempo real plena | El sistema evoluciona autónomamente; supervisión humana estratégica |
 
 ## Referencia Cruzada
 
@@ -433,5 +433,5 @@ La transformación descrita en la *Visión de AURA — Arquitectura Unificada de
 <!-- libro
 La Introducción de este libro provee el marco conceptual que ambos modelos operacionalizan.
 /libro -->
-Los conceptos fundamentales — la Pirámide del Valor, El Salto Cuántico, los Tres Ejes de Cambio, el Ciclo de Inteligencia Continua, y la distinción entre empresa en línea y empresa en tiempo real — son el cimiento compartido.
+Los conceptos fundamentales — la Pirámide del Valor, El Salto Cuántico, los Tres Ejes de Cambio, el Ciclo de Inteligencia Continua, y la distinción entre organización en línea y organización en tiempo real — son el cimiento compartido.
 
