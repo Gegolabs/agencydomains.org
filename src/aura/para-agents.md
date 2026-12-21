@@ -374,7 +374,7 @@ It answers the fourth question of the path: **which way do I climb?** Thesis: **
 | People | **Delegation** | Each person delegates to their wingman | Wingworking · MOTOR 2→3 |
 | Systems | **Factory** | Agents forge, with no people on the line, the pieces they work with | *The Death of Software as We Know It* · *AgencyDomains* |
 | Data | **Knowledge** | The organization asks and an agent answers | Data Canon · IRIS 4→5 |
-| Government | **Coordination** | Who decides what, and the commitments | The General Staff of *The Real-Time Organization* |
+| Governance | **Coordination** | Who decides what, and the commitments | The General Staff of *The Real-Time Organization* |
 | Processes | **Lookout** | The real work, in view | Wingmap, passive mode |
 
 A refuge is a capability left standing, not a maturity level. At each refuge you stay as long as you need, and at the first one, in depth.
@@ -389,7 +389,7 @@ A refuge is a capability left standing, not a maturity level. At each refuge you
 | “Bureaucracy weighs on us” | Coordination → Lookout → Delegation → Factory → Knowledge | The radical one |
 | “Everyone their own way” | Lookout → Delegation → Factory → Knowledge → Coordination | The discreet one |
 
-The trail is chosen **by context and not by ideology**; if the organization recognizes itself in two pains, the one that hurts whoever decides most weighs more. Only the government trail starts by mandate; whatever touches each person's work is rolled out by mode. Whoever sets out delegating builds the Lookout before the high camp: it is postponed, not skipped.
+The trail is chosen **by context and not by ideology**; if the organization recognizes itself in two pains, the one that hurts whoever decides most weighs more. Only the governance trail starts by mandate; whatever touches each person's work is rolled out by mode. Whoever sets out delegating builds the Lookout before the high camp: it is postponed, not skipped.
 
 ### Rules (MUST)
 

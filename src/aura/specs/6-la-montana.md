@@ -319,9 +319,9 @@ El gobierno de una organización así no hay que inventarlo. Existe desde hace m
 
 Una persona constituye una organización y preside su junta. Nombra gerente general a un agente y le fija sus atribuciones: operar la organización completa. La representación ante la ley queda en una persona, como cada país lo exija. Ese agente delega a su vez en otros — uno lleva las finanzas, otro la operación, otro la relación con los clientes —, cada uno con atribuciones que no exceden las de quien se las dio. La junta hace lo que hace toda junta: fija el mandato, pide cuentas, audita, y puede cambiar las atribuciones del gerente o removerlo.
 
-En ese caso están los dos corolarios. Lo operativo se delegó entero, y la perilla sigue en manos de quien constituyó la organización. La delegación va en cadena, de la persona al agente y del agente a otros agentes, y la regla vale en cada eslabón: se delega, no se transfiere, y nadie delega más de lo que recibió.
+En ese caso están los dos corolarios. Lo operativo se delegó entero, y el techo sigue en manos de quien constituyó la organización. La delegación va en cadena, de la persona al agente y del agente a otros agentes, y la regla vale en cada eslabón: se delega, no se transfiere, y nadie delega más de lo que recibió.
 
-Ese es el extremo de la perilla, y no todas las organizaciones van a querer llegar hasta ahí. Otra puede preferir que cada gerencia siga en una persona y que los agentes decidan solo lo rutinario. Las dos están en la misma montaña, y las distingue hasta dónde abrió cada una la perilla.
+Ese es el techo más alto, y no todas las organizaciones van a querer fijarlo ahí. Otra puede preferir que cada gerencia siga en una persona y que los agentes decidan solo lo rutinario. Las dos están en la misma montaña, y las distingue dónde fijó cada una el techo y hasta dónde abrió la perilla.
 
 ### Los tres hitos
 

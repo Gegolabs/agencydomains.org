@@ -53,7 +53,7 @@ And the arrow hides one thing more: that **the end is shared**. All the trails m
 
 ## The Five Refuges
 
-Every organization rests on the same things. Tradition sums them up in three words — people, processes and technology —, and this itinerary needs two refinements for the list to serve it. Technology has two halves that are built separately and almost never at the same time: the **data**, which is what the organization knows, and the **systems**, which are what it operates with. And there is something the triad takes for granted and that agents force one to write down: **government**, that is, who decides what. Five pillars remain: **people, systems, data, government and processes**.
+Every organization rests on the same things. Tradition sums them up in three words — people, processes and technology —, and this itinerary needs two refinements for the list to serve it. Technology has two halves that are built separately and almost never at the same time: the **data**, which is what the organization knows, and the **systems**, which are what it operates with. And there is something the triad takes for granted and that agents force one to write down: **governance**, that is, who decides what. Five pillars remain: **people, systems, data, governance and processes**.
 
 <!-- standalone -->
 In each pillar there is something to build, and that is a refuge: a capability that is left standing and that the rest of the climb uses. It is not a phase that closes nor a level that is reached; the organization has it from that moment on. The names of the five say what is obtained in each, and none is new to the reader of this series: each refuge rests on a piece that AURA or another book of the series has already defined. The itinerary places them on the same slope.
@@ -109,20 +109,20 @@ What this refuge buys has a name in AURA: the **Quantum Leap**, the step from st
 What this refuge buys has a name in this book: the **Quantum Leap**, the step from stage 4 to stage 5 of IRIS. Before it, a business question that no one foresaw costs weeks, and so organizations ration their questions. After it, it costs seconds, and the questions that were never asked get asked. Whoever reaches this refuge does not yet have an organization that acts on its own; it has one that can finally see itself.
 /libro -->
 
-### Coordination · the Refuge of Government
+### Coordination · the Refuge of Governance
 
 In the Coordination refuge it is written down who decides what, and the commitments between areas — who owes what to whom, and by when — are kept in a register that the agents maintain.
 
 *The Real-Time Organization* called it the **General Staff** and gave it three mechanisms: the decision that is prepared by consulting each person separately instead of gathering them all together, the collective memory that remembers what was decided and why, and the cycle that leaves no commitment unreviewed. It keeps its frontier here: it prepares the decision and does not take it; it remembers the commitments and does not enter into them; it pursues the closing and does not sign.
 
 <!-- standalone -->
-This refuge is also where the third of the axes of deep change with which AURA opens becomes concrete. As long as agents only consult, the question of government is who may see what. When they begin to act, it becomes what each agent may do, under what conditions and with what trace. That question admits no improvised answer, and here it is answered in writing.
+This refuge is also where the third of the axes of deep change with which AURA opens becomes concrete. As long as agents only consult, the question of governance is who may see what. When they begin to act, it becomes what each agent may do, under what conditions and with what trace. That question admits no improvised answer, and here it is answered in writing.
 <!-- /standalone -->
 <!-- libro
-This refuge is also where the third of the axes of deep change with which this book opens becomes concrete. As long as agents only consult, the question of government is who may see what. When they begin to act, it becomes what each agent may do, under what conditions and with what trace. That question admits no improvised answer, and here it is answered in writing.
+This refuge is also where the third of the axes of deep change with which this book opens becomes concrete. As long as agents only consult, the question of governance is who may see what. When they begin to act, it becomes what each agent may do, under what conditions and with what trace. That question admits no improvised answer, and here it is answered in writing.
 /libro -->
 
-What is written in this refuge is a condition of the last stretch. A decision cannot be delegated to an agent unless it is first written down who used to take it, with what margin and to whom they rendered account.
+What is written in this refuge is a condition of the last stretch. A decision cannot be delegated to an agent unless it is first written down who used to take it, with what margin and to whom they answered.
 
 ### Lookout · the Refuge of Processes
 
@@ -216,7 +216,7 @@ Its three hazards all lie before the refuge. *Investment before the first value*
 
 It is **the prudent one**. It does not touch anyone's way of working until very high up, and what it builds is not lost even if everything else is delayed. It is also the one that takes longest to show a result, and whoever chooses it has to be able to wait.
 
-### “Bureaucracy weighs on us” · government first
+### “Bureaucracy weighs on us” · governance first
 
 From this camp sets out the organization with too many steps between whoever knows and whoever decides. Information goes up and down through layers that delay it, summarize it and sometimes change it. The organization may well work; sustaining that transport costs all the same.
 
@@ -250,7 +250,7 @@ It has a single hazard, and it is serious: *Consent to observe*. Reading people'
 | “Everything is done by hand” | People | Delegation → Factory → Knowledge → Coordination → Lookout | The fast one |
 | “Our systems fell behind” | Systems | Factory → Knowledge → Coordination → Lookout → Delegation | The ambitious one |
 | “We decide blind” | Data | Knowledge → Coordination → Lookout → Delegation → Factory | The prudent one |
-| “Bureaucracy weighs on us” | Government | Coordination → Lookout → Delegation → Factory → Knowledge | The radical one |
+| “Bureaucracy weighs on us” | Governance | Coordination → Lookout → Delegation → Factory → Knowledge | The radical one |
 | “Everyone their own way” | Processes | Lookout → Delegation → Factory → Knowledge → Coordination | The discreet one |
 
 <!-- standalone -->
@@ -315,13 +315,13 @@ Only one thing remains outside what can be delegated: **answering**. Before the 
 
 ### A Case to See It Whole
 
-The government of such an organization does not have to be invented. It has existed for a long time, and it separates whoever answers from whoever operates: a board of directors and a general management.
+The governance of such an organization does not have to be invented. It has existed for a long time, and it separates whoever answers from whoever operates: a board of directors and a general management.
 
 A person constitutes an organization and chairs its board. They appoint an agent as general manager and set its remit: operating the entire organization. Representation before the law stays with a person, as each country requires. That agent in turn delegates to others — one handles finance, another operations, another the relationship with customers —, each with a remit that does not exceed that of whoever gave it. The board does what every board does: it sets the mandate, calls for account, audits, and can change the manager's remit or remove the manager.
 
-Both corollaries are in that case. The operational was delegated in full, and the dial remains in the hands of whoever constituted the organization. Delegation runs in a chain, from the person to the agent and from the agent to other agents, and the rule holds at every link: it is delegated, not transferred, and no one delegates more than they received.
+Both corollaries are in that case. The operational was delegated in full, and the ceiling remains in the hands of whoever constituted the organization. Delegation runs in a chain, from the person to the agent and from the agent to other agents, and the rule holds at every link: it is delegated, not transferred, and no one delegates more than they received.
 
-That is the far end of the dial, and not every organization will want to go that far. Another may prefer that each management post remain with a person and that agents decide only the routine. Both are on the same mountain, and what distinguishes them is how far each has opened the dial.
+That is the highest ceiling, and not every organization will want to set it there. Another may prefer that each management post remain with a person and that agents decide only the routine. Both are on the same mountain, and what distinguishes them is where each has set the ceiling and how far it has opened the dial.
 
 ### The Three Milestones
 
@@ -334,7 +334,7 @@ The first is **approving only the exceptions**. At the high camp the agents alre
 The first is **approving only the exceptions**. At the high camp the agents already coordinate and propose, and a group of people approves each thing. With this milestone, the agents decide the routine of the operation within written rules, and only what falls outside the expected reaches the people. With this milestone a process crosses into level 4 of MOTOR, the one this book points to as the point of best balance between return, risk and investment.
 /libro -->
 
-The second is **reordering the posts**. The work that was transport ceases to exist, and each person who did it moves to the destination declared to them in advance. In the figure, this milestone lies on the descent from the ridge: the organization loses height before gaining it again. Whoever climbed by the government trail arrives with this milestone already advanced, because they declared each manager's destination on the first day. Here what *The Real-Time Organization* calls the intelligent organization is reached, in its structure: authority in people, transport in agents, and people at the edge, where the action is.
+The second is **reordering the posts**. The work that was transport ceases to exist, and each person who did it moves to the destination declared to them in advance. In the figure, this milestone lies on the descent from the ridge: the organization loses height before gaining it again. Whoever climbed by the governance trail arrives with this milestone already advanced, because they declared each manager's destination on the first day. Here what *The Real-Time Organization* calls the intelligent organization is reached, in its structure: authority in people, transport in agents, and people at the edge, where the action is.
 
 The third is that **agents decide within their remit and people audit**. It is no longer a matter of the routine, but of decisions that used to belong to a post — budget, allocation, the relationship with customers — and, as far as the remit allows, of those of the organization. *The Real-Time Organization* already describes that figure for a person: the representative with delegation, who decides and executes within its remit while the person reviews and can reverse. The third milestone carries it to the organization.
 
@@ -411,7 +411,7 @@ The summit is the same for all. The trail is each one's own.
 | People | Delegation | Each person delegates to their wingman | Wingworking · MOTOR 2→3 |
 | Systems | Factory | The agents forge, with no people on the line, the pieces they work with | *The Death of Software as We Know It* · *AgencyDomains* |
 | Data | Knowledge | The organization asks and an agent answers | Data Canon · IRIS 4→5 |
-| Government | Coordination | Who decides what, and the commitments | The General Staff of *The Real-Time Organization* |
+| Governance | Coordination | Who decides what, and the commitments | The General Staff of *The Real-Time Organization* |
 | Processes | Lookout | The real work, in view | Wingmap, passive mode |
 
 ---
@@ -428,7 +428,7 @@ The summit is the same for all. The trail is each one's own.
 - **Hazard** — a difficult passage proper to a trail: of entry, because of the pillar it begins with, or of order, because of the route it chose.
 - **High camp** — the point where the five trails meet. There the five refuges sustain the digital twin of the operation: everything is seen live. For that process, the threshold of level 4 of MOTOR.
 - **Milestone** — each of the three steps of the last stretch.
-- **Pillar** — one of the five things on which an organization rests: people, systems, data, government and processes. They are not the five pillars of the *Trust Infrastructure* of *AgencyDomains*, which name what makes an agent trustworthy.
+- **Pillar** — one of the five things on which an organization rests: people, systems, data, governance and processes. They are not the five pillars of the *Trust Infrastructure* of *AgencyDomains*, which name what makes an agent trustworthy.
 - **Refuge** — the capability left built in a pillar: Delegation, Factory, Knowledge, Coordination, Lookout.
 - **Remit** — what an agent may decide alone, how far, and in which cases it must raise the decision. It is set like that of a post, and with it whoever governs the organization places a ceiling on autonomy.
 - **Shadow** — operating in parallel, without effect, until what the agents do coincides with what the people do. It is the gate before withdrawing a human job or opening the dial.

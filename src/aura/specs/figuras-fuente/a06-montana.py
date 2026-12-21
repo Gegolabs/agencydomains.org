@@ -71,7 +71,7 @@ T = {
   esc_ro=[['The owner’s', 'mandate'], ['Each manager’s', 'destination'], ['Register of', 'commitments'], ['Shadow:', 'the gate']],
   esc_vi=['Consent', 'to observe'],
   campos=[(['“Everything is', 'done by hand”'], 'PEOPLE', 'the fast one'), (['“Our systems', 'fell behind”'], 'SYSTEMS', 'the ambitious one'),
-          (['“We decide', 'blind”'], 'DATA', 'the prudent one'), (['“Bureaucracy', 'weighs on us”'], 'GOVERNMENT', 'the radical one'),
+          (['“We decide', 'blind”'], 'DATA', 'the prudent one'), (['“Bureaucracy', 'weighs on us”'], 'GOVERNANCE', 'the radical one'),
           (['“Everyone', 'their own way”'], 'PROCESSES', 'the discreet one')],
   pilares='PILLARS',
   equipo='The gear for the climb: the workshop',
