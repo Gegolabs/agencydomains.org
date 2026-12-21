@@ -18,7 +18,7 @@ En primera persona, ese mismo mundo se vive como las **tres liberaciones** que e
 <!-- FIG:f05-tres-liberaciones -->
 ![Las tres liberaciones, consolidadas](figuras/f05-tres-liberaciones.png)
 
-La consecuencia agregada (capítulo 8) es el cambio de naturaleza de la organización: de la pirámide-red que consumía personas como infraestructura de transmisión, a la **organización inteligente** — autoridad de carbono, transporte de silicio, personas en el borde. No es una quinta cara: es lo que la empresa *se vuelve* cuando las cuatro operan juntas.
+La consecuencia agregada (capítulo 8) es el cambio de naturaleza de la organización: de la pirámide-red que consumía personas como infraestructura de transmisión, a la **organización inteligente** — autoridad de carbono, transporte de silicio, personas en el borde. No es una quinta cara: es lo que la organización *se vuelve* cuando las cuatro operan juntas, y el punto desde el que decide cuánta autoridad delega en sus agentes.
 
 Y para que ningún marco compita con otro en tu memoria, el mapa completo en una lámina — qué es tesis, qué es cara, y qué es solo la maquinaria que las sirve:
 

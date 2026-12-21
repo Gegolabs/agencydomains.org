@@ -56,7 +56,7 @@ Mirada con esta lente, cada pieza de la película era la misma operación a dist
 | La memoria colectiva | El veterano-archivo y la arqueología de hilos |
 | La representación | El "espérame que vuelva" — la simultaneidad como requisito estructural |
 
-Y la frontera de lo que **no** se reemplaza define al modelo tanto como lo anterior: el liderazgo que decide qué vale la pena hacer, la autoridad que firma, el expertise que pondera, el juicio en la excepción, la mentoría, la negociación, la mirada. La capa disuelta — masiva, costosa, ubicua — era la de **intermediación mecánica**: la que no requería juicio ni creatividad ni empatía, sino ancho de banda, y lo cobraba en personas.
+Y la frontera de lo que esta operación **no** reemplaza define al modelo tanto como lo anterior: el liderazgo que decide qué vale la pena hacer, la autoridad que firma, el expertise que pondera, el juicio en la excepción, la mentoría, la negociación, la mirada. Nada de eso es transporte, y por eso nada de eso se disuelve con el transporte: queda en el mando de la organización. Cuánto de ese mando se delega después es otra decisión, y el cierre de este capítulo la trata. La capa disuelta — masiva, costosa, ubicua — era la de **intermediación mecánica**: la que no requería juicio ni creatividad ni empatía, sino ancho de banda, y lo cobraba en personas.
 
 ## La convergencia
 
@@ -68,13 +68,40 @@ Dorsey deja además la pregunta que toda dirección ejecutiva debería hacerse a
 
 ## Las personas en el borde
 
-La imagen final también es de Dorsey: *la gente está en el borde — y el borde es donde está la acción*. En la organización-red del paradigma anterior, las personas ocupaban el centro en el peor sentido: eran los nodos por los que todo pasaba — los herederos del optio, del oficial de Estado Mayor, del telegrafista del Erie — y el centro las consumía. En la organización inteligente, el centro — el grafo, los agentes, el transporte — es del sistema, y las personas habitan el borde: donde se decide, se crea, se lidera, se firma.
+La imagen final también viene del ensayo: *la gente está en el borde — y el borde es donde está la acción*. En la organización-red del paradigma anterior, las personas ocupaban el centro en el peor sentido: eran los nodos por los que todo pasaba — los herederos del optio, del oficial de Estado Mayor, del telegrafista del Erie — y el centro las consumía. En la organización inteligente, el centro — el grafo, los agentes, el transporte — es del sistema, y las personas habitan el borde: donde nace la autoridad, donde se crea y se lidera, y desde donde se responde por lo que la organización hace.
 
 Dos mil años empujaron a las personas hacia el centro de la red porque no había con qué reemplazarlas ahí. Eso acaba de dejar de ser cierto.
+
+## La autoridad delegada
+
+Queda una pregunta que la historia de las capas deja abierta, y conviene contestarla antes de cerrar el libro. Si el transporte ya no necesita personas, ¿la autoridad sí?
+
+Lo que este capítulo describe — la autoridad en las personas, el transporte en los agentes, las personas en el borde — es el punto al que llega toda organización que hace operar juntas las cuatro caras. Es también el punto desde el que empieza otra decisión, que ya no es de arquitectura sino de gobierno: cuánta de su autoridad delega en sus agentes. La consigna de este capítulo — autoridad de carbono, transporte de silicio — dice dónde nace la autoridad. No dice dónde tiene que quedarse.
+
+Esa decisión descansa en una regla: **la autoridad se delega, no se transfiere**. Quien delega conserva lo que delegó — puede revisarlo, y puede retirarlo —, y quien lo recibe le rinde cuentas. Es la regla de siempre en cualquier organización, la que le permite a una gerente delegar en su equipo sin dejar de ser gerente. Aplicada a los agentes, tiene dos corolarios.
+
+El primero: como la autoridad se delega, **se puede delegar toda la que consiste en decidir y operar**. Nada en la naturaleza de un agente le pone techo a lo que puede decidir u operar. Los agentes van a tomar decisiones y a operar organizaciones enteras, y un libro sobre el destino que se detuviera antes describiría un destino a medias.
+
+El segundo: como no se transfiere, **quien la delegó decide hasta dónde**. La autonomía de los agentes no tiene techo propio; tiene el que le fijan quienes gobiernan la organización — sus dueños y, por ellos, su directorio. Debajo de ese techo está **la perilla**: cuánto decide hoy cada agente. El techo se fija por decisión, y puede fijarse alto desde el primer día. La perilla se abre con evidencia, nunca por encima del techo, y se puede cerrar cuando se quiera. El techo lo fija quien gobierna y el ritmo lo fija la evidencia, y ninguno se salta al otro: aun la organización que nace hoy con el techo más alto tarda en llegar a él lo que tarde la evidencia.
+
+Lo que decide cada agente se fija con una herramienta que las organizaciones ya usan con su gente: las **atribuciones**. Un cargo tiene atribuciones — qué puede decidir solo, hasta qué monto, en qué casos tiene que consultar y a quién —, y a un agente se le fijan de la misma manera. Junto con ellas rigen las políticas de la organización, igual que rigen para cualquiera que trabaja en ella. Las atribuciones no prevén cada caso: dan el margen dentro del cual se confía en el juicio de quien decide. El alero de la cuarta cara ya trabaja así en su último estadio: decide y ejecuta dentro de las atribuciones que su persona le fijó, y ella revisa y puede revertir.
+
+Una sola cosa queda fuera de lo delegable: **responder**. No en el sentido de contestar por alguien — eso lo hace un alero todos los días —, sino en el de hacerse cargo. Ante la ley, ante los clientes y ante quien pregunte responden personas: las que gobiernan la organización, o las que ellas nombran. Nunca un agente. Rendir cuentas es otra cosa, y lo hace cada eslabón ante quien le delegó. Todo lo demás es una atribución que se da o se retiene.
+
+El gobierno de una organización así no hay que inventarlo. Existe desde hace mucho, y separa a quien responde de quien opera: una junta directiva y una gerencia general. Imagina a una persona que constituye una organización y preside su junta. Nombra gerente general a un agente y le fija sus atribuciones: operar la organización completa. La representación ante la ley queda en una persona, como cada país lo exija. El gerente delega a su vez en otros agentes — uno lleva las finanzas, otro la operación, otro la relación con los clientes —, cada uno con atribuciones que no exceden las de quien se las dio. La junta hace lo que hace toda junta: fija el mandato, pide cuentas, audita, y puede cambiar las atribuciones del gerente o removerlo.
+
+Ahí están los dos corolarios a la vista. Lo operativo se delegó entero, y el techo sigue en manos de quien constituyó la organización. La delegación va en cadena — de la persona al agente, y del agente a otros agentes —, y la regla vale en cada eslabón: se delega, no se transfiere, y nadie delega más de lo que recibió.
+
+Ese es el techo más alto, y no todas las organizaciones van a querer fijarlo ahí. El martes de Elena es otro ajuste: su agente aprueba gastos menores, el de Andrés deja un cambio listo para que él lo ratifique, y las decisiones de la jornada las toma ella. Las dos organizaciones operan en tiempo real; las distingue dónde fijó cada una el techo y hasta dónde abrió la perilla.
+
+Nada de esto toca al Estado Mayor. Sigue siendo lo que el capítulo 5 describe — prepara la decisión y no la toma, recuerda los compromisos y no los contrae, persigue el cierre y no firma —, porque su frontera es la de un rol y no la de una especie. Lo que la perilla cambia es quién ocupa el mando que decide: una persona, o un agente que recibió atribuciones para decidir. Hasta un agente gerente general necesita que alguien le prepare la decisión.
+
+La organización inteligente es el punto de partida de ese recorrido, y el lugar donde muchas van a querer quedarse. En la montaña con que *AURA* dibuja el camino, es el segundo hito del último tramo. Más arriba está la cumbre, **la organización en tiempo real plena**: la que delegó en sus agentes toda la autoridad que quienes la gobiernan decidieron delegar. Por dónde se sube hasta ahí, y cómo se junta la evidencia que abre la perilla, lo cuenta *AURA* en *La Montaña*. El techo lo pone cada una.
 
 > **Lo esencial**
 >
 > - La jerarquía nació como protocolo de enrutamiento dimensionado por la tecnología de cada época: la voz del centurión, el papel del Estado Mayor, el telégrafo de McCallum. El organigrama nació como diagrama de flujo de información; la lectura como escalera de poder vino después.
 > - Un siglo de tecnología de oficina aceleró el cable sin sacar a la persona del medio; el CC de tu correo es papel carbón fosilizado.
 > - Las organizaciones planas fracasaron por quitar los nodos sin reemplazar el protocolo.
-> - La organización resultante no es plana — es inteligente: autoridad de carbono, transporte de silicio. Las personas pertenecen al borde.
+> - La organización resultante no es plana — es inteligente: autoridad de carbono, transporte de silicio, personas en el borde. Es el punto desde el que se abre la perilla.
+> - La autoridad se delega, no se transfiere: se puede delegar toda la que consiste en decidir y operar, quien la delegó fija el techo y puede retirarla, y responder ante la ley y ante terceros queda en personas.
