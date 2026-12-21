@@ -22,13 +22,55 @@ function redirect(location) {
 // marcadores (ver .github/workflows/publish.yml): un numero cableado a mano
 // aqui volveria a divergir del sitio, que es la falla que ya ocurrio en llms.txt.
 var VIGENTE = {
-    'AgencyDomains':      '@AGD_VERSION@',
-    'AURA':               '@AURA_VERSION@',
-    'RealTimeEnterprise': '@RTE_VERSION@',
-    'EmpresaTiempoReal':  '@RTE_VERSION@',
-    'DeathOfSoftware':    '@MUERTE_VERSION@',
-    'MuerteDelSoftware':  '@MUERTE_VERSION@'
+    'AgencyDomains':          '@AGD_VERSION@',
+    'AURA':                   '@AURA_VERSION@',
+    'RealTimeOrganization':   '@RTE_VERSION@',
+    'OrganizacionTiempoReal': '@RTE_VERSION@',
+    'DeathOfSoftware':        '@MUERTE_VERSION@',
+    'MuerteDelSoftware':      '@MUERTE_VERSION@'
 };
+
+// El Libro II se titulo «La Empresa en Tiempo Real» hasta su v1.0. Sus direcciones
+// y sus distribuibles de entonces circulan en enlaces, citas y depositos de Zenodo:
+// se redirigen para siempre a los del titulo vigente, en un solo salto.
+var MUDANZAS = [
+    ['/real-time-enterprise/introduction-the-real-time-enterprise', '/real-time-organization/introduction-the-real-time-organization'],
+    ['/es/empresa-tiempo-real/introduccion-la-empresa-en-tiempo-real', '/es/organizacion-tiempo-real/introduccion-la-organizacion-en-tiempo-real'],
+    ['/aura/epilogue-the-complete-diagnosis', '/aura/epilogue-the-whole-path'],
+    ['/es/aura/epilogo-el-diagnostico-completo', '/es/aura/epilogo-el-camino-completo'],
+    ['/es/muerte-del-software/5-el-sistema-de-verdad', '/es/muerte-del-software/5-el-sistema-de-la-verdad'],
+    ['/es/muerte-del-software/epilogo-que-muere-que-nace-y-que-sobrevive', '/es/muerte-del-software/epilogo-que-muere-que-nace-y-que-lo-vuelve-adoptable'],
+    ['/death-of-software/epilogue-what-dies-what-is-born-and-what-survives', '/death-of-software/epilogue-what-dies-what-is-born-and-what-makes-it-adoptable'],
+    ['/real-time-enterprise',   '/real-time-organization'],
+    ['/es/empresa-tiempo-real', '/es/organizacion-tiempo-real']
+];
+var RENOMBRES = {
+    'RealTimeEnterprise': 'RealTimeOrganization',
+    'EmpresaTiempoReal':  'OrganizacionTiempoReal'
+};
+
+// <ruta>/<Libro>-vX.Y[.Z]-<resto>: un distribuible versionado.
+var EDICION = /^(.*\/)([A-Za-z]+)-(v[0-9]+\.[0-9]+(?:\.[0-9]+)?)-(.+)$/;
+
+function mudar(uri) {
+    var u = uri;
+    for (var i = 0; i < MUDANZAS.length; i++) {
+        var viejo = MUDANZAS[i][0], nuevo = MUDANZAS[i][1];
+        if (u === viejo || u.indexOf(viejo + '/') === 0) {
+            u = nuevo + u.substring(viejo.length);
+            break;
+        }
+    }
+    var corte = u.lastIndexOf('/') + 1;
+    var ultimo = u.substring(corte);
+    for (var nombre in RENOMBRES) {
+        if (ultimo.indexOf(nombre + '-') === 0) {
+            u = u.substring(0, corte) + RENOMBRES[nombre] + ultimo.substring(nombre.length);
+            break;
+        }
+    }
+    return u;
+}
 
 function handler(event) {
     var request = event.request;
@@ -41,12 +83,27 @@ function handler(event) {
         return redirect('https://agencydomains.org' + uri + qs);
     }
 
+    // Una direccion o un distribuible del titulo anterior del Libro II va al
+    // vigente; si ademas era de una edicion anterior, va directo a su alias.
+    var mudada = mudar(uri);
+    if (mudada !== uri) {
+        var e = mudada.match(EDICION);
+        if (e && VIGENTE[e[2]] && VIGENTE[e[2]] !== e[3]) {
+            mudada = e[1] + e[2] + '-' + e[4];
+        }
+        var fin = mudada.substring(mudada.lastIndexOf('/') + 1);
+        if (fin !== '' && fin.indexOf('.') === -1) {
+            mudada = mudada + '/';
+        }
+        return redirect('https://agencydomains.org' + mudada + qs);
+    }
+
     // Un distribuible de una edicion ANTERIOR va al alias de la vigente, en vez
     // de morir en 404. Las ediciones ya no se retiran (D-24), pero las anteriores
     // a esa fecha nunca estuvieron en el bucket: 1.351 peticiones medidas el
     // 2026-09-08, 642 a un solo PDF. La edicion vigente NO se toca, para que su
     // URL siga sirviendo como cita exacta.
-    var v = uri.match(/^(.*\/)([A-Za-z]+)-(v[0-9]+\.[0-9]+)-(.+)$/);
+    var v = uri.match(EDICION);
     if (v && VIGENTE[v[2]] && VIGENTE[v[2]] !== v[3]) {
         return redirect('https://agencydomains.org' + v[1] + v[2] + '-' + v[4] + qs);
     }

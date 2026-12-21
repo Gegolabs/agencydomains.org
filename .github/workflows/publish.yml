@@ -1,4 +1,4 @@
-# Publicador por tag — construye los libros y despliega el sitio a GitHub Pages.
+# Publicador por tag — construye los libros y publica el sitio en S3, detrás de CloudFront.
 #
 #   git tag agencydomains-v0.5 && git push --tags   → publica TODO automáticamente
 #   git tag aura-v0.3 && git push --tags            → ídem (el sitio es un solo artefacto)
@@ -7,8 +7,8 @@
 # También se puede disparar a mano (workflow_dispatch) para republicar el estado
 # actual de main sin crear tag (p. ej. tras editar el shell en site/).
 #
-# El deploy es por artefacto (Pages en modo "GitHub Actions"): lo publicado nunca
-# se committea — el repo contiene solo fuente (src/) y shell estático (site/).
+# Lo publicado nunca se committea: el repo contiene solo fuente (src/) y shell
+# estático (site/); el sitio se arma en _site/ y se sube al bucket.
 name: publish
 
 on:
@@ -61,10 +61,10 @@ jobs:
 
       - name: Guardia — el shell enlaza las versiones que se publican
         run: |
-          # Los libros I (La muerte del software) y II (La Empresa en Tiempo Real) nombran sus
-          # distribuibles por idioma (DeathOfSoftware / MuerteDelSoftware · RealTimeEnterprise / EmpresaTiempoReal)
+          # Los libros I (La muerte del software) y II (La Organización en Tiempo Real) nombran sus
+          # distribuibles por idioma (DeathOfSoftware / MuerteDelSoftware · RealTimeOrganization / OrganizacionTiempoReal)
           for f in site/index.html; do   # llms.txt se deriva de plantilla: no puede desalinearse
-            for pref in "AgencyDomains-${AGD_VERSION}-" "AURA-${AURA_VERSION}-" "RealTimeEnterprise-${RTE_VERSION}-" "DeathOfSoftware-${MUERTE_VERSION}-"; do
+            for pref in "AgencyDomains-${AGD_VERSION}-" "AURA-${AURA_VERSION}-" "RealTimeOrganization-${RTE_VERSION}-" "DeathOfSoftware-${MUERTE_VERSION}-"; do
               if ! grep -q "$pref" "$f"; then
                 echo "::error::$f no enlaza ningún archivo ${pref}*. Actualiza los links del shell a la versión nueva."
                 exit 1
@@ -72,7 +72,7 @@ jobs:
             done
           done
           for f in site/es/index.html; do   # ídem
-            for pref in "AgencyDomains-${AGD_VERSION}-" "AURA-${AURA_VERSION}-" "EmpresaTiempoReal-${RTE_VERSION}-" "MuerteDelSoftware-${MUERTE_VERSION}-"; do
+            for pref in "AgencyDomains-${AGD_VERSION}-" "AURA-${AURA_VERSION}-" "OrganizacionTiempoReal-${RTE_VERSION}-" "MuerteDelSoftware-${MUERTE_VERSION}-"; do
               if ! grep -q "$pref" "$f"; then
                 echo "::error::$f no enlaza ningún archivo ${pref}*. Actualiza los links del shell a la versión nueva."
                 exit 1
@@ -92,6 +92,9 @@ jobs:
           for libro in rte aura agencydomains; do
             MES_ES=$(grep -oE "(Enero|Febrero|Marzo|Abril|Mayo|Junio|Julio|Agosto|Septiembre|Octubre|Noviembre|Diciembre) 2[0-9]{3}" src/$libro/contenido/00-frontmatter.md | head -1)
             MES_EN=$(grep -oE "(January|February|March|April|May|June|July|August|September|October|November|December) 2[0-9]{3}" src/$libro/contenido-en/00-frontmatter.md | head -1)
+            if [ -z "$MES_ES" ] || [ -z "$MES_EN" ]; then
+              echo "::error::El frontmatter de $libro no trae «Mes Año» en español o en inglés."; FAIL=1
+            fi
             if [ -n "$MES_ES" ] && ! grep -q "$MES_ES" src/$libro/_build/build-pdf.sh; then
               echo "::error::build-pdf.sh de $libro no dice «$MES_ES» (frontmatter ES)."; FAIL=1
             fi
@@ -103,7 +106,7 @@ jobs:
           if grep -rn "sin publicación pública\|not yet publicly published" src/*/para-agent*.md; then
             echo "::error::Un manifiesto declara «sin publicación pública» — los cuatro libros están publicados."; FAIL=1
           fi
-          # 4) el shell cuenta las cinco specs de AURA
+          # 4) el shell cuenta las seis specs de AURA
           # 4b) la plantilla de llms.txt no lleva versiones escritas a mano.
           #     Sustituye a la guardia que comparaba texto contra enlace: con la
           #     plantilla el desajuste es imposible, y lo que hay que impedir es que
@@ -112,12 +115,28 @@ jobs:
             echo "::error::llms.txt.in tiene una versión escrita a mano; usa @AGD_VERSION@ · @AURA_VERSION@ · @RTE_VERSION@ · @MUERTE_VERSION@."
             FAIL=1
           fi
-          # 4c) las cinco specs de AURA se cuentan en la plantilla
-          grep -q "five specs" site/llms.txt.in   || { echo "::error::site/llms.txt.in no dice «five specs»."; FAIL=1; }
-          grep -q "cinco specs" site/es/llms.txt.in || { echo "::error::site/es/llms.txt.in no dice «cinco specs»."; FAIL=1; }
+          # 4c) las seis specs de AURA se cuentan en la plantilla
+          grep -q "six specs" site/llms.txt.in   || { echo "::error::site/llms.txt.in no dice «six specs»."; FAIL=1; }
+          grep -q "seis specs" site/es/llms.txt.in || { echo "::error::site/es/llms.txt.in no dice «seis specs»."; FAIL=1; }
           # 5) Wingmap no invierte el vocabulario (agéntico ≠ la topología agentiva)
           if grep -qE '\*\*Agéntico\*\* designa|\*\*Agentic\*\* designates' src/aura/specs/4-wingmap.md src/aura/specs-en/4-wingmap.md; then
             echo "::error::Wingmap define «Agéntico/Agentic» con la topología del mundo agentivo — residuo de renombre."; FAIL=1
+          fi
+          # 6) residuos de la segunda edición en el shell, los resúmenes y el manifiesto
+          #    unificado: el título y las direcciones anteriores del Libro II, «ocho
+          #    primitivas» y «diagnóstica, no prescriptiva». Los manifiestos por libro y
+          #    los CHANGELOG quedan fuera: pueden contar el cambio.
+          if grep -rnE 'empresa-tiempo-real|EmpresaTiempoReal|real-time-enterprise|RealTimeEnterprise|La Empresa en Tiempo Real|The Real-Time Enterprise' \
+               site/ src/trilogia/*.md src/*/2-minut*.md; then
+            echo "::error::El Libro II se titula «La Organización en Tiempo Real» desde la v2.0: queda un título o una dirección anterior."; FAIL=1
+          fi
+          if grep -rnE 'ocho primitivas|eight primitives|diagnóstica, no prescriptiva|diagnostic, not prescriptive' \
+               site/ src/trilogia/*.md src/*/2-minut*.md; then
+            echo "::error::Residuo anterior a la v2.0: son nueve primitivas, y AURA diagnostica y ordena."; FAIL=1
+          fi
+          # 7) ningún marcador de la segunda edición queda sin resolver: mes, año, DOI ni subtítulo
+          if grep -rnI --exclude-dir=editorial -E '<(MES|ANO|DOI)-EDICION>|<SUBTITULO-II-EN>' src/ site/; then
+            echo "::error::Queda un marcador de la segunda edición sin resolver."; FAIL=1
           fi
           exit $FAIL
 
@@ -151,7 +170,7 @@ jobs:
           bash src/aura/_build/build-en.sh
           bash src/aura/_build/build-web.sh
 
-      - name: Construir La Empresa en Tiempo Real — ES (PDF) · EN (PDF + web) · ES web
+      - name: Construir La Organización en Tiempo Real — ES (PDF) · EN (PDF + web) · ES web
         run: |
           bash src/rte/_build/build-pdf.sh
           bash src/rte/_build/build-en.sh
@@ -200,16 +219,16 @@ jobs:
             exit 1
           fi
           # los libros reemplazan cualquier placeholder del shell en su ruta
-          rm -rf _site/agencydomains _site/es/agencydomains _site/aura _site/es/aura _site/real-time-enterprise _site/es/empresa-tiempo-real _site/death-of-software _site/es/muerte-del-software
+          rm -rf _site/agencydomains _site/es/agencydomains _site/aura _site/es/aura _site/real-time-organization _site/es/organizacion-tiempo-real _site/death-of-software _site/es/muerte-del-software
           # AgencyDomains: EN → /agencydomains/ · ES → /es/agencydomains/
           cp -R "$DIST/web-en" _site/agencydomains
           cp -R "$DIST/web-es" _site/es/agencydomains
           # AURA: EN → /aura/ · ES → /es/aura/
           cp -R "$ADIST/web-en" _site/aura
           cp -R "$ADIST/web-es" _site/es/aura
-          # La Empresa en Tiempo Real: EN → /real-time-enterprise/ · ES → /es/empresa-tiempo-real/
-          cp -R "$RDIST/web-en" _site/real-time-enterprise
-          cp -R "$RDIST/web-es" _site/es/empresa-tiempo-real
+          # La Organización en Tiempo Real: EN → /real-time-organization/ · ES → /es/organizacion-tiempo-real/
+          cp -R "$RDIST/web-en" _site/real-time-organization
+          cp -R "$RDIST/web-es" _site/es/organizacion-tiempo-real
           # La muerte del software como lo conocemos: EN → /death-of-software/ · ES → /es/muerte-del-software/
           cp -R "$MDIST/web-en" _site/death-of-software
           cp -R "$MDIST/web-es" _site/es/muerte-del-software
@@ -226,10 +245,10 @@ jobs:
           mv _site/aura/AURA-${AURA_VERSION}-agents-en.txt _site/
           mv _site/es/aura/AURA-${AURA_VERSION}-agents-es.md  _site/es/
           mv _site/es/aura/AURA-${AURA_VERSION}-agents-es.txt _site/es/
-          mv _site/real-time-enterprise/RealTimeEnterprise-${RTE_VERSION}-agents-en.md  _site/
-          mv _site/real-time-enterprise/RealTimeEnterprise-${RTE_VERSION}-agents-en.txt _site/
-          mv _site/es/empresa-tiempo-real/EmpresaTiempoReal-${RTE_VERSION}-agents-es.md  _site/es/
-          mv _site/es/empresa-tiempo-real/EmpresaTiempoReal-${RTE_VERSION}-agents-es.txt _site/es/
+          mv _site/real-time-organization/RealTimeOrganization-${RTE_VERSION}-agents-en.md  _site/
+          mv _site/real-time-organization/RealTimeOrganization-${RTE_VERSION}-agents-en.txt _site/
+          mv _site/es/organizacion-tiempo-real/OrganizacionTiempoReal-${RTE_VERSION}-agents-es.md  _site/es/
+          mv _site/es/organizacion-tiempo-real/OrganizacionTiempoReal-${RTE_VERSION}-agents-es.txt _site/es/
           mv _site/death-of-software/DeathOfSoftware-${MUERTE_VERSION}-agents-en.md  _site/
           mv _site/death-of-software/DeathOfSoftware-${MUERTE_VERSION}-agents-en.txt _site/
           mv _site/es/muerte-del-software/MuerteDelSoftware-${MUERTE_VERSION}-agents-es.md  _site/es/
@@ -238,10 +257,10 @@ jobs:
           for ext in md txt; do
             cp _site/AgencyDomains-${AGD_VERSION}-agents-en.$ext      _site/AgencyDomains-agents-en.$ext
             cp _site/AURA-${AURA_VERSION}-agents-en.$ext              _site/AURA-agents-en.$ext
-            cp _site/RealTimeEnterprise-${RTE_VERSION}-agents-en.$ext _site/RealTimeEnterprise-agents-en.$ext
+            cp _site/RealTimeOrganization-${RTE_VERSION}-agents-en.$ext _site/RealTimeOrganization-agents-en.$ext
             cp _site/es/AgencyDomains-${AGD_VERSION}-agents-es.$ext   _site/es/AgencyDomains-agents-es.$ext
             cp _site/es/AURA-${AURA_VERSION}-agents-es.$ext           _site/es/AURA-agents-es.$ext
-            cp _site/es/EmpresaTiempoReal-${RTE_VERSION}-agents-es.$ext _site/es/EmpresaTiempoReal-agents-es.$ext
+            cp _site/es/OrganizacionTiempoReal-${RTE_VERSION}-agents-es.$ext _site/es/OrganizacionTiempoReal-agents-es.$ext
             cp _site/DeathOfSoftware-${MUERTE_VERSION}-agents-en.$ext    _site/DeathOfSoftware-agents-en.$ext
             cp _site/es/MuerteDelSoftware-${MUERTE_VERSION}-agents-es.$ext _site/es/MuerteDelSoftware-agents-es.$ext
           done
@@ -252,8 +271,8 @@ jobs:
           cp _site/es/agencydomains/AgencyDomains-${AGD_VERSION}-es.pdf             _site/es/agencydomains/AgencyDomains-es.pdf
           cp _site/aura/AURA-${AURA_VERSION}-en.pdf                                 _site/aura/AURA-en.pdf
           cp _site/es/aura/AURA-${AURA_VERSION}-es.pdf                              _site/es/aura/AURA-es.pdf
-          cp _site/real-time-enterprise/RealTimeEnterprise-${RTE_VERSION}-en.pdf    _site/real-time-enterprise/RealTimeEnterprise-en.pdf
-          cp _site/es/empresa-tiempo-real/EmpresaTiempoReal-${RTE_VERSION}-es.pdf   _site/es/empresa-tiempo-real/EmpresaTiempoReal-es.pdf
+          cp _site/real-time-organization/RealTimeOrganization-${RTE_VERSION}-en.pdf    _site/real-time-organization/RealTimeOrganization-en.pdf
+          cp _site/es/organizacion-tiempo-real/OrganizacionTiempoReal-${RTE_VERSION}-es.pdf _site/es/organizacion-tiempo-real/OrganizacionTiempoReal-es.pdf
           cp _site/death-of-software/DeathOfSoftware-${MUERTE_VERSION}-en.pdf       _site/death-of-software/DeathOfSoftware-en.pdf
           cp _site/es/muerte-del-software/MuerteDelSoftware-${MUERTE_VERSION}-es.pdf _site/es/muerte-del-software/MuerteDelSoftware-es.pdf
           # manifiesto unificado de la trilogía (URL estable, sin versión en el nombre)
@@ -334,7 +353,7 @@ jobs:
           fi
           ET=$(aws cloudfront describe-function --name agencydomains-router --query ETag --output text)
           aws cloudfront update-function --name agencydomains-router \
-            --function-config '{"Comment":"www->apex, ediciones retiradas, barra final e index.html","Runtime":"cloudfront-js-2.0"}' \
+            --function-config '{"Comment":"www->apex, mudanzas, ediciones retiradas, barra final e index.html","Runtime":"cloudfront-js-2.0"}' \
             --function-code fileb:///tmp/router.js --if-match "$ET" >/dev/null
           ET=$(aws cloudfront describe-function --name agencydomains-router --query ETag --output text)
           aws cloudfront publish-function --name agencydomains-router --if-match "$ET" \
