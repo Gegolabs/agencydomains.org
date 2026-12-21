@@ -21,6 +21,8 @@ La distinción **no es jerárquica**. Un Agente Autónomo no es un Asistente mej
 
 El término paraguas **Agente** cubre un tercer miembro además de estos dos modos: el **Agentlet** — el agente empaquetado, de charter acotado, que vive como unidad de catálogo en la Capa 3 junto al Botlet. No es un tercer modo del mismo eje — los modos describen cómo opera el agente pleno; el Agentlet es una pieza que el agente pleno engendra y mantiene. Su formalización, y la frontera que lo separa del Agente Autónomo, viven en el §7 de este capítulo.
 
+Ninguno de los dos modos es el **alero** — el agente de una persona, o su alera; *La Organización en Tiempo Real* le da ese nombre, y en inglés es su *wingman* —. El alero es un rol, no un modo ni una primitiva: es un agente habitante que actúa en nombre de una persona, con atribuciones que ella le delega y que nunca exceden las suyas (§8). Opera en los dos modos: como Asistente cuando ella le habla, como Agente Autónomo cuando trabaja sin que lo mire. Tampoco es el Botler, que es el runtime sin agencia donde corren sus Botlets.
+
 ### ¿Por qué la distinción importa?
 
 Tres razones operativas concretas justifican la atención que esta sección dedica a la distinción.

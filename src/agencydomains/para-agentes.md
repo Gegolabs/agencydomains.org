@@ -964,7 +964,7 @@ Una implementación completa de Observabilidad para sistemas agentivos cubre sei
 
 ### Mundo de carbono · MEO
 
-- **Mundo de carbono** — eslabón 11 extendido al mundo físico (IoT, procesos industriales). Patrones: edge computing, twin digital.
+- **Mundo de carbono** — eslabón 11 extendido al mundo físico (IoT, procesos industriales). Patrones: edge computing, gemelo digital del mundo físico (simula; distinto del gemelo digital de la operación de *AURA*, que describe).
 - **Cuatro sub-categorías del Entorno** (madurez decreciente, regulación creciente):
   1. **Sistemas empresariales tradicionales** — ERPs/CRMs/DBMS legacy; digitales pero institucionales; la más madura (integración: Zapier · Make · Workato · MuleSoft, aún mayormente agentic, no autónoma).
   2. **Mundo físico industrial** — manufactura y energía (SCADA · MES · PLCs · sensores); mayor valor capturable y más conservadora (regulación de seguridad de planta).
