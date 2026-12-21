@@ -49,7 +49,7 @@ if pandoc "$TMPPDF" -o "$PDF" \
     --metadata title="AgencyDomains" \
     --metadata subtitle="Agentive Architecture" \
     --metadata author="César Obach-Renner" \
-    --metadata date="First edition ${VERSION} · October 2026" \
+    --metadata date="Second edition ${VERSION} · <MES-EDICION>" \
     --toc --toc-depth=2 \
     -V documentclass=book -V classoption=twoside -V geometry:margin=2.5cm \
     -V mainfont="STIX Two Text" -V mathfont="STIX Two Math" \

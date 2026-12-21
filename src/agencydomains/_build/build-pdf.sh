@@ -63,7 +63,7 @@ pandoc "$TMPSRC" \
   --metadata title="AgencyDomains" \
   --metadata subtitle="Arquitectura Agentiva" \
   --metadata author="César Obach-Renner" \
-  --metadata date="Primera edición ${VERSION} · Octubre 2026" \
+  --metadata date="Segunda edición ${VERSION} · <MES-EDICION>" \
   --toc --toc-depth=2 \
   -V documentclass=book \
   -V classoption=twoside \

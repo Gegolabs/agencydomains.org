@@ -1,15 +1,15 @@
 ---
 title: AgencyDomains — Canonical manifesto for agents
-edition: First edition · v1.2.1 · October 2026
-canonical_source: libro-agency_domains-v1.2.1 (human book, Spanish)
+edition: Second edition · v2.0 · <MES-EDICION>
+canonical_source: libro-agency_domains-v2.0 (human book, Spanish)
 license: GFDL v1.3
 audience: agents that must reason within the framework
-status: v1.2.1 — first edition, revision 2.1; references stable since v1.0
+status: v2.0 — second edition; references stable since v1.0
 ---
 
 # AgencyDomains — Canonical manifesto for agents
 
-> Structured extract of the **v1.2.1 (first edition, revision 2.1)** edition of the book *AgencyDomains: Agentive Architecture*. This document condenses the canonical vocabulary, the formal constructs, and the required properties. The human edition of the book additionally carries motivation, industry data, extended examples, and derivations — all of that lives outside this document.
+> Structured extract of the **v2.0 (second edition)** edition of the book *AgencyDomains: Agentive Architecture*. This document condenses the canonical vocabulary, the formal constructs, and the required properties. The human edition of the book additionally carries motivation, industry data, extended examples, and derivations — all of that lives outside this document.
 
 > This canon contains the **structure and the vocabulary** of the Agentive World: definitions, primitives, required properties, canonical separations. **It does not contain methods to implement or operational catalogs** — those live in complementary bodies. The public reference implementation is **AgencyDomains.org**, materialized in **Vergis**, designed so that any developer or student can download it, read it, run it, and learn how the canon translates into living systems. Other implementers (commercial products, proprietary codices) offer their own complementary bodies over the same canonical structure.
 
@@ -17,10 +17,11 @@ status: v1.2.1 — first edition, revision 2.1; references stable since v1.0
 
 - **It is canonical context**, not an executive summary. Every definition and property matters for reasoning within the framework.
 - **Series**: this is Book IV of the Agentive World Trilogy, in five parts: four books and a reference implementation — I *The Death of Software as We Know It* (the starting point) · II *The Real-Time Organization* (the destination) · III *AURA* (the route) · IV **AgencyDomains** (the vehicle) · A *Vergis*, the reference implementation (the keys; code). Each book has its own manifest. Shared terms (the Nadella Line, agentive, real-time organization, wingman, remit, Trust Infrastructure) keep the definition of their owning book, per the ownership map of the unified manifest.
-- **A mirror of v1.2.1** — the current edition of the book. If this document contradicts the human book, the human book wins.
+- **A mirror of v2.0** — the current edition of the book. If this document contradicts the human book, the human book wins.
 - **Mandatory vocabulary**: terms in `code` and **bold** are canonical. Do not substitute synonyms.
 - **MUST/SHOULD conventions**: the spec uses those verbs in the RFC 2119 sense.
-- **v1.2.1 status**: the book is published as a first edition (v1.0, August 2026; revisions v1.1 and v1.2, September; v1.2.1, October) at agencydomains.org. From this version terms, structures, and numbering are stable: any change is announced in the book's `CHANGELOG.md`.
+- **v2.0 status**: the book is published in its second edition (<MES-EDICION>), coordinated with that of the other three books of the series; the first was v1.0 (August 2026), with revisions up to v1.2.1 (October). Terms, structures, and numbering are stable since v1.0: any change is announced in the book's `CHANGELOG.md`.
+- **Changes v2.0 vs v1.2.1**: the canon gains the **ninth primitive, Remit** (§7): what an agent may decide by delegation, with its origin in whoever governs the organization, a chain between agents, monotonicity ("nobody delegates more than they received"), withdrawal, rendering of account per link, and a person who answers before third parties; above an agent is whoever delegated to it; the record keeps the chain. **Delegation between agents of the same AgencyDomain** is named. Series vocabulary: **online / real-time organization**, *The Real-Time Organization*, **wingman**, **digital twin of the physical world**, the **Factory**, and the organization's **proprietary codex**. Invariant across ES/EN.
 - **Changes v1.2.1 vs v1.2**: it is made explicit, with a callout in Ch 5 §2, that **Botlets belong to the agent** — its muscle memory, made by the agent that serves the flow and not by someone else for the agent to use; a catalog of others' proto-Botlets is a starting point the agent adopts and makes its own. Invariant across ES/EN.
 - **Changes v1.2 vs v1.1**: manifestation has **four families by direction of the effect** — **information** (from the Let to the human: it represents) · **capture** (from the world to the Let: it records something that was not in the system before) · **action** (from the Let to a system: it changes, and the Let closes the loop) · **decision** (it resolves) —, with the membership test *what was in the system before and after the Let?*; an interactive Let composes information and capture ("communication" is not a primitive). **Daftar** enters Ch 9 as Vergis's second proto-Botlet and the reference proto-Botlet of capture (Vergis 0.27.0). Invariant across ES/EN.
 - **Changes v1.1 vs v1.0**: the canon gains **the three Botlet tests** — minion (does it execute, or is it applied?) · specialty (`RISC` versus `CISC`: one specialty per unit) · life (life cycle, or only a version?) — as the identity test of the primitive (Ch 5 §2, glossary). They confirm "one Botlet per `PI`" and settle that Mira is the proto-Botlet, not the Botlet. No structural changes.
