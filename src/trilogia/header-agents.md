@@ -3,14 +3,14 @@ title: The Agentive World Trilogy — Unified manifesto for agents
 composition: The Death of Software as We Know It @MUERTE_VERSION@ · The Real-Time Organization @RTE_VERSION@ · AURA @AURA_VERSION@ · AgencyDomains @AGD_VERSION@ (the four canonical manifestos, in full)
 license: GNU FDL v1.3
 audience: agents that need the complete trilogy in a single document
-precedence_rule: each part mirrors its human book; upon contradiction, the human book of the corresponding part wins
+precedence_rule: each manifest mirrors its human book; upon contradiction, the corresponding human book wins
 ---
 
 # The Agentive World Trilogy — Unified manifesto for agents
 
-> This document **assembles, in full and unedited**, the four canonical agent manifestos of the Agentive World Trilogy. It is generated automatically from the per-book manifestos — which are the source of truth for each part and are versioned with their book. Use it when you need to reason over the complete trilogy; use the individual manifesto when working within a single volume.
+> This document **assembles, in full and unedited**, the four canonical agent manifestos of the Agentive World Trilogy. It is generated automatically from the per-book manifestos — which are the source of truth for each book and are versioned with their book. Use it when you need to reason over the complete trilogy; use the individual manifesto when working within a single volume.
 
-## The transition (the frame the four parts share)
+## The transition (the frame the four books share)
 
 The transition that occupies the trilogy is a single one: from the world where people open applications to work, to the world where AI agents are the interface of work. The boundary is **the Nadella Line** — *does the human open applications to do their work?*, in its canonical formulation; each volume conjugates it to its audience — and the four volumes answer, in order, the four questions of that transition:
 
@@ -23,7 +23,7 @@ The transition that occupies the trilogy is a single one: from the world where p
 
 **Vergis** (not a book: it's code) is the reference implementation, at <https://github.com/gegolabs/vergis>. The full trilogy lives at <https://agencydomains.org>.
 
-## Shared canon (identical across the parts that use it, except where a conjugation is declared; the owning book develops it)
+## Shared canon (identical across the books that use it, except where a conjugation is declared; the owning book develops it)
 
 | Term | One-line definition | Owning book |
 |---|---|---|
@@ -50,4 +50,4 @@ The transition that occupies the trilogy is a single one: from the world where p
 
 ## How to read this document
 
-The four manifests that follow are each book's canonical ones, **complete and verbatim**, in trilogy order. Each part keeps its own frontmatter, its version, and its precedence rule ("the human book wins"). The `═══` separators mark the change of volume.
+The four manifests that follow are each book's canonical ones, **complete and verbatim**, in trilogy order. Each one keeps its own frontmatter, its version, and its precedence rule ("the human book wins"). The `═══` separators mark the change of volume.

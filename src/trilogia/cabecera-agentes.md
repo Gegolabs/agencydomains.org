@@ -3,14 +3,14 @@ título: Trilogía del Mundo Agentivo — Manifiesto unificado para agentes
 composición: La muerte del software como lo conocemos @MUERTE_VERSION@ · La Organización en Tiempo Real @RTE_VERSION@ · AURA @AURA_VERSION@ · AgencyDomains @AGD_VERSION@ (los cuatro manifiestos canónicos, íntegros)
 licencia: GNU FDL v1.3
 audiencia: agentes que necesitan la trilogía completa en un solo documento
-regla_de_precedencia: cada parte es espejo de su libro humano; ante contradicción, gana el libro humano de la parte correspondiente
+regla_de_precedencia: cada manifiesto es espejo de su libro humano; ante contradicción, gana el libro humano correspondiente
 ---
 
 # Trilogía del Mundo Agentivo — Manifiesto unificado para agentes
 
-> Este documento **ensambla, íntegros y sin editar**, los cuatro manifiestos canónicos para agentes de la Trilogía del Mundo Agentivo. Se genera automáticamente desde los manifiestos por libro — que son la fuente de verdad de cada parte y se versionan con su libro. Úsalo cuando necesites razonar sobre la trilogía completa; usa el manifiesto individual cuando trabajes dentro de un solo volumen.
+> Este documento **ensambla, íntegros y sin editar**, los cuatro manifiestos canónicos para agentes de la Trilogía del Mundo Agentivo. Se genera automáticamente desde los manifiestos por libro — que son la fuente de verdad de cada libro y se versionan con su libro. Úsalo cuando necesites razonar sobre la trilogía completa; usa el manifiesto individual cuando trabajes dentro de un solo volumen.
 
-## El tránsito (el marco que comparten las cuatro partes)
+## El tránsito (el marco que comparten los cuatro libros)
 
 El tránsito que ocupa a la trilogía es uno solo: del mundo donde las personas abren aplicaciones para trabajar, al mundo donde los agentes de IA son la interfaz del trabajo. La frontera es **la Línea Nadella** — *¿el humano abre aplicaciones para hacer su trabajo?*, en su formulación canónica; cada volumen la conjuga a su audiencia — y los cuatro volúmenes responden, en orden, las cuatro preguntas de ese tránsito:
 
@@ -23,7 +23,7 @@ El tránsito que ocupa a la trilogía es uno solo: del mundo donde las personas 
 
 **Vergis** (no es un libro: es código) es la implementación de referencia, en <https://github.com/gegolabs/vergis>. La trilogía completa vive en <https://agencydomains.org>.
 
-## Canon compartido (idéntico en las partes que lo usan, salvo conjugación declarada; el libro dueño desarrolla)
+## Canon compartido (idéntico en los libros que lo usan, salvo conjugación declarada; el libro dueño desarrolla)
 
 | Término | Definición de una línea | Libro dueño |
 |---|---|---|
@@ -50,4 +50,4 @@ El tránsito que ocupa a la trilogía es uno solo: del mundo donde las personas 
 
 ## Cómo leer este documento
 
-Los cuatro manifiestos que siguen son los canónicos de cada libro, **completos y verbatim**, en el orden de la trilogía. Cada parte conserva su propio frontmatter, su versión y su regla de precedencia («el libro humano gana»). Los separadores `═══` marcan el cambio de volumen.
+Los cuatro manifiestos que siguen son los canónicos de cada libro, **completos y verbatim**, en el orden de la trilogía. Cada uno conserva su propio frontmatter, su versión y su regla de precedencia («el libro humano gana»). Los separadores `═══` marcan el cambio de volumen.
