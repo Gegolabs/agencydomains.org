@@ -1,6 +1,6 @@
 # 4. La tranquilidad que se compraba
 
-El capítulo anterior dejó una promesa pendiente: se seguirá comprando, pero otra cosa. Para saber cuál, hay que mirar primero lo que se pierde cuando se deja de comprar, porque de eso está hecha la otra cosa.
+El capítulo anterior dejó una promesa pendiente: mientras se cruza se seguirá comprando, pero otra cosa, y a lo que reemplace lo comprado se le exigirá lo mismo. Para saber qué, hay que mirar primero lo que se pierde cuando se deja de comprar, porque de eso está hecha esa exigencia.
 
 Quien compraba software se llevaba dos cosas y pagaba solo por una. Pagaba por las funciones. La otra venía incluida y nadie la anotaba en el presupuesto: la tranquilidad.
 

@@ -8,9 +8,9 @@
 *(Slug técnico del libro: `muerte`.)*
 
 ¿Por qué ahora? El punto de partida de la trilogía: por qué deja de ser la forma
-de automatizar un negocio describirlo una vez y congelarlo en un software, qué se
-pierde cuando cada organización construye el suyo, y qué pieza sobrevive al
-cambio: el sistema de verdad.
+de automatizar un negocio describirlo una vez y congelarlo en un software, por qué
+el software ahora es el agente, qué se pierde cuando cada organización construye
+el suyo, y qué lo vuelve adoptable a escala: el sistema de la verdad.
 
 ## Fuentes
 

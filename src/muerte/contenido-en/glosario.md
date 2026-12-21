@@ -17,9 +17,9 @@ The book's terms, one line each. The development of each term lives in the chapt
 
 **Factory** — An organization's agents forging, with no people on the line, the pieces they work with: each one its own, and some for everyone's catalog. Seen from the organization, it is a software factory of its own. What comes out of it is pieces, not applications, and each piece becomes the property of the agent that adopts it; that is why it is not the "digital factory" of chapter 7, from which applications come out. The term is from *AURA*. *(Chapters 3 and 7.)*
 
-**determinism** — With the same inputs and the same process, the same outputs. Software as we know it has it from birth; the agent does not. It is the strongest argument against the thesis, and the book concedes it: in the immediate term it saves the system of truth, not the business frozen around it. *(Chapter 3.)*
+**determinism** — With the same inputs and the same process, the same outputs. Software as we know it has it from birth; the agent does not. It is the strongest argument against the thesis, and the book concedes it in part: in the immediate term it saves the core that rates and bills, not the business frozen around it, and the agent produces it too, when it turns what repeats into Botlets. *(Chapter 3.)*
 
-**deterministic layer** — What always does the same thing with the same inputs: the Botlets, which the agent crystallizes when a task stops needing judgment and which nobody writes for it, and the core of truth, outside any probability, which the organization operates with a vendor that answers for it. *(Chapters 3, 5 and 7.)*
+**deterministic layer** — What always does the same thing with the same inputs: the Botlets, which the agent crystallizes when a task stops needing judgment and which nobody writes for it, and the core of truth, outside any probability, which the organization operates on a technology that allows it to be audited. *(Chapters 3, 5 and 7.)*
 
 **three-rung ladder** — The way of ordering the agent's work by what it costs to attend to it: the Botlet (code, no model), the Agentlet (a model sized to the task, with a budget) and full reasoning (the frontier model, reserved for what is new). It orders three things: cost, response time and dependency on outside vendors. It says where cost should come down, not by how much. *(Chapter 3.)*
 
@@ -37,11 +37,11 @@ The book's terms, one line each. The development of each term lives in the chapt
 
 **bought peace of mind** — What came included when buying software and nobody wrote into the budget: that many others used it, and that someone answered for it. It is noticed only when it is missing. *(Chapter 4.)*
 
-**system of record** — The system that keeps the official version of a piece of data. It is what survives the crossing. *(Chapters 4 and 5.)*
+**system of record** — The system that keeps the official version of a piece of data. Its function is still needed, whoever performs it, and the system of truth adds a contract to it. *(Chapters 4 and 5.)*
 
-**system of truth** — A system of record that also guarantees that what is recorded is true, through a contract with those who use it and with two guarantors. It is always a piece of technology, and it is operated by whoever uses it. *(Chapter 5.)*
+**system of truth** — A system of record that also guarantees that what is recorded is true, through a contract with those who use it and with two guarantors. It is always a piece of technology, and it is operated by whoever uses it. It is what makes the idea that software is the agent adoptable at scale. *(Chapter 5.)*
 
-**two guarantors** — Those who answer for the contract of a system of truth: the technology vendor, who answers for it meeting the six properties, and the one who attests, independent of whoever records, who verifies the records. With only the first, one is back to trusting the vendor; with only the second, what may have been overwritten is audited. *(Chapter 5.)*
+**two guarantors** — What guarantees the contract of a system of truth: the technology it runs on, which meets the six properties and so allows the record to be audited, whoever makes it, and the one who attests, a third party independent of whoever records, who provides the audit process. With only the first, the record can be audited but nobody audits it; with only the second, what may have been overwritten is audited. *(Chapter 5.)*
 
 **truth contract** — The written, verifiable and backed promise of a system of truth, in the technical sense of an agreement between parties. It promises six properties: nothing is deleted, it is corrected; the origin is traceable; it is verifiable by a third party; it is reconcilable; it speaks a common language; and it declares its degree of truth. *(Chapter 5.)*
 

@@ -17,9 +17,9 @@ Los términos de este libro, en una línea cada uno. El desarrollo de cada térm
 
 **Fábrica** — Los agentes de una organización forjando, sin personas en la línea, las piezas con que trabajan: cada uno las suyas, y algunos para el catálogo de todos. Vista desde la organización, es una fábrica de software propia. De ella salen piezas, no aplicaciones, y cada pieza pasa a ser del agente que la adopta; por eso no es la «fábrica digital» del capítulo 7, de la que salen aplicaciones. El término es de *AURA*. *(Capítulos 3 y 7.)*
 
-**determinismo** — Con las mismas entradas y el mismo proceso, las mismas salidas. El software como lo conocemos lo tiene de nacimiento; el agente, no. Es el argumento más fuerte contra la tesis, y el libro lo concede: en lo inmediato salva el sistema de verdad, no el negocio congelado a su alrededor. *(Capítulo 3.)*
+**determinismo** — Con las mismas entradas y el mismo proceso, las mismas salidas. El software como lo conocemos lo tiene de nacimiento; el agente, no. Es el argumento más fuerte contra la tesis, y el libro lo concede en parte: en lo inmediato salva el núcleo que tasa y factura, no el negocio congelado a su alrededor, y el agente también lo produce, cuando convierte lo que se repite en Botlets. *(Capítulo 3.)*
 
-**capa determinista** — Lo que hace siempre lo mismo con las mismas entradas: los Botlets, que el agente cristaliza cuando una tarea deja de necesitar juicio y que nadie escribe para él, y el núcleo de verdad, fuera de toda probabilidad, que opera la organización con un proveedor que responde por él. *(Capítulos 3, 5 y 7.)*
+**capa determinista** — Lo que hace siempre lo mismo con las mismas entradas: los Botlets, que el agente cristaliza cuando una tarea deja de necesitar juicio y que nadie escribe para él, y el núcleo de verdad, fuera de toda probabilidad, que opera la organización sobre una tecnología que permite auditarlo. *(Capítulos 3, 5 y 7.)*
 
 **escalera de tres peldaños** — La forma de ordenar el trabajo del agente por lo que cuesta atenderlo: el Botlet (código, sin modelo), el Agentlet (un modelo dimensionado a la tarea, con presupuesto) y el razonamiento pleno (el modelo de frontera, reservado para lo nuevo). Ordena tres cosas: el costo, el tiempo de respuesta y la dependencia de proveedores ajenos. Dice dónde debería bajar el costo, no cuánto. *(Capítulo 3.)*
 
@@ -37,11 +37,11 @@ Los términos de este libro, en una línea cada uno. El desarrollo de cada térm
 
 **tranquilidad comprada** — Lo que venía incluido al comprar software y nadie anotaba en el presupuesto: que muchos otros lo usaban, y que alguien respondía por él. Se nota recién cuando falta. *(Capítulo 4.)*
 
-**sistema de registro** — El sistema que guarda la versión oficial de un dato. Es lo que sobrevive al cruce. *(Capítulos 4 y 5.)*
+**sistema de registro** — El sistema que guarda la versión oficial de un dato. Su función sigue haciendo falta, la cumpla quien la cumpla, y el sistema de la verdad le agrega un contrato. *(Capítulos 4 y 5.)*
 
-**sistema de verdad** — Un sistema de registro que, además, garantiza que lo registrado es verdad, mediante un contrato con quienes lo usan y con dos garantes. Es siempre una pieza de tecnología, y la opera quien la usa. *(Capítulo 5.)*
+**sistema de verdad** — Un sistema de registro que, además, garantiza que lo registrado es verdad, mediante un contrato con quienes lo usan y con dos garantes. Es siempre una pieza de tecnología, y la opera quien la usa. Es lo que vuelve adoptable a escala que el software sea el agente. *(Capítulo 5.)*
 
-**dos garantes** — Quienes responden por el contrato de un sistema de verdad: el proveedor de la tecnología, que responde por que cumpla las seis propiedades, y quien atestigua, independiente de quien registra, que verifica los registros. Con solo el primero se vuelve a confiar en el proveedor; con solo el segundo se audita lo que pudo sobrescribirse. *(Capítulo 5.)*
+**dos garantes** — Lo que garantiza el contrato de un sistema de la verdad: la tecnología sobre la que corre, que cumple las seis propiedades y así permite auditar el registro, la haga quien la haga, y quien atestigua, un tercero independiente de quien registra, que provee el proceso de auditoría. Con solo el primero el registro se puede auditar, pero nadie lo audita; con solo el segundo se audita lo que pudo sobrescribirse. *(Capítulo 5.)*
 
 **contrato de verdad** — La promesa escrita, verificable y respaldada de un sistema de verdad, en el sentido técnico de acuerdo entre partes. Promete seis propiedades: no se borra, se corrige; el origen es trazable; es verificable por un tercero; es conciliable; habla un lenguaje común; y declara su grado de verdad. *(Capítulo 5.)*
 
