@@ -70,7 +70,9 @@ Registro inmutable, encadenado criptográficamente, de toda acción del agente. 
 
 ### Aprobación humana
 
-Mecanismo de Gobernanza por el cual una operación del agente se detiene y solicita autorización de un humano antes de ejecutarse. Disparada por política explícita, por umbral o por incertidumbre del agente. Protocolo canónico en Capítulo 8, sección "Protocolo de aprobación humana".
+Mecanismo de Gobernanza por el cual una operación del agente se detiene y solicita autorización de un humano antes de ejecutarse. Disparada por política explícita, por umbral o por incertidumbre del agente. Protocolo canónico en Capítulo 8, sección "Protocolo de aprobación humana". Es la forma que toma la elevación cuando quien debe autorizar es una persona; cuando las atribuciones designan como aprobador al agente que delegó, el protocolo es el mismo.
+
+*Ver: entrada **Atribuciones**.*
 
 ### Arquetipo estratégico
 
@@ -551,7 +553,7 @@ Modelo de lenguaje grande (Claude, GPT, Gemini, Llama, etc.). La cognición cont
 
 ### Let (plural: Lets)
 
-**Nombre propio del género** de las piezas empaquetadas que el Botler hospeda y ejecuta — vocabulario normado del canon (como Botler), no una de las ocho primitivas. Descriptivamente: la unidad empaquetada de Capa 3. Dos especies: el **Botlet** (código no-LLM, memoria muscular) y el **Agentlet** (inferencia acotada, juicio de rutina empaquetado). El aparato compartido — patrón proto-/instancia, catálogos, spec, manifestación, temporalidad, contrato declarativo de calidad, cadena de derivación, append-only log, verbos de operación — se predica del género; las garantías diferenciales (costo, determinismo, offline, fallback), de cada especie. El nombre deriva del sufijo `-let` de la propia familia; invariante ES/EN. Relación canónica del runtime: **1 Proceso = 1 Botler + N Lets**.
+**Nombre propio del género** de las piezas empaquetadas que el Botler hospeda y ejecuta — vocabulario normado del canon (como Botler), no una de las nueve primitivas. Descriptivamente: la unidad empaquetada de Capa 3. Dos especies: el **Botlet** (código no-LLM, memoria muscular) y el **Agentlet** (inferencia acotada, juicio de rutina empaquetado). El aparato compartido — patrón proto-/instancia, catálogos, spec, manifestación, temporalidad, contrato declarativo de calidad, cadena de derivación, append-only log, verbos de operación — se predica del género; las garantías diferenciales (costo, determinismo, offline, fallback), de cada especie. El nombre deriva del sufijo `-let` de la propia familia; invariante ES/EN. Relación canónica del runtime: **1 Proceso = 1 Botler + N Lets**.
 
 *Ver: Capítulo 5 §2 y §7; entradas **Botlet**, **Agentlet**, **Botler**.*
 

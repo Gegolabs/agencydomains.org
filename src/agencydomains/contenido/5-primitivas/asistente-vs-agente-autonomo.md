@@ -52,7 +52,7 @@ Lo característico del Asistente es que **no opera cuando el humano no está pre
 
 #### El Agente Autónomo
 
-El flujo del Agente Autónomo es continuo y proactivo. El agente vive en background. Detecta estímulos del ambiente — cambios en datos, alertas, eventos. Cuando un estímulo activa una respuesta, aplica los Botlets relevantes. Si el Botlet ejecuta exitosamente, la operación termina. Si el Botlet falla o el caso es nuevo, el agente invoca cognición para resolver. Ejecuta la acción correspondiente — invoca un tool de Capa 4. Registra todo en el append-only log. Si la operación cruza umbrales de impacto definidos por política, escala al humano. Vuelve a esperar el siguiente estímulo.
+El flujo del Agente Autónomo es continuo y proactivo. El agente vive en background. Detecta estímulos del ambiente — cambios en datos, alertas, eventos. Cuando un estímulo activa una respuesta, aplica los Botlets relevantes. Si el Botlet ejecuta exitosamente, la operación termina. Si el Botlet falla o el caso es nuevo, el agente invoca cognición para resolver. Ejecuta la acción correspondiente — invoca un tool de Capa 4. Registra todo en el append-only log. Si la operación excede sus atribuciones o cruza umbrales de impacto definidos por política, la eleva a quien le delegó. Vuelve a esperar el siguiente estímulo.
 
 Lo característico del Agente Autónomo es que **vive persistente**. Su vida es independiente de cualquier sesión humana. El agente opera mientras la organización opera, no solo cuando alguien le habla. Esto exige infraestructura de respaldo — persistencia de estado, monitoreo continuo, gobernanza activa — pero produce capacidad operativa que el Asistente no puede entregar.
 
@@ -92,7 +92,7 @@ En las **etapas tempranas**, típicamente noventa por ciento del trabajo agentiv
 
 > *La Línea Nadella separa al mundo donde dominan los Asistentes del mundo donde dominan los Agentes Autónomos.*
 
-Esta progresión es lo que el Capítulo 2 describió como la transición de la **organización en línea** a la **organización en tiempo real**. Una organización que vive con noventa por ciento de Asistentes es organización en línea — humanos asistidos por IA que esperan ser invocados. Una organización que vive con setenta por ciento de Agentes Autónomos es organización en tiempo real — sistemas que operan autónomamente con humanos gobernando el conjunto.
+Esta progresión es lo que el Capítulo 2 describió como la transición de la **organización en línea** a la **organización en tiempo real**. Una organización que vive con noventa por ciento de Asistentes es organización en línea — personas asistidas por IA que esperan ser invocadas. Una organización que vive con setenta por ciento de Agentes Autónomos es organización en tiempo real — sistemas que operan con autonomía, dentro de las atribuciones que les fijan quienes gobiernan el conjunto. Las proporciones describen lo que el campo observa, no un techo: cuánto puede decidir un Agente Autónomo lo fijan sus atribuciones (§8), y una organización puede delegar toda la autoridad que consiste en decidir y operar.
 
 ### ¿Cómo identificar el modo correcto?
 

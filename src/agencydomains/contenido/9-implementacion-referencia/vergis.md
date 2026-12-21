@@ -42,7 +42,7 @@ Cuatro etiquetas de **tres naturalezas distintas** intervienen en la implementac
 
 La distinción tipo / nombre propio:
 
-- **Botler** es un **tipo** — un constructo canónico de la spec de Botlets (no una de las ocho primitivas, pero sí vocabulario normado del canon). Cualquier runtime de Capa 3 conforme *es un* Botler. No es nombre propio; el Botler que Vergis empaqueta es "el Botler" genérico, sin nombre de instancia.
+- **Botler** es un **tipo** — un constructo canónico de la spec de Botlets (no una de las nueve primitivas, pero sí vocabulario normado del canon). Cualquier runtime de Capa 3 conforme *es un* Botler. No es nombre propio; el Botler que Vergis empaqueta es "el Botler" genérico, sin nombre de instancia.
 - **Vergis**, **Mira** y **Daftar** son **nombres propios** de instancias específicas — viven en el mismo cajón que Soveria, Agentia o ultraPRO. Vergis nombra *esta* plataforma; Mira nombra *este* proto-Botlet del catálogo; Daftar, el segundo.
 
 Por categoría, Vergis es una **Meta-Cognitive Platform**: no realiza la cognición de objeto —eso es la Capa 2—, sino que **administra la economía de la cognición**. Decide cuándo el agente corre con músculo pre-forjado (G1) y cuándo invoca cognición fresca (fallback), gestiona el ciclo `95/4/1`, la maduración junior→senior y la cristalización de experiencia en estructura reutilizable. Eso es metacognición en sentido preciso: monitoreo y control de los procesos cognitivos.
@@ -116,7 +116,7 @@ Esta coexistencia es la que hace sostenible el ecosistema. La base común evita 
 
 ## Conformidad
 
-Un sistema que pretenda presentarse como **implementación de referencia conforme** de AgencyDomains —no meramente como AgencyDomain conforme (§5)— satisface, además de los `MUST` de la spec, los siguientes requisitos. Convención IETF: `MUST` obligatorio, `SHOULD` fuertemente recomendado, `MAY` opcional.
+Un sistema que pretenda presentarse como **implementación de referencia conforme** de AgencyDomains —no meramente como AgencyDomain conforme (§5)— satisface, además de los `MUST` de la spec, los siguientes requisitos. Convención IETF: `MUST` obligatorio, `SHOULD` fuertemente recomendado, `MAY` opcional. Esta especificación no declara qué requisitos de las Atribuciones (Capítulo 5 §8) satisface hoy Vergis; esa conformidad se declara cuando se verifique en su código.
 
 | Requisito | Nivel |
 |---|---|

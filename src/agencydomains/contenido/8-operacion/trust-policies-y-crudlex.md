@@ -96,7 +96,7 @@ policy:
     scope_limited_to: ["agent-finance-001"]
 ```
 
-El agente se autentica vía OAuth2 contra el identity provider corporativo, opera en nombre de dos usuarios específicos (CFO y Controller), y su scope está limitado a las operaciones del agente financiero — no puede actuar como otro agente o asumir identidad distinta. La política de identidad es lo que asegura que las acciones del agente puedan rastrearse de regreso a humanos identificables, condición necesaria para auditoría seria.
+El agente se autentica vía OAuth2 contra el identity provider corporativo, opera en nombre de dos usuarios específicos (CFO y Controller), y su scope está limitado a las operaciones del agente financiero — no puede actuar como otro agente o asumir identidad distinta. La política de identidad es lo que asegura que las acciones del agente puedan rastrearse de regreso a humanos identificables, condición necesaria para auditoría seria. En una cadena de delegación, `on_behalf_of` nombra a quien delegó — una persona o un agente —, y el registro guarda la cadena completa hasta la persona que está en su origen (Capítulo 5 §8).
 
 ### Políticas de validación
 
@@ -144,7 +144,7 @@ La distinción entre **Update** (modificar) y **Execute** (operación con efecto
 
 CRUDLEX se aplica por **tres dimensiones**: usuario, agente, contexto. Las tres dimensiones operan independientemente y se componen para producir el permiso efectivo de una operación particular.
 
-La dimensión **por usuario** captura qué CRUDLEX tiene **el humano** en cuyo nombre actúa el agente. Si el usuario humano no tiene Update sobre cierto recurso, el agente que actúa en su nombre tampoco lo tiene — el agente no puede exceder los permisos de quien lo invoca. La dimensión **por agente** captura qué CRUDLEX tiene **el agente** sobre los recursos del sistema. Distintos agentes pueden tener distintos permisos sobre los mismos recursos según su rol. La dimensión **por contexto** captura CRUDLEX adicional habilitado o restringido por contexto operativo — horario, ubicación, urgencia.
+La dimensión **por usuario** captura qué CRUDLEX tiene **el humano** en cuyo nombre actúa el agente. Si el usuario humano no tiene Update sobre cierto recurso, el agente que actúa en su nombre tampoco lo tiene — el agente no puede exceder los permisos de quien lo invoca. Cuando el agente actúa por delegación de otro agente, esa dimensión es la de quien le delegó, que a su vez no excede la de quien le delegó a él: la intersección se aplica eslabón por eslabón hasta la persona en el origen de la cadena. Es la forma en CRUDLEX de una regla general del canon: nadie delega más de lo que recibió (Capítulo 5 §8). La dimensión **por agente** captura qué CRUDLEX tiene **el agente** sobre los recursos del sistema. Distintos agentes pueden tener distintos permisos sobre los mismos recursos según su rol. La dimensión **por contexto** captura CRUDLEX adicional habilitado o restringido por contexto operativo — horario, ubicación, urgencia.
 
 El **CRUDLEX efectivo** de una operación es la **intersección** de las tres dimensiones. Si el usuario tiene Read pero no Write, y el agente tiene Read+Write, **la operación efectiva es solo Read** — el agente no puede exceder el alcance del usuario en cuyo nombre actúa. La intersección como mecanismo de composición es propiedad importante: garantiza que ninguna dimensión puede escalar privilegios más allá de lo que las otras dimensiones permiten.
 
@@ -188,7 +188,9 @@ Cada registro del log contiene un conjunto definido de campos:
   "context": {
     "user_id": "user-cfo",
     "session_id": "sess-2026-05-02-xyz",
-    "capability_applied": "Finance/Treasury/cashflow-management"
+    "capability_applied": "Finance/Treasury/cashflow-management",
+    "delegation_chain": ["person:board-chair", "agent-gm-001", "agent-finance-001"],
+    "responsible": "person:board-chair"
   },
   "policy_evaluation": {
     "policies_applied": ["policy-finance-001", "policy-trade-001"],
@@ -207,7 +209,7 @@ Cada registro del log contiene un conjunto definido de campos:
 }
 ```
 
-Cada campo cumple un propósito específico. **log_id** es identificador único del registro. **timestamp** es momento de la operación con precisión milisegundo. **agent_id** identifica al agente. **trace_id** correlaciona con otros eventos del mismo trace (otras operaciones que parten de la misma solicitud original). **operation** describe qué se hizo. **context** captura quién pidió, qué Capability se aplicó. **policy_evaluation** registra qué políticas se evaluaron y con qué decisión, incluyendo aprobación humana cuando se requirió. **outcome** registra el resultado de la operación. **previous_log_hash** es el hash del registro anterior — formando la cadena criptográfica.
+Cada campo cumple un propósito específico. **log_id** es identificador único del registro. **timestamp** es momento de la operación con precisión milisegundo. **agent_id** identifica al agente. **trace_id** correlaciona con otros eventos del mismo trace (otras operaciones que parten de la misma solicitud original). **operation** describe qué se hizo. **context** captura quién pidió, qué Capability se aplicó, la cadena de delegación de la que salen las atribuciones con que actuó el agente y la persona que responde por él. **policy_evaluation** registra qué políticas se evaluaron y con qué decisión, incluyendo aprobación humana cuando se requirió. **outcome** registra el resultado de la operación. **previous_log_hash** es el hash del registro anterior — formando la cadena criptográfica.
 
 ### Propiedades exigidas
 
@@ -240,7 +242,7 @@ Tres disparadores típicos activan el flujo de aprobación humana. El primero es
 
 ### Flujo canónico
 
-Cuando un disparador activa la necesidad de aprobación, el flujo canónico es el siguiente. El agente decide ejecutar acción. La política evalúa si requiere aprobación. Si no requiere, el agente ejecuta y registra. Si requiere, el sistema crea solicitud de aprobación, notifica al aprobador o aprobadores configurados, espera respuesta con timeout. Si la respuesta es aprobación, ejecuta. Si la respuesta es rechazo o vence el timeout, aborta. En cualquier caso, registra en el append-only log toda la cadena.
+Cuando un disparador activa la necesidad de aprobación, el flujo canónico es el siguiente. El agente decide ejecutar acción. La política evalúa si requiere aprobación. Si no requiere, el agente ejecuta y registra. Si requiere, el sistema crea solicitud de aprobación, notifica al aprobador o aprobadores configurados, espera respuesta con timeout. Si la respuesta es aprobación, ejecuta. Si la respuesta es rechazo o vence el timeout, aborta. En cualquier caso, registra en el append-only log toda la cadena. Las atribuciones del agente fijan quién aprueba: quien se las delegó o quien esa persona designe. Si el aprobador es un agente, aprueba dentro de sus propias atribuciones o eleva a su vez, por el mismo protocolo y con su identidad; la aprobación que la política declara humana la da siempre una persona.
 
 ### Reglas de la aprobación
 
@@ -306,7 +308,7 @@ Una organización que opera agentes en producción debe tener, como **mínimo vi
 | Aprobación humana | Configurable por operación, con timeout y registro |
 | Detección de alucinaciones | Al menos self-consistency + domain guardrails, más constraint validation siempre activa en respuestas estructuradas |
 | Tokenización | Para PII y datos financieros si aplica |
-| Inventario de agentes | Quién opera, qué Capabilities, qué tools, quién aprobó |
+| Inventario de agentes | Quién opera, qué Capabilities, qué tools, quién aprobó, quién le delegó sus atribuciones y qué persona responde |
 | Dashboard de gobernanza | Visualización del inventario + métricas operativas |
 
 Lo crítico de este catálogo no es la lista en sí — es que está construida con la misma disciplina con que cualquier organización seria construye su sistema de control financiero o su sistema de seguridad. Trust Infrastructure no es subproducto de tener IA agentiva. Es disciplina específica que la organización adopta cuando decide operar agentes en producción.
