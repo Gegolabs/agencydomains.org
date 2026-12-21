@@ -27,7 +27,7 @@ Two conditions every control layer has to meet.
 | Control layer | People | Reversal |
 |---|---|---|
 | 1 · Truth | Those responsible for each record | A correction is a new record |
-| 2 · Identity and authority | Whoever grants and withdraws permissions and remits | A permission or a remit is withdrawn on the spot, and what was done with them stays traced |
+| 2 · Identity and authority | Whoever grants and withdraws permissions and remits | A permission or a remit is withdrawn on the spot, and what was done with it stays traced |
 | 3 · Movement | The supervisors of each process | Stop, pause or revert; carry on in manual mode |
 | 4 · Measurement | Whoever defines the tests and attends to the alarms | The agent that degrades loses autonomy |
 | 5 · Judgment | The architecture team | A component can be replaced without redoing the rest |
@@ -44,7 +44,7 @@ The tool with which that ceiling is set already exists, and organizations use it
 
 Only one thing stays outside what can be delegated: **answering**. Before the law, before customers and before the regulator, people answer, those who govern the organization or those they appoint, and never an agent. Rendering account is something else, and each link in the chain does it to whoever delegated to it. That is why the second control layer asks on whose behalf an agent acted and who answers for what it did: following the chain backwards, the answer always ends in a person.
 
-At the extreme, an agent can serve as general manager of an organization, with a board of people that sets its mandate, calls it to render account and can change its remit or remove it. *AURA* goes through that case. Not every organization will want to go that far, and this book neither demands it nor rules it out. What it holds is that the control layers work at any height: the second keeps the chain in writing, the third keeps the remit and grants autonomy by degrees, which is the pace and not the ceiling, the fourth provides the evidence to widen it, and reversal allows it to be withdrawn on the spot.
+At the extreme, an agent can serve as general manager of an organization, with a board of people that sets its mandate, calls it to render account and can change its remit or remove it. *AURA* goes through that case. Not every organization will want to go that far, and this book neither demands it nor rules it out. What it holds is that the control layers work at any height: the second keeps the chain in writing, the third keeps the remit and grants autonomy by degrees, which is the pace and not the ceiling, the fourth provides the evidence to widen that remit, and reversal allows it to be withdrawn on the spot.
 
 ## How do they map to Trust Infrastructure?
 
