@@ -1,6 +1,6 @@
 # 4. The Peace of Mind That Used to Be Bought
 
-The previous chapter left a promise pending: software will still be bought, but something else. To know what, one has to look first at what is lost when one stops buying, because that is what the something else is made of.
+The previous chapter left a promise pending: while the crossing lasts, software will still be bought, but something else, and whatever replaces what was bought will be asked for the same. To know what, one has to look first at what is lost when one stops buying, because that is what that demand is made of.
 
 Whoever bought software took home two things and paid for only one. They paid for the features. The other came included and nobody wrote it into the budget: peace of mind.
 

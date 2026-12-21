@@ -1,14 +1,14 @@
 # La muerte del software como lo conocemos
 
-### Lo que sobrevive cuando cada empresa construye su propio sistema
+### Del software al agente
 
 **Autor:** César Obach-Renner\
 **Editor:** Soveria Press\
-**Edición:** Primera edición · Octubre 2026 · v1.1\
+**Edición:** Segunda edición · <MES-EDICION> · v2.0\
 **Licencia:** GNU Free Documentation License v1.3. Las figuras 1 y 2 son © TM Forum y quedan fuera de esta licencia.
 
 **Cómo citar:**
-Obach-Renner, César. *La muerte del software como lo conocemos*. Primera edición v1.1. Soveria Press, 2026. DOI: [10.5281/zenodo.23693160](https://doi.org/10.5281/zenodo.23693160).\
+Obach-Renner, César. *La muerte del software como lo conocemos*. Segunda edición v2.0. Soveria Press, <ANO-EDICION>. DOI: [<DOI-EDICION>](https://doi.org/<DOI-EDICION>).\
 Todas las versiones: DOI [10.5281/zenodo.23674805](https://doi.org/10.5281/zenodo.23674805).
 
 ## La trilogía
@@ -20,9 +20,9 @@ El tránsito que ocupa a la trilogía es uno solo: del mundo donde las personas 
 Los cuatro libros se escribieron en el orden inverso al de lectura, como una pila: *AgencyDomains* fue el primero y quedó en el fondo; este libro, el último, quedó arriba. Por eso un libro puede citar a otro que se lee después: lo cita porque ya estaba escrito.
 
 **I · La muerte del software como lo conocemos** *(este libro)*
-¿Por qué ahora? **El punto de partida.** Por qué deja de ser la forma de automatizar un negocio describirlo una vez y congelarlo en un software, sea arrendado, licenciado o hecho a medida; qué se pierde cuando cada organización construye el suyo, y qué pieza sobrevive al cambio: el sistema de verdad.
+¿Por qué ahora? **El punto de partida.** Por qué deja de ser la forma de automatizar un negocio describirlo una vez y congelarlo en un software, sea arrendado, licenciado o hecho a medida; por qué el software ahora es el agente; qué se pierde cuando cada organización construye el suyo, y qué lo vuelve adoptable a escala: el sistema de la verdad.
 
-**II · La Empresa en Tiempo Real · Mundo Agentivo**
+**II · La Organización en Tiempo Real · Mundo Agentivo**
 ¿Hacia dónde vamos? **El destino.**
 
 **III · AURA · Camino Agentivo**

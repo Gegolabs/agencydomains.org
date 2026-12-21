@@ -1,14 +1,14 @@
 # The Death of Software as We Know It
 
-### What survives when every company builds its own system
+### From Software to Agent
 
 **Author:** César Obach-Renner\
 **Publisher:** Soveria Press\
-**Edition:** First edition · October 2026 · v1.1\
+**Edition:** Second edition · <MES-EDICION> · v2.0\
 **License:** GNU Free Documentation License v1.3. Figures 1 and 2 are © TM Forum and fall outside this license.
 
 **How to cite:**
-Obach-Renner, César. *The Death of Software as We Know It*. First edition v1.1. Soveria Press, 2026. DOI: [10.5281/zenodo.23693160](https://doi.org/10.5281/zenodo.23693160).\
+Obach-Renner, César. *The Death of Software as We Know It*. Second edition v2.0. Soveria Press, <ANO-EDICION>. DOI: [<DOI-EDICION>](https://doi.org/<DOI-EDICION>).\
 All versions: DOI [10.5281/zenodo.23674805](https://doi.org/10.5281/zenodo.23674805).
 
 ## The Trilogy
@@ -20,9 +20,9 @@ The transition that occupies the trilogy is a single one: from the world where p
 The four books were written in the reverse order of reading, like a stack: *AgencyDomains* came first and ended up at the bottom; this book, the last, ended up on top. That is why a book can cite another that is read after it: it cites it because it had already been written.
 
 **I · The Death of Software as We Know It** *(this book)*
-Why now? **The starting point.** Why describing a business once and freezing it in a piece of software, whether rented, licensed or custom-built, stops being the way to automate it; what is lost when every organization builds its own; and which piece survives the change: the system of truth.
+Why now? **The starting point.** Why describing a business once and freezing it in a piece of software, whether rented, licensed or custom-built, stops being the way to automate it; why software is now the agent; what is lost when every organization builds its own; and what makes it adoptable at scale: the system of truth.
 
-**II · The Real-Time Enterprise · The Agentive World**
+**II · The Real-Time Organization · <SUBTITULO-II-EN>**
 Where are we going? **The destination.**
 
 **III · AURA · Agentive Path**

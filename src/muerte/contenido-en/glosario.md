@@ -11,17 +11,21 @@ The book's terms, one line each. The development of each term lives in the chapt
 
 **agentive reading** — The way of understanding "an agent builds and changes the system" in which nobody programs it in advance: the agent attends to the work and crystallizes what repeats into pieces of its own, its muscle memory. It is this book's. It takes its name from the agentive world of *AgencyDomains*. *(Chapters 3 and 7.)*
 
-**Botlet** — A piece the agent executes from memory: code that resolves what repeats the same way every time, without consulting any model. It is the agent's muscle memory and it is the agent's own: it shapes it, maintains it and replaces it, although today the body of the starting piece is written by whoever maintains the catalog. The term is from *AgencyDomains*. *(Chapter 3.)*
+**Botlet** — A piece the agent executes from memory: code that resolves what repeats the same way every time, without consulting any model. It is the agent's muscle memory and it is the agent's own: it shapes it, maintains it and replaces it, although today the body of the starting piece, the proto-Botlet of *AgencyDomains*, is written by whoever maintains the catalog: the organization's own Factory or a vendor. The term is from *AgencyDomains*. *(Chapter 3.)*
 
 **Agentlet** — The Botlet's sibling piece for what repeats in its form but asks for judgment in every case: it carries a declared charter and a model sized to the task, not the largest one, with a budget per execution, and it escalates when it is not sure. It is also the agent's. The term is from *AgencyDomains*. *(Chapter 3.)*
 
-**determinism** — With the same inputs and the same process, the same outputs. Software as we know it has it from birth; the agent does not. It is the strongest argument against the thesis, and the book concedes it: in the immediate term it saves the system of truth, not the business frozen around it. *(Chapter 3.)*
+**Factory** — An organization's agents forging, with no people on the line, the pieces they work with: each one its own, and some for everyone's catalog. Seen from the organization, it is a software factory of its own. What comes out of it is pieces, not applications, and each piece becomes the property of the agent that adopts it; that is why it is not the "digital factory" of chapter 7, from which applications come out. The term is from *AURA*. *(Chapters 3 and 7.)*
 
-**deterministic layer** — What always does the same thing with the same inputs: the Botlets, which the agent crystallizes when a task stops needing judgment and which nobody writes for it, and the core of truth, outside any probability, which the organization operates with a vendor that answers for it. *(Chapters 3, 5 and 7.)*
+**determinism** — With the same inputs and the same process, the same outputs. Software as we know it has it from birth; the agent does not. It is the strongest argument against the thesis, and the book concedes it in part: in the immediate term it saves the core that rates and bills, not the business frozen around it, and the agent produces it too, when it turns what repeats into Botlets. *(Chapter 3.)*
+
+**deterministic layer** — What always does the same thing with the same inputs: the Botlets, which the agent crystallizes when a task stops needing judgment and which nobody writes for it, and the core of truth, outside any probability, which the organization operates on a technology that allows it to be audited. *(Chapters 3, 5 and 7.)*
 
 **three-rung ladder** — The way of ordering the agent's work by what it costs to attend to it: the Botlet (code, no model), the Agentlet (a model sized to the task, with a budget) and full reasoning (the frontier model, reserved for what is new). It orders three things: cost, response time and dependency on outside vendors. It says where cost should come down, not by how much. *(Chapter 3.)*
 
 **Wingworking** — The practice of work between a person and an artificial-intelligence agent with which this book was written: the person sets the problem, decides and judges; the agent proposes, drafts and verifies, like a *wingman* flying alongside the leader. *AURA* describes it as the step from using artificial intelligence as an assistant to delegating work to it. *(Preface and colophon.)*
+
+**wingman** — A person's agent: it works with them and receives the tasks they delegate to it, with permissions and a remit that never exceed theirs. It is the wingman of Wingworking. The term is from *The Real-Time Organization*. *(Chapter 6; preface.)*
 
 **wingcoding** — Wingworking applied to building software: the person specifies and decides as an architect, and the agent programs. It is where the practice was born. *(Chapter 1.)*
 
@@ -33,11 +37,11 @@ The book's terms, one line each. The development of each term lives in the chapt
 
 **bought peace of mind** — What came included when buying software and nobody wrote into the budget: that many others used it, and that someone answered for it. It is noticed only when it is missing. *(Chapter 4.)*
 
-**system of record** — The system that keeps the official version of a piece of data. It is what survives the crossing. *(Chapters 4 and 5.)*
+**system of record** — The system that keeps the official version of a piece of data. Its function is still needed, whoever performs it, and the system of truth adds a contract to it. *(Chapters 4 and 5.)*
 
-**system of truth** — A system of record that also guarantees that what is recorded is true, through a contract with those who use it and with two guarantors. It is always a piece of technology, and it is operated by whoever uses it. *(Chapter 5.)*
+**system of truth** — A system of record that also guarantees that what is recorded is true, through a contract with those who use it and with two guarantors. It is always a piece of technology, and it is operated by whoever uses it. It is what makes the idea that software is the agent adoptable at scale. *(Chapter 5.)*
 
-**two guarantors** — Those who answer for the contract of a system of truth: the technology vendor, who answers for it meeting the six properties, and the one who attests, independent of whoever records, who verifies the records. With only the first, one is back to trusting the vendor; with only the second, what may have been overwritten is audited. *(Chapter 5.)*
+**two guarantors** — What guarantees the contract of a system of truth: the technology it runs on, which meets the six properties and so allows the record to be audited, whoever makes it, and the one who attests, a third party independent of whoever records, who provides the audit process. With only the first, the record can be audited but nobody audits it; with only the second, what may have been overwritten is audited. *(Chapter 5.)*
 
 **truth contract** — The written, verifiable and backed promise of a system of truth, in the technical sense of an agreement between parties. It promises six properties: nothing is deleted, it is corrected; the origin is traceable; it is verifiable by a third party; it is reconcilable; it speaks a common language; and it declares its degree of truth. *(Chapter 5.)*
 
@@ -49,9 +53,11 @@ The book's terms, one line each. The development of each term lives in the chapt
 
 **truth (layer)** — The first control layer: the system of truth, with its two guarantors, for the records the organization is accountable to others for. It answers whether the numbers and the records are correct. *(Chapter 6.)*
 
-**identity and authority (layer)** — The second control layer: every agent with an identity of its own, explicit permissions and someone on whose behalf it acts, and every act with a person or an area that answers for it. *(Chapter 6.)*
+**identity and authority (layer)** — The second control layer: every agent with an identity of its own, explicit permissions and an explicit remit and someone on whose behalf it acts, and every act with a person who answers for it. *(Chapter 6.)*
 
-**movement (layer)** — The third control layer: the agents and the platform they run on, with human supervision and an autonomy granted by degrees, process by process. *(Chapter 6.)*
+**movement (layer)** — The third control layer: the agents and the platform they run on, with a written remit, supervision by whoever delegated it and an autonomy granted by degrees, process by process, up to the ceiling set by those who govern the organization. *(Chapter 6.)*
+
+**remit** — What an agent may decide on its own, how far, and in which cases it must raise the decision, set as for a post. With it, those who govern the organization put a ceiling on the autonomy of each agent, and nobody delegates more than they received. It is not the permissions, which say what an agent may touch, nor the business rules, which always do the same thing. The term is from *AgencyDomains*. *(Chapter 6.)*
 
 **measurement (layer)** — The fourth control layer: every agent is tested against known cases before operating and keeps being measured while it operates. Trust in an agent is not declared: it is measured. *(Chapter 6.)*
 

@@ -3,14 +3,14 @@
 ### Libro I de la trilogía del Mundo Agentivo
 
 **Autor:** César Obach-Renner · **Editor:** Soveria Press
-**Edición:** Primera edición · v1.1 · Octubre 2026
-**DOI:** [10.5281/zenodo.23693160](https://doi.org/10.5281/zenodo.23693160) (v1.1) · [10.5281/zenodo.23674805](https://doi.org/10.5281/zenodo.23674805) (concepto: apunta siempre a la última versión)
+**Edición:** Segunda edición · v2.0 · <MES-EDICION>
+**DOI:** [<DOI-EDICION>](https://doi.org/<DOI-EDICION>) (v2.0) · [10.5281/zenodo.23674805](https://doi.org/10.5281/zenodo.23674805) (concepto: apunta siempre a la última versión)
 *(Slug técnico del libro: `muerte`.)*
 
 ¿Por qué ahora? El punto de partida de la trilogía: por qué deja de ser la forma
-de automatizar un negocio describirlo una vez y congelarlo en un software, qué se
-pierde cuando cada organización construye el suyo, y qué pieza sobrevive al
-cambio: el sistema de verdad.
+de automatizar un negocio describirlo una vez y congelarlo en un software, por qué
+el software ahora es el agente, qué se pierde cuando cada organización construye
+el suyo, y qué lo vuelve adoptable a escala: el sistema de la verdad.
 
 ## Fuentes
 

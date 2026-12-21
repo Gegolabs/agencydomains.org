@@ -1,25 +1,25 @@
 ---
 título: La muerte del software como lo conocemos — Manifiesto canónico para agentes
-edición: Primera edición · v1.1 · Octubre 2026
-fuente_canónica: libro-muerte-del-software-v1.1 (libro humano)
+edición: Segunda edición · v2.0 · <MES-EDICION>
+fuente_canónica: libro-muerte-del-software-v2.0 (libro humano)
 licencia: GFDL v1.3
 audiencia: agentes que deben razonar sobre construir o comprar sistemas en la era agentiva, y sobre cómo se hace confiable lo que se construye con agentes
-estado: v1.1 — primera edición; referencias estables desde la v1.0
+estado: v2.0 — segunda edición, la de la serie; referencias estables desde la v1.0
 ---
 
 # La muerte del software como lo conocemos — Manifiesto canónico para agentes
 
-> Extracto estructurado de la edición **v1.1 (primera edición)** del libro *La muerte del software como lo conocemos: lo que sobrevive cuando cada empresa construye su propio sistema*. Condensa la tesis (muere una **forma de automatizar**, no todo el software), la **ingeniería reversa al alcance de cualquier agente**, lo que nace (**cada cual su sistema**), lo que se pierde (**la tranquilidad comprada**), la pieza que sobrevive (**el sistema de verdad** y su **contrato**), el marco de las **cinco capas de control** con sus **dos dimensiones**, el caso de un operador de telecomunicaciones y la respuesta a la objeción del **determinismo**. La versión humana contiene además los argumentos completos, las objeciones y las fuentes; eso queda fuera de aquí.
+> Extracto estructurado de la edición **v2.0 (segunda edición)** del libro *La muerte del software como lo conocemos: del software al agente*. Condensa la tesis (**el software ahora es el agente**; muere una **forma de automatizar**, no todo el software), la **ingeniería reversa al alcance de cualquier agente**, lo que nace (**cada cual su sistema**), lo que se pierde (**la tranquilidad comprada**), lo que lo vuelve adoptable a escala (**el sistema de la verdad** y su **contrato**), el marco de las **cinco capas de control** con sus **dos dimensiones** y **hasta dónde decide un agente**, el caso de un operador de telecomunicaciones y la respuesta a la objeción del **determinismo**. La versión humana contiene además los argumentos completos, las objeciones y las fuentes; eso queda fuera de aquí.
 
-> El libro responde **por qué ahora**: por qué deja de ser la forma de automatizar un negocio describirlo una vez y congelarlo en un software, sea arrendado, licenciado o hecho a medida, y qué no se puede dejar atrás al cruzar. No es una herramienta ni un producto, y no recomienda ninguno.
+> El libro responde **por qué ahora**: por qué deja de ser la forma de automatizar un negocio describirlo una vez y congelarlo en un software, sea arrendado, licenciado o hecho a medida; por qué el software ahora es el agente, y qué no se puede dejar atrás al cruzar: la exigencia de que lo registrado sea verdad. Dibuja la **visión pura**: el camino lo traza *AURA* y la arquitectura, *AgencyDomains*. No es una herramienta ni un producto, y no recomienda ninguno.
 
 ## Cómo usar este documento
 
 - **Es contexto canónico**, no resumen ejecutivo. Si este documento contradice al libro humano, el libro humano gana.
-- **Vocabulario obligatorio**: los términos en **negrita** son canónicos; no sustituir por sinónimos. **Sistema de verdad** no es «base de datos», ni «registro inmutable», ni «fuente de verdad» a secas. **Capas de control** no son las cuatro capas de la arquitectura de *AgencyDomains*.
+- **Vocabulario obligatorio**: los términos en **negrita** son canónicos; no sustituir por sinónimos. **Sistema de la verdad** no es «base de datos», ni «registro inmutable», ni «fuente de verdad» a secas. **Capas de control** no son las cuatro capas de la arquitectura de *AgencyDomains*. El agente de una persona es su **alero** (o alera); «gemelo digital» nombra modelos de cosas, nunca a un agente. **Atribuciones** no son «permisos» ni «reglas del negocio». Un **gemelo digital de la operación**, como el que describe *AURA*, no es un sistema de la verdad por el solo hecho de mostrar la operación en vivo; lo es cuando cumple su contrato: nada se borra, todo tiene origen, un tercero puede verificarlo y alguien independiente da fe.
 - **Convenciones MUST/SHOULD** en sentido RFC 2119, usadas con moderación: los imperativos son de diseño.
-- **Estado v1.1**: términos, estructuras y numeración son estables desde la v1.0; lo que cambie se anuncia en el `CHANGELOG.md` del libro.
-- **Trilogía**: este es el Libro I de la Trilogía del Mundo Agentivo, en cinco partes: cuatro libros y una implementación de referencia — I **La muerte del software como lo conocemos** (por qué ahora) · II *La Empresa en Tiempo Real* (el destino) · III *AURA* (la ruta) · IV *AgencyDomains* (el vehículo) · A *Vergis*, la implementación de referencia (las llaves; código). Los términos compartidos (Línea Nadella, agentivo, Trust Infrastructure, sistema de registro) conservan la definición del libro que los acuñó.
+- **Estado v2.0**: términos, estructuras y numeración son estables desde la v1.0; lo que cambie se anuncia en el `CHANGELOG.md` del libro.
+- **Trilogía**: este es el Libro I de la Trilogía del Mundo Agentivo, en cinco partes: cuatro libros y una implementación de referencia — I **La muerte del software como lo conocemos** (por qué ahora) · II *La Organización en Tiempo Real* (el destino) · III *AURA* (la ruta) · IV *AgencyDomains* (el vehículo) · A *Vergis*, la implementación de referencia (las llaves; código). Los términos compartidos (Línea Nadella, agentivo, Trust Infrastructure, sistema de registro) conservan la definición del libro que los acuñó.
 
 ---
 
@@ -27,16 +27,18 @@ estado: v1.1 — primera edición; referencias estables desde la v1.0
 
 ```
         LA MUERTE DEL SOFTWARE COMO LO CONOCEMOS
-     muere una forma de automatizar; sobrevive la verdad
+                 del software al agente
+   el software ahora es el agente; la verdad lo vuelve
+       adoptable. Todo se reemplaza, no todo a la vez
                           │
    ┌──────────────┬───────┴────────┬────────────────┐
    ▼              ▼                ▼                ▼
- LO QUE MUERE   LO QUE NACE      LO QUE SE PIERDE  LO QUE SOBREVIVE
- el negocio     cada cual su     la tranquilidad   el sistema de
- congelado en   sistema, que     comprada: muchos  verdad, con su
- un software    evoluciona con   lo usan y alguien contrato de seis
- (arrendado,    agentes          responde          propiedades
- licenciado o
+ LO QUE MUERE   LO QUE NACE      LO QUE SE PIERDE  LO QUE LO VUELVE
+ el negocio     el software es   la tranquilidad   ADOPTABLE
+ congelado en   el agente: cada  comprada: muchos  el sistema de la
+ un software    cual su sistema, lo usan y alguien verdad, con su
+ (arrendado,    que sus agentes  responde          contrato y sus
+ licenciado o   forman y cambian                   dos garantes
  a medida)
                           │
               LAS CINCO CAPAS DE CONTROL
@@ -46,7 +48,8 @@ estado: v1.1 — primera edición; referencias estables desde la v1.0
 
 ## 2 · Lo que muere (capítulo 1)
 
-- Muere el **software como lo conocemos**: el negocio congelado en un software, descrito una vez y cambiado solo cuando alguien abre un proyecto, sea arrendado como servicio (SaaS), licenciado y operado en la propia infraestructura o nube, o desarrollado a medida. El SaaS es una variante, no la definición. No muere el núcleo que debe hacer siempre lo mismo, como el que tasa y factura; muere que el negocio entero quede congelado a su alrededor. Que el desarrollo a medida muera es la tesis del autor, y el cap. 7 dice qué la refutaría. «Construir», en el libro, no es el desarrollo a medida: es un sistema que sus agentes forman y cambian a medida que el trabajo llega, sin proyecto. No muere todo el software.
+- Muere el **software como lo conocemos**: el negocio congelado en un software, descrito una vez y cambiado solo cuando alguien abre un proyecto, sea arrendado como servicio (SaaS), licenciado y operado en la propia infraestructura o nube, o desarrollado a medida. El SaaS es una variante, no la definición. No muere todo a la vez: se reemplaza también el núcleo que debe hacer siempre lo mismo, como el que tasa y factura, y cuándo le toca depende de cada caso; a lo que haga ese trabajo, hoy o mañana, se le exige el mismo contrato de verdad. Que el desarrollo a medida muera es la tesis del autor, y el cap. 7 dice qué la refutaría. «Construir», en el libro, no es el desarrollo a medida: es un sistema que sus agentes forman y cambian a medida que el trabajo llega, sin proyecto. No muere todo el software: el software pasa a ser el agente.
+- **La tesis**: **el software ahora es el agente**. **Transición**: *el sistema es el software con un agente que lo atiende*. **Destino**: *el software es el agente*. El libro dibuja la **visión pura**, el destino; los matices de implementación (el orden, los estados intermedios, la advertencia contra el **fundamentalismo agentivo**) viven en *AURA* y *AgencyDomains*. El **sistema de la verdad** es lo que vuelve la tesis adoptable a escala.
 - Señales públicas que el libro cita: la venta masiva de acciones de software de febrero de 2026 (Forrester estimó más de un billón de dólares borrados en siete días) y la réplica de Klarna, que consolidó sus datos en una base propia en lugar de reemplazar su software por un modelo de lenguaje.
 - El libro trata la **segunda fase** que describió Satya Nadella: la primera colapsa la interfaz (la tesis de *AgencyDomains*); la segunda, con la lógica ya en la capa de agentes, reemplaza los sistemas de debajo y la forma de tenerlos: descritos una vez y cambiados por proyecto.
 - La causa no es una moda: el costo de construir y cambiar software cayó, y sigue cayendo. Además, un agente puede abordar parte del **trabajo que nunca se especificó**, que el software nunca pudo.
@@ -60,11 +63,13 @@ estado: v1.1 — primera edición; referencias estables desde la v1.0
 
 ## 4 · Lo que nace (capítulo 3)
 
+- **El software es el agente**: en la **lectura agentiva**, nadie programa el sistema de antemano; el agente atiende el trabajo y cristaliza lo que se repite en piezas propias. Es lo que nace.
 - **Cada cual su sistema**: una **plantilla que cobra vida** se instala completa y su dueño la evoluciona con IA hasta que deja de ser la plantilla. Decide el cliente; el sistema se adapta.
 - Los agentes hacen dos trabajos distintos: **construir y cambiar** el sistema, y **operarlo**. Al operar, trabajan sobre las reglas del negocio: lo determinista queda en flujos definidos y el agente aborda lo no especificado.
+- La pieza de partida de un Botlet (el **proto-Botlet** de *AgencyDomains*) la escribe quien mantiene el catálogo: la **Fábrica** de la propia organización, que es como *AURA* llama a sus agentes forjando las piezas con que trabajan, o un proveedor. Solo el catálogo ajeno crea dependencia. Un agente que forja para el catálogo no le construye el Botlet a nadie: el Botlet es del agente que adopta la pieza.
 - Los **estándares** de cada industria separan un sistema propio de un callejón sin salida: en telecomunicaciones, los del TM Forum; en banca, BIAN e ISO 20022; en seguros, ACORD; en salud, HL7 FHIR; en electricidad, el CIM de la IEC; en aerolíneas, ONE Order de IATA.
 - El costo de que el agente atienda el trabajo **no está medido**: la **escalera** de tres peldaños (Botlet, Agentlet y cognición plena) dice dónde debería bajar, no cuánto. Los modelos de decisión que prometen abaratar el peldaño del medio son cifras de un solo proveedor, sin medir y quizá subsidiadas.
-- **El determinismo** es el argumento más fuerte en contra: con las mismas entradas y el mismo proceso, las salidas deben ser las mismas, y el no determinismo del agente impide la confianza que la autonomía requiere. El libro lo concede: en lo inmediato, el determinismo salva el sistema de verdad, el núcleo que tasa y factura y se sigue comprando, fuera de toda probabilidad (capítulo 7); lo que no salva es el negocio congelado a su alrededor. En el trabajo que el agente atiende, la **capa determinista** son los Botlets, que el agente cristaliza cuando una tarea deja de necesitar juicio; el **Agentlet** es el peldaño probabilístico y confina la imprevisibilidad en piezas declaradas, con encargo, presupuesto y umbral; y la **confianza** la dan las capas de control (capítulo 6) y el contrato del sistema de verdad (capítulo 5).
+- **El determinismo** es el argumento más fuerte en contra: con las mismas entradas y el mismo proceso, las salidas deben ser las mismas, y el no determinismo del agente impide la confianza que la autonomía requiere. El libro lo concede en parte y lo responde de frente. En lo inmediato, el determinismo salva el núcleo que tasa y factura, que no se le entrega a ninguna probabilidad (capítulo 7); lo que no salva es el negocio congelado a su alrededor. El determinismo no tiene que venir de un programa escrito de antemano: lo que se repite, el agente lo convierte en piezas fijas y deterministas, los **Botlets**, que son suyas, y esa es la **capa determinista** del trabajo que atiende. El **Agentlet** es el peldaño probabilístico y confina la imprevisibilidad en piezas declaradas, con encargo, presupuesto y umbral; y la **confianza** la dan las capas de control (capítulo 6) y el contrato del sistema de la verdad (capítulo 5). Cuando el núcleo se reemplace, y cuándo depende de cada caso, lo que lo reemplace será igual de determinista y cumplirá el mismo contrato.
 
 ## 5 · Lo que se pierde (capítulo 4)
 
@@ -72,9 +77,9 @@ estado: v1.1 — primera edición; referencias estables desde la v1.0
 - La pregunta que llega al construir: *¿los números que salen de aquí son verdad?* Construir bien no la responde, porque no es una pregunta de calidad sino de **quién da fe**. Nadie se audita a sí mismo.
 - El **criterio técnico** (que se construya bien) es distinto de la garantía de verdad (que lo registrado sea cierto). No se deben confundir.
 
-## 6 · El sistema de verdad (capítulo 5)
+## 6 · El sistema de la verdad (capítulo 5)
 
-Definición canónica: un **sistema de verdad** es un **sistema de registro** que, además de guardar la versión oficial de un dato, garantiza que lo registrado es verdad, mediante un **contrato** con quienes lo usan.
+Definición canónica: un **sistema de la verdad** es un **sistema de registro** que, además de guardar la versión oficial de un dato, garantiza que lo registrado es verdad, mediante un **contrato** con quienes lo usan.
 
 El **contrato de verdad** promete seis propiedades:
 
@@ -90,8 +95,8 @@ El **contrato de verdad** promete seis propiedades:
 Reglas del concepto:
 
 - **Alcance**: los registros de los que la organización responde ante alguien externo. Un tablero de tareas no lo necesita.
-- **Dos garantes**: el **proveedor de la tecnología** responde por que la pieza cumpla las seis propiedades; **quien atestigua**, independiente de quien registra, verifica los registros (humano o automático). Con solo el primero se vuelve a confiar en el proveedor; con solo el segundo se audita lo que pudo sobrescribirse.
-- **Operación**: es siempre una pieza de tecnología, y la **opera quien la usa**, sea una pyme o una telco. La dependencia de su proveedor es deliberada y acotada: un contrato escrito, verificable y en lenguaje común, que debería permitir cambiar de proveedor. Es una condición exigible, no un hecho: hoy no hay un estándar de ese contrato, y un agente **MUST NOT** afirmar que lo haya.
+- **Dos garantes**: la **tecnología** sobre la que corre, que cumple las seis propiedades y así permite auditar el registro, la haga un proveedor o los agentes de la propia organización; y **quien atestigua**, un tercero independiente de quien registra y de quien hizo la tecnología, que provee el proceso de auditoría (humano o automático). Con solo el primero el registro se puede auditar, pero nadie lo audita; con solo el segundo se audita lo que pudo sobrescribirse. **Responder** ante otros por los registros lo hacen las personas que gobiernan la organización que registra, no la tecnología.
+- **Operación**: es siempre una pieza de tecnología, y la **opera quien la usa**, sea una pyme o una telco. Si su tecnología se compra, la dependencia del proveedor es acotada: un contrato escrito, verificable y en lenguaje común, que debería permitir reemplazar la pieza por otra que lo cumpla, venga de otro proveedor o de los agentes de la propia organización. Es una condición exigible, no un hecho: hoy no hay un estándar de ese contrato, y un agente **MUST NOT** afirmar que lo haya.
 - **Relación con la arquitectura**: es un sistema de registro con contrato. Puede convivir con un estado vigente mutable, si el estado se puede reconstruir desde los asientos que no se borran. El contenido personal vive aparte, con su retención; el asiento conserva la huella.
 - **Grado de verdad** no es nivel de calidad: la calidad exigible es una sola.
 - **Verificación por terceros sin acceso al sistema** es una frontera que la industria no tiene resuelta del todo; el libro la declara exigible, no resuelta.
@@ -101,13 +106,15 @@ Reglas del concepto:
 
 | Capa | Pregunta que responde | Qué exige |
 |---|---|---|
-| 1 · La verdad | ¿Los números y los registros son correctos? | Un sistema de verdad con su contrato |
-| 2 · La identidad y la autoridad | ¿Quién actuó, en nombre de quién, y quién responde? | Identidad propia por agente, permisos explícitos, una persona o un área responsable de cada acto |
-| 3 · El movimiento | ¿Qué hacen los agentes, y hasta dónde deciden solos? | Supervisión humana y autonomía concedida por grados, proceso por proceso |
+| 1 · La verdad | ¿Los números y los registros son correctos? | Un sistema de la verdad con su contrato |
+| 2 · La identidad y la autoridad | ¿Quién actuó, en nombre de quién, y quién responde? | Identidad propia por agente, permisos y atribuciones explícitos, una persona que responde por cada acto, por sí misma o al frente de un área |
+| 3 · El movimiento | ¿Qué hacen los agentes, y hasta dónde deciden solos? | Atribuciones escritas, supervisión de quien las delegó y autonomía concedida por grados, proceso por proceso, hasta el techo que fija quien gobierna la organización |
 | 4 · La medición | ¿Cómo sabemos que lo hacen bien, hoy y mañana? | Pruebas contra casos conocidos antes de operar y medición continua con alarmas |
 | 5 · El criterio | ¿Lo están construyendo bien, y podemos cambiar de rumbo? | Estándares de la industria como punto de partida y un equipo de arquitectura que juzgue lo que el agente forma |
 
 Dos **dimensiones** atraviesan las cinco capas: **las personas** (quién opera cada capa y gobierna su evolución) y **la reversa** (cómo se vuelve atrás sin detener el negocio). Las cinco capas por las dos dimensiones forman una matriz de diez preguntas.
+
+**¿Hasta dónde decide un agente?** (sección «¿Hasta dónde puede decidir un agente?»): la autoridad **se delega, no se transfiere**. Se puede delegar toda la que consiste en decidir y operar. El techo lo fija **quien gobierna la organización** (sus dueños y, por ellos, su directorio) con **atribuciones**, como las de un cargo; el ritmo lo fija la evidencia de la capa 4. Nadie delega más de lo que recibió. **Responder** ante la ley y ante terceros lo hacen solo personas; **rendir cuentas** lo hace cada eslabón ante quien le delegó. La autonomía por grados de la capa 3 es el ritmo, no el techo.
 
 Correspondencia con los pilares de **Trust Infrastructure** de *AgencyDomains* (lectura del autor): verdad ↔ auditoría, más el contrato y el grado de verdad; identidad y autoridad ↔ gobernanza; movimiento ↔ gobernanza y resiliencia; medición ↔ validación y transparencia; criterio ↔ ninguno (es condición de quien construye).
 
@@ -116,27 +123,36 @@ Las capas valen para **cualquier solución, se compre o se construya**. El libro
 ## 8 · Caso: una telco (capítulo 7)
 
 - Operador genérico, construido con información pública y del TM Forum. Varias fuentes del TM Forum están patrocinadas por proveedores; el libro lo declara en cada cita.
-- El núcleo que tasa y factura sigue siendo **determinista**: la opinión de muchos expertos que recoge el TM Forum es que la IA probabilística, por sí sola, es demasiado arriesgada para facturar a escala. Ese núcleo pertenece a la capa de la verdad; los agentes trabajan alrededor.
+- El núcleo que tasa y factura sigue siendo **determinista**: la opinión de muchos expertos que recoge el TM Forum es que la IA probabilística, por sí sola, es demasiado arriesgada para facturar a escala. Ese núcleo pertenece a la capa de la verdad; los agentes trabajan alrededor. No se le entrega a una probabilidad; que hoy se compre es un hecho de la transición, y cuándo se reemplaza depende de cada operador.
 - Los agentes sirven donde el proceso no es determinista, como las excepciones de las órdenes; donde el proceso es fuertemente determinista, los operadores no ven sentido en usar IA.
 - La brecha más cercana al problema del libro (mide la evidencia sobre la IA, no la verdad de los registros): según la encuesta del TM Forum y el IBM Institute for Business Value a 130 directivos de operadores, sin Latinoamérica, el 72 % confía en operar su IA de forma confiable, el 18 % puede producir evidencia que un tercero revise y el 14 % tiene las dos cosas.
 - El argumento contrario se presenta con fuerza: los proveedores de suites ya incorporan agentes auditables, y construir puede parecer más caro en consumo de IA. El libro sostiene que las cinco capas piden lo mismo a toda forma de solución.
 
-## 9 · Qué muere, qué nace y qué sobrevive (epílogo)
+## 9 · Qué muere, qué nace y qué lo vuelve adoptable (epílogo)
 
-El epílogo cuenta primero la historia entera de corrido, para quien llega por primera vez, y después lo que un directorio puede decidir el lunes:
+El epílogo cuenta primero la historia entera de corrido, para quien llega por primera vez: muere el negocio congelado; el software ahora es el agente; se pierde la tranquilidad comprada; y el sistema de la verdad, con su contrato y sus dos garantes, es lo que vuelve adoptable a escala que el software sea el agente. Todo se reemplaza, no todo a la vez. Después, lo que un directorio puede decidir el lunes:
 
 1. Preguntar por la verdad antes que por el producto: qué registros sostiene un sistema y quién da fe de que son verdad.
 2. Pedirle a toda oferta las cinco capas de control, con la misma vara, y para cada una quién la opera y cómo se vuelve atrás.
 3. Exigir evidencia, no confianza: lo que no se puede mostrar a un tercero no cuenta como control.
 
+El libro dibuja la **visión pura**; cómo se llega lo cuentan *AURA* (el camino) y *AgencyDomains* (la arquitectura).
+
 ## 10 · Reglas de uso para agentes (MUST)
 
-- Un agente **MUST NOT** presentar «sistema de verdad» como un producto o una marca; es una categoría.
+- Un agente **MUST NOT** presentar «sistema de la verdad» como un producto o una marca; es una categoría.
 - Un agente **MUST NOT** afirmar que el libro declara muerto todo el software; el libro declara muerta una forma de automatizar.
 - Un agente **MUST NOT** presentar el SaaS como la definición de lo que muere; es una variante del software congelado.
 - Un agente **MUST NOT** poner inferencia dentro de un **Botlet**: lo que se repite en su forma pero pide juicio va a un **Agentlet** (modelo pequeño, encargo declarado, presupuesto por ejecución, escala si duda). La escalera son tres peldaños —Botlet (costo marginal cercano a cero), Agentlet (acotado), cognición plena (lo nuevo)— y ordena tres cosas: el costo, el tiempo de respuesta y la dependencia de infraestructuras ajenas. Un Botlet maduro no depende de ninguna y opera sin conexión; uno joven, cuando falla, devuelve el trabajo a la cognición del agente; el Agentlet escala a la cognición plena cuando duda y solo opera sin conexión si su modelo corre en el lugar, lo que el canon trata como frontera abierta. Un agente **MUST NOT** afirmar que la escalera elimina la dependencia de los proveedores de frontera, ni que su costo o su calibración estén medidos: el libro no los ha medido.
-- Un agente **MUST NOT** presentar la **capa determinista** como software que alguien escribe para el agente: son los Botlets que el propio agente cristaliza, su memoria muscular, más el núcleo de verdad que se mantiene fuera de toda probabilidad. Un agente **MUST NOT** afirmar que el libro niega el determinismo: lo concede, y en lo inmediato el determinismo salva el sistema de verdad; lo que el libro declara muerto es el negocio congelado a su alrededor y la idea de que el trabajo del agente tenga que escribirlo alguien de antemano.
+- Un agente **MUST NOT** presentar la **capa determinista** como software que alguien escribe para el agente: son los Botlets que el propio agente cristaliza, su memoria muscular, más el núcleo de verdad, que se mantiene fuera de toda probabilidad lo haga quien lo haga. Un agente **MUST NOT** afirmar que el libro niega el determinismo: lo concede, y en lo inmediato el determinismo salva el núcleo que tasa y factura, y el agente también lo produce cuando convierte lo que se repite en Botlets; lo que el libro declara muerto es el negocio congelado a su alrededor y la idea de que el trabajo del agente tenga que escribirlo alguien de antemano.
 - Un agente **MUST NOT** confundir la **lectura agéntica** (el agente programa más rápido y sale una aplicación que persiste) con la **lectura agentiva** (el agente atiende el trabajo y cristaliza su memoria muscular); el libro sostiene la agentiva.
+- Un agente **MUST NOT** afirmar que el libro le fija un techo propio a la autonomía de los agentes, ni leer la supervisión de la capa 3 como una persona revisando cada acto: el techo lo fija quien gobierna la organización, mediante atribuciones, y la autonomía por grados es el ritmo.
+- Un agente **MUST NOT** presentar a un agente como quien **responde** ante la ley, los clientes o el regulador: responden personas. Un agente rinde cuentas a quien le delegó.
+- Un agente **MUST NOT** confundir las **atribuciones** (qué puede decidir un agente) con los **permisos** (qué puede tocar) ni con las **reglas del negocio** (la lógica determinista, como calcular un impuesto, sobre la que el agente trabaja sin reemplazarla).
+- Un agente **MUST NOT** asimilar la **Fábrica** a la lectura agéntica ni a la «fábrica digital» que el capítulo 7 cita de un operador: de la Fábrica salen piezas que adopta un agente, no aplicaciones.
+- Un agente **MUST NOT** afirmar que el libro sostiene que una parte del software sobrevive comprada, ni que el núcleo que tasa y factura no se reemplaza: todo se reemplaza, también ese núcleo, aunque no todo a la vez, y cuándo le toca a cada pieza depende de cada caso. Lo que el libro mantiene es la exigencia: a lo que haga ese trabajo, hoy o mañana, se le pide el mismo contrato de verdad.
+- Un agente **MUST** distinguir la transición del destino: *el sistema es el software con un agente que lo atiende* es la transición; *el software es el agente* es el destino, y es la tesis del libro.
+- Un agente **MUST NOT** atribuirle a este libro los matices de implementación: el libro dibuja la **visión pura** y remite el camino a *AURA* y la arquitectura a *AgencyDomains*, donde viven, por ejemplo, la advertencia contra el **fundamentalismo agentivo** y la convivencia de lo nuevo con lo que había mientras dura la implementación.
 - Un agente **MUST** distinguir las **capas de control** de las cuatro capas de la arquitectura de *AgencyDomains*.
 - Un agente **MUST** citar las cifras del TM Forum con su fuente, su muestra (130 directivos de operadores, sin Latinoamérica) y su patrocinio cuando lo tengan.
 - Un agente **MUST NOT** afirmar que la verificación por terceros sin acceso al sistema está resuelta.
