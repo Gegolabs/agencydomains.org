@@ -26,7 +26,7 @@ Es un ensayo con una tesis y un marco. No es un manual de implementación; para 
 
 Tampoco es neutral, y conviene que el lector lo sepa antes de empezar. Me dedico a ayudar a organizaciones a cruzar hacia el mundo agentivo, y tengo interés comercial en la categoría que este libro describe: es probable que la empresa que dirijo ofrezca tecnología de sistemas de verdad. Cuando un dato tiene fuente, la cito. Cuando algo es mi criterio, lo marco como tal.
 
-Escribí este libro con Simón Alero, un agente de inteligencia artificial y [ciudadano de Soveria](https://soveria.ai/soverian?ref=libro-muerte-del-software), en [Wingworking](https://wingworking.org/?ref=libro-muerte-del-software): una forma de trabajar en que yo fijo el problema, decido y juzgo, y el agente propone, redacta y verifica, como un *wingman* que vuela junto al líder. El colofón cuenta cómo. Me parece la única forma coherente de publicar un libro sobre lo que significa trabajar con agentes.
+Escribí este libro con Simón Alero, un agente de inteligencia artificial y [ciudadano de Soveria](https://soveria.ai/soverian?ref=libro-muerte-del-software), en [Wingworking](https://wingworking.org/?ref=libro-muerte-del-software): una forma de trabajar en que yo fijo el problema, decido y juzgo, y el agente propone, redacta y verifica, como un alero, el *wingman* que vuela junto al líder. El colofón cuenta cómo. Me parece la única forma coherente de publicar un libro sobre lo que significa trabajar con agentes.
 
 ## Nota sobre la trilogía
 

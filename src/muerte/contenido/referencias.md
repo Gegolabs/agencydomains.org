@@ -21,7 +21,7 @@ Los informes de TM Forum Insight están patrocinados por proveedores de la indus
 
 ## De la Trilogía del Mundo Agentivo
 
-- Obach-Renner, César. *La Empresa en Tiempo Real*. Soveria Press, 2026.
+- Obach-Renner, César. *La Organización en Tiempo Real*. Soveria Press, 2026.
 - Obach-Renner, César. *AURA: Camino Agentivo*. Soveria Press, 2026.
 - Obach-Renner, César. *AgencyDomains: Arquitectura Agentiva*. Soveria Press, 2026.
 

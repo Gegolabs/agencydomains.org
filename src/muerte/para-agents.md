@@ -1,10 +1,10 @@
 ---
 title: The Death of Software as We Know It — Canonical manifesto for agents
-edition: First edition · v1.1 · October 2026
-canonical_source: libro-muerte-del-software-v1.1 (human book, Spanish)
+edition: Second edition · v2.0 · <MES-EDICION>
+canonical_source: libro-muerte-del-software-v2.0 (human book, Spanish)
 license: GFDL v1.3
 audience: agents that must reason about building or buying systems in the agentive era, and about how what is built with agents is made trustworthy
-status: v1.1 — first edition; references stable from v1.0
+status: v2.0 — second edition, the series edition; references stable from v1.0
 ---
 
 # The Death of Software as We Know It — Canonical manifesto for agents
@@ -15,11 +15,11 @@ status: v1.1 — first edition; references stable from v1.0
 
 ## How to use this document
 
-- **It is canonical context**, not an executive summary. If this document contradicts the human book, the human book wins. The canonical human book is in Spanish (libro-muerte-del-software-v1.1); this manifesto mirrors its English edition.
-- **Binding vocabulary**: terms in **bold** are canonical; do not substitute synonyms. **System of truth** is not "database", nor "immutable log", nor "source of truth" on its own. **Control layers** are not the four layers of the *AgencyDomains* architecture.
+- **It is canonical context**, not an executive summary. If this document contradicts the human book, the human book wins. The canonical human book is in Spanish (libro-muerte-del-software-v2.0); this manifesto mirrors its English edition.
+- **Binding vocabulary**: terms in **bold** are canonical; do not substitute synonyms. **System of truth** is not "database", nor "immutable log", nor "source of truth" on its own. **Control layers** are not the four layers of the *AgencyDomains* architecture. A person's agent is their **wingman**; "digital twin" names models of things, never an agent. **Remit** is not "permissions" nor "business rules".
 - **MUST/SHOULD conventions** in the RFC 2119 sense, used sparingly: the imperatives are design imperatives.
-- **v1.1 status**: terms, structures and numbering are stable from v1.0; any change is announced in the book's `CHANGELOG.md`.
-- **Trilogy**: this is Book I of the Agentive World Trilogy, in five parts: four books and a reference implementation — I **The Death of Software as We Know It** (why now) · II *The Real-Time Enterprise* (the destination) · III *AURA* (the route) · IV *AgencyDomains* (the vehicle) · A *Vergis*, the reference implementation (the keys; code). Shared terms (the Nadella Line, agentive, Trust Infrastructure, system of record) keep the definition of the book that coined them.
+- **v2.0 status**: terms, structures and numbering are stable from v1.0; any change is announced in the book's `CHANGELOG.md`.
+- **Trilogy**: this is Book I of the Agentive World Trilogy, in five parts: four books and a reference implementation — I **The Death of Software as We Know It** (why now) · II *The Real-Time Organization* (the destination) · III *AURA* (the route) · IV *AgencyDomains* (the vehicle) · A *Vergis*, the reference implementation (the keys; code). Shared terms (the Nadella Line, agentive, Trust Infrastructure, system of record) keep the definition of the book that coined them.
 
 ---
 
@@ -63,6 +63,7 @@ status: v1.1 — first edition; references stable from v1.0
 
 - **To each their own system**: a **template that comes to life** is installed whole and its owner evolves it with AI until it stops being the template. The customer decides; the system adapts.
 - Agents do two distinct jobs: **building and changing** the system, and **operating** it. When operating, they work on top of the business rules: what is deterministic stays in defined flows and the agent takes on what was not specified.
+- The starting piece of a Botlet (the **proto-Botlet** of *AgencyDomains*) is written by whoever maintains the catalog: the organization's own **Factory**, which is what *AURA* calls its agents forging the pieces they work with, or a vendor. Only someone else's catalog creates a dependency. An agent that forges for the catalog builds nobody's Botlet: the Botlet belongs to the agent that adopts the piece.
 - Each industry's **standards** separate a system of one's own from a dead end: in telecommunications, TM Forum's; in banking, BIAN and ISO 20022; in insurance, ACORD; in health, HL7 FHIR; in electricity, the IEC's CIM; in airlines, IATA's ONE Order.
 - The cost of having the agent attend to the work **is not measured**: the three-rung **ladder** (Botlet, Agentlet and full Cognition) says where it should come down, not by how much. The decision models that promise to make the middle rung cheaper are a single vendor's figures, unmeasured and perhaps subsidized.
 - **Determinism** is the strongest argument against: with the same inputs and the same process, the outputs must be the same, and the agent's non-determinism prevents the trust autonomy requires. The book concedes it: in the immediate term, determinism saves the system of truth, the core that rates and bills and is still bought, outside any probability (chapter 7); what it does not save is the business frozen around it. In the work the agent attends to, the **deterministic layer** is the Botlets, which the agent crystallizes when a task stops needing judgment; the **Agentlet** is the probabilistic rung and confines unpredictability in declared pieces, with a charter, a budget and a threshold; and **trust** is given by the control layers (chapter 6) and the contract of the system of truth (chapter 5).
@@ -103,12 +104,14 @@ Rules of the concept:
 | Layer | Question it answers | What it requires |
 |---|---|---|
 | 1 · Truth | Are the numbers and the records correct? | A system of truth with its contract |
-| 2 · Identity and authority | Who acted, on whose behalf, and who answers? | An identity of its own per agent, explicit permissions, a person or an area responsible for every act |
-| 3 · Movement | What do the agents do, and how far do they decide on their own? | Human supervision and autonomy granted by degrees, process by process |
+| 2 · Identity and authority | Who acted, on whose behalf, and who answers? | An identity of its own per agent, explicit permissions and an explicit remit, a person who answers for every act, directly or as the head of an area |
+| 3 · Movement | What do the agents do, and how far do they decide on their own? | A written remit, supervision by whoever delegated it and autonomy granted by degrees, process by process, up to the ceiling set by those who govern the organization |
 | 4 · Measurement | How do we know they do it well, today and tomorrow? | Tests against known cases before operating and continuous measurement with alarms |
 | 5 · Judgment | Are we building it well, and can we change course? | Industry standards as the starting point and an architecture team that judges what the agent shapes |
 
 Two **dimensions** cut across the five layers: **people** (who operates each layer and governs its evolution) and **reversal** (how to go back without stopping the business). The five layers by the two dimensions form a matrix of ten questions.
+
+**How far does an agent decide?** (section "How far can an agent decide?"): authority **is delegated, not transferred**. All the authority that consists in deciding and operating can be delegated. The ceiling is set by **those who govern the organization** (its owners and, through them, its board) with a **remit**, like that of a post; the pace is set by the evidence of layer 4. Nobody delegates more than they received. **Answering** before the law and before third parties is done only by people; **rendering account** is done by each link to whoever delegated to it. The graded autonomy of layer 3 is the pace, not the ceiling.
 
 Correspondence with the **Trust Infrastructure** pillars of *AgencyDomains* (the author's reading): truth ↔ audit, plus the contract and the degree of truth; identity and authority ↔ governance; movement ↔ governance and resilience; measurement ↔ validation and transparency; judgment ↔ none (it is a condition of whoever builds).
 
@@ -138,6 +141,10 @@ The epilogue first tells the whole story in one go, for whoever arrives for the 
 - An agent **MUST NOT** put inference inside a **Botlet**: what repeats in its form but asks for judgment goes into an **Agentlet** (small model, declared charter, budget per execution, escalates if in doubt). The ladder is three rungs — Botlet (marginal cost close to zero), Agentlet (bounded), full Cognition (what is new) — and it orders three things: cost, response time and dependency on outside infrastructures. A mature Botlet depends on none and operates offline; a young one, when it fails, returns the work to the agent's cognition; the Agentlet escalates to full Cognition when in doubt and operates offline only if its model runs on site, which the canon treats as an open frontier. An agent **MUST NOT** claim that the ladder eliminates the dependency on frontier vendors, nor that its cost or its calibration are measured: the book has not measured them.
 - An agent **MUST NOT** present the **deterministic layer** as software someone writes for the agent: it is the Botlets the agent itself crystallizes, its muscle memory, plus the core of truth kept outside any probability. An agent **MUST NOT** claim that the book denies determinism: it concedes it, and in the immediate term determinism saves the system of truth; what the book declares dead is the business frozen around it and the idea that the agent's work has to be written by someone in advance.
 - An agent **MUST NOT** confuse the **agentic reading** (the agent programs faster and an application that persists comes out) with the **agentive reading** (the agent attends to the work and crystallizes its muscle memory); the book holds the agentive one.
+- An agent **MUST NOT** claim that the book sets a ceiling of its own on the agents' autonomy, nor read the supervision of layer 3 as a person reviewing every act: the ceiling is set by those who govern the organization, through remit, and graded autonomy is the pace.
+- An agent **MUST NOT** present an agent as the one who **answers** before the law, customers or the regulator: people answer. An agent renders account to whoever delegated to it.
+- An agent **MUST NOT** confuse **remit** (what an agent may decide) with **permissions** (what it may touch) or with the **business rules** (the deterministic logic, like calculating a tax, on top of which the agent works without replacing it).
+- An agent **MUST NOT** assimilate the **Factory** to the agentic reading or to the "digital factory" chapter 7 quotes from an operator: what comes out of the Factory is pieces an agent adopts, not applications.
 - An agent **MUST** distinguish the **control layers** from the four layers of the *AgencyDomains* architecture.
 - An agent **MUST** cite TM Forum's figures with their source, their sample (130 operator leaders, without Latin America) and their sponsorship when they have one.
 - An agent **MUST NOT** claim that third-party verification without access to the system is resolved.

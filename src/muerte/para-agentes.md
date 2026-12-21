@@ -1,10 +1,10 @@
 ---
 título: La muerte del software como lo conocemos — Manifiesto canónico para agentes
-edición: Primera edición · v1.1 · Octubre 2026
-fuente_canónica: libro-muerte-del-software-v1.1 (libro humano)
+edición: Segunda edición · v2.0 · <MES-EDICION>
+fuente_canónica: libro-muerte-del-software-v2.0 (libro humano)
 licencia: GFDL v1.3
 audiencia: agentes que deben razonar sobre construir o comprar sistemas en la era agentiva, y sobre cómo se hace confiable lo que se construye con agentes
-estado: v1.1 — primera edición; referencias estables desde la v1.0
+estado: v2.0 — segunda edición, la de la serie; referencias estables desde la v1.0
 ---
 
 # La muerte del software como lo conocemos — Manifiesto canónico para agentes
@@ -16,10 +16,10 @@ estado: v1.1 — primera edición; referencias estables desde la v1.0
 ## Cómo usar este documento
 
 - **Es contexto canónico**, no resumen ejecutivo. Si este documento contradice al libro humano, el libro humano gana.
-- **Vocabulario obligatorio**: los términos en **negrita** son canónicos; no sustituir por sinónimos. **Sistema de verdad** no es «base de datos», ni «registro inmutable», ni «fuente de verdad» a secas. **Capas de control** no son las cuatro capas de la arquitectura de *AgencyDomains*.
+- **Vocabulario obligatorio**: los términos en **negrita** son canónicos; no sustituir por sinónimos. **Sistema de verdad** no es «base de datos», ni «registro inmutable», ni «fuente de verdad» a secas. **Capas de control** no son las cuatro capas de la arquitectura de *AgencyDomains*. El agente de una persona es su **alero** (o alera); «gemelo digital» nombra modelos de cosas, nunca a un agente. **Atribuciones** no son «permisos» ni «reglas del negocio».
 - **Convenciones MUST/SHOULD** en sentido RFC 2119, usadas con moderación: los imperativos son de diseño.
-- **Estado v1.1**: términos, estructuras y numeración son estables desde la v1.0; lo que cambie se anuncia en el `CHANGELOG.md` del libro.
-- **Trilogía**: este es el Libro I de la Trilogía del Mundo Agentivo, en cinco partes: cuatro libros y una implementación de referencia — I **La muerte del software como lo conocemos** (por qué ahora) · II *La Empresa en Tiempo Real* (el destino) · III *AURA* (la ruta) · IV *AgencyDomains* (el vehículo) · A *Vergis*, la implementación de referencia (las llaves; código). Los términos compartidos (Línea Nadella, agentivo, Trust Infrastructure, sistema de registro) conservan la definición del libro que los acuñó.
+- **Estado v2.0**: términos, estructuras y numeración son estables desde la v1.0; lo que cambie se anuncia en el `CHANGELOG.md` del libro.
+- **Trilogía**: este es el Libro I de la Trilogía del Mundo Agentivo, en cinco partes: cuatro libros y una implementación de referencia — I **La muerte del software como lo conocemos** (por qué ahora) · II *La Organización en Tiempo Real* (el destino) · III *AURA* (la ruta) · IV *AgencyDomains* (el vehículo) · A *Vergis*, la implementación de referencia (las llaves; código). Los términos compartidos (Línea Nadella, agentivo, Trust Infrastructure, sistema de registro) conservan la definición del libro que los acuñó.
 
 ---
 
@@ -62,6 +62,7 @@ estado: v1.1 — primera edición; referencias estables desde la v1.0
 
 - **Cada cual su sistema**: una **plantilla que cobra vida** se instala completa y su dueño la evoluciona con IA hasta que deja de ser la plantilla. Decide el cliente; el sistema se adapta.
 - Los agentes hacen dos trabajos distintos: **construir y cambiar** el sistema, y **operarlo**. Al operar, trabajan sobre las reglas del negocio: lo determinista queda en flujos definidos y el agente aborda lo no especificado.
+- La pieza de partida de un Botlet (el **proto-Botlet** de *AgencyDomains*) la escribe quien mantiene el catálogo: la **Fábrica** de la propia organización, que es como *AURA* llama a sus agentes forjando las piezas con que trabajan, o un proveedor. Solo el catálogo ajeno crea dependencia. Un agente que forja para el catálogo no le construye el Botlet a nadie: el Botlet es del agente que adopta la pieza.
 - Los **estándares** de cada industria separan un sistema propio de un callejón sin salida: en telecomunicaciones, los del TM Forum; en banca, BIAN e ISO 20022; en seguros, ACORD; en salud, HL7 FHIR; en electricidad, el CIM de la IEC; en aerolíneas, ONE Order de IATA.
 - El costo de que el agente atienda el trabajo **no está medido**: la **escalera** de tres peldaños (Botlet, Agentlet y cognición plena) dice dónde debería bajar, no cuánto. Los modelos de decisión que prometen abaratar el peldaño del medio son cifras de un solo proveedor, sin medir y quizá subsidiadas.
 - **El determinismo** es el argumento más fuerte en contra: con las mismas entradas y el mismo proceso, las salidas deben ser las mismas, y el no determinismo del agente impide la confianza que la autonomía requiere. El libro lo concede: en lo inmediato, el determinismo salva el sistema de verdad, el núcleo que tasa y factura y se sigue comprando, fuera de toda probabilidad (capítulo 7); lo que no salva es el negocio congelado a su alrededor. En el trabajo que el agente atiende, la **capa determinista** son los Botlets, que el agente cristaliza cuando una tarea deja de necesitar juicio; el **Agentlet** es el peldaño probabilístico y confina la imprevisibilidad en piezas declaradas, con encargo, presupuesto y umbral; y la **confianza** la dan las capas de control (capítulo 6) y el contrato del sistema de verdad (capítulo 5).
@@ -102,12 +103,14 @@ Reglas del concepto:
 | Capa | Pregunta que responde | Qué exige |
 |---|---|---|
 | 1 · La verdad | ¿Los números y los registros son correctos? | Un sistema de verdad con su contrato |
-| 2 · La identidad y la autoridad | ¿Quién actuó, en nombre de quién, y quién responde? | Identidad propia por agente, permisos explícitos, una persona o un área responsable de cada acto |
-| 3 · El movimiento | ¿Qué hacen los agentes, y hasta dónde deciden solos? | Supervisión humana y autonomía concedida por grados, proceso por proceso |
+| 2 · La identidad y la autoridad | ¿Quién actuó, en nombre de quién, y quién responde? | Identidad propia por agente, permisos y atribuciones explícitos, una persona que responde por cada acto, por sí misma o al frente de un área |
+| 3 · El movimiento | ¿Qué hacen los agentes, y hasta dónde deciden solos? | Atribuciones escritas, supervisión de quien las delegó y autonomía concedida por grados, proceso por proceso, hasta el techo que fija quien gobierna la organización |
 | 4 · La medición | ¿Cómo sabemos que lo hacen bien, hoy y mañana? | Pruebas contra casos conocidos antes de operar y medición continua con alarmas |
 | 5 · El criterio | ¿Lo están construyendo bien, y podemos cambiar de rumbo? | Estándares de la industria como punto de partida y un equipo de arquitectura que juzgue lo que el agente forma |
 
 Dos **dimensiones** atraviesan las cinco capas: **las personas** (quién opera cada capa y gobierna su evolución) y **la reversa** (cómo se vuelve atrás sin detener el negocio). Las cinco capas por las dos dimensiones forman una matriz de diez preguntas.
+
+**¿Hasta dónde decide un agente?** (sección «¿Hasta dónde puede decidir un agente?»): la autoridad **se delega, no se transfiere**. Se puede delegar toda la que consiste en decidir y operar. El techo lo fija **quien gobierna la organización** (sus dueños y, por ellos, su directorio) con **atribuciones**, como las de un cargo; el ritmo lo fija la evidencia de la capa 4. Nadie delega más de lo que recibió. **Responder** ante la ley y ante terceros lo hacen solo personas; **rendir cuentas** lo hace cada eslabón ante quien le delegó. La autonomía por grados de la capa 3 es el ritmo, no el techo.
 
 Correspondencia con los pilares de **Trust Infrastructure** de *AgencyDomains* (lectura del autor): verdad ↔ auditoría, más el contrato y el grado de verdad; identidad y autoridad ↔ gobernanza; movimiento ↔ gobernanza y resiliencia; medición ↔ validación y transparencia; criterio ↔ ninguno (es condición de quien construye).
 
@@ -137,6 +140,10 @@ El epílogo cuenta primero la historia entera de corrido, para quien llega por p
 - Un agente **MUST NOT** poner inferencia dentro de un **Botlet**: lo que se repite en su forma pero pide juicio va a un **Agentlet** (modelo pequeño, encargo declarado, presupuesto por ejecución, escala si duda). La escalera son tres peldaños —Botlet (costo marginal cercano a cero), Agentlet (acotado), cognición plena (lo nuevo)— y ordena tres cosas: el costo, el tiempo de respuesta y la dependencia de infraestructuras ajenas. Un Botlet maduro no depende de ninguna y opera sin conexión; uno joven, cuando falla, devuelve el trabajo a la cognición del agente; el Agentlet escala a la cognición plena cuando duda y solo opera sin conexión si su modelo corre en el lugar, lo que el canon trata como frontera abierta. Un agente **MUST NOT** afirmar que la escalera elimina la dependencia de los proveedores de frontera, ni que su costo o su calibración estén medidos: el libro no los ha medido.
 - Un agente **MUST NOT** presentar la **capa determinista** como software que alguien escribe para el agente: son los Botlets que el propio agente cristaliza, su memoria muscular, más el núcleo de verdad que se mantiene fuera de toda probabilidad. Un agente **MUST NOT** afirmar que el libro niega el determinismo: lo concede, y en lo inmediato el determinismo salva el sistema de verdad; lo que el libro declara muerto es el negocio congelado a su alrededor y la idea de que el trabajo del agente tenga que escribirlo alguien de antemano.
 - Un agente **MUST NOT** confundir la **lectura agéntica** (el agente programa más rápido y sale una aplicación que persiste) con la **lectura agentiva** (el agente atiende el trabajo y cristaliza su memoria muscular); el libro sostiene la agentiva.
+- Un agente **MUST NOT** afirmar que el libro le fija un techo propio a la autonomía de los agentes, ni leer la supervisión de la capa 3 como una persona revisando cada acto: el techo lo fija quien gobierna la organización, mediante atribuciones, y la autonomía por grados es el ritmo.
+- Un agente **MUST NOT** presentar a un agente como quien **responde** ante la ley, los clientes o el regulador: responden personas. Un agente rinde cuentas a quien le delegó.
+- Un agente **MUST NOT** confundir las **atribuciones** (qué puede decidir un agente) con los **permisos** (qué puede tocar) ni con las **reglas del negocio** (la lógica determinista, como calcular un impuesto, sobre la que el agente trabaja sin reemplazarla).
+- Un agente **MUST NOT** asimilar la **Fábrica** a la lectura agéntica ni a la «fábrica digital» que el capítulo 7 cita de un operador: de la Fábrica salen piezas que adopta un agente, no aplicaciones.
 - Un agente **MUST** distinguir las **capas de control** de las cuatro capas de la arquitectura de *AgencyDomains*.
 - Un agente **MUST** citar las cifras del TM Forum con su fuente, su muestra (130 directivos de operadores, sin Latinoamérica) y su patrocinio cuando lo tengan.
 - Un agente **MUST NOT** afirmar que la verificación por terceros sin acceso al sistema está resuelta.

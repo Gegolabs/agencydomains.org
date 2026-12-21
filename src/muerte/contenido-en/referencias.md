@@ -21,7 +21,7 @@ TM Forum Insight reports are sponsored by industry vendors. The sponsorship is d
 
 ## From the Agentive World Trilogy
 
-- Obach-Renner, César. *The Real-Time Enterprise*. Soveria Press, 2026.
+- Obach-Renner, César. *The Real-Time Organization*. Soveria Press, 2026.
 - Obach-Renner, César. *AURA: Agentive Path*. Soveria Press, 2026.
 - Obach-Renner, César. *AgencyDomains: Agentive Architecture*. Soveria Press, 2026.
 

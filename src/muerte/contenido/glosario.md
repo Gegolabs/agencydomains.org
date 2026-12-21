@@ -11,9 +11,11 @@ Los términos de este libro, en una línea cada uno. El desarrollo de cada térm
 
 **lectura agentiva** — La forma de entender que un agente construye y cambia el sistema en que nadie lo programa de antemano: el agente atiende el trabajo y cristaliza lo que se repite en piezas propias, su memoria muscular. Es la de este libro. Toma su nombre del mundo agentivo de *AgencyDomains*. *(Capítulos 3 y 7.)*
 
-**Botlet** — Una pieza que el agente ejecuta de memoria: código que resuelve siempre igual lo que se repite, sin consultar ningún modelo. Es la memoria muscular del agente y es suya: la forma, la mantiene y la sustituye él, aunque hoy el cuerpo de la pieza de partida lo escribe quien mantiene el catálogo. El término es de *AgencyDomains*. *(Capítulo 3.)*
+**Botlet** — Una pieza que el agente ejecuta de memoria: código que resuelve siempre igual lo que se repite, sin consultar ningún modelo. Es la memoria muscular del agente y es suya: la forma, la mantiene y la sustituye él, aunque hoy el cuerpo de la pieza de partida, el proto-Botlet de *AgencyDomains*, lo escribe quien mantiene el catálogo: la Fábrica de la propia organización o un proveedor. El término es de *AgencyDomains*. *(Capítulo 3.)*
 
 **Agentlet** — La pieza hermana del Botlet para lo que se repite en su forma pero pide juicio en cada caso: lleva un encargo declarado y un modelo dimensionado a la tarea, no el más grande, con presupuesto por ejecución, y escala cuando no está segura. También es del agente. El término es de *AgencyDomains*. *(Capítulo 3.)*
+
+**Fábrica** — Los agentes de una organización forjando, sin personas en la línea, las piezas con que trabajan: cada uno las suyas, y algunos para el catálogo de todos. Vista desde la organización, es una fábrica de software propia. De ella salen piezas, no aplicaciones, y cada pieza pasa a ser del agente que la adopta; por eso no es la «fábrica digital» del capítulo 7, de la que salen aplicaciones. El término es de *AURA*. *(Capítulos 3 y 7.)*
 
 **determinismo** — Con las mismas entradas y el mismo proceso, las mismas salidas. El software como lo conocemos lo tiene de nacimiento; el agente, no. Es el argumento más fuerte contra la tesis, y el libro lo concede: en lo inmediato salva el sistema de verdad, no el negocio congelado a su alrededor. *(Capítulo 3.)*
 
@@ -21,7 +23,9 @@ Los términos de este libro, en una línea cada uno. El desarrollo de cada térm
 
 **escalera de tres peldaños** — La forma de ordenar el trabajo del agente por lo que cuesta atenderlo: el Botlet (código, sin modelo), el Agentlet (un modelo dimensionado a la tarea, con presupuesto) y el razonamiento pleno (el modelo de frontera, reservado para lo nuevo). Ordena tres cosas: el costo, el tiempo de respuesta y la dependencia de proveedores ajenos. Dice dónde debería bajar el costo, no cuánto. *(Capítulo 3.)*
 
-**Wingworking** — La práctica de trabajo entre una persona y un agente de inteligencia artificial con que se escribió este libro: la persona fija el problema, decide y juzga; el agente propone, redacta y verifica, como un *wingman* que vuela junto al líder. *AURA* la describe como el paso de usar la inteligencia artificial como asistente a delegarle trabajo. *(Prefacio y colofón.)*
+**Wingworking** — La práctica de trabajo entre una persona y un agente de inteligencia artificial con que se escribió este libro: la persona fija el problema, decide y juzga; el agente propone, redacta y verifica, como el alero, el *wingman* que vuela junto al líder. *AURA* la describe como el paso de usar la inteligencia artificial como asistente a delegarle trabajo. *(Prefacio y colofón.)*
+
+**alero** — El agente de una persona, o su alera: trabaja con ella y recibe las tareas que ella le delega, con permisos y atribuciones que nunca exceden los suyos. Es el *wingman* de Wingworking. El término es de *La Organización en Tiempo Real*. *(Capítulo 6; prefacio.)*
 
 **wingcoding** — Wingworking aplicado a construir software: la persona especifica y decide como arquitecto, y el agente programa. Es de donde nació la práctica. *(Capítulo 1.)*
 
@@ -49,9 +53,11 @@ Los términos de este libro, en una línea cada uno. El desarrollo de cada térm
 
 **la verdad (capa)** — La primera capa de control: el sistema de verdad, con sus dos garantes, para los registros de los que la organización responde ante otros. Responde si los números y los registros son correctos. *(Capítulo 6.)*
 
-**la identidad y la autoridad (capa)** — La segunda capa de control: cada agente con identidad propia, permisos explícitos y alguien en cuyo nombre actúa, y cada acto con una persona o un área que responde por él. *(Capítulo 6.)*
+**la identidad y la autoridad (capa)** — La segunda capa de control: cada agente con identidad propia, permisos y atribuciones explícitos y alguien en cuyo nombre actúa, y cada acto con una persona que responde por él. *(Capítulo 6.)*
 
-**el movimiento (capa)** — La tercera capa de control: los agentes y la plataforma en que corren, con supervisión humana y una autonomía que se concede por grados, proceso por proceso. *(Capítulo 6.)*
+**el movimiento (capa)** — La tercera capa de control: los agentes y la plataforma en que corren, con atribuciones escritas, la supervisión de quien las delegó y una autonomía que se concede por grados, proceso por proceso, hasta el techo que fija quien gobierna la organización. *(Capítulo 6.)*
+
+**atribuciones** — Lo que un agente puede decidir solo, hasta dónde y en qué casos debe elevar la decisión, fijado como las de un cargo. Con ellas quien gobierna la organización le pone techo a la autonomía de sus agentes, y nadie delega más de lo que recibió. No son los permisos, que dicen qué puede tocar un agente, ni las reglas del negocio, que hacen siempre lo mismo. El término es de *AgencyDomains*. *(Capítulo 6.)*
 
 **la medición (capa)** — La cuarta capa de control: cada agente se prueba contra casos conocidos antes de operar y se sigue midiendo mientras opera. La confianza en un agente no se declara: se mide. *(Capítulo 6.)*
 
