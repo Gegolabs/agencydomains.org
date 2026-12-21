@@ -17,7 +17,8 @@ SEP_I="════════════════════════�
 build_lang() {
   local header="$1" out="$2"; shift 2
   {
-    cat "$SCRIPT_DIR/$header"
+    sed -e "s/@MUERTE_VERSION@/$MUERTE_V/g" -e "s/@RTE_VERSION@/$RTE_V/g" \
+        -e "s/@AURA_VERSION@/$AURA_V/g" -e "s/@AGD_VERSION@/$AGD_V/g" "$SCRIPT_DIR/$header"
     for entry in "$@"; do
       local titulo="${entry%%|*}" archivo="${entry#*|}"
       echo ""
@@ -30,17 +31,20 @@ build_lang() {
       cat "$SRC/$archivo"
     done
   } > "$out"
+  if grep -n '@[A-Z_]*VERSION@' "$out"; then
+    echo "✗ quedaron marcadores sin sustituir en $out" >&2; exit 1
+  fi
   echo "✓ $out ($(wc -l < "$out" | tr -d ' ') líneas, $(wc -w < "$out" | tr -d ' ') palabras)"
 }
 
 build_lang cabecera-agentes.md "$DIST/Trilogia-MundoAgentivo-agentes-es.md" \
-  "PARTE I · LA MUERTE DEL SOFTWARE COMO LO CONOCEMOS — manifiesto canónico (espejo de La muerte del software como lo conocemos $MUERTE_V)|muerte/para-agentes.md" \
-  "PARTE II · LA EMPRESA EN TIEMPO REAL — manifiesto canónico (espejo de La Empresa en Tiempo Real $RTE_V)|rte/para-agentes.md" \
-  "PARTE III · AURA — manifiesto canónico (espejo de AURA $AURA_V)|aura/para-agentes.md" \
-  "PARTE IV · AGENCYDOMAINS — manifiesto canónico (espejo de AgencyDomains $AGD_V)|agencydomains/para-agentes.md"
+  "LIBRO I · LA MUERTE DEL SOFTWARE COMO LO CONOCEMOS — manifiesto canónico (espejo de La muerte del software como lo conocemos $MUERTE_V)|muerte/para-agentes.md" \
+  "LIBRO II · LA ORGANIZACIÓN EN TIEMPO REAL — manifiesto canónico (espejo de La Organización en Tiempo Real $RTE_V)|rte/para-agentes.md" \
+  "LIBRO III · AURA — manifiesto canónico (espejo de AURA $AURA_V)|aura/para-agentes.md" \
+  "LIBRO IV · AGENCYDOMAINS — manifiesto canónico (espejo de AgencyDomains $AGD_V)|agencydomains/para-agentes.md"
 
 build_lang header-agents.md "$DIST/AgentiveWorld-Trilogy-agents-en.md" \
-  "PART I · THE DEATH OF SOFTWARE AS WE KNOW IT — canonical manifest (mirror of The Death of Software as We Know It $MUERTE_V)|muerte/para-agents.md" \
-  "PART II · THE REAL-TIME ENTERPRISE — canonical manifest (mirror of The Real-Time Enterprise $RTE_V)|rte/para-agents.md" \
-  "PART III · AURA — canonical manifest (mirror of AURA $AURA_V)|aura/para-agents.md" \
-  "PART IV · AGENCYDOMAINS — canonical manifest (mirror of AgencyDomains $AGD_V)|agencydomains/para-agents.md"
+  "BOOK I · THE DEATH OF SOFTWARE AS WE KNOW IT — canonical manifest (mirror of The Death of Software as We Know It $MUERTE_V)|muerte/para-agents.md" \
+  "BOOK II · THE REAL-TIME ORGANIZATION — canonical manifest (mirror of The Real-Time Organization $RTE_V)|rte/para-agents.md" \
+  "BOOK III · AURA — canonical manifest (mirror of AURA $AURA_V)|aura/para-agents.md" \
+  "BOOK IV · AGENCYDOMAINS — canonical manifest (mirror of AgencyDomains $AGD_V)|agencydomains/para-agents.md"
