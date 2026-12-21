@@ -51,7 +51,7 @@ Above an agent, then, there is not necessarily a person: there is **whoever dele
 
 ### Nobody delegates more than they received
 
-The rule already holds in this book for two of its pieces, and Chapter 8 states it for each one. For permissions: in CRUDLEX, «the agent cannot exceed the permissions of whoever invokes it», and the effective permission is the intersection of the user, agent, and context dimensions. For policies: the agent's policy «**inherits** the restrictions of those above it and can only **add** restrictions, not remove them» — hierarchical composition with descending monotonicity.
+The rule already holds in this book for two of its pieces, and Chapter 8 states it for each one. For permissions: in CRUDLEX, "the agent cannot exceed the permissions of whoever invokes it", and the effective permission is the intersection of the user, agent, and context dimensions. For policies: the agent's policy "**inherits** the restrictions of those above it and can only **add** restrictions, not remove them" — hierarchical composition with descending monotonicity.
 
 Remit extends the same rule to the whole chain. The effective remit of a link is the intersection of its own with that of each previous link, up to the root policies. An agent that received the remit to approve payments up to one hundred thousand can delegate to another the remit to approve up to fifty thousand; not up to two hundred thousand, even if its declaration attempts it.
 
