@@ -14,3 +14,5 @@ Los textos de los HTML de esta carpeta siguen las decisiones de César del
 2026-10-27 (subtítulos «Arquitectura Agentiva» y «Camino Agentivo»; sello
 Soveria Press): la maqueta que se aprobó es la composición, no esas palabras.
 El PNG de muestra conserva los textos del 26-10.
+
+El título del tomo II es el de la segunda edición, *La Organización en Tiempo Real*: la maqueta que se aprobó es la composición, no esas palabras.
