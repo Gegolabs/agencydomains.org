@@ -30,9 +30,10 @@ var VIGENTE = {
     'MuerteDelSoftware':      '@MUERTE_VERSION@'
 };
 
-// El Libro II se titulo «La Empresa en Tiempo Real» hasta su v1.0. Sus direcciones
-// y sus distribuibles de entonces circulan en enlaces, citas y depositos de Zenodo:
-// se redirigen para siempre a los del titulo vigente, en un solo salto.
+// Direcciones y distribuibles que cambiaron de nombre con la segunda edicion: el
+// Libro II se titulo "La Empresa en Tiempo Real" hasta su v1.0, y el epilogo de AURA
+// y dos paginas del Libro I cambiaron de titulo. Circulan en enlaces, citas y
+// depositos de Zenodo: se redirigen para siempre a los vigentes, en un solo salto.
 var MUDANZAS = [
     ['/real-time-enterprise/introduction-the-real-time-enterprise', '/real-time-organization/introduction-the-real-time-organization'],
     ['/es/empresa-tiempo-real/introduccion-la-empresa-en-tiempo-real', '/es/organizacion-tiempo-real/introduccion-la-organizacion-en-tiempo-real'],

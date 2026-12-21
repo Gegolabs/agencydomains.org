@@ -138,6 +138,16 @@ jobs:
           if grep -rnI --exclude-dir=editorial -E '<(MES|ANO|DOI)-EDICION>|<SUBTITULO-II-EN>' src/ site/; then
             echo "::error::Queda un marcador de la segunda edición sin resolver."; FAIL=1
           fi
+          # 8) las tarjetas dicen las páginas de cada PDF con un número medido con pdfinfo,
+          #    no con el marcador «N» que la rama deja hasta que existen los PDF de la edición
+          for f in site/index.html site/es/index.html; do
+            if grep -nE 'title="N (páginas|pages)"' "$f"; then
+              echo "::error::$f dice «N páginas» / «N pages»: falta medir los PDF de la edición con pdfinfo."; FAIL=1
+            fi
+            if [ "$(grep -oE 'title="[0-9]+ (páginas|pages)"' "$f" | wc -l)" -lt 4 ]; then
+              echo "::error::$f no trae las páginas de sus cuatro PDF como número."; FAIL=1
+            fi
+          done
           exit $FAIL
 
       - name: Toolchain (pandoc + XeLaTeX + WeasyPrint)
