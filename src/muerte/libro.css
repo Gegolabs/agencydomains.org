@@ -49,7 +49,7 @@ nav#TOC a::after { content: leader('.') target-counter(attr(href), page); }
 .p-sub { font-size: 13.5pt; font-style: italic; line-height: 1.45; color: rgba(236,228,212,.8); }
 .p-pila { position: absolute; left: 28mm; bottom: 66mm; width: 46mm; }
 .p-l { display: block; height: 2.6mm; margin-bottom: 1.3mm; border-radius: 0.5mm; }
-.p-l1 { width: 42mm; margin-left: 2mm; background: #2e2d2b; }
+.p-l1 { width: 42mm; margin-left: 2mm; background: #3a3936; }  /* algo más claro que en las otras portadas: aquí el fondo es del color del tomo */
 .p-l2 { width: 44mm; background: #d38f6d; }
 .p-l3 { width: 41mm; margin-left: 3mm; background: #7e9f81; }
 .p-l4 { width: 46mm; background: #846a9c; }
