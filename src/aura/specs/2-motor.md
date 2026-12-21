@@ -36,7 +36,7 @@ El par diagnóstico quedó presentado al abrir la Parte I: IRIS mide el SABER, M
 
 ### Naturaleza diagnóstica
 
-MOTOR es un modelo **diagnóstico**. Su propósito es evaluar en qué nivel se encuentra una organización y qué significa ese nivel. No prescribe qué implementar, cuánto invertir ni en qué plazo — eso ya no es diagnóstico: es la consultoría que se apoya en él.
+MOTOR es un modelo **diagnóstico**. Su propósito es evaluar en qué nivel se encuentra una organización y qué significa ese nivel. No recomienda productos, inversiones ni plazos — eso ya no es diagnóstico: es la consultoría que se apoya en él.
 
 <!-- standalone -->
 Esta decisión de diseño es intencional: el estado del arte en IA evoluciona a velocidad sin precedente. Un modelo que prescriba tecnologías específicas queda obsoleto en meses. Un modelo que diagnostique estados de madurez permanece válido porque mide capacidades organizacionales, no herramientas.
@@ -62,7 +62,7 @@ El modelo evalúa la madurez de automatización organizacional a través de **7 
 
 **Foco en automatización de procesos, no en adopción de tecnología.** Cada nivel se define por quién ejecuta el trabajo y con qué grado de autonomía — no por qué herramientas de IA se usan. La tecnología es habilitadora, no el objeto de medición.
 
-**Secuencialidad.** No se pueden saltar niveles. Cada nivel construye sobre los cimientos del anterior. Una organización que intenta operar en Nivel 4 sin haber resuelto la gobernanza del Nivel 2 generará riesgo, no valor.
+**Secuencialidad.** No se pueden saltar niveles. Cada nivel construye sobre los cimientos del anterior. Una organización que intenta operar en Nivel 4 sin haber resuelto la gobernanza del Nivel 2 generará riesgo, no valor. La secuencialidad gobierna el recorrido, no el techo: hasta dónde se permite llegar a los agentes lo fijan las atribuciones que les da quien gobierna la organización (ver «La Autoridad Delegada»), y ningún techo alto exime de los cimientos de los niveles que hay debajo.
 
 **Coexistencia evolutiva.** Cada nivel subsume al anterior. Una organización en Nivel 4 no eliminó la colaboración humano-IA del Nivel 3 — la integró en un sistema más amplio donde los agentes operan autónomamente en los procesos que ya dominaban como colaboradores.
 
@@ -167,7 +167,7 @@ El salto cualitativo: los humanos dejan de usar IA como asistente y comienzan a 
 
 ### Wingworking
 
-Wingworking es la metodología de colaboración humano-IA — desarrollada por el autor en la práctica de ultraBASE — donde el humano actúa como "piloto" — toma decisiones estratégicas, define objetivos y valida resultados — y el agente de IA opera como "wingman" — propone planes de ejecución, ejecuta tareas completas y reporta resultados. El nombre evoca la dinámica de un piloto y su wingman en aviación: confianza mutua, roles claros, comunicación estructurada.
+Wingworking es la metodología de colaboración humano-IA — desarrollada por el autor en la práctica de ultraBASE — donde el humano actúa como "piloto" — toma decisiones estratégicas, define objetivos y valida resultados — y el agente de IA opera como su **alero** — propone planes de ejecución, ejecuta tareas completas y reporta resultados. El nombre evoca la dinámica de un piloto y su alero, el *wingman* de la aviación: confianza mutua, roles claros, comunicación estructurada.
 
 ```
   Wingworking Pattern:
@@ -356,7 +356,7 @@ La diferencia con el nivel anterior: en Nivel 4, un agente reacciona cuando un e
 ## Nivel 6 · Gerente / Manager
 ### Agentes gestionan equipos, presupuestos y recursos con autoridad organizacional
 
-Los agentes no solo operan procesos — gestionan la organización. Tienen autoridad para asignar trabajo a humanos, optimizar presupuestos, evaluar desempeño, y tomar decisiones de gestión. La organización tiene un **Digital Twin Organizacional**: un modelo completo que incluye personas, finanzas, operaciones e interdependencias — no solo infraestructura técnica.
+Los agentes no solo operan procesos — gestionan la organización. Tienen autoridad para asignar trabajo a humanos, optimizar presupuestos, evaluar desempeño, y tomar decisiones de gestión. La organización tiene un **Digital Twin Organizacional**: un modelo completo que incluye personas, finanzas, operaciones e interdependencias — no solo infraestructura técnica. Esa autoridad es delegada: los agentes la ejercen dentro de las atribuciones que les fija quien gobierna la organización, que puede ampliarlas, reducirlas o retirarlas, y por lo que decidan responden personas (ver «La Autoridad Delegada»). *La Montaña* lee como uno de este nivel el caso de una junta que nombra gerente general a un agente.
 
 Los agentes simulan decisiones de gestión antes de ejecutarlas: "¿reasigno 50 técnicos de norte a sur?" se evalúa en el Digital Twin con todos los impactos en SLAs, costos, satisfacción. La diferencia con el nivel anterior: de DT de dominio técnico a DT de toda la organización.
 
@@ -421,7 +421,7 @@ Los agentes simulan decisiones de gestión antes de ejecutarlas: "¿reasigno 50 
 ## Nivel 7 · Autoridad / Authority
 ### Agentes como socios estratégicos con visión del ecosistema completo
 
-Los agentes participan en decisiones estratégicas. La organización tiene un **Digital Twin del Ecosistema**: un modelo que incluye no solo la organización sino también competidores, reguladores, proveedores, mercado y fuerzas externas. Los agentes simulan futuros a 5-10 años, detectan oportunidades estratégicas, evalúan fusiones y adquisiciones, y proponen nuevos negocios.
+Los agentes participan en decisiones estratégicas. La organización tiene un **Digital Twin del Ecosistema**: un modelo que incluye no solo la organización sino también competidores, reguladores, proveedores, mercado y fuerzas externas. Los agentes simulan futuros a 5-10 años, detectan oportunidades estratégicas, evalúan fusiones y adquisiciones, y proponen nuevos negocios. Como en el Nivel 6, la autoridad con que participan es delegada: hasta dónde llega — recomendar al directorio, o decidir dentro de un mandato estratégico — lo fijan las atribuciones que les dan quienes gobiernan la organización, y por la estrategia responde siempre una persona.
 
 Los agentes tienen identidad digital verificable — un track record inmutable de logros y decisiones. Pueden ser "contratados" por otras organizaciones para proyectos específicos. La frontera entre organizaciones se difumina a medida que los agentes colaboran en redes inter-organizacionales.
 
@@ -511,12 +511,18 @@ Modelo de toda la organización: personas, finanzas, operaciones, interdependenc
 ### DT del Ecosistema (Nivel 7)
 Modelo del ecosistema completo: competidores, reguladores, mercado, fuerzas macro. Responde: ¿qué oportunidades estratégicas existen? ¿qué pasa si el competidor X hace Y?
 
+### El gemelo que describe y el que simula
+
+Los cuatro tipos forman dos familias, y conviene no confundirlas. El gemelo que **describe** — el Descriptivo del Nivel 4 — refleja lo que hay y lo que pasó: sobre él los agentes reaccionan, y sobre el mismo modelo las personas auditan lo que los agentes decidieron. Los gemelos que **simulan** — el Predictivo/Prescriptivo, el Organizacional y el del Ecosistema — agregan lo que todavía no pasó: prueban una decisión antes de tomarla. El primero es condición de los otros, porque no se simula con confianza sobre un estado que no se describe bien.
+
+*La Montaña* llama **gemelo digital de la operación** al gemelo que describe cuando cubre, además del estado de la infraestructura, cómo viaja de verdad el trabajo y quién puede tocar qué; es el que sostiene su campamento alto. En todos los casos, un gemelo digital es un modelo de algo — una red, una operación, una organización, un mercado —, nunca un agente: los agentes lo consultan, lo mantienen al día y deciden sobre él. El agente que trabaja con una persona tiene otro nombre: es su alero.
+
 ### Diferencias por industria
 
 La construcción de Digital Twins varía radicalmente según la madurez de los sistemas existentes. Esto tiene implicaciones diagnósticas importantes:
 
 **Industrias con sistemas maduros (Telecom, Energía, Manufactura):**
-- Nivel 4 puede construirse *sobre* sistemas existentes. En telecomunicaciones, el OSS (Operation Support Systems) ya es esencialmente un DT Descriptivo — la inversión es agregar la capa de agentes, no construir el modelo desde cero.
+- Nivel 4 puede construirse *sobre* sistemas existentes. En telecomunicaciones, el OSS (Operation Support Systems) ya es esencialmente un DT Descriptivo — la inversión es agregar la capa de agentes, no construir el modelo desde cero. El OSS describe la red y su operación técnica; lo que no trae es cómo viaja de verdad el trabajo entre las personas ni quién puede tocar qué, y eso es lo que el gemelo digital de la operación le suma.
 - Nivel 5 se alimenta de décadas de datos operacionales ya curados.
 - El diagnóstico debe evaluar: ¿qué sistemas legacy pueden convertirse en DT?
 
@@ -538,6 +544,44 @@ La construcción de Digital Twins varía radicalmente según la madurez de los s
   → Integrar sensores IoT, sistemas municipales, datos históricos
   → Los datos pueden no existir o estar fragmentados
 ```
+
+---
+
+## La Autoridad Delegada
+
+Desde el Nivel 4 los agentes de MOTOR deciden, y en los Niveles 6 y 7 asignan trabajo, gestionan presupuestos y participan en la estrategia. El modelo describe esos estados como capacidades observables; esta sección dice de dónde viene la autoridad con que un agente decide, porque de eso depende cómo se gobierna cada nivel.
+
+### La regla
+
+**La autoridad se delega, no se transfiere.** Un agente decide porque alguien le delegó la decisión, y quien delega conserva lo que delegó: puede revisarlo, puede retirarlo, y quien lo recibe le rinde cuentas. La autoridad nace siempre en personas — en última instancia, en quienes gobiernan la organización: sus dueños y, por ellos, su directorio —, y su ejercicio puede pasar a un agente.
+
+### Los dos corolarios
+
+**Se puede delegar toda la autoridad que consiste en decidir y operar.** Nada en la naturaleza de un agente le pone techo a lo que puede decidir u operar. Los Niveles 6 y 7 son autoridad delegada, y una organización puede llevar la delegación hasta su gestión completa.
+
+**Quien la delegó decide hasta dónde.** El techo de la autonomía de los agentes lo fijan quienes gobiernan la organización, por decisión, y pueden fijarlo alto desde el primer día. Lo que se abre con evidencia es cuánto decide hoy cada agente por debajo de ese techo, y se puede cerrar cuando se quiera.
+
+### Las atribuciones
+
+La herramienta con que se fija ese techo es la misma que las organizaciones usan con sus cargos: las **atribuciones**. Las de un agente dicen qué puede decidir solo, hasta qué monto o alcance, en qué casos debe consultar y a quién eleva lo que las excede. Junto con ellas rigen las políticas de la organización, igual que para cualquiera que trabaja en ella. Las atribuciones no prevén cada caso: dan el margen dentro del cual se confía en el juicio de quien decide. Las matrices de delegación del Nivel 3 son su primera forma, y deciden qué tareas se delegan según el riesgo; en los niveles altos lo que se delega son decisiones.
+
+### La delegación en cadena
+
+Un agente con atribuciones puede delegar a su vez en otros agentes: el que gestiona la operación de una región reparte entre otros las finanzas, la asignación de técnicos o la relación con los clientes. La regla vale en cada eslabón: se delega, no se transfiere, y **nadie delega más de lo que recibió**. Cada eslabón rinde cuentas ante quien le delegó, y la organización lleva registro de la cadena completa: quién delegó qué en quién, con qué atribuciones y desde cuándo.
+
+### El retiro
+
+Lo delegado se puede retirar entero o en parte, y retirarlo no requiere que el agente haya fallado. Una organización que reduce las atribuciones de un agente no retrocede de nivel por eso: ejerce una autoridad que nunca transfirió. Lo que el retiro exige es ser posible — que haya vuelta atrás en la operación, y quien reciba lo que se retira —, y por eso se diseña antes de delegar, no después.
+
+### ¿Quién responde?
+
+Una sola cosa queda fuera de lo delegable: **responder**. Ante la ley, ante los clientes y ante quien pregunte responden personas — las que gobiernan la organización o las que ellas nombran —, nunca un agente. Rendir cuentas es otra cosa, y lo hace cada eslabón ante el anterior. Que un agente gestione un presupuesto en el Nivel 6 no cambia quién responde por ese presupuesto; cambia quién lo opera.
+
+### El techo y el ritmo
+
+El techo lo fija quien gobierna la organización y el ritmo lo fija la evidencia, y ninguno se salta al otro. Una organización que nace hoy puede darse desde el primer día el techo más alto; llegar a él le toma lo que la evidencia tarde. La secuencialidad de este modelo vale debajo de cualquier techo: un agente con atribuciones de Nivel 6 sobre una organización sin la gobernanza del Nivel 2 sigue generando riesgo y no valor, aunque quien la gobierna le haya permitido llegar hasta ahí. Lo que tiene a su favor la organización que nace hoy es que puede poner esos cimientos desde el principio.
+
+*La Montaña* recorre esta autoridad como el último tramo de su itinerario, con el caso completo de una organización operada por agentes.
 
 ---
 
@@ -609,10 +653,10 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 **Para diagnóstico:** Identifica el nivel que mejor describe el estado actual de la organización en cada dimensión. Una organización puede estar en niveles diferentes según la dimensión — por ejemplo, en Nivel 3 en Autonomía Operacional pero en Nivel 1 en Gobernanza. El nivel general se determina por la dimensión más baja, ya que representa el cuello de botella real.
 
 <!-- standalone -->
-**Para planificación:** El modelo permite identificar brechas y priorizar. Si la organización está en Nivel 3 en operaciones pero en Nivel 1 en gobernanza, la gobernanza es el cuello de botella — no importa cuánta automatización se implemente si no hay gobernanza para sostenerla. La prescripción específica de qué implementar y en qué orden pertenece al trabajo de consultoría que parte de este diagnóstico (ver *MOTOR in Practice*).
+**Para planificación:** El modelo permite identificar brechas y priorizar. Si la organización está en Nivel 3 en operaciones pero en Nivel 1 en gobernanza, la gobernanza es el cuello de botella — no importa cuánta automatización se implemente si no hay gobernanza para sostenerla. La prescripción específica de qué implementar en cada capacidad, y en qué orden se implementa, pertenece al trabajo de consultoría que parte de este diagnóstico (ver *MOTOR in Practice*). El orden en que una organización levanta las capacidades mismas es otra cosa, y lo propone *La Montaña*, la sexta especificación de AURA.
 <!-- /standalone -->
 <!-- libro
-**Para planificación:** El modelo permite identificar brechas y priorizar. Si la organización está en Nivel 3 en operaciones pero en Nivel 1 en gobernanza, la gobernanza es el cuello de botella — no importa cuánta automatización se implemente si no hay gobernanza para sostenerla. La prescripción específica de qué implementar y en qué orden pertenece al trabajo de consultoría que parte de este diagnóstico.
+**Para planificación:** El modelo permite identificar brechas y priorizar. Si la organización está en Nivel 3 en operaciones pero en Nivel 1 en gobernanza, la gobernanza es el cuello de botella — no importa cuánta automatización se implemente si no hay gobernanza para sostenerla. La prescripción específica de qué implementar en cada capacidad, y en qué orden se implementa, pertenece al trabajo de consultoría que parte de este diagnóstico. El orden en que una organización levanta las capacidades mismas es otra cosa, y lo propone *La Montaña*, en la Parte IV.
 /libro -->
 
 **Para comunicación ejecutiva:** Los 7 niveles ofrecen un vocabulario común. "Estamos en Nivel 2, avanzando hacia Nivel 3" es una frase que un board entiende y que permite tomar decisiones estratégicas sobre inversión y prioridad.
@@ -632,8 +676,8 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 | 3 | Colaborador | Delegación de tareas completas | Humanos delegan, agentes ejecutan bajo aprobación | → Agentic Infra + DT Descriptivo |
 | 4 | Analista | Operación autónoma 24/7 con DT Descriptivo | Agentes (humano solo en excepciones) | → Marketplace + DT Predictivo |
 | 5 | Especialista | Capacidades predictivas propietarias (moat) | Agentes especialistas con simulación | → Org Autónoma + DT Organizacional |
-| 6 | Gerente | Autoridad organizacional con DT completo | Agentes gestionan humanos y recursos | → Social Agentic + DT Ecosistema |
-| 7 | Autoridad | Socio estratégico con visión del ecosistema | Agentes en liderazgo y redes inter-org | — |
+| 6 | Gerente | Autoridad organizacional con DT completo | Agentes, con autoridad delegada, gestionan humanos y recursos | → Social Agentic + DT Ecosistema |
+| 7 | Autoridad | Socio estratégico con visión del ecosistema | Agentes, con autoridad delegada, en liderazgo y redes inter-org | — |
 
 ---
 
@@ -641,11 +685,17 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 
 **Agentic Infrastructure.** Conjunto de protocolos y servicios que permiten a múltiples agentes de IA comunicarse, coordinarse y ejecutar tareas autónomamente. Señal diagnóstica de la transición 3→4.
 
+**Alero (o alera).** El agente de una persona: trabaja con ella y recibe las tareas completas que ella le delega. En inglés, *wingman*; es el compañero de Wingworking. *La Organización en Tiempo Real* define el término. No se iguala a Botler, que es un runtime, ni a Asistente, que es un modo: los dos son términos de *AgencyDomains*.
+
+**Atribuciones.** Lo que un agente puede decidir solo, hasta dónde y en qué casos debe elevar la decisión. Se fijan como las de un cargo, y con ellas quien gobierna la organización le pone techo a la autonomía de los agentes. Las matrices de delegación del Nivel 3 son su primera forma.
+
 **Autopilot.** Modo de operación donde agentes ejecutan tareas de forma autónoma 24/7 sin supervisión humana en tiempo real, con intervención solo en excepciones. Característica definitoria del Nivel 4.
+
+**Autoridad delegada.** La autoridad con que un agente decide: se delega, no se transfiere. Quien la delega puede revisarla y retirarla, quien la recibe le rinde cuentas, y responder ante la ley y ante terceros queda siempre en personas. Es la autoridad de los Niveles 6 y 7.
 
 **BYOA (Bring Your Own Agent).** Patrón observable del Nivel 1 donde cada empleado elige y usa su propia herramienta de IA sin coordinación organizacional.
 
-**Digital Twin (Gemelo Digital).** Modelo digital sincronizado de un sistema, organización o ecosistema. Enabler transversal que evoluciona desde Descriptivo (Nivel 4) hasta Estratégico del Ecosistema (Nivel 7).
+**Digital Twin (Gemelo Digital).** Modelo digital sincronizado de un sistema, organización o ecosistema. Enabler transversal que evoluciona desde Descriptivo (Nivel 4) hasta Estratégico del Ecosistema (Nivel 7). Nombra siempre un modelo de algo — infraestructura, operación, organización, ecosistema —, nunca a un agente. El Descriptivo describe; los de los Niveles 5 a 7 simulan.
 
 **DT Descriptivo.** Digital Twin sincronizado en tiempo real que monitorea estado actual e históricos sin capacidad predictiva. Señal diagnóstica del Nivel 4.
 
@@ -671,7 +721,7 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 
 **Trust Infrastructure.** Conjunto de tecnologías (tokenización, anti-prompt injection, audit trails, compliance automático) que permiten usar IA de forma gobernada y auditable. Señal diagnóstica de la transición 1→2. Es la misma primitiva que *AgencyDomains* especifica formalmente en su canon; aquí se usa como umbral de madurez, no como spec.
 
-**Wingworking.** Metodología de colaboración humano-IA donde el humano actúa como "piloto" (decisiones estratégicas, validación) y la IA como "wingman" (ejecución táctica delegada). Práctica original de ultraBASE. Señal diagnóstica de la transición 2→3 y característica definitoria del Nivel 3.
+**Wingworking.** Metodología de colaboración humano-IA donde el humano actúa como "piloto" (decisiones estratégicas, validación) y el agente como su **alero** (*wingman*: ejecución táctica delegada). Práctica original de ultraBASE. Señal diagnóstica de la transición 2→3 y característica definitoria del Nivel 3.
 
 ---
 

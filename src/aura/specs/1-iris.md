@@ -94,7 +94,7 @@ La ortogonalidad del par quedó establecida en la Introducción: se puede saber 
 
 ### Naturaleza diagnóstica
 
-IRIS es un modelo **diagnóstico**. Su propósito es evaluar en qué etapa se encuentra una organización y qué significa esa etapa — no prescribir qué implementar, cuánto invertir ni en qué plazo. La prescripción es terreno de la consultoría que se apoya en ese diagnóstico.
+IRIS es un modelo **diagnóstico**. Su propósito es evaluar en qué etapa se encuentra una organización y qué significa esa etapa. No recomienda productos, inversiones ni plazos: eso es terreno de la consultoría que se apoya en ese diagnóstico.
 
 Esta decisión de diseño es intencional: el estado del arte en IA evoluciona a velocidad sin precedente. Un modelo que prescriba tecnologías específicas queda obsoleto en meses. Un modelo que diagnostique estados de madurez permanece válido porque mide capacidades organizacionales, no herramientas.
 
@@ -111,7 +111,7 @@ Las etapas 1–4 construyen los **fundamentos** (empresa en línea); las etapas 
 
 **Foco en inteligencia organizacional, no en adopción de IA.** Cada etapa se define por la capacidad de la organización de transformar datos en acción — cómo se captura, estructura, accede, contextualiza, distribuye y actúa sobre la información. La IA agentiva aparece como el mecanismo habilitador, no como el objeto de medición.
 
-**Coexistencia evolutiva.** Cada etapa subsume a la anterior, no la reemplaza. Una organización en Etapa 8 no elimina su data warehouse — lo integra en un sistema donde la información fluye proactivamente. La infraestructura de etapas anteriores se convierte en cimiento, no en legado.
+**Coexistencia evolutiva.** Cada etapa subsume a la anterior; no la reemplaza de golpe. Una organización en Etapa 8 no tira su data warehouse — lo integra en un sistema donde la información fluye proactivamente. La infraestructura de etapas anteriores se convierte en cimiento mientras dura la transición, no en un legado que se tira de golpe.
 
 **Progresión gradual.** Las transiciones entre etapas representan saltos de magnitud razonablemente equivalente. Esto permite a la organización planificar avances realistas y medir progreso de forma proporcional.
 
@@ -221,7 +221,7 @@ La organización ha democratizado el acceso a la información. No se necesita un
 
 Lo que antes tomaba una semana (coordinar con el equipo de BI, levantar requerimientos, esperar el desarrollo, validar resultados) ahora toma minutos. El cuello de botella de la intermediación humana desaparece. Esto no significa que el equipo de datos desaparezca — se transforma: de constructor de reportes a curador de la capa semántica y guardián de la calidad de los datos que los sistemas consumen.
 
-La Etapa 5 es el primer estado de la **empresa en tiempo real**: toda la información está disponible, el acceso es democrático, la organización puede responder cualquier pregunta en minutos. El paradigma ha cambiado — la infraestructura de fundamentos está resuelta y la organización opera en un modelo cualitativamente distinto — aunque la reacción autónoma aún no ha comenzado.
+La Etapa 5 es el primer estado de la **organización en tiempo real** — el primero, no el pleno —: toda la información está disponible, el acceso es democrático, la organización puede responder cualquier pregunta en minutos. El paradigma ha cambiado — la infraestructura de fundamentos está resuelta y la organización opera en un modelo cualitativamente distinto — aunque la reacción autónoma aún no ha comenzado.
 
 El valor se concentra en la capa de **CONOCIMIENTO** de la Pirámide del Valor — comprensión, patrones, análisis en tiempo real.
 
@@ -344,7 +344,7 @@ El valor se concentra en la capa de **ACCIÓN** de la Pirámide del Valor — ej
 
 La etapa final representa un ecosistema de información que opera como un organismo inteligente. No solo los agentes operativos se coordinan entre sí — el sistema mismo optimiza sus propias capacidades: identifica gaps en la cobertura de datos, sugiere nuevos modelos semánticos, detecta ineficiencias en los flujos de información, y evoluciona su propia arquitectura dentro de marcos gobernados.
 
-La supervisión humana se eleva al plano estratégico: definir la dirección, los valores y los límites del ecosistema. Las decisiones tácticas y operativas fluyen autónomamente. La organización no "gestiona información" — es un organismo inteligente donde el conocimiento fluye, se genera y se actúa de forma continua. Es la **empresa en tiempo real** en su expresión plena: inteligencia organizacional operando a máxima capacidad.
+La supervisión humana se eleva al plano estratégico: definir la dirección, los valores y los límites del ecosistema. Las decisiones tácticas y operativas fluyen autónomamente. La organización no "gestiona información" — es un organismo inteligente donde el conocimiento fluye, se genera y se actúa de forma continua. Es la **empresa en tiempo real** en su expresión plena: inteligencia organizacional operando a máxima capacidad. *La Montaña* toma esta etapa como su cumbre: la organización en tiempo real, que empieza en la Etapa 5, es plena aquí.
 
 **Salto 9→10:** El sistema pasa de coordinarse a auto-gestionarse — evolucionando de forma autónoma dentro de marcos estratégicos.
 
