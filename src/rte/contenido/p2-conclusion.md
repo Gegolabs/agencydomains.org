@@ -4,7 +4,7 @@
 
 ## Las cuatro caras, consolidadas
 
-El argumento del libro cabe ahora en su marco completo. La **empresa en tiempo real** es la que dejó de usar personas como infraestructura, y esa disolución se vive en cuatro caras:
+El argumento del libro cabe ahora en su marco completo. La **organización en tiempo real** es la que dejó de usar personas como infraestructura, y esa disolución se vive en cuatro caras:
 
 | Cara | Disuelve a la persona como… | Su medida | Capítulos |
 |---|---|---|---|
@@ -18,7 +18,7 @@ En primera persona, ese mismo mundo se vive como las **tres liberaciones** que e
 <!-- FIG:f05-tres-liberaciones -->
 ![Las tres liberaciones, consolidadas](figuras/f05-tres-liberaciones.png)
 
-La consecuencia agregada (capítulo 8) es el cambio de naturaleza de la organización: de la pirámide-red que consumía personas como infraestructura de transmisión, a la **organización inteligente** — autoridad de carbono, transporte de silicio, personas en el borde. No es una quinta cara: es lo que la empresa *se vuelve* cuando las cuatro operan juntas.
+La consecuencia agregada (capítulo 8) es el cambio de naturaleza de la organización: de la pirámide-red que consumía personas como infraestructura de transmisión, a la **organización inteligente** — autoridad de carbono, transporte de silicio, personas en el borde. No es una quinta cara: es lo que la organización *se vuelve* cuando las cuatro operan juntas, y el punto desde el que decide cuánta autoridad delega en sus agentes.
 
 Y para que ningún marco compita con otro en tu memoria, el mapa completo en una lámina — qué es tesis, qué es cara, y qué es solo la maquinaria que las sirve:
 
@@ -32,8 +32,9 @@ Para la dirección que toma en serio este destino, la agenda tiene un orden:
 1. **Adopta las medidas.** Cada cara tiene la suya, y las cuatro se pueden empezar a medir el lunes — aunque sea a mano, aunque sea por encuesta: cuánto tarda una pregunta de negocio en volverse respuesta; cuántas horas de trabajo ininterrumpido protege el día de cada persona; qué fracción del tiempo directivo es transporte; a qué hora termina de verdad la jornada. Los números actuales de tu organización serán incómodos; ese es el punto. Lo que se mide se vuelve exigible.
 2. **Clasifica tu infraestructura.** Por cada sistema de comunicación que operes: ¿es una fábrica de interrupciones o un absorbedor? Si tu plan de IA consiste en poner copilotos dentro de las fábricas, estás optimizando la especie equivocada.
 3. **Audita la intermediación mecánica.** ¿Qué fracción del tiempo de tu organización es transporte de información — reuniones de estatus, reportes-relé, persecución de acuses? Esa fracción es tu tamaño de premio, y es la cara del Estado Mayor esperando su turno.
-4. **Despliega por modo, no por mandato.** La unidad de adopción es el usuario voluntario. Cultiva a los desesperados, mide la retención del modo, y deja que la realidad argumente.
-5. **Diagnostica tu madurez y tu terreno.** Las cuatro caras presuponen capacidades — datos gobernados, procesos conocidos, confianza instrumentada — que se construyen, no se declaran. Para medir dónde está tu organización y qué le falta, esta trilogía tiene un libro entero: *AURA*, con sus dos modelos de madurez (IRIS y MOTOR) y sus instrumentos. Para la arquitectura que hace operable y gobernable todo lo aquí descrito, el tercero: *AgencyDomains*.
+4. **Despliega por modo, no por mandato.** La unidad de adopción es el usuario voluntario. Cultiva a los desesperados, mide la retención del modo, y deja que la realidad argumente. La excepción es la coordinación: la vive la organización entera, y nadie puede activar para sí solo una manera de coordinar a todos.
+5. **Diagnostica tu madurez y tu terreno.** Las cuatro caras presuponen capacidades — datos gobernados, procesos conocidos, confianza instrumentada — que se construyen, no se declaran. Para medir dónde está tu organización, qué le falta y por dónde subir, esta trilogía tiene un libro entero: *AURA*, que diagnostica y ordena, con sus dos modelos de madurez (IRIS y MOTOR), sus instrumentos del terreno y del portafolio, y *La Montaña*, el itinerario. Para la arquitectura que hace operable y gobernable todo lo aquí descrito, el cuarto: *AgencyDomains*.
+6. **Decide hasta dónde abres la perilla.** Fija las atribuciones de tus agentes como fijarías las de un cargo, y ábrelas a medida que la evidencia lo permita. El techo lo pone quien gobierna tu organización; responder ante la ley y ante terceros sigue siendo de personas.
 
 ## El cierre
 
@@ -41,4 +42,4 @@ Y un dividendo que ninguna métrica captura del todo: **el final del día existe
 
 El paradigma del canal no fue un error: fue la mejor respuesta de su época. Pero las épocas se miden por la tecnología con que coordinan el trabajo — y la época que usaba personas como infraestructura acaba de terminar.
 
-La empresa opera en tiempo real. La comunicación viene a ti. Las personas están en el borde. Lo demás es transición — y la transición tiene mapa.
+La organización opera en tiempo real. La comunicación viene a ti. Las personas están en el borde. Lo demás es transición — y la transición tiene mapa.

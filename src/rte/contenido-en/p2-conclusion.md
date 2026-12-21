@@ -4,7 +4,7 @@
 
 ## The four faces, consolidated
 
-The book's argument now fits into its complete framework. The **real-time enterprise** is the one that stopped using people as infrastructure, and that dissolution is lived in four faces:
+The book's argument now fits into its complete framework. The **real-time organization** is the one that stopped using people as infrastructure, and that dissolution is lived in four faces:
 
 | Face | Dissolves the person as… | Its measure | Chapters |
 |---|---|---|---|
@@ -18,7 +18,7 @@ In the first person, that same world is lived as the **three liberations** the f
 <!-- FIG:f05-tres-liberaciones -->
 ![The three liberations, consolidated](figuras/f05-tres-liberaciones.png)
 
-The aggregate consequence (chapter 8) is the change in the organization's nature: from the pyramid-network that consumed people as transmission infrastructure, to the **intelligent organization** — carbon authority, silicon transport, people at the edge. It is not a fifth face: it is what the enterprise *becomes* when the four operate together.
+The aggregate consequence (chapter 8) is the change in the organization's nature: from the pyramid-network that consumed people as transmission infrastructure, to the **intelligent organization** — carbon authority, silicon transport, people at the edge. It is not a fifth face: it is what the organization *becomes* when the four operate together, and the point from which it decides how much authority it delegates to its agents.
 
 And so that no framework competes with another in your memory, the complete map on one sheet — what is thesis, what is face, and what is merely the machinery that serves them:
 
@@ -32,8 +32,9 @@ For the leadership team that takes this destination seriously, the agenda has an
 1. **Adopt the measures.** Each face has its own, and all four can start being measured on Monday — even by hand, even by survey: how long a business question takes to become an answer; how many hours of uninterrupted work each person's day protects; what fraction of management time is transport; what time the workday truly ends. Your organization's current numbers will be uncomfortable; that is the point. What gets measured becomes enforceable.
 2. **Classify your infrastructure.** For every communication system you operate: is it an interruption factory or an absorber? If your AI plan consists of putting copilots inside the factories, you are optimizing the wrong species.
 3. **Audit the mechanical intermediation.** What fraction of your organization's time is information transport — status meetings, relay reports, chasing acknowledgments? That fraction is your prize size, and it is the face of the General Staff waiting its turn.
-4. **Deploy by mode, not by mandate.** The unit of adoption is the voluntary user. Cultivate the desperate, measure mode retention, and let reality make the argument.
-5. **Diagnose your maturity and your terrain.** The four faces presuppose capabilities — governed data, known processes, instrumented trust — that are built, not declared. To measure where your organization stands and what it lacks, this trilogy has an entire book: *AURA*, with its two maturity models (IRIS and MOTOR) and its instruments. For the architecture that makes everything described here operable and governable, the third: *AgencyDomains*.
+4. **Deploy by mode, not by mandate.** The unit of adoption is the voluntary user. Cultivate the desperate, measure mode retention, and let reality make the argument. The exception is coordination: the whole organization lives it, and nobody can switch on for themselves alone a way of coordinating everyone.
+5. **Diagnose your maturity and your terrain.** The four faces presuppose capabilities — governed data, known processes, instrumented trust — that are built, not declared. To measure where your organization stands, what it lacks, and which way to climb, this trilogy has an entire book: *AURA*, which diagnoses and sequences, with its two maturity models (IRIS and MOTOR), its instruments for the terrain and the portfolio, and *The Mountain*, the itinerary. For the architecture that makes everything described here operable and governable, the fourth: *AgencyDomains*.
+6. **Decide how far you open the dial.** Set your agents' remit as you would set a post's, and open it as the evidence allows. The ceiling is set by whoever governs your organization; answering before the law and before third parties remains with people.
 
 ## The close
 
@@ -41,4 +42,4 @@ And a dividend no metric fully captures: **the end of the day exists again**. Th
 
 The channel paradigm was not a mistake: it was the best answer of its era. But eras are measured by the technology with which they coordinate work — and the era that used people as infrastructure has just ended.
 
-The enterprise operates in real time. Communication comes to you. People are at the edge. The rest is transition — and the transition has a map.
+The organization operates in real time. Communication comes to you. People are at the edge. The rest is transition — and the transition has a map.

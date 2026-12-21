@@ -1,5 +1,5 @@
 #!/bin/bash
-# Construye la edición inglesa de The Real-Time Enterprise (the film + the commentary).
+# Construye la edición inglesa de The Real-Time Organization (the film + the commentary).
 # Mismo diseño que la edición ES (build-pdf.sh): oneside, sin páginas en blanco.
 set -euo pipefail
 SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
@@ -7,9 +7,9 @@ LIBRO_DIR="$( dirname "$SCRIPT_DIR" )"
 cd "$LIBRO_DIR"
 bash "$SCRIPT_DIR/concat.sh" "manifest-en.txt" "-EN"
 VERSION=$(grep -m1 -oE "^## v[0-9]+\.[0-9]+(\.[0-9]+)?" CHANGELOG.md | cut -d" " -f2)
-# concat.sh (compartido con la edición ES) emite siempre con base «EmpresaTiempoReal».
-MD="_dist/EmpresaTiempoReal-EN-${VERSION}.md"
-PDF="_dist/RealTimeEnterprise-EN-${VERSION}.pdf"
+# concat.sh (compartido con la edición ES) emite siempre con base «OrganizacionTiempoReal».
+MD="_dist/OrganizacionTiempoReal-EN-${VERSION}.md"
+PDF="_dist/RealTimeOrganization-EN-${VERSION}.pdf"
 HEADER="$LIBRO_DIR/../agencydomains/_build/header-libro-extra.tex"
 # Portada (página 1) desde la maqueta de la trilogía; la página de título de
 # pandoc queda detrás como portadilla. Ver ../trilogia/portada/render.sh.
@@ -30,9 +30,9 @@ perl -0777 -i -pe 's{^> \*\*What you just saw:\*\*\n>\n> ([^\n]*)\n>\n> \*(The c
 pandoc "$TMPSRC" -o "$PDF" \
   --pdf-engine=xelatex -H "$HEADER" -H "$SCRIPT_DIR/header-fusion.tex" -H "$TMPHDR" -H "${PORTADA%.pdf}.tex" \
   --lua-filter="$SCRIPT_DIR/teaser.lua" \
-  --metadata title="The Real-Time Enterprise" --metadata subtitle="The Agentive World" \
+  --metadata title="The Real-Time Organization" --metadata subtitle="<SUBTITULO-II-EN>" \
   --metadata author="César Obach-Renner" \
-  --metadata date="First edition ${VERSION} · August 2026" \
+  --metadata date="Second edition ${VERSION} · <MES-EDICION>" \
   --toc --toc-depth=1 \
   -V documentclass=book -V classoption=oneside -V geometry:margin=2.5cm \
   -V mainfont="STIX Two Text" -V mathfont="STIX Two Math" \
@@ -40,12 +40,12 @@ pandoc "$TMPSRC" -o "$PDF" \
   -V fontsize=11pt -V lang=en --highlight-style=tango
 echo "✓ $PDF"
 
-# Libro-web inglés (servido como default en /real-time-enterprise/)
+# Libro-web inglés (servido como default en /real-time-organization/)
 WEBBUILD="$LIBRO_DIR/../agencydomains/_build/web-build.py"
 OUT="${1:-_dist/web-en}"
 echo "→ libro-web (--lang en)…"
 python3 "$WEBBUILD" \
   --md "$MD" --figuras "$LIBRO_DIR/figuras-en" \
   --agents "$LIBRO_DIR/para-agents.md" --pdf "$PDF" \
-  --name RealTimeEnterprise --title "The Real-Time Enterprise" --lang en --base /real-time-enterprise --out "$OUT" --version "$VERSION"
-echo "✓ edición inglesa The Real-Time Enterprise: MD + PDF + web en $OUT"
+  --name RealTimeOrganization --title "The Real-Time Organization" --lang en --base /real-time-organization --out "$OUT" --version "$VERSION"
+echo "✓ edición inglesa The Real-Time Organization: MD + PDF + web en $OUT"

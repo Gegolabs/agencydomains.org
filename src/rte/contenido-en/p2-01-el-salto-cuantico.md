@@ -10,7 +10,7 @@ Before taking anything apart, it helps to have on the table the question that se
 
 We call it the **Nadella Line** — after Satya Nadella, the first major executive in the industry to bet publicly that the answer is going to be *no*: that business applications will collapse into a layer that agents operate. On one side of the line, artificial intelligence helps you use your tools — copilots inside the same old applications. On the other side, the agent *is* the interface: you express intentions, and applications stop being where work happens. Elena's entire Tuesday takes place on the other side of the line; this whole book is the portrait of that side. Who is betting on which shore, and the architecture that makes the answer *no* operable, is the subject of *AgencyDomains*.
 
-This first face of the real-time enterprise — knowledge that answers in seconds — is where the line stops being an abstraction and becomes something you can experience. That is why it opens the commentary.
+This first face of the real-time organization — knowledge that answers in seconds — is where the line stops being an abstraction and becomes something you can experience. That is why it opens the commentary.
 
 ## Intention replaces operation
 
@@ -45,9 +45,9 @@ On the other side of the line, the executive talks directly to an agent that has
 
 Because the deep effect is not the speed — it is what the speed frees. When asking is free, organizations discover they can ask things they never used to ask, and they discover that **the unasked questions held the most valuable insights**. The 7:00 roadblock question was exactly that: a question no report could contain, because its circumstances had never existed — and it still had an answer before the next sip. The executive no longer has to choose what to ask: they explore, refine, and go deeper in a continuous conversation with their business. That cognitive freedom — not the faster dashboard — is the benefit this face delivers to leadership.
 
-## What Doesn't Disappear
+## What Doesn't Disappear Overnight
 
-A clarification that lowers any committee's anxiety: this face **does not require throwing out the existing investment**. The data warehouse does not disappear — it remains where the data lives, is modeled, and is governed; what changes is who consumes it: no longer only the human dashboard, but the agent too. The analysts do not disappear — their work moves up a level: from building specific reports to designing the layer of meaning on which agents reason without hallucinating. What disappears is the queue: the weeks-long project between the question and the answer.
+A clarification that lowers any committee's anxiety: this face **does not require throwing out the existing investment overnight**. The data warehouse does not disappear overnight — it remains where the data lives, is modeled, and is governed, until it too is replaced; what changes is who consumes it: no longer only the human dashboard, but the agent too. The analysts do not disappear — their work moves up a level: from building specific reports to designing the layer of meaning on which agents reason without hallucinating. What disappears is the queue: the weeks-long project between the question and the answer.
 
 ## What this book does not repeat
 

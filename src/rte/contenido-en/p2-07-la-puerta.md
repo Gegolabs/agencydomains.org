@@ -2,7 +2,7 @@
 
 *In the film: Elena switched off agentive mode with a gesture, bought shoes the old way for eighteen minutes, and came back. No one ever took anything away from her — and that is exactly why she never wanted to go back. This chapter explains why that reversibility is not a courtesy: it is the entire strategy.*
 
-A superior paradigm that cannot be adopted is an academic curiosity. The four faces are already on the table; this chapter takes on the managerial question that makes them reachable: how does a real organization — with its real people and their real attachment to their tools — get from the channel to the real-time enterprise without a mutiny?
+A superior paradigm that cannot be adopted is an academic curiosity. The four faces are already on the table; this chapter takes on the managerial question that makes them reachable: how does a real organization — with its real people and their real attachment to their tools — get from the channel to the real-time organization without a mutiny?
 
 ## Don't sell by taking away
 
@@ -50,6 +50,6 @@ The book's last question remains: what happens to hierarchy — the oldest inven
 > **The essentials**
 >
 > - Don't sell by taking away: chat is not eliminated — its reasons for use are taken away.
-> - The door is an optional, reversible mode — agentive mode; the unit of adoption is one user, not the company.
+> - The door is an optional, reversible mode — agentive mode; the unit of adoption is one user, not the organization.
 > - The mode is also the honest test: if nobody turns it on twice, the idea dies cheap.
 > - Four steps, none skippable; the risks are managed with radical transparency and permanent redundancy.

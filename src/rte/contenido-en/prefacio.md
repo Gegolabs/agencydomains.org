@@ -10,7 +10,7 @@ Why? Because it isn't dramatic. There's no villain, no conflict, no romance. It'
 
 This book exists to fill that box. Not with a film — with its equivalent in prose. And with the director's commentary included.
 
-A word about the title, so it works in your favor: the **real-time enterprise** is the one that stopped using its people as infrastructure — as the wire of the data, the messages, and the coordination, and as the perpetual guard of availability. That world is lived in **four faces**, and each has a name of its own — **Postchat**, the face of communication, among them. The film shows them without naming them; the commentary names them calmly.
+A word about the title, so it works in your favor: the **real-time organization** is the one that stopped using its people as infrastructure — as the wire of the data, the messages, and the coordination, and as the perpetual guard of availability. That world is lived in **four faces**, and each has a name of its own — **Postchat**, the face of communication, among them. The film shows them without naming them; the commentary names them calmly.
 
 ## How to Read This Book?
 
@@ -18,7 +18,7 @@ The book has **two parts, and it's worth saying so plainly from the start**.
 
 **Part 1 — the film** — narrates a single workday: an ordinary Tuesday in the life of Elena, director of operations at an energy company with forty thousand employees, in a future close enough to be uncomfortable. It is scenes, with no jargon and almost no explanations: each one closes with just a paragraph that names what you just saw and tells you where it is developed. The film reads in one sitting, **and it is enough on its own**: if you close the book at the end of Part 1, you understood the world that's coming.
 
-**Part 2 — the commentary** — is for another moment and another hunger: the reader who bought the idea and now asks *and how does this work, exactly?* There lies the full development — the four faces of the real-time enterprise: knowledge that answers in seconds (the quantum leap), communication that comes to you (Postchat), coordination without human relays (the General Staff), the agent that speaks for you (the guard); and with them the entry door and the organization that emerges — in plain chapters that make their argument and close with the essentials.
+**Part 2 — the commentary** — is for another moment and another hunger: the reader who bought the idea and now asks *and how does this work, exactly?* There lies the full development — the four faces of the real-time organization: knowledge that answers in seconds (the quantum leap), communication that comes to you (Postchat), coordination without human relays (the General Staff), the agent that speaks for you (the guard); and with them the entry door and the organization that emerges — in plain chapters that make their argument and close with the essentials.
 
 Why this order, and not a single interwoven text? Because that's how people learn. Whoever watches the film first arrives at the commentary with the experience already installed: every technical concept finds a scene to anchor to — *"ah, this is what happened when Elena got the briefing"*. It is the same principle that orders the world this book describes: **first you show, then you explain**. The commentary without the film is a manual; the film without the commentary is enough.
 
@@ -28,7 +28,7 @@ Elena doesn't exist. Neither does her company. They are composites: distillation
 
 Her agent has no name either, and that is deliberate. In this world the agent is not a character — it is a layer, the way electricity is today. Nobody gives the light switch a name.
 
-A word about genre: **this is not science fiction, and it is not a novel**, even though Part 1 reads like both. Every mechanism that appears in these pages is designed, argued, and — in its fundamental pieces — built or under construction. The formal architecture of this world is specified in *AgencyDomains*; the path an organization takes to reach it is measured in *AURA*. This book is the first of that trilogy: it shows **the destination**.
+A word about genre: **this is not science fiction, and it is not a novel**, even though Part 1 reads like both. Every mechanism that appears in these pages is designed, argued, and — in its fundamental pieces — built or under construction. The formal architecture of this world is specified in *AgencyDomains*; the path for an organization to reach it is measured and mapped in *AURA*. This book is volume II of that trilogy: it shows **the destination**.
 
 ## The Reference That Matters
 

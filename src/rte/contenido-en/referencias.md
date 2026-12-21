@@ -17,7 +17,7 @@ The "M&Ms" (Managers and Meetings) and the "library rules" are Fried's concepts;
 
 **On hierarchy as an information protocol:**
 
-- Dorsey, Jack. *From Hierarchy to Intelligence*. Block, March 31, 2026. <https://block.xyz/inside/from-hierarchy-to-intelligence>
+- Dorsey, Jack and Botha, Roelof. *From Hierarchy to Intelligence*. Block, March 31, 2026. <https://block.xyz/inside/from-hierarchy-to-intelligence>
 - The history of Daniel McCallum's org chart (Erie Railroad, ca. 1855) is documented in the historiography of management; see e.g. Chandler, Alfred D. *The Visible Hand: The Managerial Revolution in American Business*. Harvard University Press, 1977.
 
 **On the cost of context switches:**
@@ -26,5 +26,6 @@ The "M&Ms" (Managers and Meetings) and the "library rules" are Fried's concepts;
 
 **From the Agentive World trilogy:**
 
+- Obach-Renner, César. *The Death of Software as We Know It*. Soveria Press, 2026. <https://agencydomains.org/death-of-software/> — the starting point: why bought software stops being the answer, and the system of truth.
 - Obach-Renner, César. *AgencyDomains: Agentive Architecture*. Soveria Press, 2026. <https://agencydomains.org/agencydomains/> — the formal architecture: the Nadella Line, the four layers, the primitives, the Trust Infrastructure.
-- Obach-Renner, César. *AURA: Agentive Path*. Soveria Press, 2026. <https://agencydomains.org/aura/> — the path: the IRIS and MOTOR maturity models, Data Canon, Wingmap, and the use-case portfolio.
+- Obach-Renner, César. *AURA: Agentive Path*. Soveria Press, 2026. <https://agencydomains.org/aura/> — the path, which diagnoses and sequences: the IRIS and MOTOR maturity models, Data Canon, Wingmap, the use-case portfolio, and *The Mountain*, the itinerary.

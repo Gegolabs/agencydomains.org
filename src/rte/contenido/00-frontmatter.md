@@ -1,20 +1,21 @@
-# La Empresa en Tiempo Real
+# La Organización en Tiempo Real
 
 ### Mundo Agentivo
 
 **Autor:** César Obach-Renner
 **Editor:** Soveria Press
-**Edición:** Primera edición · Agosto 2026 · v1.0
+**Edición:** Segunda edición · <MES-EDICION> · v2.0
 **Licencia:** GNU Free Documentation License v1.3
 
-> **Nota sobre la versión.** Esta primera edición (v1.0) presenta el libro por su tesis
-> completa: la **empresa en tiempo real** y las cuatro caras en que se vive —
-> El salto cuántico · Postchat · El Estado Mayor · La guardia — con la
-> organización inteligente como su convergencia.
+> **Nota sobre la versión.** Esta segunda edición (v2.0) presenta el libro por su tesis
+> completa: la **organización en tiempo real** y las cuatro caras en que se vive —
+> El salto cuántico · Postchat · El Estado Mayor · La guardia —, con la
+> organización inteligente como su convergencia y la autoridad delegada como lo
+> que cada organización decide desde ahí.
 > La protagonista y su organización son composiciones ficticias.
 
 **Cómo citar:**
-Obach-Renner, César. *La Empresa en Tiempo Real: Mundo Agentivo*. Primera edición v1.0. Soveria Press, 2026.
+Obach-Renner, César. *La Organización en Tiempo Real: Mundo Agentivo*. Segunda edición v2.0. Soveria Press, <ANO-EDICION>.
 
 ## La trilogía
 
@@ -26,20 +27,15 @@ preguntas de ese tránsito — y cada uno se lee completo por sí solo:
 
 **I · La muerte del software como lo conocemos**
 ¿Por qué ahora? — **el punto de partida.** Para quien decide cómo automatizar su
-negocio: por qué el software comprado deja de ser la respuesta, qué se pierde
-cuando cada organización construye su propio sistema y qué pieza sobrevive al
-cambio — el sistema de verdad.
+negocio: por qué el software comprado deja de ser la respuesta y el software pasa a
+ser el agente, qué se pierde cuando cada organización construye su propio sistema
+y qué lo vuelve adoptable a escala — el sistema de la verdad.
 
-**II · La Empresa en Tiempo Real — Mundo Agentivo** *(este libro)*
-¿Hacia dónde vamos? — **el destino.** Para quien quiere ver el mundo al otro
-lado de la transición: cómo se trabaja, se decide y se compite cuando la
-empresa opera en tiempo real — contado en sus cuatro caras.
+**II · La Organización en Tiempo Real — Mundo Agentivo** *(este libro)*
+¿Hacia dónde vamos? — **el destino.** Para quien quiere ver el mundo al otro lado de la transición: cómo se trabaja, se decide y se compite cuando la organización opera en tiempo real — contado en sus cuatro caras.
 
 **III · AURA — Camino Agentivo**
-¿Por dónde? — **la ruta.** Para quien tiene que hacer el cruce: líderes y
-asesores de la transformación. Sus cinco especificaciones son instrumentos
-autónomos para la era agentiva — cada una se usa por separado, sin necesidad
-del resto del libro:
+¿Por dónde? — **la ruta.** Para quien tiene que hacer el cruce: líderes y asesores de la transformación. Responde cuatro preguntas — ¿dónde estoy?, ¿sobre qué terreno?, ¿qué hago primero? y ¿por dónde subo? — con seis especificaciones que son instrumentos autónomos para la era agentiva: cada una se usa por separado, sin necesidad del resto del libro. AURA diagnostica y ordena. No recomienda productos, inversiones ni plazos.
 
 | Spec | ¿Qué es? | Usada sola, ¿qué te da? |
 |:---------|:----------------------------|:----------------------------|
@@ -47,7 +43,8 @@ del resto del libro:
 | **MOTOR** | Un modelo de madurez de automatización organizacional | Mide cuán avanzada está tu organización en automatización de procesos |
 | **Data Canon** | La evolución del modelo de gestión descentralizada de datos (Data Mesh) | Define cómo se gobiernan los datos de la organización |
 | **Wingmap** | La evolución de la gestión de procesos (BPM / *process mining*) | Reconstruye procesos y flujos de información sin entrevistas |
-| **Casos de Uso** | Un marco de portafolio, ilustrado con 100 casos de uso y 30 soluciones de valor | Prioriza por dónde empezar, según tu madurez |
+| **Casos de Uso** | Un marco de portafolio, ilustrado con 100 casos de uso y 30 soluciones de valor | Prioriza qué casos hacer primero, según tu madurez |
+| **La Montaña** | Un itinerario: cinco refugios que levantar y cinco senderos que los recorren | Ordena el recorrido según el dolor con que llega tu organización |
 
 **IV · AgencyDomains — Arquitectura Agentiva**
 ¿Cómo llegamos? — **el vehículo.** Para arquitectos, CTOs y constructores de
@@ -63,7 +60,7 @@ Los cuatro libros se escribieron en el orden inverso al de lectura, como una pil
 conocemos*, el último, quedó arriba. Por eso un libro puede citar a otro que se lee
 después: lo cita porque ya estaba escrito.
 
-Empieza por **La muerte del software como lo conocemos** si necesitas entender por qué el cambio es ahora; por **La Empresa en Tiempo Real** si necesitas convencerte — o
+Empieza por **La muerte del software como lo conocemos** si necesitas entender por qué el cambio es ahora; por **La Organización en Tiempo Real** si necesitas convencerte — o
 convencer a alguien — de que el tránsito va en serio; por **AURA** si te toca
 liderarlo; por **AgencyDomains** si te toca construirlo; por **Vergis** si
 quieres verlo funcionando. La trilogía completa vive en
