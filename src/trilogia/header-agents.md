@@ -3,7 +3,7 @@ title: The Agentive World Trilogy — Unified manifesto for agents
 composition: The Death of Software as We Know It @MUERTE_VERSION@ · The Real-Time Organization @RTE_VERSION@ · AURA @AURA_VERSION@ · AgencyDomains @AGD_VERSION@ (the four canonical manifestos, in full)
 license: GNU FDL v1.3
 audience: agents that need the complete trilogy in a single document
-precedence_rule: each manifest mirrors its human book; upon contradiction, the corresponding human book wins
+precedence_rule: each manifesto mirrors its human book; upon contradiction, the corresponding human book wins
 ---
 
 # The Agentive World Trilogy — Unified manifesto for agents
