@@ -1,5 +1,5 @@
 #!/bin/bash
-# Construye el PDF del libro La Empresa en Tiempo Real (fusión película + comentario).
+# Construye el PDF del libro La Organización en Tiempo Real (fusión película + comentario).
 # Edición online: oneside, SIN páginas en blanco (R7 del análisis de Vitor).
 set -euo pipefail
 SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
@@ -7,8 +7,8 @@ LIBRO_DIR="$( dirname "$SCRIPT_DIR" )"
 cd "$LIBRO_DIR"
 bash "$SCRIPT_DIR/concat.sh"
 VERSION=$(grep -m1 -oE "^## v[0-9]+\.[0-9]+(\.[0-9]+)?" CHANGELOG.md | cut -d" " -f2)
-MD="_dist/EmpresaTiempoReal-${VERSION}.md"
-PDF="_dist/EmpresaTiempoReal-${VERSION}.pdf"
+MD="_dist/OrganizacionTiempoReal-${VERSION}.md"
+PDF="_dist/OrganizacionTiempoReal-${VERSION}.pdf"
 HEADER="$LIBRO_DIR/../agencydomains/_build/header-libro-extra.tex"
 # Portada (página 1) desde la maqueta de la trilogía; la página de título de
 # pandoc queda detrás como portadilla. Ver ../trilogia/portada/render.sh.
@@ -28,9 +28,9 @@ perl -0777 -i -pe 's{^> \*\*Lo que acabas de ver:\*\*\n>\n> ([^\n]*)\n>\n> \*(El
 pandoc "$TMPSRC" -o "$PDF" \
   --pdf-engine=xelatex -H "$HEADER" -H "$SCRIPT_DIR/header-fusion.tex" -H "${PORTADA%.pdf}.tex" \
   --lua-filter="$SCRIPT_DIR/teaser.lua" \
-  --metadata title="La Empresa en Tiempo Real" --metadata subtitle="Mundo Agentivo" \
+  --metadata title="La Organización en Tiempo Real" --metadata subtitle="Mundo Agentivo" \
   --metadata author="César Obach-Renner" \
-  --metadata date="Primera edición ${VERSION} · Agosto 2026" \
+  --metadata date="Segunda edición ${VERSION} · Diciembre 2026" \
   --toc --toc-depth=1 \
   -V documentclass=book -V classoption=oneside -V geometry:margin=2.5cm \
   -V mainfont="STIX Two Text" -V mathfont="STIX Two Math" \

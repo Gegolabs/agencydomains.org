@@ -39,20 +39,20 @@ That is why we speak of **organizational intelligence**: it is not about how wel
 The term that names the axis was established in the Introduction: organizational intelligence is what gets measured when the scope covers all four layers of the Value Pyramid — not just managing data, but generating knowledge and acting on it continuously and autonomously. IRIS operationalizes that capacity, stage by stage.
 /libro -->
 
-### Online Enterprise vs. Real-Time Enterprise
+### Online Organization vs. Real-Time Organization
 
 <!-- standalone -->
 The distinction between *accessing* information in real time and *reacting* in real time is central to understanding the trajectory this model measures.
 
-An **online enterprise** has its data current, its dashboards up to date, its information accessible — but it depends on a human looking, interpreting, and deciding. A **real-time enterprise** does not merely access: it detects, interprets, decides, and acts — continuously and autonomously.
+An **online organization** has its data current, its dashboards up to date, its information accessible — but it depends on a human looking, interpreting, and deciding. A **real-time organization** does not merely access: it detects, interprets, decides, and acts — continuously and autonomously.
 <!-- /standalone -->
 <!-- libro
-Recalling the distinction the Introduction established — the online enterprise accesses; the real-time enterprise acts — the model operationalizes it like this:
+Recalling the distinction the Introduction established — the online organization accesses; the real-time organization acts — the model operationalizes it like this:
 /libro -->
 
 Stages 1–4 of the model build **the foundations**: from fragmented data to a governed semantic model. Stage 4 (Modeled) completes the data infrastructure — integration, shared definitions, formal governance — but analytical exploitation still depends on technical intermediaries.
 
-Stages 5–10 build the **real-time enterprise**: from democratic access without intermediaries, through contextual and proactive information, systems that anticipate and act, up to a self-managing intelligence ecosystem. Stage 5 (Accessible) is where the paradigm changes — anyone gets answers without intermediaries — and Stage 10 (Orchestrated) represents the real-time enterprise in full.
+Stages 5–10 build the **real-time organization**: from democratic access without intermediaries, through contextual and proactive information, systems that anticipate and act, up to a self-managing intelligence ecosystem. Stage 5 (Accessible) is where the paradigm changes — anyone gets answers without intermediaries — and Stage 10 (Orchestrated) represents the real-time organization in full.
 
 **The Quantum Leap** (leap 4→5) is the frontier between the two worlds. And the Nadella Line maps naturally: the foundations (1–4) are inherently agentic — better tools for the same processes. From Stage 5 onward, the trajectory crosses progressively into the agentive — the processes themselves are transformed.
 
@@ -63,11 +63,11 @@ This model measures an organization's trajectory from fragmented data to full or
 
 **Organizational Intelligence** is the capacity being measured — the *what*.
 **Organizational Automation** is the capacity to execute — the *who* (measured by MOTOR, the sibling model).
-**Real-Time Enterprise** is the organizational outcome of both mature capacities — the *what for*.
+**Real-Time Organization** is the organizational outcome of both mature capacities — the *what for*.
 **Agentive AI** is the enabling mechanism that makes the transformation possible — the *how*.
 <!-- /standalone -->
 <!-- libro
-The convergence of the four concepts — organizational intelligence, organizational automation, the real-time enterprise, and agentive AI — was traced in the Introduction; IRIS measures the first.
+The convergence of the four concepts — organizational intelligence, organizational automation, the real-time organization, and agentive AI — was traced in the Introduction; IRIS measures the first.
 /libro -->
 
 <!-- standalone -->
@@ -94,7 +94,7 @@ The orthogonality of the pair was established in the Introduction: an organizati
 
 ### Diagnostic nature
 
-IRIS is a **diagnostic** model. Its purpose is to assess which stage an organization is in and what that stage means — not to prescribe what to implement, how much to invest, or on what timeline. Prescription is the work of the consulting practice that rests on that diagnosis.
+IRIS is a **diagnostic** model. Its purpose is to assess which stage an organization is in and what that stage means. It does not recommend products, investments, or timelines: that is the province of the consulting practice that rests on that diagnosis.
 
 This design decision is intentional: the state of the art in AI evolves at unprecedented speed. A model that prescribes specific technologies becomes obsolete in months. A model that diagnoses maturity states remains valid because it measures organizational capabilities, not tools.
 
@@ -103,7 +103,7 @@ This design decision is intentional: the state of the art in AI evolves at unpre
 
 The model assesses organizational intelligence maturity through **10 stages** that represent progressive states in the organization's capacity to transform data into action.
 
-Stages 1–4 build **the foundations** (online enterprise); stages 5–10 build the **real-time enterprise**. The 10 stages are grouped into **5 levels** that offer a simplified view for executive communication.
+Stages 1–4 build **the foundations** (online organization); stages 5–10 build the **real-time organization**. The 10 stages are grouped into **5 levels** that offer a simplified view for executive communication.
 
 ![The IRIS map — 10 stages, 5 levels, the mapping to the Value Pyramid and the Quantum Leap](figuras/a04-iris-mapa.png)
 
@@ -111,7 +111,7 @@ Stages 1–4 build **the foundations** (online enterprise); stages 5–10 build 
 
 **Focus on organizational intelligence, not AI adoption.** Each stage is defined by the organization's capacity to transform data into action — how information is captured, structured, accessed, contextualized, distributed, and acted upon. Agentive AI appears as the enabling mechanism, not as the object of measurement.
 
-**Evolutionary coexistence.** Each stage subsumes the previous one rather than replacing it. An organization at Stage 8 does not eliminate its data warehouse — it integrates it into a system where information flows proactively. The infrastructure of earlier stages becomes foundation, not legacy.
+**Evolutionary coexistence.** Each stage subsumes the previous one rather than replacing it at one stroke. An organization at Stage 8 does not throw out its data warehouse — it integrates it into a system where information flows proactively. The infrastructure of earlier stages becomes foundation while the transition lasts, not a legacy thrown out at one stroke.
 
 **Gradual progression.** The transitions between stages represent leaps of reasonably equivalent magnitude. This allows the organization to plan realistic advances and measure progress proportionally.
 
@@ -221,11 +221,11 @@ The organization has democratized access to information. No analyst or BI team i
 
 What used to take a week (coordinating with the BI team, gathering requirements, waiting for development, validating results) now takes minutes. The bottleneck of human intermediation disappears. This does not mean the data team disappears — it transforms: from builder of reports to curator of the semantic layer and guardian of the quality of the data the systems consume.
 
-Stage 5 is the first state of the **real-time enterprise**: all the information is available, access is democratic, the organization can answer any question in minutes. The paradigm has changed — the foundational infrastructure is resolved and the organization operates in a qualitatively different model — although autonomous reaction has not yet begun.
+Stage 5 is the first state of the **real-time organization** — the first, not the full one —: all the information is available, access is democratic, the organization can answer any question in minutes. The paradigm has changed — the foundational infrastructure is resolved and the organization operates in a qualitatively different model — although autonomous reaction has not yet begun.
 
 Value concentrates in the **KNOWLEDGE** layer of the Value Pyramid — understanding, patterns, real-time analysis.
 
-**Leap 4→5 · Level frontier (Structured → Dynamic) — the Quantum Leap:** This is the leap that changes the paradigm. It represents the transition from a paradigm where information only exists if someone pre-built it, to a paradigm where it is generated in real time out of need. It is the point where the cost of an analytical question collapses from weeks to seconds. This is the frontier between **the foundations** (online enterprise) and the **real-time enterprise** — where agentive AI enables a qualitative change in the relationship between the organization and its information.
+**Leap 4→5 · Level frontier (Structured → Dynamic) — the Quantum Leap:** This is the leap that changes the paradigm. It represents the transition from a paradigm where information only exists if someone pre-built it, to a paradigm where it is generated in real time out of need. It is the point where the cost of an analytical question collapses from weeks to seconds. This is the frontier between **the foundations** (online organization) and the **real-time organization** — where agentive AI enables a qualitative change in the relationship between the organization and its information.
 
 **Observable characteristics:**
 
@@ -244,7 +244,7 @@ Value concentrates in the **KNOWLEDGE** layer of the Value Pyramid — understan
 
 **Information flow:** Information adapts to context and flows differently depending on who needs it, when, and what for.
 
-Stage 6 deepens the real-time enterprise: it is no longer just about information being available, but about the system *understanding* what the information means in each context.
+Stage 6 deepens the real-time organization: it is no longer just about information being available, but about the system *understanding* what the information means in each context.
 
 Beyond merely answering questions, information becomes contextual and adaptive. The same piece of data is presented differently depending on the role, the moment in the business cycle, or the decision being made. Analyses are not static — they evolve, incorporate new sources, and adjust to changing needs.
 
@@ -323,7 +323,7 @@ The key to this stage is not AI sophistication — it is the **integration of in
 
 Value concentrates in the **ACTION** layer of the Value Pyramid — governed autonomous execution at organizational scale.
 
-**Leap 8→9 · Level frontier (Active → Intelligent):** This is where organizational intelligence reaches systemic scale: agents that operated in independent domains coordinate with each other. Information flows across the entire organization, enabling cross-cutting optimization. The real-time enterprise stops being a departmental capability and becomes an organizational one.
+**Leap 8→9 · Level frontier (Active → Intelligent):** This is where organizational intelligence reaches systemic scale: agents that operated in independent domains coordinate with each other. Information flows across the entire organization, enabling cross-cutting optimization. The real-time organization stops being a departmental capability and becomes an organizational one.
 
 **Observable characteristics:**
 
@@ -344,7 +344,7 @@ Value concentrates in the **ACTION** layer of the Value Pyramid — governed aut
 
 The final stage represents an information ecosystem that operates like an intelligent organism. Not only do the operational agents coordinate with each other — the system itself optimizes its own capabilities: it identifies gaps in data coverage, suggests new semantic models, detects inefficiencies in information flows, and evolves its own architecture within governed frameworks.
 
-Human supervision rises to the strategic plane: defining the direction, the values, and the limits of the ecosystem. Tactical and operational decisions flow autonomously. The organization does not "manage information" — it is an intelligent organism where knowledge flows, is generated, and is acted upon continuously. It is the **real-time enterprise** in its fullest expression: organizational intelligence operating at maximum capacity.
+Human supervision rises to the strategic plane: defining the direction, the values, and the limits of the ecosystem. Tactical and operational decisions flow autonomously. The organization does not "manage information" — it is an intelligent organism where knowledge flows, is generated, and is acted upon continuously. It is the **real-time organization** in its fullest expression: organizational intelligence operating at maximum capacity. *The Mountain* takes this stage as its summit: the real-time organization, which begins at Stage 5, is full here.
 
 **Leap 9→10:** The system moves from coordinating to managing itself — evolving autonomously within strategic frameworks.
 
@@ -378,12 +378,12 @@ A design principle of the model is that the 9 leaps between stages represent tra
 
 The three leaps marked **Medium-High** (4→5, 7→8, 9→10) correspond to the most transformative transitions: the democratization of access, the enablement of autonomous action, and the self-management of the ecosystem. This slight asymmetry is inherent to the nature of the transformation — not all changes are equal, but no leap is disproportionately larger than the rest.
 
-Leaps 1→2 through 3→4 build **the foundations** of the online enterprise. Leaps 4→5 through 9→10 build the **real-time enterprise**. The Quantum Leap (4→5) is the frontier between the two trajectories.
+Leaps 1→2 through 3→4 build **the foundations** of the online organization. Leaps 4→5 through 9→10 build the **real-time organization**. The Quantum Leap (4→5) is the frontier between the two trajectories.
 
 <!-- pagebreak -->
 ## The 5 Levels · Simplified View
 
-For executive communication and high-level diagnosis, the 10 stages are grouped into **5 levels** that represent qualitatively distinct states of organizational intelligence. Levels I–II correspond to **the foundations** (online enterprise); levels III–V correspond to the **real-time enterprise**. The complete composition — stages, levels, and mapping to the Value Pyramid — is that of the IRIS map presented in "Structure of the Model."
+For executive communication and high-level diagnosis, the 10 stages are grouped into **5 levels** that represent qualitatively distinct states of organizational intelligence. Levels I–II correspond to **the foundations** (online organization); levels III–V correspond to the **real-time organization**. The complete composition — stages, levels, and mapping to the Value Pyramid — is that of the IRIS map presented in "Structure of the Model."
 
 ### Assessment Dimensions by Level
 
@@ -404,7 +404,7 @@ For executive communication and high-level diagnosis, the 10 stages are grouped 
 
 **For executive communication:** Use the 5 levels for strategic conversations ("we are at the Structured level, advancing toward Dynamic"). Use the 10 stages for tactical diagnosis and progress tracking ("we are at Stage 4; the next step is democratizing access").
 
-**For understanding the trajectory:** Stages 1–4 build the foundations — the infrastructure of data, governance, and business semantics. Stages 5–10 build the real-time enterprise — from democratic access to orchestrated autonomous reaction. Identifying which side of the Quantum Leap the organization is on is the first strategic diagnosis: are they building the foundations, or are they already transforming the way they operate with their information?
+**For understanding the trajectory:** Stages 1–4 build the foundations — the infrastructure of data, governance, and business semantics. Stages 5–10 build the real-time organization — from democratic access to orchestrated autonomous reaction. Identifying which side of the Quantum Leap the organization is on is the first strategic diagnosis: are they building the foundations, or are they already transforming the way they operate with their information?
 
 ## Quick Reference: The 10 Stages
 
@@ -416,12 +416,12 @@ For executive communication and high-level diagnosis, the 10 stages are grouped 
 | 2 | Systematized | Orderly capture in defined systems | Data is registered consistently but exploited manually |
 | 3 | Centralized | Central repository with classic BI | Consolidated data → predefined dashboards → users consume |
 | 4 | Modeled | Semantic layer and governed definitions | Data modeled with business meaning; analysis within the pre-built universe |
-| 5 | Accessible | Free access on demand · start of the real-time enterprise | Anyone asks, the system answers — no intermediaries |
+| 5 | Accessible | Free access on demand · start of the real-time organization | Anyone asks, the system answers — no intermediaries |
 | 6 | Contextual | Contextual, adaptive information | Information adapts to context; crosses sources; enriches answers |
 | 7 | Proactive | Information seeks out the user | Continuous monitoring → detection → contextualized alert → human decides |
 | 8 | Bidirectional | Governed autonomous action | Agents execute actions within rules; humans supervise results |
 | 9 | Coordinated | Cross-domain coordination | Agents from different domains communicate and optimize with each other |
-| 10 | Orchestrated | Self-managing ecosystem · real-time enterprise in full | The system evolves autonomously; strategic human supervision |
+| 10 | Orchestrated | Self-managing ecosystem · real-time organization in full | The system evolves autonomously; strategic human supervision |
 
 ## Cross-Reference
 
@@ -433,5 +433,5 @@ The transformation described in *Visión de AURA — Arquitectura Unificada de R
 <!-- libro
 The Introduction of this book provides the conceptual framework that both models operationalize.
 /libro -->
-The fundamental concepts — the Value Pyramid, the Quantum Leap, the Three Axes of Change, the Continuous-Intelligence Cycle, and the distinction between online enterprise and real-time enterprise — are the shared foundation.
+The fundamental concepts — the Value Pyramid, the Quantum Leap, the Three Axes of Change, the Continuous-Intelligence Cycle, and the distinction between online organization and real-time organization — are the shared foundation.
 

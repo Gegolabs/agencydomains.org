@@ -1,18 +1,18 @@
 # 6. Las cinco capas de control
 
-El sistema de verdad responde la pregunta más grave del directorio, pero no la única. Cuando una organización pone agentes a operar sobre su negocio, quien tiene que confiar en ellos pregunta varias cosas, y cada pregunta pide su control. Las ordeno en cinco **capas de control**, siempre con ese adjetivo, para no confundirlas con las cuatro capas de la arquitectura que describe *AgencyDomains*: aquellas dicen cómo se arma un sistema; estas, qué necesita saber quien debe confiar en él. Son mi criterio, no un estándar de la industria. Se apoyan en los estándares que existen y en los controles que las industrias más exigentes ya piden antes de dejar actuar a la inteligencia artificial sin intervención humana.
+El sistema de la verdad responde la pregunta más grave del directorio, pero no la única. Cuando una organización pone agentes a operar sobre su negocio, quien tiene que confiar en ellos pregunta varias cosas, y cada pregunta pide su control. Las ordeno en cinco **capas de control**, siempre con ese adjetivo, para no confundirlas con las cuatro capas de la arquitectura que describe *AgencyDomains*: aquellas dicen cómo se arma un sistema; estas, qué necesita saber quien debe confiar en él. Son mi criterio, no un estándar de la industria. Se apoyan en los estándares que existen y en los controles que las industrias más exigentes ya piden antes de dejar actuar a la inteligencia artificial sin intervención humana.
 
 ## ¿Cuáles son?
 
-**1 · La verdad.** *¿Los números y los registros son correctos?* Es el sistema de verdad del capítulo 5, con su contrato y sus dos garantes, para los registros de los que la organización responde ante otros. Es la capa de control que no debería certificarse a sí misma.
+**1 · La verdad.** *¿Los números y los registros son correctos?* Es el sistema de la verdad del capítulo 5, con su contrato y sus dos garantes, para los registros de los que la organización responde ante otros. Es la capa de control que no debería certificarse a sí misma.
 
-**2 · La identidad y la autoridad.** *¿Quién actuó, en nombre de quién, y quién responde?* Cada agente tiene identidad propia, actúa con permisos explícitos y en nombre de alguien, y cada acto tiene una persona o un área que responde por él. Sin esta capa de control, la trazabilidad de la primera registra actos sin dueño.
+**2 · La identidad y la autoridad.** *¿Quién actuó, en nombre de quién, y quién responde?* Cada agente tiene identidad propia, actúa con permisos y atribuciones explícitos y en nombre de alguien, y cada acto tiene una persona que responde por él, por sí misma o al frente de un área. Sin esta capa de control, la trazabilidad de la primera registra actos sin dueño.
 
-**3 · El movimiento.** *¿Qué hacen los agentes, y hasta dónde deciden solos?* Los agentes y la plataforma en que corren, con supervisión humana y una autonomía que se concede por grados, proceso por proceso, como se le concede a una persona nueva en un trabajo. Ojo con el nombre: esta capa de control no es la Capa 3 de la arquitectura de *AgencyDomains*, que es una capa del sistema; aquí la pregunta es la de quien observa lo que los agentes hacen.
+**3 · El movimiento.** *¿Qué hacen los agentes, y hasta dónde deciden solos?* Los agentes y la plataforma en que corren, cada agente con atribuciones escritas y bajo la supervisión de quien se las delegó, y una autonomía que se concede por grados, proceso por proceso, como se le concede a una persona nueva en un trabajo. Hasta dónde puede llegar esa autonomía, y quién lo decide, lo respondo más abajo. Ojo con el nombre: esta capa de control no es la Capa 3 de la arquitectura de *AgencyDomains*, que es una capa del sistema; aquí la pregunta es la de quien observa lo que los agentes hacen.
 
 **4 · La medición.** *¿Cómo sabemos que lo hacen bien, hoy y mañana?* Cada agente se prueba contra casos conocidos antes de operar, y se sigue midiendo mientras opera, con alarmas cuando su desempeño se degrada.
 
-**5 · El criterio.** *¿Lo estamos construyendo bien, y podemos cambiar de rumbo?* Los estándares de la industria como punto de partida, y un equipo de arquitectura que decida qué debe existir y con qué estándares, y que pueda juzgar lo que el agente forma por su comportamiento, sus pruebas y su rastro, aunque no lea el código. Uso «criterio» en el sentido de juicio técnico de quien construye; no es el «criterio delegado» con que *La Empresa en Tiempo Real* describe al agente.
+**5 · El criterio.** *¿Lo estamos construyendo bien, y podemos cambiar de rumbo?* Los estándares de la industria como punto de partida, y un equipo de arquitectura que decida qué debe existir y con qué estándares, y que pueda juzgar lo que el agente forma por su comportamiento, sus pruebas y su rastro, aunque no lea el código. Uso «criterio» en el sentido de juicio técnico de quien construye; no es el «criterio delegado» con que *La Organización en Tiempo Real* describe al agente.
 
 Leídas juntas, se reparten los riesgos del capítulo 4. La quinta evita el callejón sin salida y acota el retraso. La primera y la cuarta responden por la calidad. La segunda y la tercera hacen gobernable la automatización.
 
@@ -22,17 +22,29 @@ Dos condiciones que cada capa de control tiene que cumplir.
 
 **Las personas**: quién opera cada capa y gobierna su evolución, y con qué formación. Una construcción cuyo comportamiento no entiende nadie de la organización repite la dependencia que la organización quería dejar al dejar de comprar software.
 
-**La reversa**: qué pasa cuando algo falla, y cómo se vuelve atrás sin detener el negocio. No tiene que ver con la reversibilidad personal del modo agentivo de *La Empresa en Tiempo Real*, que es la de una persona que entra y sale del mundo agentivo con un gesto.
+**La reversa**: qué pasa cuando algo falla, y cómo se vuelve atrás sin detener el negocio. No tiene que ver con la reversibilidad personal del modo agentivo de *La Organización en Tiempo Real*, que es la de una persona que entra y sale del mundo agentivo con un gesto.
 
 | Capa de control | Las personas | La reversa |
 |---|---|---|
 | 1 · La verdad | Los responsables de cada registro | Una corrección es un registro nuevo |
-| 2 · La identidad y la autoridad | Quien concede y retira los permisos | Un permiso se retira en el acto, y lo hecho con él queda trazado |
+| 2 · La identidad y la autoridad | Quien concede y retira los permisos y las atribuciones | Un permiso o una atribución se retira en el acto, y lo hecho con ellos queda trazado |
 | 3 · El movimiento | Los supervisores de cada proceso | Detener, pausar o revertir; seguir en modo manual |
 | 4 · La medición | Quien define las pruebas y atiende las alarmas | El agente que se degrada pierde autonomía |
 | 5 · El criterio | El equipo de arquitectura | Un componente puede reemplazarse sin rehacer el resto |
 
 Cada celda es una pregunta que una organización puede hacerse sobre su propio sistema o sobre cualquier oferta que reciba.
+
+## ¿Hasta dónde puede decidir un agente?
+
+La tercera capa de control pregunta hasta dónde deciden solos los agentes, y la respuesta no es técnica. Nada en la naturaleza de un agente le pone techo a lo que puede decidir u operar. Lo que fija ese techo es una regla que comparte toda la trilogía y que cabe en una línea: **la autoridad se delega, no se transfiere**. Quien delega conserva lo que delegó: puede revisarlo y puede retirarlo, y quien lo recibe le rinde cuentas.[^montana]
+
+De esa regla salen dos consecuencias. La primera es que, como la autoridad se delega, se puede delegar toda la que consiste en decidir y operar: lo rutinario, y también lo que es propio de un cargo, como asignar un presupuesto o atender a un cliente importante. La segunda es que, como no se transfiere, el techo lo fija quien la delegó. En una organización, eso es quien la gobierna: sus dueños y, por ellos, su directorio. El techo se fija por decisión, y puede fijarse alto desde el primer día. Lo que se abre con evidencia es cuánto decide hoy cada agente, siempre por debajo de ese techo, y se puede cerrar cuando se quiera. El techo lo fija quien gobierna, y el ritmo lo fija la evidencia, la que produce la cuarta capa de control: aun la organización que nace hoy con el techo más alto tarda en llegar a él lo que tarde la evidencia.
+
+La herramienta con que se fija ese techo ya existe, y las organizaciones la usan con su gente: las **atribuciones**. Un cargo tiene atribuciones: qué puede decidir solo, hasta qué monto, en qué casos tiene que consultar y a quién. A un agente se le fijan de la misma manera, y las políticas de la organización rigen para él como para cualquiera que trabaje en ella. No son lo mismo que los permisos de la segunda capa: los permisos dicen qué puede tocar un agente; las atribuciones, qué puede decidir con lo que toca.[^atribuciones] Y no crecen al pasar de mano en mano. El agente de una persona, su **alero**, como lo llama *La Organización en Tiempo Real*, no tiene más permisos ni atribuciones que ella; y si un agente delega a su vez en otros, nadie delega más de lo que recibió.[^alero]
+
+Una sola cosa queda fuera de lo delegable: **responder**. Ante la ley, ante los clientes y ante el regulador responden personas, las que gobiernan la organización o las que ellas nombran, y nunca un agente. Rendir cuentas es otra cosa, y lo hace cada eslabón de la cadena ante quien le delegó. Por eso la segunda capa de control pregunta en nombre de quién actuó un agente y quién responde por lo que hizo: siguiendo la cadena hacia atrás, la respuesta termina siempre en una persona.
+
+En el extremo, un agente puede llevar la gerencia general de una organización, con una junta de personas que fija su mandato, le pide cuentas y puede cambiarle las atribuciones o removerlo. *AURA* recorre ese caso. No todas las organizaciones van a querer llegar ahí, y este libro no lo exige ni lo descarta. Lo que sostiene es que las capas de control sirven a cualquier altura: la segunda deja escrita la cadena, la tercera guarda las atribuciones y concede la autonomía por grados, que es el ritmo y no el techo, la cuarta da la evidencia para ampliarlas, y la reversa permite retirarlas en el acto.
 
 ## ¿Cómo se corresponden con Trust Infrastructure?
 
@@ -48,10 +60,13 @@ Cada celda es una pregunta que una organización puede hacerse sobre su propio s
 
 ## ¿Vale también para lo que no se construye con agentes?
 
-Sí, y por eso me parece un buen marco. Una suite licenciada y operada en casa cumple la primera capa de control con su propio núcleo de registros, y su proveedor responde por él. Cuando la misma suite agrega agentes, como están haciendo todos los proveedores, le aplican las otras cuatro igual que a una construcción propia. El marco le pide a cada forma de solución que responda las mismas preguntas. Si la suite es un servicio arrendado, quien opera ese núcleo es el proveedor, y entonces no es todavía un sistema de verdad en el sentido del capítulo 5, que lo opera quien lo usa: el segundo garante hace más falta, no menos. El desarrollo a medida responde las cinco igual que cualquier otra forma, y suele fallar en la primera: quien lo hizo y quien lo audita son la misma organización.
+Sí, y por eso me parece un buen marco. Una suite licenciada y operada en casa cumple la primera capa de control con su propio núcleo de registros, y su proveedor responde por él. Cuando la misma suite agrega agentes, como están haciendo todos los proveedores, le aplican las otras cuatro igual que a una construcción propia. El marco le pide a cada forma de solución que responda las mismas preguntas. Si la suite es un servicio arrendado, quien opera ese núcleo es el proveedor, y entonces no es todavía un sistema de la verdad en el sentido del capítulo 5, que lo opera quien lo usa: el segundo garante hace más falta, no menos. El desarrollo a medida responde las cinco igual que cualquier otra forma, y suele fallar en la primera: quien lo hizo y quien lo audita son la misma organización.
 
 Lo que cambia es cuál cuesta más. A quien arrienda, suele costarle la tercera capa de control, porque los agentes que el proveedor agrega corren en su nube y se gobiernan con sus reglas. Mi observación, sin medirla: a quien licencia y opera en casa le cuesta menos, porque ve dónde corren y qué hacen. A quien construye, la primera.
 
 Un marco se prueba donde más cuesta cumplirlo. El capítulo siguiente lleva las cinco capas y las dos dimensiones a una industria que factura a millones de clientes, responde ante un regulador y cambia su catálogo más rápido de lo que ningún proyecto alcanza a seguir, y las contrasta con lo que esa industria ya publicó sobre sí misma.
 
 [^pilares]: César Obach-Renner, *AgencyDomains: Arquitectura Agentiva*, capítulo 5, «Trust Infrastructure», «Los cinco pilares».
+[^montana]: César Obach-Renner, *AURA: Camino Agentivo*, Parte IV, «La Montaña», sección «La regla y sus dos corolarios», y el caso de la junta y el gerente general en «Un caso para verlo entero».
+[^atribuciones]: César Obach-Renner, *AgencyDomains: Arquitectura Agentiva*, capítulo 5, «Primitivas», sección «Atribuciones», donde la regla de que nadie delega más de lo que recibió vale para la cadena de delegación entre agentes.
+[^alero]: César Obach-Renner, *La Organización en Tiempo Real*, capítulo 6, «La guardia».

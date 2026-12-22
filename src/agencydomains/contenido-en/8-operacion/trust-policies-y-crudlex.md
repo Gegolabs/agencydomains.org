@@ -96,7 +96,7 @@ policy:
     scope_limited_to: ["agent-finance-001"]
 ```
 
-The agent authenticates via OAuth2 against the corporate identity provider, operates on behalf of two specific users (CFO and Controller), and its scope is limited to the operations of the finance agent — it cannot act as another agent or assume a different identity. The identity policy is what ensures that the agent's actions can be traced back to identifiable humans, a necessary condition for serious auditing.
+The agent authenticates via OAuth2 against the corporate identity provider, operates on behalf of two specific users (CFO and Controller), and its scope is limited to the operations of the finance agent — it cannot act as another agent or assume a different identity. The identity policy is what ensures that the agent's actions can be traced back to identifiable humans, a necessary condition for serious auditing. In a delegation chain, `on_behalf_of` names whoever delegated — a person or an agent —, and the record keeps the whole chain back to the person at its origin (Chapter 5 §8).
 
 ### Validation policies
 
@@ -144,7 +144,7 @@ The distinction between **Update** (modify) and **Execute** (operation with a si
 
 CRUDLEX is applied along **three dimensions**: user, agent, context. The three dimensions operate independently and compose to produce the effective permission of a particular operation.
 
-The **per-user** dimension captures which CRUDLEX **the human** on whose behalf the agent acts holds. If the human user does not have Update over a certain resource, the agent acting on their behalf does not have it either — the agent cannot exceed the permissions of whoever invokes it. The **per-agent** dimension captures which CRUDLEX **the agent** holds over the system's resources. Different agents may hold different permissions over the same resources according to their role. The **per-context** dimension captures additional CRUDLEX enabled or restricted by operational context — schedule, location, urgency.
+The **per-user** dimension captures which CRUDLEX **the human** on whose behalf the agent acts holds. If the human user does not have Update over a certain resource, the agent acting on their behalf does not have it either — the agent cannot exceed the permissions of whoever invokes it. When the agent acts by delegation from another agent, that dimension is that of whoever delegated to it, which in turn does not exceed that of whoever delegated to that one: the intersection applies link by link up to the person at the origin of the chain. It is the CRUDLEX form of a general rule of the canon: no one delegates more than they received (Chapter 5 §8). The **per-agent** dimension captures which CRUDLEX **the agent** holds over the system's resources. Different agents may hold different permissions over the same resources according to their role. The **per-context** dimension captures additional CRUDLEX enabled or restricted by operational context — schedule, location, urgency.
 
 The **effective CRUDLEX** of an operation is the **intersection** of the three dimensions. If the user has Read but not Write, and the agent has Read+Write, **the effective operation is only Read** — the agent cannot exceed the scope of the user on whose behalf it acts. The intersection as a composition mechanism is an important property: it guarantees that no dimension can escalate privileges beyond what the other dimensions permit.
 
@@ -188,7 +188,9 @@ Each log record contains a defined set of fields:
   "context": {
     "user_id": "user-cfo",
     "session_id": "sess-2026-05-02-xyz",
-    "capability_applied": "Finance/Treasury/cashflow-management"
+    "capability_applied": "Finance/Treasury/cashflow-management",
+    "delegation_chain": ["person:board-chair", "agent-gm-001", "agent-finance-001"],
+    "responsible": "person:board-chair"
   },
   "policy_evaluation": {
     "policies_applied": ["policy-finance-001", "policy-trade-001"],
@@ -207,7 +209,7 @@ Each log record contains a defined set of fields:
 }
 ```
 
-Each field serves a specific purpose. **log_id** is the record's unique identifier. **timestamp** is the moment of the operation with millisecond precision. **agent_id** identifies the agent. **trace_id** correlates with other events of the same trace (other operations that stem from the same original request). **operation** describes what was done. **context** captures who requested it, which Capability was applied. **policy_evaluation** records which policies were evaluated and with what decision, including human approval when it was required. **outcome** records the result of the operation. **previous_log_hash** is the hash of the preceding record — forming the cryptographic chain.
+Each field serves a specific purpose. **log_id** is the record's unique identifier. **timestamp** is the moment of the operation with millisecond precision. **agent_id** identifies the agent. **trace_id** correlates with other events of the same trace (other operations that stem from the same original request). **operation** describes what was done. **context** captures who requested it, which Capability was applied, the delegation chain the agent's remit comes from, and the person who answers for it. **policy_evaluation** records which policies were evaluated and with what decision, including human approval when it was required. **outcome** records the result of the operation. **previous_log_hash** is the hash of the preceding record — forming the cryptographic chain.
 
 ### Properties demanded
 
@@ -240,7 +242,7 @@ Three typical triggers activate the human-approval flow. The first is **by expli
 
 ### Canonical flow
 
-When a trigger activates the need for approval, the canonical flow is as follows. The agent decides to execute an action. The policy evaluates whether it requires approval. If it does not, the agent executes and records. If it does, the system creates an approval request, notifies the configured approver or approvers, and waits for a response with a timeout. If the response is approval, it executes. If the response is rejection or the timeout expires, it aborts. In every case, it records the whole chain in the append-only log.
+When a trigger activates the need for approval, the canonical flow is as follows. The agent decides to execute an action. The policy evaluates whether it requires approval. If it does not, the agent executes and records. If it does, the system creates an approval request, notifies the configured approver or approvers, and waits for a response with a timeout. If the response is approval, it executes. If the response is rejection or the timeout expires, it aborts. In every case, it records the whole chain in the append-only log. The agent's remit sets who approves: whoever delegated it or whomever that person designates. If the approver is an agent, it approves within its own remit or raises in turn, through the same protocol and under its own identity; an approval the policy declares human is always given by a person.
 
 ### Approval rules
 
@@ -306,7 +308,7 @@ An organization operating agents in production must have, as a **minimum viable*
 | Human approval | Configurable per operation, with timeout and record |
 | Hallucination detection | At least self-consistency + domain guardrails, plus constraint validation always active on structured responses |
 | Tokenization | For PII and financial data if applicable |
-| Agent inventory | Who operates, which Capabilities, which tools, who approved |
+| Agent inventory | Who operates, which Capabilities, which tools, who approved, who delegated its remit, and which person answers |
 | Governance dashboard | Visualization of the inventory + operational metrics |
 
 What is critical about this catalog is not the list itself — it is that it is built with the same discipline with which any serious organization builds its financial control system or its security system. Trust Infrastructure is not a byproduct of having agentive AI. It is specific discipline that the organization adopts when it decides to operate agents in production.

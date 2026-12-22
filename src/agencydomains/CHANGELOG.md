@@ -1,14 +1,36 @@
 # Changelog — AgencyDomains
 
-Historial de versiones del libro *AgencyDomains · Arquitectura del Mundo Agentivo*.
+Historial de versiones del libro *AgencyDomains · Arquitectura Agentiva*.
 
 **Numeración de figuras:** desde **v1.0** (primera edición) rige la regla
 **append-only** — cada figura nueva toma el siguiente número disponible al final, sin
 re-enumerar las existentes. En las iteraciones previas a v1.0 podían reorganizarse.
 
+## v2.0 — Diciembre 2026
+
+**Segunda edición, coordinada con la serie.** Los cuatro libros pasan a la 2.0 y se publican el mismo día. En este libro la versión mayor la pide el canon mismo: gana una primitiva, y con ella cambia quién está encima de un agente.
+
+**La serie, en segunda edición.** Los cuatro libros salen juntos en su versión 2.0. El Libro II se titula *La Organización en Tiempo Real* (*The Real-Time Organization*): sus direcciones pasan a `/es/organizacion-tiempo-real/` y `/real-time-organization/`, y sus distribuibles a `OrganizacionTiempoReal-` y `RealTimeOrganization-`; las direcciones y los nombres anteriores redirigen a los nuevos. *AURA* suma su sexta especificación, «La Montaña», y se define así: diagnostica y ordena, y no recomienda productos, inversiones ni plazos. *AgencyDomains* tiene nueve primitivas. El colofón común llama «alero» al agente con que se escribieron los libros. Las páginas de entrada del sitio, los resúmenes de dos minutos y el manifiesto unificado lo dicen igual. El Libro I se subtitula «Del software al agente»: el software ahora es el agente, y el sistema de la verdad —así se escribe ahora en español en toda la serie— lo vuelve adoptable. Ningún libro da ya por permanente una parte del software: todo se reemplaza, no todo a la vez.
+
+**Atribuciones, la novena primitiva canónica.** Lo que un agente puede decidir por delegación: qué decide solo, hasta dónde, en qué casos eleva y a quién. Tienen origen (quien las delegó, persona o agente), forman cadena hasta quien gobierna la organización —sus dueños y, por ellos, su directorio—, que fija el techo en las políticas raíz; son monótonas —nadie delega más de lo que recibió, la regla que CRUDLEX y la composición de políticas ya aplicaban a permisos y políticas—; son revocables sin redeploy, con alcance a toda la rama; y tienen una persona que responde ante terceros, porque responder lo hacen solo personas. Rendir cuentas lo hace cada eslabón ante quien le delegó. Se puede delegar toda la autoridad que consiste en decidir y operar; el techo lo fija quien gobierna, el ritmo la evidencia. Origen: decisión de César Obach (D5), 2026-12-20, al incorporar el itinerario de *AURA* a la serie.
+
+- Cap 5 §8, sección nueva `atribuciones.md`, con su figura g53 (append-only); el cierre del capítulo pasa del §7 al §8. Conteo «ocho» → «nueve» en Cap 4, Cap 5, Cap 9, epílogo, frontmatter, glosario, 2 minutos y manifiestos; g01 corregida (decía siete).
+- Encima de un agente está quien le delegó; en el origen de la cadena, una persona (Cap 5 §1, §4, §5, §7; manifiestos). El registro guarda la cadena: append-only log (campo `delegation_chain` y `responsible`), registro de IA, inventario de agentes e identity tagging (Cap 5 §4, Cap 8). CRUDLEX y la política de identidad admiten que quien delegó sea un agente; el aprobador lo fijan las atribuciones.
+- Aprovisionamiento de agentes a pedido de un agente con la atribución de pedirlo (Cap 5 §1).
+- La relación entre agentes distintos de un mismo AgencyDomain tiene nombre: delegación entre agentes del espacio, vía el protocolo `A2A`; `A2A` sigue reservado a la relación entre AgencyDomains (Cap 4, Cap 5 §1, glosario, manifiestos).
+- Vocabulario de la serie: organización en línea y organización en tiempo real; *La Organización en Tiempo Real* como título del Libro II; alero (EN *wingman*) como rol, ni modo ni Botler; gemelo digital del mundo físico, distinto del gemelo digital de la operación de *AURA*; la Fábrica y el códice propietario de una organización, con sus agentes forjadores. La regla de quién forja la pieza que falta no cambia.
+- **Lo híbrido, acotado.** En el capítulo 1, el refinamiento de la Línea Nadella y, en el capítulo 2, la coexistencia evolutiva dejan de dar lo híbrido por estado estable: es el estado de trabajo mientras dura la implementación. Las aplicaciones, la infraestructura existente, los data warehouses y la Capa 3 dejan de darse por permanentes en los capítulos 1, 2, 3 y 7 y en los manifiestos: no se reemplazan de golpe, y cuándo se reemplazan depende de cada caso. La advertencia contra el fundamentalismo agentivo y el dato de los mainframes no cambian.
+- Correcciones: *AURA* es el volumen III; la cita de McKinsey va con su término original (*the agentic organization*), igual que la de Salesforce.
+- Glosario: entradas nuevas **Alero**, **Atribuciones**, **Cadena de delegación** y **Fábrica**; **Organización en línea**, **Organización en tiempo real** y **Gemelo digital del mundo físico** reemplazan a sus predecesoras; ajustadas **A2A**, **coordinación intra-AgencyDomain**, **Aprobación humana**, **códice propietario**, **Let**, **Salto Cuántico**, **temporalidad** y **Línea Nadella**.
+- Figuras: g53 nueva; g01, g05, g06, g32, g45 y g52 ajustadas.
+- **Subtítulo: «Arquitectura Agentiva».** El libro cambia de subtítulo y toma el nombre con que la trilogía ya lo listaba: portada (ES/EN), portadilla y página de créditos (`frontmatter.tex`, `00-frontmatter.md`), «Cómo citar», metadatos del PDF, manifiestos para agentes y la figura G1 (fuente; el PNG se re-renderiza al cortar la edición). En inglés, «Agentive Architecture». Decisión de César, 2026-10-27 (`dec-20261027-647d3f5a-07`).
+- **AURA con su subtítulo nuevo.** En la edición inglesa, la trilogía lista *AURA — Agentive Path* (la española ya decía «Camino Agentivo»). Decisión de César, 2026-10-27 (`dec-20261027-647d3f5a-08`).
+- **Editorial: Soveria Press.** El libro lo publica Soveria Press (<https://press.soveria.ai>): figura como editor en el frontmatter (ES/EN), en «Cómo citar», en el sello de la portada, en la página de créditos del PDF (`frontmatter.tex`), en el README y en una línea nueva al pie del colofón, «Publicado por Soveria Press» («Published by Soveria Press»). Decisión de César, 2026-10-27 (`dec-20261027-647d3f5a-03`).
+- Invariante ES/EN.
+
 ## v1.2.1 — Octubre 2026
 
-**Portada.** El PDF (ES y EN) abre con la portada de la trilogía: el color del tomo, el título en STIX Two crema, la pila en miniatura con este libro marcado, autor y sello GegoLabs; la página de título pasa a portadilla. La maqueta vive en `src/trilogia/portada/`. Aprobada por César, 2026-10-26.
+**Portada.** El PDF (ES y EN) abre con la portada de la trilogía: el color del tomo, el título en STIX Two crema, la pila en miniatura con este libro marcado, autor y sello Gegolabs; la página de título pasa a portadilla. La maqueta vive en `src/trilogia/portada/`. Aprobada por César, 2026-10-26.
 
 **Colofón común de la trilogía.** El colofón se reemplaza por el texto común a los cuatro libros (ES/EN): Wingworking, César Obach-Renner como líder y Simón Alero, ciudadano de Soveria, como *wingman*, sobre los modelos Claude. Decisión de César, 2026-10-25.
 

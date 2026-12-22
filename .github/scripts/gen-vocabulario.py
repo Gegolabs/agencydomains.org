@@ -63,8 +63,8 @@ def ver(book):
 BOOKS = [
     {
         'key': 'rte', 'num': 'II', 'order': 2,
-        'title': {'es': 'La Empresa en Tiempo Real', 'en': 'The Real-Time Enterprise'},
-        'base':  {'es': '/es/empresa-tiempo-real', 'en': '/real-time-enterprise'},
+        'title': {'es': 'La Organización en Tiempo Real', 'en': 'The Real-Time Organization'},
+        'base':  {'es': '/es/organizacion-tiempo-real', 'en': '/real-time-organization'},
         'src':   {'es': 'src/rte/contenido/glosario.md', 'en': 'src/rte/contenido-en/glosario.md'},
         'kind': 'entries',
         'src_label': {'es': 'Glosario', 'en': 'Glossary'},
@@ -75,9 +75,9 @@ BOOKS = [
         'base':  {'es': '/es/aura', 'en': '/aura'},
         'src':   {'es': 'src/aura/para-agentes.md', 'en': 'src/aura/para-agents.md'},
         'kind': 'manifest',
-        'section': {'es': r'^## 9 · Glosario canónico', 'en': r'^## 9 · Canonical glossary'},
+        'section': {'es': r'^## 10 · Glosario canónico', 'en': r'^## 10 · Canonical glossary'},
         'link': {'es': '/es/AURA-agents-es.md', 'en': '/AURA-agents-en.md'},
-        'src_label': {'es': 'Manifiesto canónico §9', 'en': 'Canonical manifest §9'},
+        'src_label': {'es': 'Manifiesto canónico §10', 'en': 'Canonical manifest §10'},
     },
     {
         'key': 'agencydomains', 'num': 'IV', 'order': 4,
@@ -207,20 +207,41 @@ def load(book, lang):
 
 
 # ---------------------------------------------------------------- render ----
+# El dueño de un término se lleva su ancla pelada aunque otro libro lo defina
+# antes en el orden de BOOKS: es el mapa de propiedad conceptual del manifiesto
+# unificado (src/trilogia/cabecera-agentes.md), hecho ancla. Clave: el slug del
+# término tal como sale de su glosario, en cada idioma; valor: el libro dueño.
+DUENO = {
+    'atribuciones': 'agencydomains',
+    'remit': 'agencydomains',
+    'autoridad-delegada': 'aura',
+    'delegated-authority': 'aura',
+}
+
+
 def assign_anchors(books_entries):
-    """El primer libro que acuña un término se lleva el ancla pelada; una repetición
-    posterior (p. ej. «Línea Nadella» en II y en III) lleva sufijo de libro."""
+    """El dueño declarado en DUENO toma primero su ancla pelada; el resto, en el
+    orden de BOOKS: el primer libro que acuña un término se la lleva, y una
+    repetición posterior lleva sufijo de libro."""
     taken = {}
     for book, entries in books_entries:
         for e in entries:
-            base = wb.slugify(H.unescape(wb.strip_tags(e['term']))) or 'term'
+            e['_base'] = wb.slugify(H.unescape(wb.strip_tags(e['term']))) or 'term'
+            e['also'] = None
+            if DUENO.get(e['_base']) == book['key'] and e['_base'] not in taken:
+                e['anchor'] = e['_base']
+                taken[e['_base']] = book['num']
+    for book, entries in books_entries:
+        for e in entries:
+            if 'anchor' in e:
+                continue
+            base = e['_base']
             if base in taken:
                 e['anchor'] = f"{base}--{book['key']}"
                 e['also'] = taken[base]
             else:
                 e['anchor'] = base
                 taken[base] = book['num']
-            e['also'] = e.get('also')
 
 
 def render_html(lang, books_entries, versions):
@@ -245,6 +266,7 @@ def render_html(lang, books_entries, versions):
         parts.append('</dl>')
     ld = {'@context': 'https://schema.org', '@type': 'DefinedTermSet', 'name': ui['h1'],
           'url': f'{SITE}{ui["path"]}', 'inLanguage': lang, 'license': 'https://www.gnu.org/licenses/fdl-1.3.html',
+          'publisher': {'@type': 'Organization', 'name': 'Soveria Press', 'url': 'https://press.soveria.ai'},
           'hasDefinedTerm': terms_ld}
     eds = ' · '.join(f'{b["num"]} {versions[b["key"]]}' for b in READING)
     toggle = (f'<span><span class="on">ES</span> · <a href="{ui["alt"]}">EN</a></span>' if lang == 'es'

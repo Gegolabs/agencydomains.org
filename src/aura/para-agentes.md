@@ -1,58 +1,63 @@
 ---
 título: AURA — Manifiesto canónico para agentes
-edición: Primera edición · v1.1 · Agosto 2026
-fuente_canónica: libro-aura-v1.1 (libro humano)
+edición: Segunda edición · v2.0 · Diciembre 2026
+fuente_canónica: libro-aura-v2.0 (libro humano)
 licencia: GFDL v1.3
 audiencia: agentes que deben diagnosticar madurez organizacional y razonar dentro del marco AURA
-estado: v1.1 — primera edición; referencias estables desde esta versión
+estado: v2.0 — segunda edición; referencias estables
 ---
 
 # AURA — Manifiesto canónico para agentes
 
-> Extracto estructurado de la edición **v1.1 (primera edición)** del libro *AURA: el Camino Agentivo*. Este documento condensa el vocabulario canónico, los dos modelos diagnósticos (IRIS y MOTOR), los dos instrumentos (Data Canon y Wingmap) y el marco de decisión (Casos de Uso). La versión humana del libro contiene además motivación, datos de industria, los argumentos completos de los capítulos-paper, ejemplos extendidos y el portafolio ilustrativo de cien casos — todo eso queda fuera de aquí.
+> Extracto estructurado de la edición **v2.0 (segunda edición)** del libro *AURA: Camino Agentivo*. Este documento condensa el vocabulario canónico, los dos modelos diagnósticos (IRIS y MOTOR), los dos instrumentos (Data Canon y Wingmap), el marco de decisión (Casos de Uso) y el itinerario (La Montaña). La versión humana del libro contiene además motivación, datos de industria, los argumentos completos de los capítulos-paper, ejemplos extendidos y el portafolio ilustrativo de cien casos — todo eso queda fuera de aquí.
 
-> AURA es **diagnóstica, no prescriptiva**. Este manifiesto permite *ubicar* a una organización en sus trayectorias de madurez y razonar sobre su siguiente paso; no recomienda productos, inversiones ni plazos — eso pertenece a la consultoría que estos modelos informan.
+> AURA **diagnostica y ordena**. Este manifiesto permite *ubicar* a una organización en sus trayectorias de madurez, razonar sobre su siguiente paso y sobre el orden de los que siguen; no recomienda productos, inversiones ni plazos — eso pertenece a la consultoría que estos modelos informan.
 
 ## Cómo usar este documento
 
 - **Es contexto canónico**, no resumen ejecutivo. Cada definición, etapa, nivel y pregunta diagnóstica importa para razonar dentro del marco.
-- **Espejo de v1.1** — la edición vigente del libro. Si este documento contradice al libro humano, el libro humano gana.
-- **El Instrumento de Diagnóstico** (Anexo A del libro, incorporado en v1.1) condensa las diecisiete preguntas diagnósticas de IRIS y MOTOR en forma aplicable, con la regla para situarse (la posición es la última pregunta respondida «sí» con evidencia) y la lectura del par de coordenadas. Se publica para ser usado, incluido el trabajo de consultoría remunerado, con atribución.
-- **Vocabulario obligatorio**: los términos en `código` y **negrita** son canónicos. No sustituir por sinónimos. En particular: **agentivo** ≠ **agéntico** (ver §2) — la distinción es de tesis, no de estilo.
-- **Convenciones MUST/SHOULD** en sentido RFC 2119, usadas con moderación: AURA diagnostica; sus pocos imperativos son estructurales (secuencialidad de niveles, pre-condiciones bloqueantes, honestidad del ROI).
-- **Estado v1.1**: el libro está publicado como primera edición en agencydomains.org. Desde esta versión los términos, las estructuras y la numeración son estables: lo que cambie se anunciará en el `CHANGELOG.md` del libro.
-- **Serie**: AURA es el Libro III de la trilogía del Mundo Agentivo, en cinco partes (por ahora) — *La muerte del software como lo conocemos* (el punto de partida; manifiesto propio) · *La Empresa en Tiempo Real* (el destino; manifiesto propio) · **AURA** (el camino) · *AgencyDomains* (la arquitectura; manifiesto propio). Los términos compartidos (la Línea Nadella, agentivo, empresa en tiempo real, Trust Infrastructure) son consistentes entre libros.
+- **Espejo de v2.0** — la edición vigente del libro. Si este documento contradice al libro humano, el libro humano gana.
+- **El Instrumento de Diagnóstico** (Anexo A del libro) condensa las diecisiete preguntas diagnósticas de IRIS y MOTOR en forma aplicable, con la regla para situarse (la posición es la última pregunta respondida «sí» con evidencia) y la lectura del par de coordenadas. Se publica para ser usado, incluido el trabajo de consultoría remunerado, con atribución.
+- **Vocabulario obligatorio**: los términos en `código` y **negrita** son canónicos. No sustituir por sinónimos. En particular: **agentivo** ≠ **agéntico** (ver §2) — la distinción es de tesis, no de estilo. El destino se llama **organización en tiempo real**, y su par, **organización en línea**; «empresa en tiempo real» y «empresa en línea» no se usan. El agente de una persona es su **alero** (o **alera**), no su «gemelo digital», su «copiloto» ni su «asistente». Lo que un agente puede decidir son sus **atribuciones**. **Gemelo digital** nombra solo modelos de cosas — una operación, una organización, un mercado —, nunca a un agente.
+- **Convenciones MUST/SHOULD** en sentido RFC 2119, usadas con moderación: AURA diagnostica y ordena; sus pocos imperativos son estructurales (secuencialidad de niveles, pre-condiciones bloqueantes, honestidad del ROI, la autoridad se delega y no se transfiere).
+- **Estado v2.0**: el libro está publicado como segunda edición en agencydomains.org. Los términos, las estructuras y la numeración son estables: lo que cambie se anunciará en el `CHANGELOG.md` del libro.
+- **Serie**: este es el Libro III de la Trilogía del Mundo Agentivo, en cinco partes: cuatro libros y una implementación de referencia — I *La muerte del software como lo conocemos* (el punto de partida) · II *La Organización en Tiempo Real* (el destino) · III **AURA** (la ruta) · IV *AgencyDomains* (el vehículo) · A *Vergis*, la implementación de referencia (las llaves; código). Cada libro tiene su manifiesto propio. Los términos compartidos (la Línea Nadella, agentivo, organización en tiempo real, alero, atribuciones, Trust Infrastructure) conservan la definición del libro dueño, según el mapa de propiedad del manifiesto unificado.
 
 ---
 
 ## 1 · Vista panorámica
 
 ```
-                          AURA
-        Arquitectura Unificada de Referencia Agentiva
-                            │
-        ┌───────────────────┼───────────────────┐
-        ▼                   ▼                   ▼
-   PARTE I · EL SABER  PARTE II · EL HACER  PARTE III · EL PORTAFOLIO
-        │                   │                   │
-   IRIS (modelo,       MOTOR (modelo,      Casos de Uso (marco:
-   10 etapas)          7 niveles)          CU/SV · 3 dimensiones ·
-        │                   │              Citizen/City/DUAL)
-   Data Canon          Wingmap                  │
-   (gobernanza         (levantamiento           │
-   del dato)           de procesos)             │
-        │                   │                   │
-   ¿dónde estoy?      ¿sobre qué terreno?  ¿qué hago primero?
+                                   AURA
+               Arquitectura Unificada de Referencia Agentiva
+                                     │
+        ┌──────────────────┬─────────┴────────┬───────────────────┐
+        ▼                  ▼                  ▼                   ▼
+   PARTE I ·          PARTE II ·         PARTE III ·         PARTE IV ·
+   EL SABER           EL HACER           EL PORTAFOLIO       EL ITINERARIO
+        │                  │                  │                   │
+   IRIS (modelo,      MOTOR (modelo,     Casos de Uso        La Montaña
+   10 etapas)         7 niveles)         (marco: CU/SV ·     (itinerario:
+        │                  │             3 dimensiones ·     5 refugios ·
+   Data Canon         Wingmap            Citizen/City/DUAL)  5 senderos ·
+   (gobernanza        (levantamiento                         1 cumbre)
+   del dato)          de procesos)
+
+   Las cuatro preguntas:
+   ¿dónde estoy?         IRIS + MOTOR           (el par diagnóstico)
+   ¿sobre qué terreno?   Data Canon + Wingmap   (el terreno)
+   ¿qué hago primero?    Casos de Uso           (el primer paso)
+   ¿por dónde subo?      La Montaña             (el orden de lo demás)
 ```
 
 **La convergencia** — cuatro conceptos se unifican en AURA:
 
 - **Inteligencia Organizacional** es la capacidad que se mide — el *qué*. (IRIS mide este eje: el SABER.)
 - **Automatización Organizacional** es la capacidad de ejecutar — el *quién*. (MOTOR mide este eje: el HACER.)
-- **Empresa en Tiempo Real** es el resultado organizacional de ambas capacidades maduras — el *para qué*.
+- **Organización en Tiempo Real** es el resultado organizacional de ambas capacidades maduras — el *para qué*.
 - **IA Agentiva** es el mecanismo habilitador — el *cómo*.
 
-**Declaración de visión:** las organizaciones transitan desde la **empresa en línea** — donde personas usan herramientas para acceder y entender datos — hacia la **empresa en tiempo real** — donde personas diseñan y gobiernan sistemas inteligentes que autónomamente detectan, interpretan, deciden y actúan sobre la información del negocio. AURA organiza esta transformación en dos ejes diagnósticos; juntos diagnostican la transformación completa.
+**Declaración de visión:** el tránsito va de la **organización en línea** — donde personas usan herramientas para acceder y entender datos — a la **organización en tiempo real** — donde personas diseñan y gobiernan sistemas inteligentes que autónomamente detectan, interpretan, deciden y actúan sobre la información del negocio. AURA diagnostica ese tránsito en dos ejes y lo ordena en un itinerario (La Montaña); no recomienda productos, inversiones ni plazos.
 
 ---
 
@@ -61,7 +66,7 @@ estado: v1.1 — primera edición; referencias estables desde esta versión
 ### Agéntico vs agentivo
 
 - **Agéntico** (*agentic*): los agentes complementan las aplicaciones existentes. Los empleados siguen abriendo Excel, Salesforce, Power BI — con copilotos. Las interfaces persisten. **Evolución incremental.**
-- **Agentivo**: los agentes reemplazan las interfaces tradicionales. Los empleados dejan de abrir aplicaciones e interactúan con agentes que ejecutan en su nombre. Las aplicaciones sobreviven como backend invisible; la interfaz colapsó. **Transformación fundamental.**
+- **Agentivo**: los agentes reemplazan las interfaces tradicionales. Los empleados dejan de abrir aplicaciones e interactúan con agentes que ejecutan en su nombre. Las aplicaciones sobreviven un tiempo como backend invisible, hasta que también se reemplazan; la interfaz colapsó. **Transformación fundamental.**
 
 **La Línea Nadella** — la frontera entre ambos mundos, formulada como pregunta divisoria: *¿sus empleados todavía abren aplicaciones para hacer su trabajo?* Sí → mundo agéntico. No → mundo agentivo.
 
@@ -71,14 +76,14 @@ estado: v1.1 — primera edición; referencias estables desde esta versión
 
 Cuatro capas ascendentes: **DATOS** (registros crudos en sistemas) → **INFORMACIÓN** (datos con contexto y estructura) → **CONOCIMIENTO** (análisis, patrones, comprensión) → **ACCIÓN** (ejecución autónoma gobernada). La industria invirtió décadas en las dos capas inferiores; el salto información→conocimiento es dolorosamente lento y el salto conocimiento→acción prácticamente inexistente — no por la tecnología sino porque **hay humanos en el medio**.
 
-### Empresa en línea vs empresa en tiempo real
+### Organización en línea vs organización en tiempo real
 
-- **Empresa en línea**: *accede* — datos actualizados, dashboards al día — pero depende de que un humano mire, interprete y decida.
-- **Empresa en tiempo real**: *reacciona* — detecta, interpreta, decide y actúa de forma continua y autónoma.
+- **Organización en línea**: *accede* — datos actualizados, dashboards al día — pero depende de que un humano mire, interprete y decida.
+- **Organización en tiempo real**: *reacciona* — detecta, interpreta, decide y actúa de forma continua y autónoma. Empieza en la etapa 5 de IRIS y es plena en la 10; la plena es la cumbre de La Montaña (§9).
 
 ### El Salto Cuántico
 
-El colapso del costo de una pregunta analítica **de semanas a segundos**. Disuelve el racionamiento de preguntas: la capacidad analítica se vuelve elástica, la iteración reemplaza a la especificación, las preguntas que nunca se hacían se hacen. Es condición habilitante de todo lo demás y la frontera entre fundamentos y empresa en tiempo real (en IRIS: salto 4→5).
+El colapso del costo de una pregunta analítica **de semanas a segundos**. Disuelve el racionamiento de preguntas: la capacidad analítica se vuelve elástica, la iteración reemplaza a la especificación, las preguntas que nunca se hacían se hacen. Es condición habilitante de todo lo demás y la frontera entre fundamentos y organización en tiempo real (en IRIS: salto 4→5).
 
 ### El ciclo de inteligencia continua
 
@@ -100,7 +105,7 @@ El cambio crítico: el paso de recomendación a acción ya no espera a un humano
 
 ### Coexistencia evolutiva
 
-Principio fundamental de AURA: **cada etapa/nivel no invalida al anterior — lo subsume.** El data warehouse no muere: se integra como fuente que los agentes consumen. La empresa en línea no desaparece: se convierte en el cimiento de la empresa en tiempo real. La transformación es un modelo híbrido donde cambia la proporción, no una demolición.
+Principio fundamental de AURA: **cada etapa/nivel no invalida al anterior — lo subsume.** El data warehouse no muere de golpe: se integra como fuente que los agentes consumen, y también se reemplaza. La organización en línea no desaparece: se convierte en el cimiento de la organización en tiempo real. Mientras dura, la transformación es un modelo híbrido donde cambia la proporción, no una demolición de golpe.
 
 ---
 
@@ -116,24 +121,24 @@ Principio fundamental de AURA: **cada etapa/nivel no invalida al anterior — lo
 | 2 | **Sistematizada** | Captura ordenada en sistemas definidos | *¿Hay un sistema definido para capturar las transacciones clave del negocio, con reglas de registro consistentes?* |
 | 3 | **Centralizada** | Repositorio central con BI clásico | *¿Existe un data warehouse centralizado con dashboards que los usuarios de negocio consultan regularmente?* |
 | 4 | **Modelada** | Capa semántica y definiciones gobernadas | *¿Las métricas clave del negocio tienen una definición única y gobernada que toda la organización comparte?* |
-| 5 | **Accesible** | Acceso libre bajo demanda · inicio de empresa en tiempo real | *¿Un gerente puede obtener una respuesta analítica que no estaba pre-construida en un dashboard, en minutos en lugar de semanas?* |
+| 5 | **Accesible** | Acceso libre bajo demanda · inicio de organización en tiempo real | *¿Un gerente puede obtener una respuesta analítica que no estaba pre-construida en un dashboard, en minutos en lugar de semanas?* |
 | 6 | **Contextual** | Información contextual y adaptativa | *¿El sistema es capaz de cruzar fuentes y enriquecer una respuesta con contexto relevante que el usuario no pidió explícitamente?* |
 | 7 | **Proactiva** | La información busca al usuario | *¿Los responsables de negocio reciben información relevante antes de pedirla, con contexto suficiente para actuar?* |
 | 8 | **Bidireccional** | Acción autónoma gobernada | *¿Existen agentes que ejecutan acciones operativas autónomamente con trazabilidad, dentro de reglas que los humanos definen y supervisan?* |
 | 9 | **Coordinada** | Coordinación cross-domain | *¿Los agentes de diferentes áreas del negocio se comunican entre sí para coordinar acciones con información consistente?* |
-| 10 | **Orquestada** | Ecosistema auto-gestionado · empresa en tiempo real plena | *¿El ecosistema de información evoluciona autónomamente — identificando gaps, mejorando modelos, y optimizando flujos — con supervisión humana solo a nivel estratégico?* |
+| 10 | **Orquestada** | Ecosistema auto-gestionado · organización en tiempo real plena | *¿El ecosistema de información evoluciona autónomamente — identificando gaps, mejorando modelos, y optimizando flujos — con supervisión humana solo a nivel estratégico?* |
 
 ### Los 5 niveles y el mapeo a la Pirámide
 
 | Nivel | Etapas | Capa de la Pirámide | Trayectoria |
 |---|---|---|---|
-| **I · Fundacional** | 1–2 | DATOS | Fundamentos (empresa en línea) |
-| **II · Estructurada** | 3–4 | INFORMACIÓN | Fundamentos (empresa en línea) |
-| **III · Dinámica** | 5–6 | CONOCIMIENTO | Empresa en tiempo real |
-| **IV · Activa** | 7–8 | ACCIÓN | Empresa en tiempo real |
-| **V · Inteligente** | 9–10 | ACCIÓN | Empresa en tiempo real |
+| **I · Fundacional** | 1–2 | DATOS | Fundamentos (organización en línea) |
+| **II · Estructurada** | 3–4 | INFORMACIÓN | Fundamentos (organización en línea) |
+| **III · Dinámica** | 5–6 | CONOCIMIENTO | Organización en tiempo real |
+| **IV · Activa** | 7–8 | ACCIÓN | Organización en tiempo real |
+| **V · Inteligente** | 9–10 | ACCIÓN | Organización en tiempo real |
 
-**El Salto Cuántico es el salto 4→5** — la frontera entre fundamentos y empresa en tiempo real. Las fronteras de nivel son los saltos 2→3, 4→5, 6→7 y 8→9. Los tres saltos de mayor magnitud (Medio-Alto) son 4→5 (democratización del acceso), 7→8 (acción autónoma) y 9→10 (auto-gestión del ecosistema).
+**El Salto Cuántico es el salto 4→5** — la frontera entre fundamentos y organización en tiempo real. Las fronteras de nivel son los saltos 2→3, 4→5, 6→7 y 8→9. Los tres saltos de mayor magnitud (Medio-Alto) son 4→5 (democratización del acceso), 7→8 (acción autónoma) y 9→10 (auto-gestión del ecosistema).
 
 ### Las 6 dimensiones de evaluación
 
@@ -149,7 +154,7 @@ Datos & Arquitectura · Capacidades Analíticas · Personas & Cultura · Goberna
 
 ## 4 · MOTOR — el eje HACER
 
-**MOTOR (Modelo de Madurez de Automatización Organizacional)** mide el grado de automatización de los procesos en **7 niveles**. Su pregunta fundamental: **¿quién ejecuta el trabajo en tu organización — humanos, humanos asistidos, o agentes autónomos?** Es diagnóstico, no prescriptivo.
+**MOTOR (Modelo de Madurez de Automatización Organizacional)** mide el grado de automatización de los procesos en **7 niveles**. Su pregunta fundamental: **¿quién ejecuta el trabajo en tu organización — humanos, humanos asistidos, o agentes autónomos?** Es diagnóstico: no recomienda productos, inversiones ni plazos.
 
 ### Los 7 niveles
 
@@ -205,9 +210,10 @@ Datos & Arquitectura · Capacidades Analíticas · Personas & Cultura · Goberna
 
 ### Reglas de uso (MUST)
 
-- **Secuencialidad**: no se pueden saltar niveles. Operar en Nivel 4 sin la gobernanza del Nivel 2 genera riesgo, no valor.
+- **Secuencialidad**: no se pueden saltar niveles. Operar en Nivel 4 sin la gobernanza del Nivel 2 genera riesgo, no valor. La secuencialidad gobierna el recorrido, no el techo.
 - **El nivel general lo fija la dimensión más baja** (mismas reglas de cuello de botella que IRIS; dimensiones: Infraestructura & Agentes · Autonomía Operacional · Personas & Cultura · Gobernanza · Digital Twins · Valor de Negocio).
 - **Sweet Spot**: el Nivel 4 (Analista) maximiza el balance retorno/riesgo/inversión y será el baseline competitivo hacia 2030. Las estimaciones de distribución de mercado del libro son referenciales.
+- **La autoridad se delega, no se transfiere** (MUST): la autoridad de los Niveles 6 y 7 es delegada, dentro de **atribuciones** que fija quien gobierna la organización (sus dueños y, por ellos, su directorio); se puede delegar toda la que consiste en decidir y operar; quien delega puede revisarla y retirarla; un agente puede delegar en otro, y nadie delega más de lo que recibió. **Responder** ante la ley y ante terceros queda siempre en personas; **rendir cuentas** lo hace cada eslabón ante quien le delegó. El techo lo fija quien gobierna; el ritmo, la evidencia.
 
 ---
 
@@ -218,9 +224,9 @@ IRIS y MOTOR son **ortogonales**: una organización puede estar alta en uno y ba
 - **Sabe todo, hace manual** (IRIS alto, MOTOR bajo): dashboards impecables, decisiones embotelladas.
 - **No sabe, pero automatiza a ciegas** (MOTOR alto, IRIS bajo): velocidad sin dirección — el cuadrante de riesgo.
 - **No sabe, no hace**: el punto de partida.
-- **Sabe todo y ejecuta solo**: el destino — la empresa en tiempo real gobernada por personas.
+- **Sabe todo y ejecuta solo**: el destino — la organización en tiempo real, gobernada por personas: ellas fijan las atribuciones de sus agentes y responden por lo que se decide.
 
-**Un diagnóstico AURA completo tiene tres componentes:** posición IRIS + posición MOTOR + mix de prioridad Citizen/City/DUAL para el roadmap (§8).
+**Un diagnóstico AURA completo tiene tres componentes:** posición IRIS + posición MOTOR + mix de prioridad Citizen/City/DUAL para el roadmap (§8). El dolor que elige el sendero de La Montaña (§9) no es un componente del diagnóstico: lo nombra quien dirige, después de él.
 
 ---
 
@@ -273,7 +279,7 @@ El dato propietario resulta el grueso del valor, no el margen · las brechas con
 
 ## 7 · Wingmap — el levantamiento agentivo (instrumento del HACER)
 
-**Definición.** Técnica de levantamiento agentivo de la inteligencia operacional: un agente de IA con acceso de **lectura** a los canales digitales corporativos (correo, mensajería, repositorios, calendarios, sistemas transaccionales) reconstruye, **sin entrevistas ni talleres**, **dos mapas vivos y conectados**: el mapa del proceso (cómo se ejecuta el trabajo) y el grafo del flujo de información (qué dato se origina dónde, quién lo transforma, hacia dónde viaja). Opera primero en modo pasivo (observación) y, con condiciones, en modo activo (**Wingworking**: el usuario opera vía el agente).
+**Definición.** Técnica de levantamiento agentivo de la inteligencia operacional: un agente de IA con acceso de **lectura** a los canales digitales corporativos (correo, mensajería, repositorios, calendarios, sistemas transaccionales) reconstruye, **sin entrevistas ni talleres**, **dos mapas vivos y conectados**: el mapa del proceso (cómo se ejecuta el trabajo) y el grafo del flujo de información (qué dato se origina dónde, quién lo transforma, hacia dónde viaja). Opera de ordinario primero en modo pasivo (observación) y, con condiciones, en modo activo (**Wingworking**: el usuario opera vía el agente); una persona puede entrar directamente al modo activo por delegación individual y voluntaria.
 
 **Hipótesis (tres componentes encadenados):** (1) la inteligencia organizacional accionable no se obtiene preguntando — los ejecutores no pueden articular en abstracto lo que ejecutan en concreto (conocimiento tácito, BAU saturado, descripción políticamente situada); (2) sí se puede reconstruir observando los rastros digitales que la organización ya genera; (3) la reconstrucción debe ser **dual** — proceso *y* flujo de información.
 
@@ -283,7 +289,7 @@ El dato propietario resulta el grueso del valor, no el margen · las brechas con
 2. **Doble plano, no uno solo** — omitir cualquiera de los dos mapas rompe la propuesta de valor.
 3. **Trazabilidad común a evidencia** — toda afirmación cita el documento crudo del que se infirió; sin trazabilidad, el output es indistinguible de una alucinación plausible.
 4. **Validación distribuida en roles operativos** — embajador del proceso valida procesos; dueño operativo del dato valida flujos. No un comité central.
-5. **Modo pasivo antes que activo** — el modo activo solo en dominios donde el pasivo ya demostró valor. Invertir el orden produce abandono.
+5. **Modo pasivo antes que activo, salvo por voluntad propia** — por defecto, el modo activo entra en un dominio después de que el pasivo demostró valor. La única entrada inversa es la delegación individual y voluntaria: quien quiere trabajar con su alero empieza por ahí, y el levantamiento de su dominio se posterga, no se salta. Nadie entra al modo activo por mandato; imponerlo produce abandono.
 6. **Producir sustrato, no consumir requerimiento** — el output es un modelo persistente y validado que múltiples destinos consumen (specs de datos, BPM, prompts de agentes operacionales, briefings).
 
 ### Las fases (MUST: secuenciales; las pre-condiciones son bloqueantes)
@@ -293,7 +299,7 @@ El dato propietario resulta el grueso del valor, no el margen · las brechas con
 - **Fase 2 — Inferencia**: 3–5 mapas de proceso candidatos + 5–10 flujos cross-rol candidatos, con evidencia trazable y confianza por elemento.
 - **Fase 3 — Validación dual**: sesiones de 60–90 min; umbrales del primer despliegue: **70%** de mapas de proceso y **60%** de flujos validados sin corrección mayor; si no se alcanzan en dos iteraciones, diagnóstico y decisión del sponsor.
 - **Fase 4 — Mantenimiento**: los grafos viven. Métrica clave: **latencia del grafo** (último evento relevante ↔ versión vigente) bajo el umbral acordado (típico: 24–72 h).
-- **Fase 5 (opcional) — Modo activo selectivo**: produce una biblioteca de bots determinísticos, gobernada con disciplina DevOps.
+- **Fase 5 (opcional) — Modo activo selectivo**: por voluntad, nunca por mandato, de a un dominio a la vez; produce una biblioteca de bots determinísticos, gobernada con disciplina DevOps, cuando el modo pasivo ya identificó el patrón estable.
 
 ### Zonas de no aplicabilidad (declarar antes de desplegar)
 
@@ -357,56 +363,115 @@ Nació en gobierno local pero es genérico (banca: cliente/compliance; salud: pa
 
 ---
 
-## 9 · Glosario canónico (alfabético)
+## 9 · La Montaña — el itinerario
+
+Responde la cuarta pregunta del camino: **¿por dónde subo?** Tesis: **lo que hay que construir es lo mismo para todas las organizaciones; lo que cambia es el orden, y el orden lo decide el dolor.** El itinerario no repite el diagnóstico: lo ordena. IRIS y MOTOR fijan hasta qué altura se puede levantar hoy cada refugio, y sus reglas siguen valiendo adentro.
+
+### Los cinco refugios (uno por pilar)
+
+| Pilar | Refugio | ¿Qué queda en pie? | Se apoya en |
+|---|---|---|---|
+| Personas | **Delegación** | Cada persona delega en su alero | Wingworking · MOTOR 2→3 |
+| Sistemas | **Fábrica** | Los agentes forjan, sin personas en la línea, las piezas con que trabajan | *La muerte del software como lo conocemos* · *AgencyDomains* |
+| Datos | **Conocimiento** | La organización pregunta y un agente responde | Data Canon · IRIS 4→5 |
+| Gobierno | **Coordinación** | Quién decide qué, y los compromisos | El Estado Mayor de *La Organización en Tiempo Real* |
+| Procesos | **Mirador** | El trabajo real, a la vista | Wingmap, modo pasivo |
+
+Un refugio es una capacidad que queda en pie, no un nivel de madurez. En cada refugio se queda lo que se necesite, y en el primero, a fondo.
+
+### Los cinco senderos (uno por dolor)
+
+| Dolor | Recorrido | Carácter |
+|---|---|---|
+| «Todo se hace a mano» | Delegación → Fábrica → Conocimiento → Coordinación → Mirador | La rápida |
+| «Nuestros sistemas se quedaron atrás» | Fábrica → Conocimiento → Coordinación → Mirador → Delegación | La ambiciosa |
+| «Decidimos a ciegas» | Conocimiento → Coordinación → Mirador → Delegación → Fábrica | La prudente |
+| «Nos pesa la burocracia» | Coordinación → Mirador → Delegación → Fábrica → Conocimiento | La radical |
+| «Cada quien a su manera» | Mirador → Delegación → Fábrica → Conocimiento → Coordinación | La discreta |
+
+El sendero se elige **por contexto y no por ideología**; si la organización se reconoce en dos dolores, pesa el que más le duele a quien decide. Solo el sendero del gobierno empieza por mandato; lo que toca el trabajo de cada persona se despliega por modo. Quien sale delegando levanta el Mirador antes del campamento alto: se posterga, no se salta.
+
+### Reglas (MUST)
+
+- **Diagnosticar primero**: IRIS y MOTOR dicen dónde está la organización; el itinerario no los reemplaza.
+- **Subir por rebanadas**: un proceso de punta a punta por el sendero completo antes de abrir el siguiente, con un **modelo común de datos** desde la primera rebanada que toque el refugio Conocimiento.
+- **El equipo**: todo sendero sale con el **taller** (una fábrica básica con personas en la línea) y la **Trust Infrastructure**. Al taller y a la Fábrica los separa la evidencia, no las herramientas.
+- **El campamento alto**: los cinco refugios en pie para al menos un proceso sostienen el **gemelo digital de la operación** (el DT Descriptivo de MOTOR, más cómo viaja el trabajo y quién puede tocar qué); para ese proceso, umbral del Nivel 4. De ahí sale la evidencia con que se abre la perilla.
+- **El último tramo es de autoridad delegada**: la autoridad se delega, no se transfiere (§4). Se abre de a poco con tres hitos — aprobar solo las excepciones, reordenar los cargos, los agentes deciden dentro de sus atribuciones y las personas auditan —, y cada apertura pasa antes por la **sombra**. Avanza con evidencia, no con presupuesto.
+- **La cumbre** es la organización en tiempo real plena (IRIS etapa 10). La autonomía llega hasta donde la fijan quienes gobiernan la organización.
+
+### Lo que no afirma
+
+Nadie ha recorrido ningún sendero hasta la cumbre: órdenes, escollos y caracteres son hipótesis de trabajo. Falsadores: llegar al campamento alto sin alguno de los cinco refugios; que el orden no importe; que el último tramo resulte corto para quien llega con sus refugios en pie. Las correspondencias con IRIS y MOTOR son lecturas del itinerario, no afirmaciones de esos modelos.
+
+---
+
+## 10 · Glosario canónico (alfabético)
 
 - **Agéntico** — mundo de agentes complementarios; interfaces persisten. Evolución incremental. Es el único sentido de "agéntico" en el libro; el sentido tecnológico-positivo se dice siempre *agentivo* (Wingmap: levantamiento agentivo, era agentiva, pre-agentivo).
 - **Agentivo** — mundo donde los agentes reemplazan las interfaces; transformación fundamental. La tesis central del libro vive en este horizonte.
 - **Agentic Infrastructure** — protocolos y servicios que permiten a múltiples agentes comunicarse, coordinarse y ejecutar autónomamente. Señal de la transición MOTOR 3→4.
-- **AURA** — Arquitectura Unificada de Referencia Agentiva: dos ejes diagnósticos (IRIS · MOTOR) + instrumentos (Data Canon · Wingmap) + marco de decisión (Casos de Uso).
+- **Alero (o alera)** — el agente de una persona: trabaja con ella y recibe las tareas que ella le delega. En inglés, *wingman*. No se iguala a Botler, que es un runtime, ni a Asistente, que es un modo, de *AgencyDomains*. Lo define *La Organización en Tiempo Real*.
+- **Atribuciones** — lo que un agente puede decidir solo, hasta dónde y en qué casos debe elevar la decisión. Se fijan como las de un cargo; con ellas quien gobierna la organización le pone techo a la autonomía. En *AgencyDomains*, primitiva de la arquitectura.
+- **AURA** — Arquitectura Unificada de Referencia Agentiva: dos ejes diagnósticos (IRIS · MOTOR) + instrumentos (Data Canon · Wingmap) + marco de decisión (Casos de Uso) + itinerario (La Montaña). Diagnostica y ordena; no recomienda productos, inversiones ni plazos.
 - **Autopilot** — operación autónoma 24/7 con intervención humana solo en excepciones. Característica definitoria del Nivel 4 de MOTOR.
 - **Autoridad del canon** — órgano central *delgado* que custodia el canon (semántica de reporte, reglas de supervivencia, política de calidad, calibración agentiva). Ratifica; no opera.
+- **Autoridad delegada** — la autoridad con que un agente decide: se delega, no se transfiere; quien la delega puede revisarla y retirarla; responder queda en personas. Es la de los Niveles 6 y 7 de MOTOR y el último tramo de La Montaña.
 - **BYOA (Bring Your Own Agent)** — patrón del Nivel 1 de MOTOR: cada empleado elige su herramienta de IA sin coordinación.
+- **Campamento alto** — punto de La Montaña donde se juntan los cinco senderos: los cinco refugios en pie sostienen el gemelo digital de la operación. Para ese proceso, umbral del Nivel 4 de MOTOR.
 - **Canon (el)** — cuerpo central no discrecional al que todo se conforma: estándares adoptados + reglas de supervivencia + política de calidad. Ningún dominio puede redefinirlo.
 - **Caso de Uso (CU)** — bloque atómico del portafolio: capacidad específica, acotada, reutilizable.
 - **Citizen / City / DUAL** — clasificación por beneficiario del impacto: audiencia externa / audiencia interna / ambas.
-- **Coexistencia evolutiva** — cada etapa/nivel subsume al anterior; la infraestructura previa se vuelve cimiento, no legado.
+- **Coexistencia evolutiva** — cada etapa/nivel subsume al anterior; la infraestructura previa se vuelve cimiento mientras dura la transición, no un legado que se tira de golpe.
+- **Cumbre** — la organización en tiempo real plena (IRIS etapa 10).
 - **Data Canon** — patrón de gobernanza de datos: Data Fabric + principios de gobernanza de Mesh anclados a un canon central; semántica adoptada de estándares; política de calidad de directorio; federación de conformidad por dominio.
 - **Data Fabric** — capa de integración con metadatos activos, transformación inferida y capa semántica; el sostén técnico que la era agentiva potencia.
 - **Data Mesh** — patrón de Dehghani (2019–2022): ownership por dominio, datos como producto, plataforma self-serve, gobierno federado. Data Canon no lo refuta: lo datea.
-- **Digital Twin (DT)** — modelo digital sincronizado de un sistema, organización o ecosistema. Indicador transversal de madurez MOTOR: **Descriptivo** (N4) → **Predictivo/Prescriptivo** (N5) → **Organizacional** (N6) → **del Ecosistema** (N7).
-- **El Salto Cuántico** — colapso del costo de la pregunta analítica de semanas a segundos. En IRIS, el salto 4→5: frontera entre fundamentos y empresa en tiempo real.
-- **Empresa en línea** — accede a información actualizada pero depende de humanos para interpretar y actuar.
-- **Empresa en tiempo real** — detecta, interpreta, decide y actúa de forma continua y autónoma, con gobernanza humana.
+- **Digital Twin (DT)** — modelo digital sincronizado de un sistema, organización o ecosistema. Indicador transversal de madurez MOTOR: **Descriptivo** (N4) → **Predictivo/Prescriptivo** (N5) → **Organizacional** (N6) → **del Ecosistema** (N7). Nombra siempre un modelo de algo, nunca a un agente. El Descriptivo describe; los demás simulan.
+- **El Salto Cuántico** — colapso del costo de la pregunta analítica de semanas a segundos. En IRIS, el salto 4→5: frontera entre fundamentos y organización en tiempo real.
 - **Era agentiva** — estado del arte en que sistemas de IA ejecutan autónomamente mapeo de esquemas, resolución de entidades, transformación y mantenimiento de pipelines a escala impracticable para equipos humanos.
 - **Estándar-mosaico** — el estándar corporativo ensamblado: estándares externos por capa + modelo propio para el core que ningún cuerpo cubre.
+- **Fábrica** — refugio de los sistemas: los agentes de la organización forjando, sin personas en la línea, las piezas con que trabajan. Vista desde la organización, una fábrica de software propia. No son las «fábricas de agentes» del modelo operativo.
+- **Gemelo digital de la operación** — el modelo de la operación, sincronizado en tiempo real, que los agentes consultan como fuente de verdad: el DT Descriptivo de MOTOR más cómo viaja el trabajo y quién puede tocar qué. Nombra un modelo, nunca a un agente.
 - **Grupos federados de conformidad** — red de grupos ligeros, uno por dominio/capa, ligados a su foro de estándares: triaje de brechas, enlace río arriba, modelado del dato propietario no agency-crítico.
+- **Hito** — cada uno de los tres pasos del último tramo de La Montaña: aprobar solo las excepciones, reordenar los cargos, y que los agentes decidan dentro de sus atribuciones mientras las personas auditan.
 - **Inteligencia organizacional** — capacidad de transformar datos en conocimiento y acción de forma continua y autónoma (las cuatro capas de la Pirámide, no solo las dos primeras).
 - **IRIS** — Modelo de Madurez de Inteligencia Organizacional: 10 etapas, 5 niveles, eje SABER.
 - **La Línea Nadella** — pregunta divisoria entre los mundos agéntico y agentivo: *¿sus empleados todavía abren aplicaciones para hacer su trabajo?*
+- **La Montaña** — sexta especificación de AURA: el itinerario de cinco refugios, cinco senderos y una cumbre. El orden lo decide el dolor.
 - **Latencia del grafo** — métrica de mantenimiento de Wingmap: distancia temporal entre el último evento observado relevante y la versión vigente del grafo.
 - **Marketplace de Agentes** — ecosistema donde capacidades de agentes se adquieren o comercializan entre organizaciones. Señal de la transición MOTOR 4→5.
 - **Medallion (Bronze/Silver/Gold)** — las tres zonas del lakehouse: crudos fieles · conformado al canon · productos materializados selectivos.
 - **Moat** — ventaja competitiva sostenible; en MOTOR emerge en Nivel 5 con datos propietarios alimentando predicción.
 - **MOTOR** — Modelo de Madurez de Automatización Organizacional: 7 niveles, eje HACER.
 - **Organización Autónoma** — agentes gestionan procesos y personas con métricas objetivas y simulación sobre el DT Organizacional. Señal de la transición MOTOR 5→6.
+- **Organización en línea** — accede a información actualizada pero depende de humanos para interpretar y actuar.
+- **Organización en tiempo real** — detecta, interpreta, decide y actúa de forma continua y autónoma, con gobernanza humana: las personas fijan las atribuciones de sus agentes y responden por lo que se decide. Empieza en la etapa 5 de IRIS y es plena en la 10; la plena es la cumbre de La Montaña.
+- **Perilla** — cuánto decide hoy un agente. Se abre con evidencia, por debajo del techo, y se puede cerrar cuando se quiera.
 - **Pirámide del Valor (de los Datos)** — DATOS → INFORMACIÓN → CONOCIMIENTO → ACCIÓN.
 - **Problema de agencia** — (Jensen & Meckling, 1976) conflicto estructural: quien gestiona recursos ajenos tiende a presentar su gestión de la forma que más lo favorece. La crítica de gobierno a Data Mesh deriva de aquí.
 - **Quick Win** — caso de uso con alta visibilidad, baja complejidad y ROI rápido (típicamente <6 meses); genera momentum en transiciones tempranas.
+- **Refugio** — capacidad que queda construida en un pilar: Delegación, Fábrica, Conocimiento, Coordinación, Mirador.
 - **Reglas de supervivencia** — reglas pre-especificadas (parte del canon) que deciden qué valor prevalece en el registro dorado cuando varias fuentes discrepan.
+- **Sendero** — el orden en que una organización recorre los refugios; lo decide su dolor.
 - **Shadow AI** — uso no gestionado de IA sin gobernanza, compliance ni visibilidad. Estado definitorio del Nivel 1 de MOTOR.
 - **Social Agentic** — ecosistema donde agentes de distintas organizaciones colaboran con identidades verificables. Señal de la transición MOTOR 6→7.
 - **Solución de Valor (SV)** — configuración estratégica: CU integrados que resuelven un problema de negocio completo ante un decisor.
+- **Sombra** — operar en paralelo, sin efecto, hasta que lo que hacen los agentes coincide con lo que hacen las personas. Compuerta antes de retirar un trabajo humano o de abrir la perilla.
 - **Sweet Spot** — nivel donde se maximiza el balance retorno/riesgo/inversión. En MOTOR: Nivel 4. En el portafolio: el nivel actual + 1.
+- **Taller** — el equipo con que sale cualquier sendero: una fábrica básica con personas en la línea, más la Trust Infrastructure.
+- **Techo** — hasta dónde puede llegar la autonomía de los agentes en una organización. Lo fijan quienes la gobiernan, por decisión.
 - **Trust Infrastructure** — tecnologías de confianza (tokenización, anti-prompt injection, audit trails, compliance automático) que permiten usar IA gobernada y auditable. Señal de la transición MOTOR 1→2. (Término compartido con *AgencyDomains*, donde es el eje transversal de la arquitectura.)
 - **Wingmap** — técnica de levantamiento agentivo: dos mapas vivos y conectados (proceso + flujo de información) reconstruidos desde rastros digitales, sin entrevistas.
-- **Wingworking** — metodología de colaboración humano-IA (César Obach): el humano como piloto (decisiones estratégicas, validación), el agente como wingman (ejecución táctica delegada). Señal de la transición MOTOR 2→3 y modo activo de Wingmap.
+- **Wingworking** — metodología de colaboración humano-IA (César Obach): el humano como piloto (decisiones estratégicas, validación), el agente como su **alero** (*wingman*: ejecución táctica delegada). Señal de la transición MOTOR 2→3 y modo activo de Wingmap.
 
 ---
 
-## 10 · Relación con la trilogía
+## 11 · Relación con la trilogía
 
-- ***AgencyDomains* — la arquitectura** (Libro IV del mapa, publicado en agencydomains.org): las primitivas, las capas, la Trust Infrastructure del destino. Tiene su propio manifiesto canónico para agentes; ante términos arquitectónicos (AgencyDomain, Botlet, Capability, Faceta), ese manifiesto manda.
-- ***La Empresa en Tiempo Real* — el destino** (Libro II): cómo se ve el mundo cuando la transición quedó atrás, contado en sus cuatro caras — El salto cuántico · Postchat · El Estado Mayor · La guardia.
+- ***La muerte del software como lo conocemos* — el punto de partida** (Libro I): por qué el software comprado deja de ser la respuesta, por qué el software pasa a ser el agente y qué lo vuelve adoptable — el sistema de la verdad. Tiene su propio manifiesto.
+- ***La Organización en Tiempo Real* — el destino** (Libro II): cómo se ve el mundo cuando la transición quedó atrás, contado en sus cuatro caras — El salto cuántico · Postchat · El Estado Mayor · La guardia. Es dueño de «alero».
 - ***AURA* — el camino** (este libro): dónde está parada la organización, qué trayectoria tiene por delante, en qué orden recorrerla y con qué instrumentos.
+- ***AgencyDomains* — la arquitectura** (Libro IV, publicado en agencydomains.org): las primitivas, las capas, la Trust Infrastructure del destino. Tiene su propio manifiesto canónico para agentes; ante términos arquitectónicos (AgencyDomain, Botlet, Capability, Faceta, atribuciones como primitiva), ese manifiesto manda.
 
-Regla de lectura cruzada: AURA diagnostica y prepara; AgencyDomains especifica el destino. Una organización madura en ambos ejes de AURA termina operando la arquitectura que AgencyDomains describe.
+Regla de lectura cruzada: AURA diagnostica y ordena; *La Organización en Tiempo Real* describe el destino y *AgencyDomains* especifica su arquitectura. Una organización que llega a la cumbre de La Montaña termina operando la arquitectura que *AgencyDomains* describe.

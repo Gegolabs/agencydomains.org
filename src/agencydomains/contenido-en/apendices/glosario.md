@@ -6,9 +6,9 @@
 
 ### A2A — Agent-to-Agent
 
-A name reserved for the **relation** between distinct AgencyDomains (distinct agents) — federation, open work. Communication **within** a single AgencyDomain is not "internal A2A": it is **intra-AgencyDomain coordination** between Botlers of the same agent, and when it uses this transport one says **via the `A2A` protocol** (`A2A` as the proper name of the protocol). The Layer 2 → Layer 3 interface (Cognition → Botler) does not go over `A2A` but over `MCP`.
+A name reserved for the **relation** between agents that live in distinct AgencyDomains — federation, open work. Communication **within** a single AgencyDomain is not "internal A2A": it is **intra-AgencyDomain coordination** between Botlers of the same agent, or **delegation** between agents of the same space, and when it uses this transport one says **via the `A2A` protocol** (`A2A` as the proper name of the protocol). The Layer 2 → Layer 3 interface (Cognition → Botler) does not go over `A2A` but over `MCP`.
 
-*See: Chapter 4, section "Layer 3 — Autonomy," Chapter 5 §1; entries **intra-AgencyDomain coordination**, **MCP**.*
+*See: Chapter 4, section "Layer 3 — Autonomy," Chapter 5 §1; entries **intra-AgencyDomain coordination**, **MCP**, **Remit**.*
 
 ### AgencyDomain
 
@@ -64,13 +64,21 @@ The defining distinction between Agentic and Agentive: *does the human open appl
 
 *See: Chapter 1, section "What the line separates — Agentic and Agentive in detail," Chapter 2.*
 
+### Wingman
+
+A person's agent: it works with her, receives the tasks she delegates to it, and acts on her behalf with a remit that never exceeds her own. It is a role, not a mode nor a primitive: it operates as an Assistant when she talks to it and as an Autonomous Agent when it works without her watching. It is not the **Botler**, which is the runtime without agency where its Botlets run, nor the **Assistant**, which is a mode. In Spanish, *alero* (or *alera*). The term is defined by *The Real-Time Organization*.
+
+*See: Chapter 5 §5 and §8; entries **Assistant**, **Autonomous Agent**, **Remit**.*
+
 ### Append-only log
 
 Immutable record, cryptographically chained, of every action of the agent. A central component of the Audit pillar of Trust Infrastructure. Format and canonical properties in Chapter 8, section "Append-only log format."
 
 ### Human approval
 
-Governance mechanism by which an agent operation halts and requests authorization from a human before executing. Triggered by explicit policy, by threshold, or by the agent's uncertainty. Canonical protocol in Chapter 8, section "Human approval protocol."
+Governance mechanism by which an agent operation halts and requests authorization from a human before executing. Triggered by explicit policy, by threshold, or by the agent's uncertainty. Canonical protocol in Chapter 8, section "Human approval protocol." It is the form the raising takes when whoever must authorize is a person; when the remit designates as approver the agent that delegated, the protocol is the same.
+
+*See: entry **Remit**.*
 
 ### Strategic archetype
 
@@ -100,6 +108,12 @@ Mode of the agent: reactive, responds when asked, without Botlets of its own, wi
 One of the **agent's three times** (Ch. 4). The time in which the agent interacts with users or events in real time. Layer 1 active, conversation alive, execution of Botlets that sustain operation, escalations where appropriate. The critical path — where the organization feels the agent, where the SLA matters, where the cost of error materializes. Priority regime; metrics: satisfaction, latency, resolution rate without escalation.
 
 *See: Chapter 4, section "The agent's three times."*
+
+### Remit
+
+**Ninth canonical primitive.** What an agent may decide by delegation: what it decides on its own, how far, in which cases it raises the decision, and to whom. It is set as for a post. It has an origin (whoever delegated it, person or agent), forms a chain up to whoever governs the organization — who sets its ceiling in the root policies —, is monotonic (nobody delegates more than they received: the effective remit is the intersection with that of each previous link), is revocable (whoever delegated limits or withdraws it without redeploy, reaching the whole branch), and has a person who answers before third parties. Each link renders account to whoever delegated to it. It is not a category of policies nor a level of CRUDLEX: it is the act of delegation from which those pieces take their origin. **The Agent has an agenda and a remit; the Agentlet has a charter.**
+
+*See: Chapter 5 §8; Chapter 8; entries **Delegation chain**, **CRUDLEX**, **Human approval**, **Agentlet**.*
 
 ### Audit
 
@@ -207,6 +221,12 @@ Configurable Layer 2 pattern by which the client substitutes the AgencyDomain's 
 
 ## C
 
+### Delegation chain
+
+The succession of acts of delegation from which an agent's remit comes: from whoever governs the organization to an agent, and from that agent to others. Each link declares who delegates, to whom, what scope, for how long, to whom whatever exceeds it is raised, and which person answers; the append-only log and the AI registry keep it whole. Above an agent is whoever delegated to it; at the origin of every chain, a person.
+
+*See: Chapter 5 §8; entry **Remit**.*
+
 ### Derivation chain
 
 Structural relation `documented use cases → required Botlets → required proto-Botlets from the catalog`. Each case requires zero, one, or several Botlets (some are resolved by cognition without a Botlet); each Botlet is an instance of a proto-Botlet. Required property: every conformant Botlet MUST be traceable along this chain, and the append-only log records the origin proto-Botlet of each instantiated Botlet.
@@ -285,9 +305,9 @@ Group of instances of the **same** AgencyDomain that share operational load. Dis
 
 ### proprietary codex
 
-Private catalog of proto-Botlets, Capabilities, and patterns that an implementer curates over the public reference implementation, refined by its real cases. It is one of the four membership modes of a catalog community. The runtime is common (the reference implementation); the codex is one's own — it encapsulates each implementer's competitive advantage. Canonical instance: **ucodex**, the codex of Grupo Ultra.
+Private catalog of proto-Botlets, Capabilities, and patterns that an implementer curates over the public reference implementation, refined by its real cases. It is one of the four membership modes of a catalog community. The runtime is common (the reference implementation); the codex is one's own — it encapsulates each implementer's competitive advantage. An organization that curates its own catalog — the one its forging agents feed — has a proprietary codex. Canonical instance: **ucodex**, the codex of Grupo Ultra.
 
-*See: Chapter 9; entries **Common catalog / network effects**, **proto-Botlet**, **ucodex**.*
+*See: Chapter 9; entries **Common catalog / network effects**, **proto-Botlet**, **ucodex**, **Factory**.*
 
 ### Connector
 
@@ -345,7 +365,7 @@ Quality attributes of a Botlet declared as structured properties (not as embedde
 
 ### intra-AgencyDomain coordination
 
-Communication between Botlers of the **same** AgencyDomain — runtimes of the same agent, not distinct agents. When it uses this transport one says **via the `A2A` protocol**. It must not be called "internal A2A": `A2A` (the relation) is reserved for AgencyDomain ↔ AgencyDomain. The Cognition → Botler interface (Layer 2 → Layer 3) goes over `MCP`.
+Communication within the **same** AgencyDomain: between Botlers — runtimes of the same agent — or between distinct agents of the space, when one acts within the remit the other delegated to it. When it uses this transport one says **via the `A2A` protocol**. It must not be called "internal A2A": `A2A` (the relation) is reserved for AgencyDomain ↔ AgencyDomain. The Cognition → Botler interface (Layer 2 → Layer 3) goes over `MCP`.
 
 *See: Chapter 5 §1; entries **A2A**, **MCP**, **Distributed Layer 3**.*
 
@@ -397,18 +417,6 @@ Distribution of Layer 3 (Autonomy) to devices near the physical process, to avoi
 
 *See: Chapter 6 §3.*
 
-### Online enterprise
-
-Organization with its data updated in real time, dashboards current, information accessible — but which **depends on humans** to look, interpret, and decide. The classic cycle, optimized.
-
-*See: Chapter 2, section "From the classic cycle to the continuous intelligence cycle."*
-
-### Real-time enterprise
-
-Organization that **detects, interprets, decides, and acts** continuously and autonomously, within governed frames. The agentive cycle. Product of crossing the Nadella Line.
-
-*See: Chapter 2, section "From the classic cycle to the continuous intelligence cycle."*
-
 ### Link
 
 Sequential functional layer of the AI value chain. The canonical specification defines **eleven links**:
@@ -418,6 +426,12 @@ Sequential functional layer of the AI value chain. The canonical specification d
 *See: Chapter 6 §1.*
 
 ## F
+
+### Factory
+
+An organization's agents forging, with no people on the line, the pieces they work with: each its own, in its Preparation, and the **forging agents** also for the organization's proprietary codex. It does not produce agents or applications: it produces proto-Botlets and proto-Agentlets, which the agent that adopts them makes its own. It is the refuge of systems in *AURA*'s itinerary ("The Mountain"), where it is defined. It is not the *interruption factory* of *The Real-Time Organization*, which names a channel that exposes people to a flow and leaves the filtering to them. Nor is it the "agent factories" of the operating model (Chapter 2), which name teams that produce agents.
+
+*See: Chapter 2; Chapter 5 §2; Chapter 9; entries **proprietary codex**, **proto-Botlet**, **Preparation**.*
 
 ### Facet
 
@@ -467,11 +481,11 @@ Architectural category that combines Core in Runtime + Firewall + Observability 
 
 *See: Chapter 6 §1.*
 
-### Botlet tests — minion · specialty · life
+### Digital twin of the physical world
 
-The three identity tests an artifact must pass to be declared a Botlet. **Minion**: does it execute, or is it applied? — what is applied is what a minion handles; the cases of a minion's life are its executions over time, not different assignments. **Specialty** (`RISC` versus `CISC`): one specialty per unit — N Botlets over a shared engine, not one Botlet that handles N things. **Life**: does it have a life cycle to manage — active, down, degraded, retired — or only a version? An Information Product passes all three; an assessment instrument, none — the assessor that applies it (**Daftar**), all three.
+A model that reflects in real time the state of a physical system. Canonical pattern for agents to operate over the Carbon World: the agent acts on the twin, simulates in it the effect of a decision, and the twin propagates to the physical world when it is safe. It is not *AURA*'s **digital twin of the operation** (MOTOR, level 4), which describes an organization's operation and does not simulate. Neither one names an agent.
 
-*See: Chapter 5 §2, section "The three Botlet tests".*
+*See: Chapter 6 §3.*
 
 ### Botlet generations — G1/G2/G3
 
@@ -557,7 +571,7 @@ Large language model (Claude, GPT, Gemini, Llama, etc.). Contemporary cognition 
 
 ### Let (plural: Lets)
 
-**Proper name of the genus** of the packaged pieces the Botler hosts and executes — normed vocabulary of the canon (like Botler), not one of the eight primitives. Descriptively: the packaged unit of Layer 3. Two species: the **Botlet** (non-LLM code, muscle memory) and the **Agentlet** (bounded inference, packaged routine judgment). The shared apparatus — proto-/instance pattern, catalogs, spec, manifestation, temporality, declarative quality contract, derivation chain, append-only log, operation verbs — is predicated of the genus; the differential guarantees (cost, determinism, offline, fallback), of each species. The name derives from the family's own `-let` suffix; invariant across ES/EN. Canonical runtime relation: **1 Process = 1 Botler + N Lets**.
+**Proper name of the genus** of the packaged pieces the Botler hosts and executes — normed vocabulary of the canon (like Botler), not one of the nine primitives. Descriptively: the packaged unit of Layer 3. Two species: the **Botlet** (non-LLM code, muscle memory) and the **Agentlet** (bounded inference, packaged routine judgment). The shared apparatus — proto-/instance pattern, catalogs, spec, manifestation, temporality, declarative quality contract, derivation chain, append-only log, operation verbs — is predicated of the genus; the differential guarantees (cost, determinism, offline, fallback), of each species. The name derives from the family's own `-let` suffix; invariant across ES/EN. Canonical runtime relation: **1 Process = 1 Botler + N Lets**.
 
 *See: Chapter 5 §2 and §7; entries **Botlet**, **Agentlet**, **Botler**.*
 
@@ -567,7 +581,7 @@ Conceptual threshold that separates the Agentic World from the Agentive World. D
 
 Origin of the name: Satya Nadella on the BG2 podcast (December 2024) — *"The notion that business applications exist, that's probably where they all collapse, in the agent era."*
 
-The canonical formulation is this book's; each volume of the trilogy conjugates it to its audience: in the second person in *The Real-Time Enterprise* ("do you still open applications to do your work?") and in the executive's voice in *AURA* ("do your employees still open applications to do their work?"). The three are official equivalents.
+The canonical formulation is this book's; each volume of the trilogy conjugates it to its audience: in the second person in *The Real-Time Organization* ("do you still open applications to do your work?") and in the executive's voice in *AURA* ("do your employees still open applications to do their work?"). The three are official equivalents.
 
 *See: Chapter 1.*
 
@@ -628,6 +642,18 @@ The physical world (IoT, industrial processes, machines, biological systems) as 
 Link 8 of the AI value chain: the layer that **observes, measures, and feeds back** on the behavior of an AI system in production. It provides the **operational feedback loop** that keeps reliability, cost, and quality under control. Its question: *how does it work?* — distinct from the Firewall's (*is it safe?*) and from Tools' (*what can it do?*). Without Observability, agents are black boxes; with it, operable systems. Six canonical capabilities: tracing, cost monitoring, quality evaluation, performance metrics, debugging and reproducibility, alerts and anomalies.
 
 *See: Chapter 6 §2 (the link's deep-dive).*
+
+### Online organization
+
+Organization with its data updated in real time, dashboards current, information accessible — but which **depends on people** to look, interpret, and decide. The classic cycle, optimized.
+
+*See: Chapter 2, section "From the classic cycle to the continuous intelligence cycle".*
+
+### Real-time organization
+
+Organization that **detects, interprets, decides, and acts** continuously and autonomously, within the remit those who govern it set for its agents. The agentive cycle. Product of crossing the Nadella Line. It is the destination of the series: *The Real-Time Organization* portrays it, and *AURA* calls its full form the summit.
+
+*See: Chapter 2, section "From the classic cycle to the continuous intelligence cycle"; entry **Remit**.*
 
 ## P
 
@@ -704,6 +730,12 @@ A pre-forged piece of interpretive capability that the agent, in its **Engineeri
 
 *See: Chapter 5; entries **Botlet**, **Botlet generations — G1/G2/G3**, **Derivation chain**.*
 
+### Botlet tests — minion · specialty · life
+
+The three identity tests an artifact must pass to be declared a Botlet. **Minion**: does it execute, or is it applied? — what is applied is what a minion handles; the cases of a minion's life are its executions over time, not different assignments. **Specialty** (`RISC` versus `CISC`): one specialty per unit — N Botlets over a shared engine, not one Botlet that handles N things. **Life**: does it have a life cycle to manage — active, down, degraded, retired — or only a version? An Information Product passes all three; an assessment instrument, none — the assessor that applies it (**Daftar**), all three.
+
+*See: Chapter 5 §2, section "The three Botlet tests".*
+
 ### Public (regime)
 
 AgencyDomain regime where the space is publicly accessible. Agents, Botlets, and tools are invocable from outside the perimeter. Analogous to Public Cloud.
@@ -746,9 +778,9 @@ Link 6 of the value chain: the operating environment where agents live and opera
 
 ### Quantum Leap
 
-Threshold enabled by the collapse of the cost of the analytical question: when asking the data stops being expensive, slow, or mediated by a human, the organization crosses from an **online enterprise** (data current to the day but dependent on humans to look, interpret, and decide) to a **real-time enterprise** (it detects, interprets, decides, and acts continuously and autonomously). It is not an incremental improvement of BI but a change of operating regime — the online-enterprise → real-time-enterprise frontier.
+Threshold enabled by the collapse of the cost of the analytical question: when asking the data stops being expensive, slow, or mediated by a human, the organization crosses from an **online organization** (data current to the day but dependent on humans to look, interpret, and decide) to a **real-time organization** (it detects, interprets, decides, and acts continuously and autonomously). It is not an incremental improvement of BI but a change of operating regime — the online-organization → real-time-organization frontier.
 
-*See: Chapter 2, section "From the classic cycle to the continuous intelligence cycle"; entries **Online enterprise**, **Real-time enterprise**.*
+*See: Chapter 2, section "From the classic cycle to the continuous intelligence cycle"; entries **Online organization**, **Real-time organization**.*
 
 ### Sandbox
 
@@ -786,7 +818,7 @@ Physical human habitat. The word carries corporeality: office, desk, home, city.
 
 Regime of the Botlet's manifestation. A declared attribute, two values: **discrete** (the Botlet manifests in pulses: it wakes by schedule/trigger/event, acts, rests) and **continuous** (it manifests sustained: it lives persistent). `temporality: continuous` ⟺ persistent Layer 3 life (the Botler sustains the execution as long as it lives). "Real time" is not chosen on a delivery channel (`push`) but by giving the Botlet continuous temporality, which mandates the persistent runtime. A report (snapshot) and a live dashboard are the same manifestation under different temporality → a single runtime.
 
-*See: entries **manifestation**, **Real-time enterprise**.*
+*See: entries **manifestation**, **Real-time organization**.*
 
 ### Tokenization
 
@@ -830,15 +862,9 @@ Canonical temporal frame of the agent: **Preparation** (mise en place — refine
 
 ### Trust Infrastructure
 
-Set of cross-cutting properties that allow an organization to trust that its agents operate with autonomy without losing control. Five pillars: Governance, Audit, Validation, Resilience, Transparency.
+Set of cross-cutting properties that allow an organization to trust that its agents operate with autonomy without losing control. Five pillars: Governance, Audit, Validation, Resilience, Transparency. They are not the five pillars of *AURA*'s itinerary, which name what an organization stands on.
 
 *See: Chapter 5 §4.*
-
-### Digital twin
-
-A digital twin that reflects in real time the state of a physical system. Canonical pattern for agents to operate over the Carbon World — the agent acts on the twin; the twin propagates to the physical world when it is safe.
-
-*See: Chapter 6 §3.*
 
 ## U
 

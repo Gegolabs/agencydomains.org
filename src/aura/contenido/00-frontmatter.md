@@ -1,20 +1,21 @@
 # AURA
 
-### El Camino Agentivo
+### Camino Agentivo
 
 **Autor:** César Obach-Renner
-**Editor:** GegoLabs
-**Edición:** Primera edición · Agosto 2026 · v1.1
+**Editor:** Soveria Press
+**Edición:** Segunda edición · Diciembre 2026 · v2.0
 **Licencia:** GNU Free Documentation License v1.3
 
-> **Nota sobre la versión.** Esta edición incorpora el **Anexo A · El Instrumento de
-> Diagnóstico**: las diecisiete preguntas de IRIS y MOTOR en forma aplicable, con la
-> regla para situarse y la lectura del par. Es la consecuencia práctica de la decisión
-> de diseño del libro —diagnóstico, no prescriptivo— y se publica para ser usado: por
-> una organización sobre sí misma, o por un consultor con sus clientes.
+> **Nota sobre la versión.** Esta es la segunda edición, coordinada con los otros tres
+> libros de la serie. Su Parte IV, **El Itinerario**, contiene la sexta especificación del
+> libro, **La Montaña**: el orden en que una organización levanta lo que necesita para
+> llegar a la organización en tiempo real, decidido por el dolor con que parte. AURA
+> responde cuatro preguntas — ¿dónde estoy?, ¿sobre qué terreno?, ¿qué hago primero? y
+> ¿por dónde subo? —; diagnostica y ordena, y no recomienda productos, inversiones ni plazos.
 
 **Cómo citar:**
-Obach-Renner, César. *AURA: el Camino Agentivo*. Primera edición v1.1. GegoLabs, 2026.
+Obach-Renner, César. *AURA: Camino Agentivo*. Segunda edición v2.0. Soveria Press, 2026.
 
 ## La trilogía
 
@@ -26,20 +27,15 @@ preguntas de ese tránsito — y cada uno se lee completo por sí solo:
 
 **I · La muerte del software como lo conocemos**
 ¿Por qué ahora? — **el punto de partida.** Para quien decide cómo automatizar su
-negocio: por qué el software comprado deja de ser la respuesta, qué se pierde
-cuando cada organización construye su propio sistema y qué pieza sobrevive al
-cambio — el sistema de verdad.
+negocio: por qué el software comprado deja de ser la respuesta y el software pasa a
+ser el agente, qué se pierde cuando cada organización construye su propio sistema
+y qué lo vuelve adoptable a escala — el sistema de la verdad.
 
-**II · La Empresa en Tiempo Real — Mundo Agentivo**
-¿Hacia dónde vamos? — **el destino.** Para quien quiere ver el mundo al otro
-lado de la transición: cómo se trabaja, se decide y se compite cuando la
-empresa opera en tiempo real — contado en sus cuatro caras.
+**II · La Organización en Tiempo Real — Mundo Agentivo**
+¿Hacia dónde vamos? — **el destino.** Para quien quiere ver el mundo al otro lado de la transición: cómo se trabaja, se decide y se compite cuando la organización opera en tiempo real — contado en sus cuatro caras.
 
 **III · AURA — Camino Agentivo** *(este libro)*
-¿Por dónde? — **la ruta.** Para quien tiene que hacer el cruce: líderes y
-asesores de la transformación. Sus cinco especificaciones son instrumentos
-autónomos para la era agentiva — cada una se usa por separado, sin necesidad
-del resto del libro:
+¿Por dónde? — **la ruta.** Para quien tiene que hacer el cruce: líderes y asesores de la transformación. Responde cuatro preguntas — ¿dónde estoy?, ¿sobre qué terreno?, ¿qué hago primero? y ¿por dónde subo? — con seis especificaciones que son instrumentos autónomos para la era agentiva: cada una se usa por separado, sin necesidad del resto del libro. AURA diagnostica y ordena. No recomienda productos, inversiones ni plazos.
 
 | Spec | ¿Qué es? | Usada sola, ¿qué te da? |
 |:---------|:----------------------------|:----------------------------|
@@ -47,7 +43,8 @@ del resto del libro:
 | **MOTOR** | Un modelo de madurez de automatización organizacional | Mide cuán avanzada está tu organización en automatización de procesos |
 | **Data Canon** | La evolución del modelo de gestión descentralizada de datos (Data Mesh) | Define cómo se gobiernan los datos de la organización |
 | **Wingmap** | La evolución de la gestión de procesos (BPM / *process mining*) | Reconstruye procesos y flujos de información sin entrevistas |
-| **Casos de Uso** | Un marco de portafolio, ilustrado con 100 casos de uso y 30 soluciones de valor | Prioriza por dónde empezar, según tu madurez |
+| **Casos de Uso** | Un marco de portafolio, ilustrado con 100 casos de uso y 30 soluciones de valor | Prioriza qué casos hacer primero, según tu madurez |
+| **La Montaña** | Un itinerario: cinco refugios que levantar y cinco senderos que los recorren | Ordena el recorrido según el dolor con que llega tu organización |
 
 **IV · AgencyDomains — Arquitectura Agentiva**
 ¿Cómo llegamos? — **el vehículo.** Para arquitectos, CTOs y constructores de
@@ -63,7 +60,7 @@ Los cuatro libros se escribieron en el orden inverso al de lectura, como una pil
 conocemos*, el último, quedó arriba. Por eso un libro puede citar a otro que se lee
 después: lo cita porque ya estaba escrito.
 
-Empieza por **La muerte del software como lo conocemos** si necesitas entender por qué el cambio es ahora; por **La Empresa en Tiempo Real** si necesitas convencerte — o convencer a alguien — de
+Empieza por **La muerte del software como lo conocemos** si necesitas entender por qué el cambio es ahora; por **La Organización en Tiempo Real** si necesitas convencerte — o convencer a alguien — de
 que el tránsito va en serio; por **AURA** si te toca liderarlo; por
 **AgencyDomains** si te toca construirlo; por **Vergis** si quieres verlo
 funcionando. La trilogía completa vive en <https://agencydomains.org>.

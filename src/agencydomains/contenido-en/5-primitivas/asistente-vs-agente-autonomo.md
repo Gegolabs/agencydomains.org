@@ -21,6 +21,8 @@ The distinction is **not hierarchical**. An Autonomous Agent is not an upgraded 
 
 The umbrella term **Agent** covers a third member beyond these two modes: the **Agentlet** — the packaged agent of bounded charter, living as a catalog unit in Layer 3 alongside the Botlet. It is not a third mode on the same axis — the modes describe how the full agent operates; the Agentlet is a piece the full agent engenders and maintains. Its formalization, and the border that separates it from the Autonomous Agent, live in §7 of this chapter.
 
+Neither mode is the **wingman** — a person's agent; *The Real-Time Organization* gives it that name —. The wingman is a role, not a mode nor a primitive: it is an inhabitant agent that acts on behalf of a person, with a remit she delegates to it and that never exceeds her own (§8). It operates in both modes: as an Assistant when she talks to it, as an Autonomous Agent when it works without her watching. Nor is it the Botler, which is the runtime without agency where its Botlets run.
+
 ### Why does the distinction matter?
 
 Three concrete operational reasons justify the attention this section devotes to the distinction.
@@ -52,7 +54,7 @@ What is characteristic of the Assistant is that it **does not operate when the h
 
 #### The Autonomous Agent
 
-The Autonomous Agent's flow is continuous and proactive. The agent lives in the background. It detects stimuli from the environment — changes in data, alerts, events. When a stimulus triggers a response, it applies the relevant Botlets. If the Botlet executes successfully, the operation ends. If the Botlet fails or the case is new, the agent invokes cognition to resolve it. It executes the corresponding action — it invokes a Layer 4 tool. It records everything in the append-only log. If the operation crosses impact thresholds defined by policy, it escalates to the human. It returns to waiting for the next stimulus.
+The Autonomous Agent's flow is continuous and proactive. The agent lives in the background. It detects stimuli from the environment — changes in data, alerts, events. When a stimulus triggers a response, it applies the relevant Botlets. If the Botlet executes successfully, the operation ends. If the Botlet fails or the case is new, the agent invokes cognition to resolve it. It executes the corresponding action — it invokes a Layer 4 tool. It records everything in the append-only log. If the operation exceeds its remit or crosses impact thresholds defined by policy, it raises it to whoever delegated to it. It returns to waiting for the next stimulus.
 
 What is characteristic of the Autonomous Agent is that it **lives persistently**. Its life is independent of any human session. The agent operates while the organization operates, not only when someone speaks to it. This demands supporting infrastructure — state persistence, continuous monitoring, active governance — but it produces operational capacity the Assistant cannot deliver.
 
@@ -92,7 +94,7 @@ In the **early stages**, typically ninety percent of agentive work operates in A
 
 > *The Nadella Line separates the world where Assistants dominate from the world where Autonomous Agents dominate.*
 
-This progression is what Chapter 2 described as the transition from the **online enterprise** to the **real-time enterprise**. An organization that lives with ninety percent Assistants is an online enterprise — humans assisted by AI that wait to be invoked. An organization that lives with seventy percent Autonomous Agents is a real-time enterprise — systems that operate autonomously with humans governing the whole.
+This progression is what Chapter 2 described as the transition from the **online organization** to the **real-time organization**. An organization that lives with ninety percent Assistants is an online organization — people assisted by AI who wait to be invoked. An organization that lives with seventy percent Autonomous Agents is a real-time organization — systems that operate autonomously, each within the remit set for it by those who govern the whole. The proportions describe what the field observes, not a ceiling: how much an Autonomous Agent may decide is set by its remit (§8), and an organization can delegate all the authority that consists in deciding and operating.
 
 ### How to identify the right mode?
 

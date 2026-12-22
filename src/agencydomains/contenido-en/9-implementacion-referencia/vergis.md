@@ -42,7 +42,7 @@ Four labels of **three distinct natures** intervene in the reference implementat
 
 The type / proper-name distinction:
 
-- **Botler** is a **type** — a canonical construct of the Botlet spec (not one of the eight primitives, but normed vocabulary of the canon). Any conformant Layer 3 runtime *is a* Botler. It is not a proper name; the Botler that Vergis packages is "the Botler" generic, with no instance name.
+- **Botler** is a **type** — a canonical construct of the Botlet spec (not one of the nine primitives, but normed vocabulary of the canon). Any conformant Layer 3 runtime *is a* Botler. It is not a proper name; the Botler that Vergis packages is "the Botler" generic, with no instance name.
 - **Vergis**, **Mira**, and **Daftar** are **proper names** of specific instances — they live in the same drawer as Soveria, Agentia, or ultraPRO. Vergis names *this* platform; Mira names *this* catalog proto-Botlet; Daftar, the second one.
 
 By category, Vergis is a **Meta-Cognitive Platform**: it does not perform object-level cognition — that is Layer 2 — but rather **administers the economics of cognition**. It decides when the agent runs on pre-forged muscle (G1) and when it invokes fresh cognition (fallback), manages the `95/4/1` cycle, junior→senior maturation, and the crystallization of experience into reusable structure. That is metacognition in the precise sense: monitoring and control of cognitive processes.
@@ -116,7 +116,7 @@ This coexistence is what makes the ecosystem sustainable. The common base keeps 
 
 ## Conformance
 
-A system that intends to present itself as a **conformant reference implementation** of AgencyDomains — not merely as a conformant AgencyDomain (§5) — satisfies, in addition to the spec's `MUST`s, the following requirements. IETF convention: `MUST` mandatory, `SHOULD` strongly recommended, `MAY` optional.
+A system that intends to present itself as a **conformant reference implementation** of AgencyDomains — not merely as a conformant AgencyDomain (§5) — satisfies, in addition to the spec's `MUST`s, the following requirements. IETF convention: `MUST` mandatory, `SHOULD` strongly recommended, `MAY` optional. This specification does not state which requirements of Remit (Chapter 5 §8) Vergis meets today; that conformance is stated once it is verified in its code.
 
 | Requirement | Level |
 |---|---|

@@ -40,7 +40,7 @@ La segunda dirección de la regla describe además una **trayectoria natural**: 
 | **Offline** | Senior operable offline confiablemente | Solo con modelo edge-resident, declarado en el spec |
 | **Fallback** | La cognición ejecuta manualmente | Escala a la Cognición plena |
 
-Lo que la tabla **no** contiene es tan importante como lo que contiene: proto-/instancia, catálogos, spec, manifestación, temporalidad, contrato de calidad, cadena de derivación, log, verbos de operación, hospedaje por el Botler, génesis por el agente — todo eso es idéntico, porque se predica del género y no de la especie. La spec llama al género por su nombre propio: los **Lets** — el Botler hospeda Lets; el Botlet y el Agentlet son sus dos especies. El nombre deriva de la morfología de la propia familia y es, como Botler, vocabulario normado del canon — no una novena primitiva. La relación canónica del runtime se enuncia en su forma general — **1 Proceso = 1 Botler + N Lets** — y cada contexto la instancia a la especie que corresponda.
+Lo que la tabla **no** contiene es tan importante como lo que contiene: proto-/instancia, catálogos, spec, manifestación, temporalidad, contrato de calidad, cadena de derivación, log, verbos de operación, hospedaje por el Botler, génesis por el agente — todo eso es idéntico, porque se predica del género y no de la especie. La spec llama al género por su nombre propio: los **Lets** — el Botler hospeda Lets; el Botlet y el Agentlet son sus dos especies. El nombre deriva de la morfología de la propia familia y es, como Botler, vocabulario normado del canon — no una primitiva. La relación canónica del runtime se enuncia en su forma general — **1 Proceso = 1 Botler + N Lets** — y cada contexto la instancia a la especie que corresponda.
 
 ### Agentlet vs Agente — agenda vs charter
 
@@ -55,7 +55,7 @@ La frontera cabe en una línea: **el Agente tiene agenda; el Agentlet tiene char
 | **Agenda** | Persigue objetivos; decide qué hacer y cuándo | Charter fijo declarado en el spec |
 | **Cognición** | Plena: bindings propios, árbol completo de Capabilities, multi-LLM | Acotada: modelo dimensionado, Capabilities que el spec declara |
 | **Engendra** | Genera y regenera Botlets y Agentlets | No engendra nada; es mantenido |
-| **Fallback** | *Es* el fallback — encima de él solo está el humano | Escala a la Cognición vía el Botler |
+| **Fallback** | *Es* el fallback — encima de él, quien le delegó; en el origen de la cadena, una persona | Escala a la Cognición vía el Botler |
 | **Gobernanza** | Ejerce los cinco pilares de Trust Infrastructure (MUST) | Gobernado por los puntos de control del handle del Botler |
 
 El **test de frontera** protege la categoría de desangrarse hacia arriba. Tres preguntas; cualquier respuesta del lado de la autonomía significa que la pieza es un Agente, no un Agentlet:
@@ -163,9 +163,3 @@ Los **modelos edge para juicio acotado** son la primera. La viabilidad del Agent
 La **calibración de confianza** es la segunda. El escalamiento del Agentlet a la Cognición plena depende de que el propio Agentlet estime cuándo su veredicto no alcanza el umbral — un problema de calibración estadística abierto. Mientras madura, las implementaciones conservadoras compensan con umbrales bajos: escalar de más cuesta tokens; escalar de menos cuesta confianza.
 
 La **cristalización asistida** es la tercera. La detección automática de núcleos deterministas dentro de charters de Agentlet — la trayectoria Agentlet → Botlet de la regla de contrabando — es hoy juicio de la cognición en su tiempo de Preparación. Su formalización como mecanismo de Pattern Recognition inverso (detectar lo que *dejó* de necesitar juicio) es trabajo abierto.
-
----
-
-Con el Agentlet cierra el elenco de construcciones formales de este capítulo — **ocho primitivas canónicas**: AgencyDomain, Botlet, proto-Botlet, Agentlet, Capability, Trust Infrastructure, la distinción Asistente vs Agente Autónomo y la Faceta. Quien haya seguido los Capítulos 4 y 5 tiene en mano el vocabulario constructivo completo con el que la categoría agentiva puede ser razonada y construida — desde el espacio computacional que lo contiene todo hasta la escalera de tres peldaños por la que el trabajo encuentra su costo natural.
-
-El Capítulo 6 desplaza la mirada del sistema individual al mercado. Permite a quien construye o invierte responder con disciplina la pregunta de dónde compite cada actor — propio o ajeno — y por qué un mismo eslabón de la cadena puede ser zona muy disputada o territorio aún abierto.

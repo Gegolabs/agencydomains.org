@@ -1,5 +1,5 @@
 #!/bin/bash
-# Ensambla el libro La Empresa en Tiempo Real según _build/manifest.txt → _dist/EmpresaTiempoReal-vX.Y.md
+# Ensambla el libro La Organización en Tiempo Real según _build/manifest.txt → _dist/OrganizacionTiempoReal-vX.Y.md
 #
 # Sintaxis del manifest (una entrada por línea):
 #   ruta/al/archivo.md                  inclusión directa
@@ -19,7 +19,7 @@ cd "$LIBRO_DIR"
 MANIFEST="${1:-manifest.txt}"
 SUFIJO="${2:-}"
 VERSION=$(grep -m1 -oE "^## v[0-9]+\.[0-9]+(\.[0-9]+)?" CHANGELOG.md | cut -d" " -f2)
-OUT="_dist/EmpresaTiempoReal${SUFIJO}-${VERSION}.md"
+OUT="_dist/OrganizacionTiempoReal${SUFIJO}-${VERSION}.md"
 mkdir -p _dist
 : > "$OUT"
 while IFS= read -r line; do

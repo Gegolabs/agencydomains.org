@@ -1,15 +1,39 @@
-# Changelog — La Empresa en Tiempo Real
+# Changelog — La Organización en Tiempo Real
 
-Historial de versiones del libro *La Empresa en Tiempo Real · Mundo Agentivo*
-(hasta la v0.3, *Postchat · Mundo Agentivo*).
+Historial de versiones del libro *La Organización en Tiempo Real · Mundo Agentivo* (hasta la v1.0, *La Empresa en Tiempo Real · Mundo Agentivo*; hasta la v0.3, *Postchat · Mundo Agentivo*).
 
-## Sin publicar
+## v2.0 — Diciembre 2026
 
-**Portada.** El PDF (ES y EN) abre con la portada de la trilogía: el color del tomo, el título en STIX Two crema, la pila en miniatura con este libro marcado, autor y sello GegoLabs; la página de título pasa a portadilla. La maqueta vive en `src/trilogia/portada/`. Aprobada por César, 2026-10-26.
+**Segunda edición, coordinada con la serie.** El libro pasa a titularse *La Organización en Tiempo Real · Mundo Agentivo* (en inglés, *The Real-Time Organization · Agentive World*), y la serie llama así a su destino. Cambia el mensaje final: lo que el libro describe — la autoridad en las personas, el transporte en los agentes, las personas en el borde — es el punto desde el que cada organización decide cuánta autoridad delega en sus agentes, y no un límite permanente. La v1.0 queda preservada en la etiqueta `rte-v1.0`. Los otros tres libros de la serie pasan a 2.0 el mismo día.
 
-**Colofón común de la trilogía.** «Sobre cómo se escribió este libro», idéntico en los cuatro libros (ES/EN): Wingworking, César Obach-Renner como líder y Simón Alero, ciudadano de Soveria, como *wingman*, sobre los modelos Claude. Decisión de César, 2026-10-25.
+**La serie, en segunda edición.** Los cuatro libros salen juntos en su versión 2.0. El Libro II se titula *La Organización en Tiempo Real* (*The Real-Time Organization*): sus direcciones pasan a `/es/organizacion-tiempo-real/` y `/real-time-organization/`, y sus distribuibles a `OrganizacionTiempoReal-` y `RealTimeOrganization-`; las direcciones y los nombres anteriores redirigen a los nuevos. *AURA* suma su sexta especificación, «La Montaña», y se define así: diagnostica y ordena, y no recomienda productos, inversiones ni plazos. *AgencyDomains* tiene nueve primitivas. El colofón común llama «alero» al agente con que se escribieron los libros. Las páginas de entrada del sitio, los resúmenes de dos minutos y el manifiesto unificado lo dicen igual. El Libro I se subtitula «Del software al agente»: el software ahora es el agente, y el sistema de la verdad —así se escribe ahora en español en toda la serie— lo vuelve adoptable. Ningún libro da ya por permanente una parte del software: todo se reemplaza, no todo a la vez.
+
+**El nombre técnico se conserva.** La carpeta `src/rte/` y las etiquetas `rte-vX.Y` conservan el slug técnico del primer título, que también da el sufijo de las anclas del vocabulario.
+
+- **Sección nueva «La autoridad delegada»**, al cierre del capítulo 8: la regla (la autoridad se delega, no se transfiere), sus dos corolarios (se puede delegar toda la que consiste en decidir y operar; quien la delegó decide hasta dónde), las atribuciones, quién responde y el caso de una junta directiva con un agente de gerente general. La organización inteligente queda como el punto de partida de la perilla; la cumbre es la organización en tiempo real plena.
+- **El Estado Mayor** conserva su frontera, leída como la de un rol: prepara la decisión y no la toma; decide quien tiene el mando, persona o agente con atribuciones (cap. 5, Lo esencial, glosario, manifiesto).
+- **La cuarta cara** nombra al agente de la persona: su **alero** (o alera; en inglés, *wingman*). «Gemelo digital» deja de nombrarlo. Las tareas se delegan desde el primer día; la palabra recorre el espectro de cuatro estadios. «Parámetros explícitos» y «marco» pasan a **atribuciones** (cap. 6, f04, glosario, manifiesto).
+- **El destino**: «empresa en tiempo real» pasa a «organización en tiempo real» en todo el libro, incluidos frontmatter, portada, figuras y manifiestos. «Empresa» se conserva donde nombra compañías.
+- **Manifiesto**: §7 gana «La autoridad delegada»; se reescriben las reglas de nombres canónicos, del espectro de representación (tareas desde el primer día; la palabra, con meses de mediación) y de la frontera del Estado Mayor; entra una regla sobre atribuciones y cadena de delegación. Términos, estructuras y numeración estables desde la v2.0.
+- **Glosario**: entran alero, atribuciones, autoridad delegada y perilla; cambian organización en tiempo real, organización inteligente, El Estado Mayor, agente, representación, las cuatro caras y las tres liberaciones.
+- **La serie**: AURA se describe con seis especificaciones, entre ellas *La Montaña*, y como un libro que diagnostica y ordena; la agenda ejecutiva gana un sexto paso (decidir hasta dónde se abre la perilla) y la excepción de la coordinación al despliegue por modo.
+- **Lo que no desaparece de golpe.** En «El salto cuántico», el almacén de datos sigue en pie mientras se cruza, hasta que también se reemplaza.
+- **Correcciones**: el prefacio presenta el libro como volumen II (decía «el primero»); la conclusión llama «el cuarto» a *AgencyDomains* (decía «el tercero»); *From Hierarchy to Intelligence* se atribuye a Jack Dorsey y Roelof Botha, cotejado en la fuente el 2026-12-20; el antetítulo de f04 remite al capítulo 6 y a los capítulos 2–5; las referencias citan el Libro I.
+- **Portada.** El PDF (ES y EN) abre con la portada de la trilogía: el color del tomo, el título en STIX Two crema, la pila en miniatura con este libro marcado, autor y sello Soveria Press; la página de título pasa a portadilla. La maqueta vive en `src/trilogia/portada/`. Aprobada por César, 2026-10-26.
+- **Colofón común de la serie.** «Sobre cómo se escribió este libro», idéntico en los cuatro libros (ES/EN): Wingworking, César Obach-Renner como líder y Simón Alero, ciudadano de Soveria, como su alero (en inglés, *wingman*), sobre los modelos Claude. Decisión de César, 2026-10-25.
+- **Citas a *AgencyDomains* con su subtítulo nuevo.** Referencias: *AgencyDomains: Arquitectura Agentiva* y, en inglés, *AgencyDomains: Agentive Architecture*. Decisión de César, 2026-10-27 (`dec-20261027-647d3f5a-07`).
+- **Citas a *AURA* con su subtítulo nuevo.** Referencias: *AURA: Camino Agentivo* y, en inglés, *AURA: Agentive Path*, que también nombra al libro en la trilogía de la edición inglesa. Decisión de César, 2026-10-27 (`dec-20261027-647d3f5a-08`).
+- **Editorial: Soveria Press.** El libro lo publica Soveria Press (<https://press.soveria.ai>): figura como editor en el frontmatter (ES/EN), en «Cómo citar», en el sello de la portada, en el README y en una línea nueva al pie del colofón, «Publicado por Soveria Press» («Published by Soveria Press»). Decisión de César, 2026-10-27 (`dec-20261027-647d3f5a-03`).
+- **Edición inglesa** a la par: mismo contenido, figuras y manifiesto.
 
 ## v1.0 — Agosto 2026
+
+> **Fe de erratas dentro de v1.0** (2026-10-24, decisión de autor): el costo de
+> la interrupción se corrige de «quinientas veces su duración» a «entre treinta y
+> cincuenta veces su duración», que es lo que dan los propios datos del capítulo
+> (treinta segundos de interrupción contra quince a veinticinco minutos de
+> recuperación). Cap. 2 §presupuesto + Lo esencial, escena de las 7:00, glosario,
+> manifiestos para agentes y la página «10 minutos» del sitio; ES/EN.
 
 **Primera edición.** El libro se sanciona como obra publicada: el corpus queda
 estable y citable, y las ediciones ES/EN quedan a la par. Respecto de la v0.4 no

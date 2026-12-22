@@ -2,7 +2,7 @@
 
 *En la película: Elena apagó el modo agentivo con un gesto, compró zapatos a la antigua durante dieciocho minutos, y volvió. Nadie le quitó nada nunca — y por eso mismo nunca quiso volver atrás. Este capítulo explica por qué esa reversibilidad no es una cortesía: es la estrategia entera.*
 
-Un paradigma superior que no se puede adoptar es una curiosidad académica. Las cuatro caras ya están sobre la mesa; este capítulo trata la pregunta gerencial que las vuelve alcanzables: ¿cómo llega una organización real — con su gente real y su apego real a las herramientas — del canal a la empresa en tiempo real sin un motín?
+Un paradigma superior que no se puede adoptar es una curiosidad académica. Las cuatro caras ya están sobre la mesa; este capítulo trata la pregunta gerencial que las vuelve alcanzables: ¿cómo llega una organización real — con su gente real y su apego real a las herramientas — del canal a la organización en tiempo real sin un motín?
 
 ## No vendas quitando
 
@@ -50,6 +50,6 @@ Queda la última pregunta del libro: qué le ocurre a la jerarquía — el inven
 > **Lo esencial**
 >
 > - No vendas quitando: no se elimina el chat — se le quitan las razones de uso.
-> - La puerta es un modo opcional y reversible — el modo agentivo; la unidad de adopción es un usuario, no la empresa.
+> - La puerta es un modo opcional y reversible — el modo agentivo; la unidad de adopción es un usuario, no la organización.
 > - El modo es también el test honesto: si nadie lo activa dos veces, la idea muere barata.
 > - Cuatro escalones no saltables; los riesgos se gestionan con transparencia radical y redundancia permanente.

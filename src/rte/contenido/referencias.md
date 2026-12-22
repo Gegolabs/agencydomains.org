@@ -17,7 +17,7 @@ Los "M&Ms" (Managers y Meetings) y las "reglas de biblioteca" son conceptos de F
 
 **Sobre la jerarquía como protocolo de información:**
 
-- Dorsey, Jack. *From Hierarchy to Intelligence*. Block, 31 de marzo de 2026. <https://block.xyz/inside/from-hierarchy-to-intelligence>
+- Dorsey, Jack y Botha, Roelof. *From Hierarchy to Intelligence*. Block, 31 de marzo de 2026. <https://block.xyz/inside/from-hierarchy-to-intelligence>
 - La historia del organigrama de Daniel McCallum (Erie Railroad, ca. 1855) está documentada en la historiografía de la administración; ver p. ej. Chandler, Alfred D. *The Visible Hand: The Managerial Revolution in American Business*. Harvard University Press, 1977.
 
 **Sobre el costo de los cambios de contexto:**
@@ -26,5 +26,6 @@ Los "M&Ms" (Managers y Meetings) y las "reglas de biblioteca" son conceptos de F
 
 **De la trilogía del Mundo Agentivo:**
 
-- Obach-Renner, César. *AgencyDomains: arquitectura del Mundo Agentivo*. GegoLabs, 2026. <https://agencydomains.org/es/agencydomains/> — la arquitectura formal: la Línea Nadella, las cuatro capas, las primitivas, la Trust Infrastructure.
-- Obach-Renner, César. *AURA: el Camino Agentivo*. GegoLabs, 2026. <https://agencydomains.org/es/aura/> — el camino: los modelos de madurez IRIS y MOTOR, Data Canon, Wingmap y el portafolio de casos de uso.
+- Obach-Renner, César. *La muerte del software como lo conocemos*. Soveria Press, 2026. <https://agencydomains.org/es/muerte-del-software/> — el punto de partida: por qué el software comprado deja de ser la respuesta, y el sistema de la verdad.
+- Obach-Renner, César. *AgencyDomains: Arquitectura Agentiva*. Soveria Press, 2026. <https://agencydomains.org/es/agencydomains/> — la arquitectura formal: la Línea Nadella, las cuatro capas, las primitivas, la Trust Infrastructure.
+- Obach-Renner, César. *AURA: Camino Agentivo*. Soveria Press, 2026. <https://agencydomains.org/es/aura/> — el camino, que diagnostica y ordena: los modelos de madurez IRIS y MOTOR, Data Canon, Wingmap, el portafolio de casos de uso y *La Montaña*, el itinerario.

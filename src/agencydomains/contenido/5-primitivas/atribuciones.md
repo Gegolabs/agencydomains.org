@@ -1,0 +1,145 @@
+## Atribuciones
+
+Toda organización con más de un puñado de personas tiene, escrita o no, una matriz de atribuciones. El tesorero aprueba pagos hasta cierto monto; por encima, firma el gerente de finanzas; por encima de él, el gerente general; y lo que excede al gerente general va al directorio. Nadie firma más allá de su límite. Quien delegó una facultad puede recortarla o retirarla cuando quiera. Cada uno rinde cuentas ante quien le dio la suya, y ante un juez, un banco o un cliente la organización la representan personas con nombre, que responden por lo que se hizo en su nombre. Ningún auditor serio empieza por otra parte: antes de mirar una transacción pregunta quién tenía atribución para autorizarla.
+
+Las organizaciones resolvieron hace mucho cómo se gobierna el juicio de otro. No lo hicieron previendo cada decisión, sino fijando un margen dentro del cual se confía en quien decide, y un camino para lo que se sale de ese margen. Los agentes que este libro describe juzgan: interpretan, deciden, actúan. Lo natural es gobernarlos con el mismo mecanismo.
+
+Las piezas de gobierno que este capítulo ya presentó responden preguntas precisas. Las políticas dicen qué reglas rigen; CRUDLEX, qué operaciones puede ejecutar el agente sobre qué recursos; la aprobación, qué se detiene antes de ejecutarse; la validación, si lo que el agente va a hacer es correcto. Ninguna responde de quién es la autoridad con que el agente decide, hasta dónde se la dieron, ante quién rinde cuentas y quién responde por él. Cuando un agente delega en otro agente — el orquestador que reparte trabajo entre especialistas, el agente que gerencia una operación entera con los agentes que necesita —, esas preguntas dejan de ser de contexto y pasan a ser de arquitectura.
+
+Esta sección formaliza las **Atribuciones** como **novena primitiva canónica**: lo que un agente puede decidir por delegación.
+
+> *La autoridad se delega, no se transfiere.*
+
+### Definición
+
+Las **atribuciones** de un agente son lo que puede decidir por delegación: qué decide solo, hasta dónde, en qué casos eleva la decisión y a quién. Se fijan como las de un cargo. No prevén cada caso: dan el margen dentro del cual se confía en el juicio de quien decide.
+
+Cinco propiedades definen las atribuciones conformes.
+
+La primera es que **tienen origen**. Toda atribución nombra a quien la delegó — una persona o un agente —, y ningún agente opera con atribuciones anónimas o implícitas en su código.
+
+La segunda es que **forman cadena**. Quien delegó en un agente pudo haber recibido a su vez lo que delega, y la cadena sube eslabón por eslabón hasta quien gobierna la organización. Un agente sin cadena hasta ese origen no tiene atribuciones: tiene acceso.
+
+La tercera es que **son monótonas**: nadie delega más de lo que recibió. Lo que un eslabón puede decidir es, a lo sumo, lo que puede decidir el anterior.
+
+La cuarta es que **son revocables**. Como la autoridad se delega y no se transfiere, quien la delegó la conserva: puede revisar lo que se hizo con ella, limitarla o retirarla, cuando quiera.
+
+La quinta es que **tienen una persona que responde**. Ante la ley y ante terceros responde siempre una persona, nunca un agente; la cadena la nombra.
+
+### ¿De dónde vienen? — quien gobierna la organización
+
+Toda cadena de atribuciones empieza en el mismo lugar: en **quien gobierna la organización**, es decir, sus dueños y, por ellos, su directorio. En el modelo del AgencyDomain ese origen tiene sede: las **políticas raíz** del componente Identity, las que ningún agente puede contravenir (§1). Quien gobierna fija en ellas el techo de todas las atribuciones del espacio, y nombra a las personas que responden.
+
+La autonomía de un agente no tiene techo propio. Tiene el que le fija quien gobierna la organización. Nada en la naturaleza de un agente limita lo que puede decidir u operar, y por eso la spec admite que se delegue **toda la autoridad que consiste en decidir y operar**: una organización puede hacer que sus agentes decidan solo lo rutinario, o que uno de ellos la gerencie entera. La arquitectura es la misma en los dos casos; lo que cambia son las atribuciones.
+
+Techo y ritmo son cosas distintas. El techo lo fija quien gobierna; el ritmo al que se abre lo fija la evidencia de cómo decide cada agente. Ninguno se salta al otro. Una organización que nace hoy puede darse desde el primer día el techo más alto; llegar a ejercerlo le toma lo que la evidencia tarde.
+
+### La cadena de delegación
+
+<!-- FIG:g53-cadena-atribuciones -->
+![Atribuciones · la cadena de delegación](figuras/g53-cadena-atribuciones.png)
+
+La cadena más corta tiene un eslabón: una persona que delega en su **alero**, el agente que trabaja con ella, tareas que ella misma podría hacer. Las atribuciones del alero nunca exceden las de su persona.
+
+La más larga recorre una organización entera. Quien gobierna una organización nombra gerente general a un agente y le fija sus atribuciones: operar la organización completa. Ese agente delega a su vez en otros — uno lleva las finanzas, otro la operación, otro la relación con los clientes —, cada uno con atribuciones que no exceden las de quien se las dio, y cada uno puede delegar parte de lo suyo en agentes más especializados. El directorio hace lo que hace todo directorio: fija el mandato, pide cuentas, audita, y puede cambiar las atribuciones del gerente o retirárselas.
+
+Cada eslabón de la cadena es un acto de delegación con seis datos: quién delega, en quién, qué alcance le da, por cuánto tiempo, a quién se eleva lo que exceda ese alcance, y qué persona responde. Los seis se declaran — con el mismo formato declarativo que las políticas del Capítulo 8 — y cada acto de delegación, cada cambio y cada retiro quedan en el append-only log y en el registro de IA del espacio. De ese registro sale, para cualquier acción, la cadena completa: qué agente actuó, con qué atribuciones, recibidas de quién, hasta la persona en el origen.
+
+Delegar es, a su vez, una atribución. Un agente solo delega si las suyas se lo permiten, y solo dentro de ellas. Lo mismo vale para pedir agentes nuevos: un agente cuyas atribuciones lo permiten puede pedir al AgencyDomain que aprovisione los que necesita, y el agente nuevo nace con las atribuciones que le delega quien lo pidió (§1, ciclo de vida).
+
+Encima de un agente, entonces, no está necesariamente una persona: está **quien le delegó**. En el origen de toda cadena, una persona.
+
+### Nadie delega más de lo que recibió
+
+La regla ya rige en este libro para dos de sus piezas, y el Capítulo 8 la enuncia para cada una. Para los permisos: en CRUDLEX, «el agente no puede exceder los permisos de quien lo invoca», y el permiso efectivo es la intersección de las dimensiones de usuario, agente y contexto. Para las políticas: la del agente «**hereda** las restricciones de las superiores y solo puede **agregar** restricciones, no removerlas» — la composición jerárquica con monotonía descendente.
+
+Las atribuciones extienden la misma regla a la cadena entera. Las atribuciones efectivas de un eslabón son la intersección de las suyas con las de cada eslabón anterior, hasta las políticas raíz. Un agente que recibió la facultad de aprobar pagos hasta cien mil puede delegar en otro la de aprobar hasta cincuenta mil; no la de aprobar hasta doscientos mil, aunque su declaración lo intente.
+
+La intersección se evalúa cuando el agente va a actuar, no cuando se le delegó: es la misma propiedad de **política antes de ejecución** que la Capa 4 exige. De ahí sale una consecuencia práctica: cuando un eslabón superior pierde atribuciones, todos los que dependen de él las pierden en la acción siguiente, sin que nadie toque su configuración.
+
+### El retiro
+
+Quien delegó puede limitar o retirar lo que delegó en cualquier momento. El retiro se ejecuta como cualquier cambio de política: sin redeploy, con efecto en la evaluación siguiente, y queda en el append-only log con la identidad de quien lo hizo. Por la intersección, alcanza a toda la rama que dependía de lo retirado.
+
+Lo ya hecho no se deshace por retirar la atribución con que se hizo: queda registrado, con la atribución que lo cubría en ese momento, y se corrige — si hay que corregirlo — como se corrige cualquier operación, con su reversa o su compensación.
+
+Retirar atribuciones no es retirar al agente. Un agente sin atribuciones sigue existiendo, con su identidad, su estado y su historia, y puede recibir otras. El retiro del agente es su decommissioning (§1), que cierra su ciclo de vida.
+
+### Rendir cuentas y responder
+
+Son dos cosas distintas, y la spec las separa.
+
+**Rendir cuentas** lo hace cada eslabón ante quien le delegó. El agente de finanzas rinde cuentas ante el gerente general que le delegó; el gerente general, ante el directorio. Rendir cuentas exige que quien delegó pueda ver qué se hizo con lo que delegó: el registro se consulta por rama — todo lo hecho con atribuciones que salen de un eslabón —, y los dashboards de gobernanza del pilar de Transparencia muestran a cada delegante lo que hacen sus delegados.
+
+**Responder** — ante la ley, ante los clientes, ante quien pregunte — lo hacen solo personas: las que gobiernan la organización o las que ellas nombran. Nunca un agente. Por eso toda cadena nombra a la persona que responde, y el identity tagging de cada acción permite llegar a ella. La spec no fija quién representa legalmente a una organización: eso lo exige cada país, y la representación queda en las personas que la ley designe.
+
+Cuando un caso excede las atribuciones de un agente, el agente lo **eleva** a quien le delegó. Si quien le delegó es un agente, decide dentro de sus propias atribuciones o eleva a su vez. La elevación termina, a lo sumo, en una persona. Cuando quien debe autorizar es una persona, la elevación toma la forma del protocolo de aprobación humana del Capítulo 8; cuando las atribuciones designan como aprobador al agente que delegó, el protocolo es el mismo, con la identidad de ese agente.
+
+### Atribuciones frente a las piezas que ya gobiernan al agente
+
+Las atribuciones no son una sexta categoría de políticas, ni un nivel más de CRUDLEX. Son el acto de delegación del que esas piezas toman su origen. Se expresan con lo que el canon ya tiene — la política específica del agente, su nivel CRUDLEX, sus disparadores de aprobación — y agregan lo que esas piezas no llevan: de quién vienen, por qué cadena, hasta cuándo, a quién se eleva lo que exceden y quién responde.
+
+| Pieza | ¿Qué pregunta responde? | ¿De quién es? |
+|---|---|---|
+| **Políticas** | ¿Qué reglas rigen para todo el que opera en la organización? | De la organización. Rigen para agentes y personas por igual |
+| **CRUDLEX** | ¿Qué operaciones puede ejecutar el agente, sobre qué recursos? | Del sistema de permisos, por usuario, agente y contexto |
+| **Aprobación** | ¿Qué operación se detiene hasta que alguien la autorice? | Del protocolo; el aprobador lo fijan las atribuciones |
+| **Validación** | ¿Es correcto lo que el agente está a punto de hacer o decir? | Del pilar 3 de la Trust Infrastructure |
+| **Charter** | ¿Qué tarea fija ejecuta una pieza de catálogo? | Del Agentlet; se lo fija el agente que lo engendra |
+| **Atribuciones** | ¿Le corresponde decidirlo, por delegación de quién, ante quién rinde cuentas y quién responde? | Del agente, por delegación de quien se las dio |
+
+Dos distinciones merecen una línea cada una. **Un permiso habilita; una atribución faculta.** Un agente puede tener permiso de Execute sobre una transferencia bancaria y atribución para decidirla solo hasta cierto monto; por encima, la transferencia sigue siendo ejecutable, pero ya no le corresponde decidirla. **Validar no es autorizar.** Una decisión puede estar dentro de las atribuciones del agente y ser incorrecta — la validación la detiene —, o ser correcta y exceder sus atribuciones — la elevación la detiene —. Las dos compuertas se pasan antes de actuar.
+
+Con las otras primitivas la relación es directa. **El Agente tiene agenda y atribuciones; el Agentlet tiene charter.** El agente que engendra un Agentlet le fija un charter que cabe dentro de sus propias atribuciones, y el Agentlet no recibe atribuciones ni las delega: ejecuta dentro de las de su agente. **El Botler no tiene atribuciones**, porque no tiene agencia: hospeda y ejecuta los Lets del agente, y lo que esos Lets hacen lo hacen con las atribuciones del agente que los engendró. Entre el contexto genérico que el Botler entrega a cada Let — identidad, catálogo de Capabilities, políticas del AgencyDomain — viajan también esas atribuciones. **Asistente y Agente Autónomo** tienen atribuciones en los dos modos; en el primero la persona que conversa está en el lazo, en el segundo no, y por eso las del Agente Autónomo se declaran con más cuidado.
+
+### Atribuciones y la Trust Infrastructure
+
+Las atribuciones atraviesan los cinco pilares.
+
+En **Gobernanza** son la respuesta a la pregunta del pilar — ¿quién decide qué puede hacer el agente, bajo qué condiciones? —: quien gobierna la organización y, por delegación, cada eslabón de la cadena. El registro de IA las inventaría.
+
+En **Auditoría**, el append-only log registra cada acto de delegación, cada cambio y cada retiro, y cada acción lleva la cadena de la que salen las atribuciones con que se ejecutó y la persona que responde. El lineage de una decisión incluye así, además del razonamiento, la autoridad con que se tomó.
+
+En **Validación**, nada cambia: la validación verifica lo que el agente va a hacer, dentro o fuera de sus atribuciones. Las dos compuertas se suman.
+
+En **Resiliencia**, el agente sigue siendo el fallback de sus Lets, y encima del agente está quien le delegó. Lo que la cognición no resuelve, o lo que excede las atribuciones, se eleva por la cadena, y el proceso no se detiene: espera la decisión que le corresponde a otro eslabón.
+
+En **Transparencia**, los dashboards de gobernanza muestran la cadena: quién delegó qué en quién, qué se hizo con ello, dónde se elevó un caso. Es lo que permite a cada eslabón rendir cuentas, y a quien delegó ampliar o recortar, con evidencia, lo que delegó.
+
+### Conformidad
+
+Una implementación conforme a esta especificación debe satisfacer, para las atribuciones:
+
+| Requisito | Nivel |
+|---|---|
+| Todo agente habitante opera con atribuciones declaradas, no implícitas en código | **MUST** |
+| Toda atribución nombra a quien la delegó, persona o agente | **MUST** |
+| Cadena trazable desde cada atribución hasta quien gobierna la organización, cuyo techo vive en las políticas raíz | **MUST** |
+| Monotonía de la cadena: las atribuciones efectivas son la intersección con las de cada eslabón anterior | **MUST** |
+| Evaluación de las atribuciones antes de ejecutar, junto con políticas y CRUDLEX | **MUST** |
+| Delegar exige la atribución de delegar | **MUST** |
+| Retiro y limitación sin redeploy, con efecto en la evaluación siguiente y alcance a toda la rama | **MUST** |
+| Elevación a quien delegó de todo caso que exceda las atribuciones | **MUST** |
+| Cada acto de delegación, cambio y retiro en el append-only log; la cadena en cada traza de acción | **MUST** |
+| Una persona que responde, nombrada en cada cadena y alcanzable desde el identity tagging | **MUST** |
+| Registro de IA con quién delegó y quién responde por cada agente | **MUST** |
+| Distinción explícita entre atribuciones, políticas, permisos y charter en API y documentación | **MUST** |
+| Consulta del registro por rama, para la rendición de cuentas de cada eslabón | **SHOULD** |
+| Dashboards de gobernanza que muestren la cadena de delegación | **SHOULD** |
+| Aprovisionamiento de agentes pedido por un agente dentro de sus atribuciones | **MAY** |
+
+### Frontera de evolución
+
+Tres áreas de las atribuciones están en evolución activa.
+
+La **cadena entre AgencyDomains** es la primera. Una cadena puede cruzar de un AgencyDomain a otro — entre dos espacios de la misma organización, o entre organizaciones —, y entonces viaja sobre la federación, que es trabajo abierto (§1). La spec ya fija que, ante políticas contradictorias, la prioridad es del AgencyDomain receptor; cómo se reconoce en el receptor una atribución delegada en el emisor, y cómo se rinden cuentas a través de la frontera, son preguntas sin respuesta general en esta versión.
+
+La **apertura por evidencia** es la segunda. El ritmo al que se abren las atribuciones lo fija la evidencia de cómo decide cada agente, y el trust scoring de agentes (§4, frontera de evolución) es su candidato natural. Mientras esas métricas no maduren, la apertura es decisión de quien delega, apoyada en la operación en sombra y en la auditoría de lo decidido.
+
+La **representación ante la ley** es la tercera, y no es de la arquitectura. Qué persona puede representar a una organización, y qué actos de un agente obligan a la organización frente a terceros, lo fija cada jurisdicción. La spec exige que la cadena nombre a quien responde; no decide quién puede serlo.
+
+---
+
+Con las Atribuciones cierra el elenco de construcciones formales de este capítulo — **nueve primitivas canónicas**: AgencyDomain, Botlet, proto-Botlet, Agentlet, Capability, Trust Infrastructure, la distinción Asistente vs Agente Autónomo, la Faceta y las Atribuciones. Quien haya seguido los Capítulos 4 y 5 tiene en mano el vocabulario constructivo completo con el que la categoría agentiva puede ser razonada y construida — desde el espacio computacional que lo contiene todo hasta la escalera de tres peldaños por la que el trabajo encuentra su costo natural, y la cadena por la que la autoridad llega, delegada, a cada agente.
+
+El Capítulo 6 desplaza la mirada del sistema individual al mercado. Permite a quien construye o invierte responder con disciplina la pregunta de dónde compite cada actor — propio o ajeno — y por qué un mismo eslabón de la cadena puede ser zona muy disputada o territorio aún abierto.

@@ -6,13 +6,13 @@ The system of truth answers the board's gravest question, but not the only one. 
 
 **1 · Truth.** *Are the numbers and the records correct?* It is the system of truth of chapter 5, with its contract and its two guarantors, for the records the organization is accountable to others for. It is the control layer that should not certify itself.
 
-**2 · Identity and authority.** *Who acted, on whose behalf, and who answers?* Every agent has an identity of its own, acts with explicit permissions and on someone's behalf, and every act has a person or an area that answers for it. Without this control layer, the traceability of the first one records acts without an owner.
+**2 · Identity and authority.** *Who acted, on whose behalf, and who answers?* Every agent has an identity of its own, acts with explicit permissions and an explicit remit and on someone's behalf, and every act has a person who answers for it, directly or as the head of an area. Without this control layer, the traceability of the first one records acts without an owner.
 
-**3 · Movement.** *What do the agents do, and how far do they decide on their own?* The agents and the platform they run on, with human supervision and an autonomy granted by degrees, process by process, as it is granted to a new person in a job. Mind the name: this control layer is not Layer 3 of the *AgencyDomains* architecture, which is a layer of the system; here the question is that of whoever observes what the agents do.
+**3 · Movement.** *What do the agents do, and how far do they decide on their own?* The agents and the platform they run on, each agent with a written remit and under the supervision of whoever delegated it, and an autonomy granted by degrees, process by process, as it is granted to a new person in a job. How far that autonomy can go, and who decides it, I answer further on. Mind the name: this control layer is not Layer 3 of the *AgencyDomains* architecture, which is a layer of the system; here the question is that of whoever observes what the agents do.
 
 **4 · Measurement.** *How do we know they do it well, today and tomorrow?* Every agent is tested against known cases before operating, and keeps being measured while it operates, with alarms when its performance degrades.
 
-**5 · Judgment.** *Are we building it well, and can we change course?* Industry standards as the starting point, and an architecture team that decides what must exist and with which standards, and that can judge what the agent shapes by its behavior, its tests and its trace, even without reading the code. I use "judgment" in the sense of the technical judgment of whoever builds; it is not the "delegated judgment" with which *The Real-Time Enterprise* describes the agent.
+**5 · Judgment.** *Are we building it well, and can we change course?* Industry standards as the starting point, and an architecture team that decides what must exist and with which standards, and that can judge what the agent shapes by its behavior, its tests and its trace, even without reading the code. I use "judgment" in the sense of the technical judgment of whoever builds; it is not the "delegated judgment" with which *The Real-Time Organization* describes the agent.
 
 Read together, they divide up the risks of chapter 4. The fifth avoids the dead end and bounds the delay. The first and the fourth answer for quality. The second and the third make automation governable.
 
@@ -22,17 +22,29 @@ Two conditions every control layer has to meet.
 
 **People**: who operates each layer and governs its evolution, and with what training. A construction whose behavior nobody in the organization understands repeats the dependency the organization wanted to leave behind when it stopped buying software.
 
-**Reversal**: what happens when something fails, and how to go back without stopping the business. It has nothing to do with the personal reversibility of the agentive mode in *The Real-Time Enterprise*, which is that of a person who enters and leaves the agentive world with a gesture.
+**Reversal**: what happens when something fails, and how to go back without stopping the business. It has nothing to do with the personal reversibility of the agentive mode in *The Real-Time Organization*, which is that of a person who enters and leaves the agentive world with a gesture.
 
 | Control layer | People | Reversal |
 |---|---|---|
 | 1 · Truth | Those responsible for each record | A correction is a new record |
-| 2 · Identity and authority | Whoever grants and withdraws permissions | A permission is withdrawn on the spot, and what was done with it stays traced |
+| 2 · Identity and authority | Whoever grants and withdraws permissions and remits | A permission or a remit is withdrawn on the spot, and what was done with it stays traced |
 | 3 · Movement | The supervisors of each process | Stop, pause or revert; carry on in manual mode |
 | 4 · Measurement | Whoever defines the tests and attends to the alarms | The agent that degrades loses autonomy |
 | 5 · Judgment | The architecture team | A component can be replaced without redoing the rest |
 
 Each cell is a question an organization can ask itself about its own system or about any offer it receives.
+
+## How far can an agent decide?
+
+The third control layer asks how far the agents decide on their own, and the answer is not technical. Nothing in the nature of an agent puts a ceiling on what it can decide or operate. What sets that ceiling is a rule the whole trilogy shares and that fits in one line: **authority is delegated, not transferred**. Whoever delegates keeps what they delegated: they can review it and they can withdraw it, and whoever receives it renders account to them.[^montana]
+
+Two consequences follow from that rule. The first is that, since authority is delegated, all the authority that consists in deciding and operating can be delegated: the routine, and also what belongs to a post, like assigning a budget or attending to an important customer. The second is that, since it is not transferred, the ceiling is set by whoever delegated it. In an organization, that is whoever governs it: its owners and, through them, its board. The ceiling is set by decision, and it can be set high from the first day. What opens on evidence is how much each agent decides today, always below that ceiling, and it can be closed at any time. The ceiling is set by whoever governs, and the pace by evidence, the evidence the fourth control layer produces: even an organization born today with the highest ceiling takes as long to reach it as the evidence takes.
+
+The tool with which that ceiling is set already exists, and organizations use it with their people: **remit**. A post has a remit: what it may decide alone, up to what amount, in which cases it has to consult and whom. An agent's remit is set in the same way, and the organization's policies apply to it as to anyone who works there. It is not the same as the permissions of the second layer: permissions say what an agent may touch; its remit, what it may decide with what it touches.[^atribuciones] And it does not grow as it passes from hand to hand. A person's agent, their **wingman**, as *The Real-Time Organization* calls it, has no more permissions or remit than that person; and if an agent in turn delegates to others, nobody delegates more than they received.[^alero]
+
+Only one thing stays outside what can be delegated: **answering**. Before the law, before customers and before the regulator, people answer, those who govern the organization or those they appoint, and never an agent. Rendering account is something else, and each link in the chain does it to whoever delegated to it. That is why the second control layer asks on whose behalf an agent acted and who answers for what it did: following the chain backwards, the answer always ends in a person.
+
+At the extreme, an agent can serve as general manager of an organization, with a board of people that sets its mandate, calls it to render account and can change its remit or remove it. *AURA* goes through that case. Not every organization will want to go that far, and this book neither demands it nor rules it out. What it holds is that the control layers work at any height: the second keeps the chain in writing, the third keeps the remit and grants autonomy by degrees, which is the pace and not the ceiling, the fourth provides the evidence to widen that remit, and reversal allows it to be withdrawn on the spot.
 
 ## How do they map to Trust Infrastructure?
 
@@ -54,4 +66,7 @@ What changes is which one costs more. Whoever rents usually struggles with the t
 
 A framework is tested where it is hardest to meet. The next chapter takes the five layers and the two dimensions to an industry that bills millions of customers, answers to a regulator and changes its catalog faster than any project can follow, and sets them against what that industry has already published about itself.
 
-[^pilares]: César Obach-Renner, *AgencyDomains: Architecture of the Agentive World*, chapter 5, "Trust Infrastructure", "The five pillars".
+[^pilares]: César Obach-Renner, *AgencyDomains: Agentive Architecture*, chapter 5, "Trust Infrastructure", "The five pillars".
+[^montana]: César Obach-Renner, *AURA: Agentive Path*, Part IV, "The Mountain", section "The Rule and Its Two Corollaries", and the case of the board and the general manager in "A Case to See It Whole".
+[^atribuciones]: César Obach-Renner, *AgencyDomains: Agentive Architecture*, chapter 5, "Primitives", section "Remit", where the rule that nobody delegates more than they received holds for the delegation chain between agents.
+[^alero]: César Obach-Renner, *The Real-Time Organization*, chapter 6, "The Watch".

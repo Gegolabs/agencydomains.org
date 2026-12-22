@@ -1,13 +1,13 @@
 # AgencyDomains
 
-### Arquitectura del Mundo Agentivo
+### Arquitectura Agentiva
 
 **Autor:** César Obach-Renner
-**Editor:** GegoLabs
-**Edición:** Primera edición · Octubre 2026 · v1.2.1
+**Editor:** Soveria Press
+**Edición:** Segunda edición · Diciembre 2026 · v2.0
 **Licencia:** GNU Free Documentation License v1.3
 
-> **Nota sobre la versión.** Esta es la **primera edición (v1.0; esta revisión es la v1.2.1)**: la primera publicación pública estable. Desde aquí rige la regla *append-only* para la numeración de figuras — cada figura nueva toma el siguiente número disponible, sin re-enumerar las existentes. Comentarios y erratas son bienvenidos en el repositorio. El historial de versiones vive en `CHANGELOG.md`.
+> **Nota sobre la versión.** Esta es la **segunda edición (v2.0)**, publicada junto con la de los otros tres libros de la serie. La regla *append-only* para la numeración de figuras rige desde la primera edición (v1.0): cada figura nueva toma el siguiente número disponible, sin re-enumerar las existentes. Comentarios y erratas son bienvenidos en el repositorio. El historial de versiones vive en `CHANGELOG.md`.
 
 ## Sobre este libro
 
@@ -26,7 +26,7 @@ El libro es **agnóstico a productos**. Las construcciones formales aquí descri
 | **2 · El Mundo Agentivo** | Las consecuencias del cruce · transformación organizacional · la nueva economía de la información · datos del campo |
 | **3 · Bounded Concerns Architecture** | El estado pre-agentivo · tres capas y siete separaciones · la séptima separación Procedural/Agentic · mapping al Mundo Agentivo |
 | **4 · Arquitectura Agentiva** | Las cuatro capas en topología paralela · **tres tiempos del agente** (Preparación · Atención · Ingeniería) · interfaz Capa 2 ↔ Capa 3 vía `MCP` · Trust Infrastructure transversal · principio Agent First · GUI generada on-the-fly · **composición de la Capa 1** (shell · vista · operación · **PI multi-vista y drill-through**) · **Faceta vs Botlet** |
-| **5 · Primitivas** | AgencyDomains (con Capa 3 distribuida + portabilidad) · Botlets (con madurez + seed/emergente + **proto-Botlet · manifestación · temporalidad** + Botler genérico) · Capabilities (**estricta a Capa 2** + localidad + certificación regulatoria + **portabilidad · feature · Conector · Plantilla**) · Trust Infrastructure (con continuidad operacional + **contrato declarativo de calidad**) · Asistente vs Agente Autónomo · **Facetas (sexta primitiva — Capa 1) · interacción declarada acotada** · **Agentlets (octava primitiva — juicio de rutina empaquetado)** |
+| **5 · Primitivas** | AgencyDomains (con Capa 3 distribuida + portabilidad) · Botlets (con madurez + seed/emergente + **proto-Botlet · manifestación · temporalidad** + Botler genérico) · Capabilities (**estricta a Capa 2** + localidad + certificación regulatoria + **portabilidad · feature · Conector · Plantilla**) · Trust Infrastructure (con continuidad operacional + **contrato declarativo de calidad**) · Asistente vs Agente Autónomo · **Facetas (sexta primitiva — Capa 1) · interacción declarada acotada** · **Agentlets (octava primitiva — juicio de rutina empaquetado)** · **Atribuciones (novena primitiva — la delegación en cadena)** |
 | **6 · Mercado** | Cadena de valor de IA · profundidades y arquetipos · deep-dives por eslabón · mundo de carbono |
 | **7 · Aplicaciones canónicas** | Conocimiento en tiempo real · Kimball Barnizada · BI conversacional |
 | **8 · Operación** | Trust Infrastructure operacionalizada · CRUDLEX · políticas · continuidad de negocio operacional |
@@ -53,7 +53,7 @@ El libro es introductorio en el sentido de que no asume conocimiento previo de i
 
 ## Cómo citar
 
-> Obach-Renner, César. *AgencyDomains: arquitectura del Mundo Agentivo*. Primera edición v1.2.1. GegoLabs, 2026.
+> Obach-Renner, César. *AgencyDomains: Arquitectura Agentiva*. Segunda edición v2.0. Soveria Press, 2026.
 
 ## La trilogía
 
@@ -65,20 +65,15 @@ preguntas de ese tránsito — y cada uno se lee completo por sí solo:
 
 **I · La muerte del software como lo conocemos**
 ¿Por qué ahora? — **el punto de partida.** Para quien decide cómo automatizar su
-negocio: por qué el software comprado deja de ser la respuesta, qué se pierde
-cuando cada organización construye su propio sistema y qué pieza sobrevive al
-cambio — el sistema de verdad.
+negocio: por qué el software comprado deja de ser la respuesta y el software pasa a
+ser el agente, qué se pierde cuando cada organización construye su propio sistema
+y qué lo vuelve adoptable a escala — el sistema de la verdad.
 
-**II · La Empresa en Tiempo Real — Mundo Agentivo**
-¿Hacia dónde vamos? — **el destino.** Para quien quiere ver el mundo al otro
-lado de la transición: cómo se trabaja, se decide y se compite cuando la
-empresa opera en tiempo real — contado en sus cuatro caras.
+**II · La Organización en Tiempo Real — Mundo Agentivo**
+¿Hacia dónde vamos? — **el destino.** Para quien quiere ver el mundo al otro lado de la transición: cómo se trabaja, se decide y se compite cuando la organización opera en tiempo real — contado en sus cuatro caras.
 
 **III · AURA — Camino Agentivo**
-¿Por dónde? — **la ruta.** Para quien tiene que hacer el cruce: líderes y
-asesores de la transformación. Sus cinco especificaciones son instrumentos
-autónomos para la era agentiva — cada una se usa por separado, sin necesidad
-del resto del libro:
+¿Por dónde? — **la ruta.** Para quien tiene que hacer el cruce: líderes y asesores de la transformación. Responde cuatro preguntas — ¿dónde estoy?, ¿sobre qué terreno?, ¿qué hago primero? y ¿por dónde subo? — con seis especificaciones que son instrumentos autónomos para la era agentiva: cada una se usa por separado, sin necesidad del resto del libro. AURA diagnostica y ordena. No recomienda productos, inversiones ni plazos.
 
 | Spec | ¿Qué es? | Usada sola, ¿qué te da? |
 |:---------|:----------------------------|:----------------------------|
@@ -86,7 +81,8 @@ del resto del libro:
 | **MOTOR** | Un modelo de madurez de automatización organizacional | Mide cuán avanzada está tu organización en automatización de procesos |
 | **Data Canon** | La evolución del modelo de gestión descentralizada de datos (Data Mesh) | Define cómo se gobiernan los datos de la organización |
 | **Wingmap** | La evolución de la gestión de procesos (BPM / *process mining*) | Reconstruye procesos y flujos de información sin entrevistas |
-| **Casos de Uso** | Un marco de portafolio, ilustrado con 100 casos de uso y 30 soluciones de valor | Prioriza por dónde empezar, según tu madurez |
+| **Casos de Uso** | Un marco de portafolio, ilustrado con 100 casos de uso y 30 soluciones de valor | Prioriza qué casos hacer primero, según tu madurez |
+| **La Montaña** | Un itinerario: cinco refugios que levantar y cinco senderos que los recorren | Ordena el recorrido según el dolor con que llega tu organización |
 
 **IV · AgencyDomains — Arquitectura Agentiva** *(este libro)*
 ¿Cómo llegamos? — **el vehículo.** Para arquitectos, CTOs y constructores de
@@ -102,7 +98,7 @@ Los cuatro libros se escribieron en el orden inverso al de lectura, como una pil
 conocemos*, el último, quedó arriba. Por eso un libro puede citar a otro que se lee
 después: lo cita porque ya estaba escrito.
 
-Empieza por **La muerte del software como lo conocemos** si necesitas entender por qué el cambio es ahora; por **La Empresa en Tiempo Real** si necesitas convencerte — o convencer a alguien — de
+Empieza por **La muerte del software como lo conocemos** si necesitas entender por qué el cambio es ahora; por **La Organización en Tiempo Real** si necesitas convencerte — o convencer a alguien — de
 que el tránsito va en serio; por **AURA** si te toca liderarlo; por
 **AgencyDomains** si te toca construirlo; por **Vergis** si quieres verlo
 funcionando. La trilogía completa vive en <https://agencydomains.org>.

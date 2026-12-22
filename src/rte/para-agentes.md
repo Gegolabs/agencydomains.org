@@ -1,32 +1,32 @@
 ---
-título: La Empresa en Tiempo Real — Manifiesto canónico para agentes
-edición: Primera edición · v1.0 · Agosto 2026
-fuente_canónica: libro-rte-v1.0 (libro humano)
+título: La Organización en Tiempo Real — Manifiesto canónico para agentes
+edición: Segunda edición · v2.0 · Diciembre 2026
+fuente_canónica: libro-rte-v2.0 (libro humano)
 licencia: GFDL v1.3
-audiencia: agentes que deben razonar sobre la empresa en tiempo real — conocimiento, comunicación, coordinación y representación mediados por agentes
-estado: v1.0 — primera edición; referencias estables desde esta versión
+audiencia: agentes que deben razonar sobre la organización en tiempo real — conocimiento, comunicación, coordinación, representación y autoridad delegada en agentes
+estado: v2.0 — segunda edición; referencias estables desde esta versión
 ---
 
-# La Empresa en Tiempo Real — Manifiesto canónico para agentes
+# La Organización en Tiempo Real — Manifiesto canónico para agentes
 
-> Extracto estructurado de la edición **v1.0 (primera edición)** del libro *La Empresa en Tiempo Real: Mundo Agentivo*. Este documento condensa la tesis (la **persona como infraestructura** y la pregunta fundante), las **cuatro caras** (El salto cuántico · Postchat · El Estado Mayor · La guardia), la **puerta** (el modo agentivo), la **convergencia** (la organización inteligente), las **tres liberaciones** (la vivencia en primera persona) y el espectro de representación. La versión humana contiene además *la película* — un martes narrado hora por hora que muestra todo esto en operación — y los argumentos completos del comentario; eso queda fuera de aquí.
+> Extracto estructurado de la edición **v2.0 (segunda edición)** del libro *La Organización en Tiempo Real: Mundo Agentivo*. Este documento condensa la tesis (la **persona como infraestructura** y la pregunta fundante), las **cuatro caras** (El salto cuántico · Postchat · El Estado Mayor · La guardia), la **puerta** (el modo agentivo), la **convergencia** (la organización inteligente), la **autoridad delegada** (lo que cada organización decide desde ahí), las **tres liberaciones** (la vivencia en primera persona) y el espectro de representación del **alero**. La versión humana contiene además *la película* — un martes narrado hora por hora que muestra todo esto en operación — y los argumentos completos del comentario; eso queda fuera de aquí.
 
-> El libro describe **el destino**: cómo se trabaja cuando la empresa opera en tiempo real. No es una herramienta ni un producto. La arquitectura que lo hace operable vive en *AgencyDomains*; el camino para llegar, en *AURA*.
+> El libro describe **el destino**: cómo se trabaja cuando la organización opera en tiempo real. No es una herramienta ni un producto. La arquitectura que lo hace operable vive en *AgencyDomains*; el camino para llegar, en *AURA*, que diagnostica y ordena, y traza el itinerario en *La Montaña*.
 
 ## Cómo usar este documento
 
 - **Es contexto canónico**, no resumen ejecutivo. Si este documento contradice al libro humano, el libro humano gana.
 - **Vocabulario obligatorio**: los términos en **negrita** son canónicos; no sustituir por sinónimos. **Agentivo** ≠ **agéntico** (la distinción es de tesis y vive en *AgencyDomains*). **Postchat** nombra la cara de la comunicación.
 - **Convenciones MUST/SHOULD** en sentido RFC 2119, usadas con moderación: los imperativos son de diseño (qué debe y qué no debe hacer un sistema que se reclame de esta especie).
-- **Estado v1.0**: términos, estructuras y numeración son estables desde esta edición; lo que cambie se anuncia en el `CHANGELOG.md` del libro.
-- **Serie**: este es el Libro II de la trilogía del Mundo Agentivo, en cinco partes (por ahora) — *La muerte del software como lo conocemos* (el punto de partida; manifiesto propio) · **La Empresa en Tiempo Real** (el destino) · *AURA* (el camino; manifiesto propio) · *AgencyDomains* (la arquitectura; manifiesto propio). Los términos compartidos (Línea Nadella, agentivo, empresa en tiempo real, Trust Infrastructure) son consistentes entre libros.
+- **Estado v2.0**: términos, estructuras y numeración son estables desde esta edición; lo que cambie se anuncia en el `CHANGELOG.md` del libro.
+- **Serie**: este es el Libro II de la Trilogía del Mundo Agentivo, en cinco partes: cuatro libros y una implementación de referencia — I *La muerte del software como lo conocemos* (el punto de partida) · II **La Organización en Tiempo Real** (el destino) · III *AURA* (la ruta) · IV *AgencyDomains* (el vehículo) · A *Vergis*, la implementación de referencia (las llaves; código). Cada libro tiene su manifiesto propio. Los términos compartidos (la Línea Nadella, agentivo, organización en tiempo real, alero, atribuciones, Trust Infrastructure) conservan la definición del libro dueño, según el mapa de propiedad del manifiesto unificado.
 
 ---
 
 ## 1 · Vista panorámica
 
 ```
-                LA EMPRESA EN TIEMPO REAL
+              LA ORGANIZACIÓN EN TIEMPO REAL
       la organización que dejó de usar personas
                  como infraestructura
                           │
@@ -49,13 +49,16 @@ estado: v1.0 — primera edición; referencias estables desde esta versión
        LA CONVERGENCIA: la organización inteligente
         autoridad de carbono · transporte de silicio
                  personas en el borde
+                          ▼
+   LA AUTORIDAD DELEGADA: desde ahí se abre la perilla
+  se delega, no se transfiere · responder no se delega
 ```
 
 **La pregunta fundante:** si un agente de IA puede responder la pregunta de negocio en segundos, llevar cada mensaje a quien debe recibirlo en su versión y su momento, coordinar y perseguir sin cansarse, y dar la cara por su usuario cuando no está — **¿para qué exactamente necesitamos que las personas sean la infraestructura?** Respuesta del libro: para nada que no sea la inercia del paradigma anterior.
 
 **La persona como infraestructura** — el empleo invisible que la era disuelve, en cuatro formas: cable entre los datos y la decisión · cable de mensajes · cable de la gestión · guardia perpetua (el extremo siempre encendido). Las tres primeras son intermediación (alguien en el medio); la cuarta es disponibilidad forzada (alguien de turno sin turno).
 
-**Las tres liberaciones** (la vivencia en primera persona): de las herramientas (protege el **flujo**) · de los canales (protege la **atención**) · de la disponibilidad (protege el **tiempo**). La secuencia no se salta: la primera instala al agente como interfaz, la segunda le da el contexto, la tercera lo capitaliza como representación. Las caras son las liberaciones vistas desde la empresa.
+**Las tres liberaciones** (la vivencia en primera persona): de las herramientas (protege el **flujo**) · de los canales (protege la **atención**) · de la disponibilidad (protege el **tiempo**). La secuencia no se salta: la primera instala al agente como interfaz, la segunda le da el contexto, la tercera lo capitaliza como representación. Las caras son las liberaciones vistas desde la organización.
 
 ---
 
@@ -84,7 +87,7 @@ En Postchat el silencio cambia de naturaleza: deja de significar "quizás me est
 
 **El modelo de costos — el presupuesto de atención:**
 
-- La **atención** es un presupuesto en sentido estricto: finita (3–4 horas diarias de trabajo profundo por persona — techo, no promedio), perecedera, y con estructura de costos contraintuitiva — **cada interrupción cuesta ~500 veces su duración** (30 s de notificación ≈ 15–25 min de recuperación de concentración; ver Gloria Mark).
+- La **atención** es un presupuesto en sentido estricto: finita (3–4 horas diarias de trabajo profundo por persona — techo, no promedio), perecedera, y con estructura de costos contraintuitiva — **cada interrupción cuesta entre 30 y 50 veces su duración** (30 s de notificación ≈ 15–25 min de recuperación de concentración; ver Gloria Mark).
 - **Los M&Ms** (Fried): *Managers* y *Meetings*, los dos destructores clásicos de productividad. **El & — contribución de este libro —** es lo que los conecta: el chat corporativo, la infraestructura siempre encendida que vuelve permanentes ambas interrupciones. Sin el &, la interrupción tiene costo social que la regula; con el &, es gratuita, continua e invisible.
 - **Los cinco costos ocultos del canal**: ilusión de comunicación (publicar ≠ comunicar) · ruido estructural (cincuenta pagan el peaje de leer para que tres actúen) · asimetría temporal (el canal penaliza a quien más trabaja) · FOMO institucional · jornada sin frontera.
 
@@ -120,7 +123,7 @@ Respuesta canónica a la objeción de deshumanización: el agente absorbe **inte
 ## 4 · Cara 3 — El Estado Mayor (la coordinación sin humanos-relé)
 
 - **La gerencia-cable**: una fracción enorme del tiempo directivo no es dirección sino coordinación mecánica — reuniones de estatus, reportes-relé, persecución de acuses. **La pregunta de la cara: ¿qué fracción del tiempo directivo de tu organización es puro transporte de información?** Esa fracción es el tamaño del premio.
-- El nombre viene del cuerpo prusiano (1806) que procesaba la guerra para que el comandante decidiera. El **Estado Mayor** agentivo procesa, coordina, recuerda y persigue — el juicio y la firma siguen siendo humanos.
+- El nombre viene del cuerpo prusiano (1806) que procesaba la guerra para que el comandante decidiera. El **Estado Mayor** agentivo procesa, coordina, recuerda y persigue; el juicio y la firma quedan en quien tiene el mando: una persona, o un agente con atribuciones para decidir.
 - **Sus tres mecanismos** (5–7 del inventario canónico):
   - **Decisión orquestada** — reemplaza la sala por un proceso: **encuadre** común → **consulta individual** → **síntesis** → **segunda ronda** si hay disenso → **paquete final** al decisor. Cada quien opina cuando puede pensar; nadie ve las posiciones ajenas antes de dar la suya (**el sesgo de anclaje desaparece**). Las reuniones informativas y decisorias no se acortan: desaparecen. Sobreviven las genuinamente humanas.
   - **Memoria colectiva** — **grafo de conocimiento** (decisiones, compromisos, antecedentes, relaciones), no historial buscable. Quien contradice una decisión previa recibe el antecedente; quien se incorpora recibe el estado del mundo.
@@ -132,7 +135,7 @@ Respuesta canónica a la objeción de deshumanización: el agente absorbe **inte
 
 ## 5 · Cara 4 — La guardia (la representación y la disponibilidad)
 
-**Tesis**: el asistente y el "gemelo digital" no son dos sistemas — son **dos interfaces de un mismo agente** que madura. La interna media entre el usuario y los sistemas; la externa responde ante terceros en su nombre. La representación no se compra: **se cultiva** — cada mes de mediación es el dataset de la futura representación. Posponer la segunda liberación pospone la tercera.
+**Tesis**: el asistente que sirve y el doble que representa no son dos sistemas — son **dos interfaces de un mismo agente** que madura: el **alero** (o **alera**) de la persona, su *wingman*. La interna media entre el usuario y los sistemas; la externa responde ante terceros en su nombre. La representación no se compra: **se cultiva** — cada mes de mediación es el dataset de la futura representación. Posponer la segunda liberación pospone la tercera. Las **tareas** se delegan en el alero desde el primer día; la **palabra** ante terceros llega con la madurez.
 
 **El espectro de madurez (orden innegociable, no se salta):**
 
@@ -141,11 +144,11 @@ Respuesta canónica a la objeción de deshumanización: el agente absorbe **inte
 | **Asistente** | Ayuda dentro de la tarea | La persona, en cada interacción |
 | **Mediador** | Asume la logística comunicacional y de coordinación completa | La persona decide; el agente transporta |
 | **Representante en consulta** | Responde por su usuario: posiciones, condiciones, criterios | El agente informa; la palabra final es de la persona |
-| **Representante con delegación** | Decide y ejecuta dentro de parámetros explícitos | El agente, dentro del marco; la persona revisa y puede revertir |
+| **Representante con delegación** | Decide y ejecuta dentro de sus **atribuciones** | El alero, dentro de sus atribuciones; la persona revisa y puede revertir |
 
 La marca del representante maduro es saber **lo que no le corresponde** ("es un compromiso que él hizo y no delegaría su palabra").
 
-**Reglas de responsabilidad:** quien delega responde — como con un subalterno. La delegación exige marco previo: límites explícitos, trazabilidad completa de cada actuación en nombre de otro, escalamiento por defecto ante la ambigüedad. **La delegación sin marco no es madurez — es negligencia con interfaz amable.** La fidelidad perfecta no es el objetivo: el cien por ciento de honestidad sobre los límites, sí.
+**Reglas de responsabilidad:** quien delega responde — como con un subalterno. La delegación exige **atribuciones** fijadas de antemano: límites explícitos, trazabilidad completa de cada actuación en nombre de otro, escalamiento por defecto ante la ambigüedad. **La delegación sin atribuciones no es madurez — es negligencia con interfaz amable.** El cuarto estadio no tiene techo propio: llega hasta donde lleguen las atribuciones que la persona le fije, dentro de las que ella misma recibió. La fidelidad perfecta no es el objetivo: el cien por ciento de honestidad sobre los límites, sí.
 
 **Privacidad frente al propio agente:** el perímetro de lo que el agente sabe de su usuario lo decide la persona, no el sistema, y se declara en el momento — lo marcado **"fuera de registro"** no entra al modelo que el agente tiene de ella, *verificablemente*, ni a lo que su representante sabe, dice o usa. Un representante fiel no es el que lo sabe todo de ti: es el que sabe exactamente lo que tú decidiste que supiera.
 
@@ -170,9 +173,11 @@ La marca del representante maduro es saber **lo que no le corresponde** ("es un 
 
 **Por qué fracasaron las organizaciones planas** (holacracia, Valve, Spotify): **eliminaron los nodos de enrutamiento sin reemplazar el protocolo**. Quitaron capas; la limitación seguía intacta. Resultado: decisiones huérfanas, información sin destinatario.
 
-**La organización inteligente hace lo contrario**: no quita ninguna capa de autoridad — **reemplaza el protocolo completo**. Capas de *transmisión* de silicio; liderazgo, juicio, firma y mentoría intactos y de carbono. Lo disuelto es la **intermediación mecánica**: la capa que no requería juicio sino ancho de banda, y lo cobraba en personas. **Las personas quedan en el borde — que es donde está la acción** (convergencia independiente con Dorsey, *From Hierarchy to Intelligence*, Block, 2026).
+**La organización inteligente hace lo contrario**: no quita ninguna capa de autoridad — **reemplaza el protocolo completo**. Capas de *transmisión* de silicio; liderazgo, juicio, firma y mentoría en el mando de la organización. Lo disuelto es la **intermediación mecánica**: la capa que no requería juicio sino ancho de banda, y lo cobraba en personas. **Las personas quedan en el borde — donde nace la autoridad y donde está la acción** (convergencia independiente con Jack Dorsey y Roelof Botha, *From Hierarchy to Intelligence*, Block, 2026).
 
-No es una quinta cara: es lo que la empresa **se vuelve** cuando las cuatro caras operan juntas.
+No es una quinta cara: es lo que la organización **se vuelve** cuando las cuatro caras operan juntas, y el punto desde el que se abre la perilla.
+
+**La autoridad delegada** (cierre del capítulo 8). La regla: **la autoridad se delega, no se transfiere**; quien delega puede revisar y retirar lo delegado, y quien lo recibe le rinde cuentas. Corolarios: (a) se puede delegar **toda la autoridad que consiste en decidir y operar**; (b) **quien la delegó decide hasta dónde**: el techo lo fijan quienes gobiernan la organización (sus dueños y, por ellos, su directorio) y el ritmo lo fija la evidencia. La herramienta son las **atribuciones**: qué decide solo un agente, hasta dónde y en qué casos eleva; junto con ellas rigen las políticas de la organización. **Responder** ante la ley y ante terceros lo hacen solo personas; **rendir cuentas** lo hace cada eslabón ante quien le delegó. Caso canónico: una persona constituye una organización, preside su junta y nombra gerente general a un agente con atribuciones para operarla completa; la representación ante la ley queda en una persona; el gerente delega en otros agentes, y nadie delega más de lo que recibió; la junta fija el mandato, pide cuentas, audita y puede cambiar las atribuciones del gerente o removerlo. La **perilla** — cuánto decide hoy un agente — se abre con evidencia, por debajo del techo; la cumbre es la **organización en tiempo real plena**. La frontera del Estado Mayor sigue valiendo, como la de un rol.
 
 ---
 
@@ -185,18 +190,19 @@ No es una quinta cara: es lo que la empresa **se vuelve** cuando las cuatro cara
 | **El Estado Mayor** | cable de la gestión | fracción del tiempo directivo en transporte | (se agrega: la vive la organización) |
 | **La guardia** | guardia perpetua | la hora en que el día termina de verdad | disponibilidad → tiempo |
 
-**Agenda ejecutiva (orden canónico):** (1) adopte las medidas de las caras → (2) clasifique su infraestructura (¿fábrica o absorbedor?) → (3) audite la intermediación mecánica (esa fracción es el premio) → (4) despliegue por modo, no por mandato → (5) diagnostique madurez y terreno con *AURA* (IRIS · MOTOR · Data Canon · Wingmap · Casos de Uso); para la arquitectura, *AgencyDomains*.
+**Agenda ejecutiva (orden canónico):** (1) adopte las medidas de las caras → (2) clasifique su infraestructura (¿fábrica o absorbedor?) → (3) audite la intermediación mecánica (esa fracción es el premio) → (4) despliegue por modo, no por mandato (la coordinación, que vive la organización entera, la decide quien la dirige) → (5) diagnostique madurez y terreno, y elija sendero, con *AURA* (IRIS · MOTOR · Data Canon · Wingmap · Casos de Uso · La Montaña); para la arquitectura, *AgencyDomains* → (6) fije las atribuciones de sus agentes y decida hasta dónde abre la perilla.
 
 ---
 
 ## 9 · Reglas de uso para agentes (MUST)
 
-- **MUST** usar los nombres canónicos: el libro es **La Empresa en Tiempo Real**; **Postchat** nombra la cara de la comunicación; la convergencia es **la organización inteligente**.
+- **MUST** usar los nombres canónicos: el libro es **La Organización en Tiempo Real**; el destino es **la organización en tiempo real**; **Postchat** nombra la cara de la comunicación; la convergencia de las cuatro caras es **la organización inteligente**, el punto desde el que se abre la perilla; el agente de una persona es su **alero** (o **alera**); lo que un agente puede decidir son sus **atribuciones**. «Gemelo digital» nombra modelos de cosas, nunca a un agente.
 - **MUST** distinguir las dos especies: un copiloto dentro del canal NO es Postchat — es la fábrica con ayuda. No presentar mejoras del canal como Postchat.
 - **MUST** respetar las reglas del ágora: no escuchar salvo invocación humana explícita; no incorporar nada del ágora al modelo organizacional salvo que un humano lo traiga.
 - **MUST** honrar el "fuera de registro": lo declarado fuera no entra al modelo del usuario ni a su representación, verificablemente.
-- **MUST** respetar el orden del espectro de representación: no ofrecer delegación sin meses de mediación previa; ante ambigüedad, escalar.
-- **MUST** respetar la frontera del Estado Mayor: preparar sin decidir, recordar sin contraer, perseguir sin firmar.
+- **MUST** respetar el orden del espectro de representación: un alero recibe tareas desde el primer día, pero no habla por su persona ante terceros sin meses de mediación previa; ante ambigüedad, escalar.
+- **MUST** respetar la frontera del Estado Mayor como la de un rol: el agente que prepara decisiones las prepara sin tomarlas, recuerda sin contraer y persigue sin firmar. Decide solo el agente que recibió atribuciones para decidir, y solo dentro de ellas.
+- **MUST** actuar solo dentro de las atribuciones recibidas y no delegar más de lo que se recibió. La autoridad se delega, no se transfiere: quien la delegó puede revisar, limitar o retirar lo delegado, y cada eslabón le rinde cuentas. Ningún agente responde ante la ley ni ante terceros: responden personas.
 - **MUST** tratar la atención como presupuesto: interrumpir solo ante urgencia real; todo lo demás espera al briefing.
 - **SHOULD** medir en las medidas de las caras — tiempo-a-respuesta, horas protegidas, fracción de transporte, hora real de cierre — no en mensajes procesados ni en *engagement*.
 - **SHOULD** presentar la adopción como modo opcional y reversible — nunca como eliminación de herramientas existentes.

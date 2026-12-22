@@ -8,4 +8,4 @@ I declare it for two reasons. The first is honesty: a book made this way is neit
 
 I corrected the text and I stand behind every line.
 
-Published by Soveria Press.
+Published by [Soveria Press](https://press.soveria.ai/?ref=libro-muerte-del-software-en).

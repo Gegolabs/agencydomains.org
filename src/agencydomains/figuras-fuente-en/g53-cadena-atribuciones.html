@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>G53</title>
+<link rel="stylesheet" href="_base.css">
+<style>
+  .canvas { display: grid; grid-template-columns: 240px 1fr 230px; grid-template-rows: 1fr auto; gap: 18px 24px; width: 100%; height: 100%; }
+
+  .corta {
+    align-self: center; background: var(--capa-1-bg); border-left: 4px solid var(--capa-1);
+    border-radius: 6px; padding: 20px; font-size: 15px; line-height: 1.45;
+  }
+  .corta strong { font-family: var(--serif); display: block; font-size: 19px; margin-bottom: 8px; }
+  .corta .mini { font-family: var(--serif); font-size: 17px; margin-top: 8px; }
+
+  .cadena {
+    background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; padding: 36px 32px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px;
+  }
+  .eslabon {
+    width: 100%; border-radius: 10px; padding: 26px 32px; border-left: 7px solid; font-family: var(--serif);
+  }
+  .eslabon .lvl { font-weight: 700; font-size: 27px; display: block; margin-bottom: 6px; }
+  .eslabon .det { font-size: 17px; color: var(--ink-soft); font-family: var(--sans); }
+  .e-gob { background: var(--ink); color: var(--paper); border-color: var(--ink); max-width: 780px; }
+  .e-gob .det { color: var(--paper); opacity: 0.75; }
+  .e-gg  { background: var(--trust-bg); border-color: var(--trust); max-width: 680px; }
+  .fila { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; width: 100%; max-width: 840px; }
+  .e-esp { background: var(--capa-3-bg); border-color: var(--capa-3); padding: 30px 12px; text-align: center; }
+  .e-esp .lvl { font-size: 21px; margin-bottom: 0; }
+
+  .flechas { display: grid; grid-template-columns: auto auto; gap: 40px; align-items: center; font-size: 18px; }
+  .baja { color: var(--ink); font-weight: 700; }
+  .sube { color: var(--ink-soft); font-style: italic; font-size: 16px; }
+
+  .banda {
+    grid-row: 1 / span 2; grid-column: 3; background: var(--ink); color: var(--paper); border-radius: 8px;
+    padding: 20px 16px; display: flex; align-items: center; text-align: center;
+    font-family: var(--serif); font-size: 22px; line-height: 1.45;
+  }
+
+  .base { grid-column: 1 / span 2; display: flex; flex-direction: column; gap: 10px; }
+  .registro {
+    background: var(--paper); border-left: 4px solid var(--trust); border-radius: 4px; padding: 14px 18px;
+    font-size: 16px; line-height: 1.45;
+  }
+  .registro strong { font-family: var(--serif); }
+  .retiro { font-size: 15px; color: var(--ink-soft); padding: 0 4px; }
+  .conclu {
+    background: var(--ink); color: var(--paper); padding: 16px; border-radius: 4px; font-size: 19px;
+    text-align: center; font-style: italic; font-family: var(--serif);
+  }
+</style>
+</head><body>
+<div class="figure">
+  <header class="figure-header">
+    <div><div class="figure-eyebrow">Chapter 5 · §8 · remit</div>
+    <h1 class="figure-title">Remit · the delegation chain</h1></div>
+    <div class="figure-eyebrow">Figure G53</div>
+  </header>
+  <div class="figure-body">
+    <div class="canvas">
+
+      <div class="corta">
+        <strong>Shortest chain</strong>
+        <div class="mini">a person → her wingman</div>
+      </div>
+
+      <div class="cadena">
+        <div class="eslabon e-gob">
+          <span class="lvl">Whoever governs the organization</span>
+          <span class="det">owners → board · sets the ceiling in the root policies</span>
+        </div>
+        <div class="flechas"><span class="baja">↓ delegates</span><span class="sube">↑ renders account · raises what exceeds</span></div>
+
+        <div class="eslabon e-gg">
+          <span class="lvl">General manager agent</span>
+          <span class="det">remit: to operate the organization</span>
+        </div>
+        <div class="flechas"><span class="baja">↓ delegates · never more than it received</span><span class="sube">↑ renders account · raises what exceeds</span></div>
+
+        <div class="fila">
+          <div class="eslabon e-esp"><span class="lvl">Finance agent</span></div>
+          <div class="eslabon e-esp"><span class="lvl">Operations agent</span></div>
+          <div class="eslabon e-esp"><span class="lvl">Customer agent</span></div>
+        </div>
+      </div>
+
+      <div class="banda">
+        Answers before the law and third parties: a person, named in the chain
+      </div>
+
+      <div class="base">
+        <div class="registro">
+          <strong>Each link in the record:</strong> who delegates · to whom · scope · term · to whom it raises · who answers
+        </div>
+        <div class="retiro">Withdrawal: whoever delegated limits or withdraws; the effect reaches the whole branch</div>
+        <div class="conclu">Authority is delegated, not transferred.</div>
+      </div>
+
+    </div>
+  </div>
+  <footer class="figure-footer"><span>Ch. 5 · §8 · remit</span><span>Agentive Architecture · v2.0</span></footer>
+</div></body></html>

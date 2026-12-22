@@ -22,12 +22,13 @@ trap 'rm -f "$TMPSRC"' EXIT
 # Del frontmatter solo sobrevive «La trilogía» (página propia); el resto vive en la portada.
 { awk '/^## La trilogía/{f=1} /^# Prólogo/{f=0} f' "$MD" | sed '1s/^## /# /'
   sed -n '/^# Prólogo/,$p' "$MD"; } > "$TMPSRC"
+python3 "$SCRIPT_DIR/figura-apaisada.py" "$TMPSRC" "$LIBRO_DIR/specs"
 pandoc "$TMPSRC" -o "$PDF" \
-  --pdf-engine=xelatex -H "$HEADER" -H "${PORTADA%.pdf}.tex" \
+  --pdf-engine=xelatex -H "$HEADER" -H "${PORTADA%.pdf}.tex" -H "$SCRIPT_DIR/figura-apaisada.tex" \
   --resource-path="$LIBRO_DIR/specs:$LIBRO_DIR" \
-  --metadata title="AURA" --metadata subtitle="El Camino Agentivo" \
+  --metadata title="AURA" --metadata subtitle="Camino Agentivo" \
   --metadata author="César Obach-Renner" \
-  --metadata date="Primera edición ${VERSION} · Agosto 2026" \
+  --metadata date="Segunda edición ${VERSION} · Diciembre 2026" \
   --toc --toc-depth=2 \
   -V documentclass=book -V classoption=twoside -V geometry:margin=2.5cm \
   -V mainfont="STIX Two Text" -V mathfont="STIX Two Math" \

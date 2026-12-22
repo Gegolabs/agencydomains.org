@@ -7,7 +7,7 @@
 
 ### Diecisiete preguntas para situar a una organización en los dos ejes
 
-Este libro es diagnóstico y no prescriptivo por decisión de diseño: dice dónde está una organización y qué significa estar ahí, y deja la prescripción al trabajo de consultoría que se apoya en ese diagnóstico. Este anexo es la consecuencia práctica de esa decisión — **el instrumento con que el diagnóstico se toma**.
+Este libro diagnostica y ordena, y no recomienda productos, inversiones ni plazos: dice dónde está una organización, qué significa estar ahí y en qué orden le conviene recorrer lo que le falta, y deja la prescripción al trabajo de consultoría que se apoya en ese diagnóstico. Este anexo es la consecuencia práctica de la primera mitad de esa decisión — **el instrumento con que el diagnóstico se toma**.
 
 Condensa en forma aplicable lo que los capítulos *IRIS* y *MOTOR* desarrollan con su fundamento: las preguntas diagnósticas de cada etapa y cada nivel, la regla para situarse, y la lectura del par. No sustituye a esos capítulos —el porqué de cada etapa vive allá— pero permite usarlos sin haberlos leído enteros.
 
@@ -38,7 +38,7 @@ Modelo **IRIS**: diez etapas, de datos fragmentados a un ecosistema de inteligen
 
 Aquí terminan los **fundamentos**. Una organización en la etapa 4 tiene su casa de datos en orden — y su explotación analítica sigue dependiendo de intermediarios técnicos.
 
-> **La frontera — el Salto Cuántico.** El paso de la etapa 4 a la 5 separa dos mundos. Hasta aquí, la **empresa en línea**: los datos están al día, y alguien tiene que mirarlos, interpretarlos y decidir. De aquí en adelante, la **empresa en tiempo real**: el sistema detecta, interpreta, decide y actúa. Es también donde **comienza a cruzarse** la **Línea Nadella** — las etapas 1 a 4 son mejores herramientas para los mismos procesos; desde la 5, los procesos mismos empiezan a transformarse.
+> **La frontera — el Salto Cuántico.** El paso de la etapa 4 a la 5 separa dos mundos. Hasta aquí, la **organización en línea**: los datos están al día, y alguien tiene que mirarlos, interpretarlos y decidir. De aquí en adelante, la **organización en tiempo real**: el sistema detecta, interpreta, decide y actúa. Es también donde **comienza a cruzarse** la **Línea Nadella** — las etapas 1 a 4 son mejores herramientas para los mismos procesos; desde la 5, los procesos mismos empiezan a transformarse.
 
 | # | Etapa | Pregunta diagnóstica |
 |:--:|---|---|
@@ -100,7 +100,7 @@ El diagnóstico no es una etapa ni un nivel: **es el par**. Ahí está el hallaz
 | **Saber alto · hacer bajo** | Dashboards impecables y decisiones embotelladas. La organización *ve* y no *actúa*: la información llega, y todavía hace falta que alguien mire, interprete y ordene. | En el eje del hacer — la gobernanza antes que la delegación. Los datos dejaron de ser la excusa. |
 | **Hacer alto · saber bajo** | Automatización ciega: procesos veloces sobre datos que nadie gobierna. Es el par que más rápido produce daño, porque escala los errores con eficiencia. | En el saber: sin la etapa 4 —definiciones únicas y gobernadas— cada proceso autónomo escala errores en lugar de resultados. |
 | **Ambos bajos** | El punto de partida honesto de la mayoría. No es mala noticia: es la única posición desde la cual se puede planificar sin autoengaño. | En los fundamentos, en paralelo — etapas 1 a 4 del saber, y en el hacer el paso del nivel 1 al 2: la gobernanza. Ningún piloto de agentes antes de eso. |
-| **Ambos altos** | Empresa en tiempo real en operación. La ventaja ya no es tecnológica: es de coordinación y de gobierno. | En la arquitectura y en la confianza — el terreno de *AgencyDomains*. |
+| **Ambos altos** | Organización en tiempo real en operación. La ventaja ya no es tecnológica: es de coordinación y de gobierno. | En la arquitectura y en la confianza — el terreno de *AgencyDomains*. |
 
 Y una lectura que conviene decir en voz alta ante el comité: **una brecha grande entre los dos ejes casi siempre nombra un problema organizacional, no técnico** — un área que compró autonomía sin gobernanza, o un equipo de datos impecable al que nadie le compró la acción.
 
@@ -108,7 +108,7 @@ Y una lectura que conviene decir en voz alta ante el comité: **una brecha grand
 
 ## La línea base — las cuatro medidas
 
-El par sitúa; estas cuatro medidas cuantifican lo que está en juego. Vienen del primer libro de la trilogía —*La Empresa en Tiempo Real*, donde cada una corresponde a una de las cuatro caras— y se pueden empezar a medir el lunes, aunque sea a mano. Su valor es doble: dan la línea base contra la cual se medirá el avance, y los números actuales suelen ser el argumento más persuasivo que habrá delante de una dirección.
+El par sitúa; estas cuatro medidas cuantifican lo que está en juego. Vienen del segundo libro de la serie —*La Organización en Tiempo Real*, donde cada una corresponde a una de las cuatro caras— y se pueden empezar a medir el lunes, aunque sea a mano. Su valor es doble: dan la línea base contra la cual se medirá el avance, y los números actuales suelen ser el argumento más persuasivo que habrá delante de una dirección.
 
 | Medida | ¿Cómo se toma a mano? |
 |---|---|
@@ -119,10 +119,11 @@ El par sitúa; estas cuatro medidas cuantifican lo que está en juego. Vienen de
 
 ## ¿Qué sigue al diagnóstico?
 
-El resultado abre tres caminos según dónde haya quedado el cuello, y cada uno tiene su instrumento en este mismo libro:
+El resultado abre caminos distintos según dónde haya quedado el cuello, y cada uno tiene su instrumento en este mismo libro:
 
 - **Si el problema es el gobierno del dato** — quién manda sobre el dato cuando quienes lo consumen son agentes y no personas —: el capítulo *Data Canon*.
 - **Si no se sabe cómo opera realmente la organización**, porque los procesos reales viven en la cabeza de la gente y no en la documentación: *Wingmap*, que los reconstruye desde los rastros digitales que la operación ya genera, sin entrevistas.
 - **Si hay que convertir el diagnóstico en un plan**: el capítulo *Casos de Uso* — de diagnóstico a cartera priorizada, con el marco por beneficiario y las dos estrategias canónicas de arranque, ilustrado con el inventario del Anexo B.
+- **Si hay que decidir en qué orden levantar todo lo demás**: *La Montaña* — el sendero que corresponde al dolor con que parte la organización, los cinco refugios en ese orden y el último tramo, el de la autoridad delegada.
 
-Lo que ninguno de los tres entrega es la voluntad de cruzar. Esa se construye en la conversación de dirección, y para eso está el primer libro de la trilogía.
+Lo que ninguno de ellos entrega es la voluntad de cruzar. Esa se construye en la conversación de dirección, y para eso está *La Organización en Tiempo Real*, el segundo libro de la serie.
