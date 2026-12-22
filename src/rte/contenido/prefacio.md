@@ -26,7 +26,7 @@ La **Parte 2 — el comentario** — es para otro momento y otra hambre: el lect
 
 Elena no existe. Su compañía tampoco. Son composiciones: destilados de organizaciones reales con las que hemos trabajado — sus directoras, sus gerentes saturados, sus ingenieros de campo que no pueden revisar mensajes mientras operan equipos, sus comités que se reúnen para enterarse de cosas que ya pasaron. Ninguna escena retrata a una empresa identificable; todas retratan a casi cualquiera.
 
-Su agente tampoco tiene nombre, y eso es deliberado. En este mundo el agente no es un personaje — es una capa, como hoy lo es la electricidad. Nadie le pone nombre al interruptor de la luz.
+Su agente no lleva nombre en estas páginas, y eso es deliberado: la película sigue a Elena. Tiene identidad e historia propias, las de alguien que lleva años trabajando con ella, y el capítulo 9 explica por qué eso importa.
 
 Una advertencia de género: **esto no es ciencia ficción ni es una novela**, aunque la Parte 1 se lea como ambas. Cada mecanismo que aparece en estas páginas está diseñado, argumentado y — en sus piezas fundamentales — construido o en construcción. La arquitectura formal de este mundo está especificada en *AgencyDomains*; el camino para que una organización llegue a él está medido y trazado en *AURA*. Este libro es el volumen II de esa trilogía: muestra **el destino**.
 
