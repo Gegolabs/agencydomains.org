@@ -75,9 +75,9 @@ BOOKS = [
         'base':  {'es': '/es/aura', 'en': '/aura'},
         'src':   {'es': 'src/aura/para-agentes.md', 'en': 'src/aura/para-agents.md'},
         'kind': 'manifest',
-        'section': {'es': r'^## 9 · Glosario canónico', 'en': r'^## 9 · Canonical glossary'},
+        'section': {'es': r'^## 10 · Glosario canónico', 'en': r'^## 10 · Canonical glossary'},
         'link': {'es': '/es/AURA-agents-es.md', 'en': '/AURA-agents-en.md'},
-        'src_label': {'es': 'Manifiesto canónico §9', 'en': 'Canonical manifest §9'},
+        'src_label': {'es': 'Manifiesto canónico §10', 'en': 'Canonical manifest §10'},
     },
     {
         'key': 'agencydomains', 'num': 'IV', 'order': 4,

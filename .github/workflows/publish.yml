@@ -161,6 +161,9 @@ jobs:
           pipx install 'weasyprint==66.0'
           weasyprint --version
 
+      - name: Guardia — el vocabulario se deriva de los glosarios (antes de construir)
+        run: python3 .github/scripts/gen-vocabulario.py "$(mktemp -d)"
+
       - name: Fuentes vendorizadas (src/_fonts)
         run: |
           mkdir -p ~/.local/share/fonts
