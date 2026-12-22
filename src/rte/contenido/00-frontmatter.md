@@ -4,7 +4,7 @@
 
 **Autor:** César Obach-Renner
 **Editor:** Soveria Press
-**Edición:** Segunda edición · <MES-EDICION> · v2.0
+**Edición:** Segunda edición · Diciembre 2026 · v2.0
 **Licencia:** GNU Free Documentation License v1.3
 
 > **Nota sobre la versión.** Esta segunda edición (v2.0) presenta el libro por su tesis
@@ -15,7 +15,7 @@
 > La protagonista y su organización son composiciones ficticias.
 
 **Cómo citar:**
-Obach-Renner, César. *La Organización en Tiempo Real: Mundo Agentivo*. Segunda edición v2.0. Soveria Press, <ANO-EDICION>.
+Obach-Renner, César. *La Organización en Tiempo Real: Mundo Agentivo*. Segunda edición v2.0. Soveria Press, 2026.
 
 ## La trilogía
 

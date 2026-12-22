@@ -1,10 +1,10 @@
 # The Real-Time Organization
 
-### <SUBTITULO-II-EN>
+### Agentive World
 
 **Author:** César Obach-Renner
 **Publisher:** Soveria Press
-**Edition:** Second edition · <MES-EDICION> · v2.0
+**Edition:** Second edition · December 2026 · v2.0
 **License:** GNU Free Documentation License v1.3
 
 > **A note on this version.** This second edition (v2.0) presents the book by its
@@ -15,7 +15,7 @@
 > The protagonist and her organization are fictional composites.
 
 **How to cite:**
-Obach-Renner, César. *The Real-Time Organization: <SUBTITULO-II-EN>*. Second edition v2.0. Soveria Press, <ANO-EDICION>.
+Obach-Renner, César. *The Real-Time Organization: Agentive World*. Second edition v2.0. Soveria Press, 2026.
 
 ## The Trilogy
 
@@ -31,7 +31,7 @@ business: why bought software stops being the answer and software becomes the
 agent, what is lost when every organization builds its own system, and what
 makes it adoptable at scale — the system of truth.
 
-**II · The Real-Time Organization — <SUBTITULO-II-EN>** *(this book)*
+**II · The Real-Time Organization — Agentive World** *(this book)*
 Where are we going? — **the destination.** For those who want to see the world on the other side of the transition: how people work, decide, and compete when the organization operates in real time — told in its four faces.
 
 **III · AURA — Agentive Path**

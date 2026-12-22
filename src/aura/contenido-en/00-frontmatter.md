@@ -4,7 +4,7 @@
 
 **Author:** César Obach-Renner
 **Publisher:** Soveria Press
-**Edition:** Second edition · <MES-EDICION> · v2.0
+**Edition:** Second edition · December 2026 · v2.0
 **License:** GNU Free Documentation License v1.3
 
 > **Note on this version.** This is the second edition, coordinated with the other three
@@ -15,7 +15,7 @@
 > climb? —; it diagnoses and sequences, and does not recommend products, investments, or timelines.
 
 **How to cite:**
-Obach-Renner, César. *AURA: Agentive Path*. Second edition v2.0. Soveria Press, <ANO-EDICION>.
+Obach-Renner, César. *AURA: Agentive Path*. Second edition v2.0. Soveria Press, 2026.
 
 ## The Trilogy
 
@@ -31,7 +31,7 @@ business: why bought software stops being the answer and software becomes the
 agent, what is lost when every organization builds its own system, and what
 makes it adoptable at scale — the system of truth.
 
-**II · The Real-Time Organization — <SUBTITULO-II-EN>**
+**II · The Real-Time Organization — Agentive World**
 Where are we going? — **the destination.** For those who want to see the world on the other side of the transition: how people work, decide, and compete when the organization operates in real time — told in its four faces.
 
 **III · AURA — Agentive Path** *(this book)*

@@ -1,6 +1,6 @@
 ---
 title: The Real-Time Organization — Canonical manifesto for agents
-edition: Second edition · v2.0 · <MES-EDICION>
+edition: Second edition · v2.0 · December 2026
 canonical_source: libro-rte-v2.0 (human book)
 license: GFDL v1.3
 audience: agents that must reason about the real-time organization — knowledge, communication, coordination, representation, and authority delegated to agents
@@ -9,7 +9,7 @@ status: v2.0 — second edition; references stable from this version
 
 # The Real-Time Organization — Canonical manifesto for agents
 
-> Structured extract of the **v2.0 (second edition)** edition of the book *The Real-Time Organization: <SUBTITULO-II-EN>*. This document condenses the thesis (the **person as infrastructure** and the founding question), the **four faces** (The Quantum Leap · Postchat · The General Staff · The Watch), the **door** (the agentive mode), the **convergence** (the intelligent organization), **delegated authority** (what each organization decides from there), the **three liberations** (the first-person experience), and the representation spectrum of the **wingman**. The human edition additionally contains *the film* — a Tuesday narrated hour by hour that shows all of this in operation — and the full arguments of the commentary; all of that stays out of here.
+> Structured extract of the **v2.0 (second edition)** edition of the book *The Real-Time Organization: Agentive World*. This document condenses the thesis (the **person as infrastructure** and the founding question), the **four faces** (The Quantum Leap · Postchat · The General Staff · The Watch), the **door** (the agentive mode), the **convergence** (the intelligent organization), **delegated authority** (what each organization decides from there), the **three liberations** (the first-person experience), and the representation spectrum of the **wingman**. The human edition additionally contains *the film* — a Tuesday narrated hour by hour that shows all of this in operation — and the full arguments of the commentary; all of that stays out of here.
 
 > The book describes **the destination**: how work happens when the organization operates in real time. It is not a tool or a product. The architecture that makes it operable lives in *AgencyDomains*; the path to get there, in *AURA*, which diagnoses and sequences, and maps the itinerary in *The Mountain*.
 

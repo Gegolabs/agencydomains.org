@@ -30,7 +30,7 @@ pandoc "$TMPSRC" -o "$PDF" \
   --lua-filter="$SCRIPT_DIR/teaser.lua" \
   --metadata title="La Organización en Tiempo Real" --metadata subtitle="Mundo Agentivo" \
   --metadata author="César Obach-Renner" \
-  --metadata date="Segunda edición ${VERSION} · <MES-EDICION>" \
+  --metadata date="Segunda edición ${VERSION} · Diciembre 2026" \
   --toc --toc-depth=1 \
   -V documentclass=book -V classoption=oneside -V geometry:margin=2.5cm \
   -V mainfont="STIX Two Text" -V mathfont="STIX Two Math" \

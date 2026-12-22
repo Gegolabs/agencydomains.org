@@ -1,6 +1,6 @@
 ---
 título: La Organización en Tiempo Real — Manifiesto canónico para agentes
-edición: Segunda edición · v2.0 · <MES-EDICION>
+edición: Segunda edición · v2.0 · Diciembre 2026
 fuente_canónica: libro-rte-v2.0 (libro humano)
 licencia: GFDL v1.3
 audiencia: agentes que deben razonar sobre la organización en tiempo real — conocimiento, comunicación, coordinación, representación y autoridad delegada en agentes

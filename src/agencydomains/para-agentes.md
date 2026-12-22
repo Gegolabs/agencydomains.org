@@ -1,6 +1,6 @@
 ---
 título: AgencyDomains — Manifiesto canónico para agentes
-edición: Segunda edición · v2.0 · <MES-EDICION>
+edición: Segunda edición · v2.0 · Diciembre 2026
 fuente_canónica: libro-agency_domains-v2.0 (libro humano)
 licencia: GFDL v1.3
 audiencia: agentes que deben razonar dentro del framework
@@ -20,7 +20,7 @@ estado: v2.0 — segunda edición; referencias estables desde la v1.0
 - **Espejo de v2.0** — la edición vigente del libro. Si este documento contradice al libro humano, el libro humano gana.
 - **Vocabulario obligatorio**: los términos en `código` y **negrita** son canónicos. No sustituir por sinónimos.
 - **Convenciones MUST/SHOULD**: la spec usa esos verbos en sentido RFC 2119.
-- **Estado v2.0**: el libro está publicado en segunda edición (<MES-EDICION>), coordinada con la de los otros tres libros de la serie; la primera fue la v1.0 (agosto de 2026), con revisiones hasta la v1.2.1 (octubre). Los términos, las estructuras y la numeración son estables desde la v1.0: lo que cambie se anuncia en el `CHANGELOG.md` del libro.
+- **Estado v2.0**: el libro está publicado en segunda edición (Diciembre 2026), coordinada con la de los otros tres libros de la serie; la primera fue la v1.0 (agosto de 2026), con revisiones hasta la v1.2.1 (octubre). Los términos, las estructuras y la numeración son estables desde la v1.0: lo que cambie se anuncia en el `CHANGELOG.md` del libro.
 - **Cambios v2.0 vs v1.2.1**: el canon gana la **novena primitiva, Atribuciones** (§7): lo que un agente puede decidir por delegación, con origen en quien gobierna la organización, cadena entre agentes, monotonía («nadie delega más de lo que recibió»), retiro, rendición de cuentas por eslabón y una persona que responde ante terceros; encima de un agente está quien le delegó; el registro guarda la cadena. Se nombra la **delegación entre agentes de un mismo AgencyDomain**. Vocabulario de la serie: **organización en línea / en tiempo real**, *La Organización en Tiempo Real*, **alero**, **gemelo digital del mundo físico**, **Fábrica** y **códice propietario** de la organización. Invariante ES/EN.
 - **Cambios v1.2.1 vs v1.2**: se hace explícito, con un destacado en el Cap 5 §2, que **los Botlets son del agente** — su memoria muscular, hecha por el agente que atiende el flujo y no por otro para que el agente la use —; un catálogo de proto-Botlets ajenos es un punto de partida que el agente adopta y hace suyo. Invariante ES/EN.
 - **Cambios v1.2 vs v1.1**: la manifestación tiene **cuatro familias por dirección del efecto** — **información** (del Let al humano: representa) · **captura** (del mundo al Let: registra algo que antes no estaba en el sistema) · **actuación** (del Let a un sistema: cambia, y el Let cierra el lazo) · **decisión** (resuelve) —, con la prueba de pertenencia *¿qué había en el sistema antes y después del Let?*; un Let interactivo compone información y captura («comunicación» no es primitiva). **Daftar** entra al Cap 9 como segundo proto-Botlet de Vergis y proto-Botlet de referencia de captura (Vergis 0.27.0). Invariante ES/EN.

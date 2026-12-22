@@ -6,7 +6,7 @@ Historial de versiones del libro *AgencyDomains · Arquitectura Agentiva*.
 **append-only** — cada figura nueva toma el siguiente número disponible al final, sin
 re-enumerar las existentes. En las iteraciones previas a v1.0 podían reorganizarse.
 
-## v2.0 — <MES-EDICION>
+## v2.0 — Diciembre 2026
 
 **Segunda edición, coordinada con la serie.** Los cuatro libros pasan a la 2.0 y se publican el mismo día. En este libro la versión mayor la pide el canon mismo: gana una primitiva, y con ella cambia quién está encima de un agente.
 

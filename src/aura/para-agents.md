@@ -1,6 +1,6 @@
 ---
 title: AURA — Canonical manifesto for agents
-edition: Second edition · v2.0 · <MES-EDICION>
+edition: Second edition · v2.0 · December 2026
 canonical_source: libro-aura-v2.0 (human book, Spanish)
 license: GFDL v1.3
 audience: agents that must diagnose organizational maturity and reason within the AURA framework

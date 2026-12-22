@@ -1,6 +1,6 @@
 ---
 título: AURA — Manifiesto canónico para agentes
-edición: Segunda edición · v2.0 · <MES-EDICION>
+edición: Segunda edición · v2.0 · Diciembre 2026
 fuente_canónica: libro-aura-v2.0 (libro humano)
 licencia: GFDL v1.3
 audiencia: agentes que deben diagnosticar madurez organizacional y razonar dentro del marco AURA

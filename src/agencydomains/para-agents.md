@@ -1,6 +1,6 @@
 ---
 title: AgencyDomains — Canonical manifesto for agents
-edition: Second edition · v2.0 · <MES-EDICION>
+edition: Second edition · v2.0 · December 2026
 canonical_source: libro-agency_domains-v2.0 (human book, Spanish)
 license: GFDL v1.3
 audience: agents that must reason within the framework
@@ -20,7 +20,7 @@ status: v2.0 — second edition; references stable since v1.0
 - **A mirror of v2.0** — the current edition of the book. If this document contradicts the human book, the human book wins.
 - **Mandatory vocabulary**: terms in `code` and **bold** are canonical. Do not substitute synonyms.
 - **MUST/SHOULD conventions**: the spec uses those verbs in the RFC 2119 sense.
-- **v2.0 status**: the book is published in its second edition (<MES-EDICION>), coordinated with that of the other three books of the series; the first was v1.0 (August 2026), with revisions up to v1.2.1 (October). Terms, structures, and numbering are stable since v1.0: any change is announced in the book's `CHANGELOG.md`.
+- **v2.0 status**: the book is published in its second edition (December 2026), coordinated with that of the other three books of the series; the first was v1.0 (August 2026), with revisions up to v1.2.1 (October). Terms, structures, and numbering are stable since v1.0: any change is announced in the book's `CHANGELOG.md`.
 - **Changes v2.0 vs v1.2.1**: the canon gains the **ninth primitive, Remit** (§7): what an agent may decide by delegation, with its origin in whoever governs the organization, a chain between agents, monotonicity ("nobody delegates more than they received"), withdrawal, rendering of account per link, and a person who answers before third parties; above an agent is whoever delegated to it; the record keeps the chain. **Delegation between agents of the same AgencyDomain** is named. Series vocabulary: **online / real-time organization**, *The Real-Time Organization*, **wingman**, **digital twin of the physical world**, the **Factory**, and the organization's **proprietary codex**. Invariant across ES/EN.
 - **Changes v1.2.1 vs v1.2**: it is made explicit, with a callout in Ch 5 §2, that **Botlets belong to the agent** — its muscle memory, made by the agent that serves the flow and not by someone else for the agent to use; a catalog of others' proto-Botlets is a starting point the agent adopts and makes its own. Invariant across ES/EN.
 - **Changes v1.2 vs v1.1**: manifestation has **four families by direction of the effect** — **information** (from the Let to the human: it represents) · **capture** (from the world to the Let: it records something that was not in the system before) · **action** (from the Let to a system: it changes, and the Let closes the loop) · **decision** (it resolves) —, with the membership test *what was in the system before and after the Let?*; an interactive Let composes information and capture ("communication" is not a primitive). **Daftar** enters Ch 9 as Vergis's second proto-Botlet and the reference proto-Botlet of capture (Vergis 0.27.0). Invariant across ES/EN.

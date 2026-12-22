@@ -30,9 +30,9 @@ perl -0777 -i -pe 's{^> \*\*What you just saw:\*\*\n>\n> ([^\n]*)\n>\n> \*(The c
 pandoc "$TMPSRC" -o "$PDF" \
   --pdf-engine=xelatex -H "$HEADER" -H "$SCRIPT_DIR/header-fusion.tex" -H "$TMPHDR" -H "${PORTADA%.pdf}.tex" \
   --lua-filter="$SCRIPT_DIR/teaser.lua" \
-  --metadata title="The Real-Time Organization" --metadata subtitle="<SUBTITULO-II-EN>" \
+  --metadata title="The Real-Time Organization" --metadata subtitle="Agentive World" \
   --metadata author="César Obach-Renner" \
-  --metadata date="Second edition ${VERSION} · <MES-EDICION>" \
+  --metadata date="Second edition ${VERSION} · December 2026" \
   --toc --toc-depth=1 \
   -V documentclass=book -V classoption=oneside -V geometry:margin=2.5cm \
   -V mainfont="STIX Two Text" -V mathfont="STIX Two Math" \

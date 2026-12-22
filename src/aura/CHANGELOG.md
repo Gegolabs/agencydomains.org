@@ -2,7 +2,7 @@
 
 Historial de versiones del libro *AURA · Camino Agentivo*.
 
-## v2.0 — <MES-EDICION>
+## v2.0 — Diciembre 2026
 
 **Segunda edición, coordinada con la serie.** Los cuatro libros pasan a la versión 2.0 el mismo día. En AURA el cambio es de mensaje: el libro responde una cuarta pregunta y se define como *diagnostica y ordena*.
 

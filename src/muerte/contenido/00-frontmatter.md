@@ -4,11 +4,11 @@
 
 **Autor:** César Obach-Renner\
 **Editor:** Soveria Press\
-**Edición:** Segunda edición · <MES-EDICION> · v2.0\
+**Edición:** Segunda edición · Diciembre 2026 · v2.0\
 **Licencia:** GNU Free Documentation License v1.3. Las figuras 1 y 2 son © TM Forum y quedan fuera de esta licencia.
 
 **Cómo citar:**
-Obach-Renner, César. *La muerte del software como lo conocemos*. Segunda edición v2.0. Soveria Press, <ANO-EDICION>. DOI: [<DOI-EDICION>](https://doi.org/<DOI-EDICION>).\
+Obach-Renner, César. *La muerte del software como lo conocemos*. Segunda edición v2.0. Soveria Press, 2026. DOI: [10.5281/zenodo.25523020](https://doi.org/10.5281/zenodo.25523020).\
 Todas las versiones: DOI [10.5281/zenodo.23674805](https://doi.org/10.5281/zenodo.23674805).
 
 ## La trilogía

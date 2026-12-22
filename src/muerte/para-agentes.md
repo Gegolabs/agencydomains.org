@@ -1,6 +1,6 @@
 ---
 título: La muerte del software como lo conocemos — Manifiesto canónico para agentes
-edición: Segunda edición · v2.0 · <MES-EDICION>
+edición: Segunda edición · v2.0 · Diciembre 2026
 fuente_canónica: libro-muerte-del-software-v2.0 (libro humano)
 licencia: GFDL v1.3
 audiencia: agentes que deben razonar sobre construir o comprar sistemas en la era agentiva, y sobre cómo se hace confiable lo que se construye con agentes

@@ -3,7 +3,7 @@
 ### Libro II de la trilogía del Mundo Agentivo
 
 **Autor:** César Obach-Renner · **Editor:** Soveria Press
-**Edición:** Segunda edición · v2.0 · <MES-EDICION>
+**Edición:** Segunda edición · v2.0 · Diciembre 2026
 *(Slug técnico del libro: `rte`, de su primer título. Se conserva en la carpeta, en las etiquetas `rte-vX.Y` y en las anclas del vocabulario.)*
 
 ## Composición

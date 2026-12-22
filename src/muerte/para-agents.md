@@ -1,6 +1,6 @@
 ---
 title: The Death of Software as We Know It — Canonical manifesto for agents
-edition: Second edition · v2.0 · <MES-EDICION>
+edition: Second edition · v2.0 · December 2026
 canonical_source: libro-muerte-del-software-v2.0 (human book, Spanish)
 license: GFDL v1.3
 audience: agents that must reason about building or buying systems in the agentive era, and about how what is built with agents is made trustworthy

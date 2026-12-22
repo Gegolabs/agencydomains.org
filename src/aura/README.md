@@ -3,7 +3,7 @@
 ### Libro III de la trilogía del Mundo Agentivo
 
 **Autor:** César Obach-Renner · **Editor:** Soveria Press
-**Edición:** Segunda edición · v2.0 · <MES-EDICION>
+**Edición:** Segunda edición · v2.0 · Diciembre 2026
 
 ## Composición
 

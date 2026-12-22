@@ -17,7 +17,7 @@ The transition that occupies the trilogy is a single one: from the world where p
 | Vol | Book | Question | Role | Audience |
 |---|---|---|---|---|
 | I | **The Death of Software as We Know It** | Why now? | the starting point | Boards and those who decide whether to build or buy systems |
-| II | **The Real-Time Organization** — <SUBTITULO-II-EN> | Where are we going? | the destination | Managers, directors, and business owners, no technical background |
+| II | **The Real-Time Organization** — Agentive World | Where are we going? | the destination | Managers, directors, and business owners, no technical background |
 | III | **AURA** — Agentive Path | Which way? | the route | Consultants and architects of the transformation |
 | IV | **AgencyDomains** — Agentive Architecture | How do we get there? | the vehicle | Architects and engineers who build or adopt |
 

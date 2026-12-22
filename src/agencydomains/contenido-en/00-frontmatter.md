@@ -4,7 +4,7 @@
 
 **Author:** César Obach-Renner
 **Publisher:** Soveria Press
-**Edition:** Second edition · <MES-EDICION> · v2.0
+**Edition:** Second edition · December 2026 · v2.0
 **License:** GNU Free Documentation License v1.3
 
 > **A note on the version.** This is the **second edition (v2.0)**, published together with that of the other three books of the series. The *append-only* rule for figure numbering governs since the first edition (v1.0): every new figure takes the next available number, with no renumbering of existing ones. Comments and errata are welcome in the repository. The version history lives in `CHANGELOG.md`.
@@ -53,7 +53,7 @@ The book is introductory in the sense that it assumes no prior knowledge of spec
 
 ## How to cite
 
-> Obach-Renner, César. *AgencyDomains: Agentive Architecture*. Second edition v2.0. Soveria Press, <ANO-EDICION>.
+> Obach-Renner, César. *AgencyDomains: Agentive Architecture*. Second edition v2.0. Soveria Press, 2026.
 
 ## The Trilogy
 
@@ -69,7 +69,7 @@ business: why bought software stops being the answer and software becomes the
 agent, what is lost when every organization builds its own system, and what
 makes it adoptable at scale — the system of truth.
 
-**II · The Real-Time Organization — <SUBTITULO-II-EN>**
+**II · The Real-Time Organization — Agentive World**
 Where are we going? — **the destination.** For those who want to see the world on the other side of the transition: how people work, decide, and compete when the organization operates in real time — told in its four faces.
 
 **III · AURA — Agentive Path**

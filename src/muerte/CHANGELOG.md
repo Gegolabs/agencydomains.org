@@ -23,7 +23,7 @@ La segunda edición, coordinada con los otros tres libros de la serie, que salen
 
 No cambian cifras, fuentes ni figuras.
 
-Además, «Cómo citar» con el DOI de esta versión, <DOI-EDICION>, y el de todas las versiones, 10.5281/zenodo.23674805.
+Además, «Cómo citar» con el DOI de esta versión, 10.5281/zenodo.25523020, y el de todas las versiones, 10.5281/zenodo.23674805.
 
 ## v1.1 — El determinismo, dicho explícitamente
 

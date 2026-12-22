@@ -1,4 +1,4 @@
-# In 2 minutes — The Real-Time Organization · <SUBTITULO-II-EN>
+# In 2 minutes — The Real-Time Organization · Agentive World
 
 > The book's 2-minute summary — canonical text (César + Claude, 2026-08-13). Its destinations:
 > the book's card on the site home and, in a print edition, the back cover
