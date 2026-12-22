@@ -45,7 +45,7 @@ El paradigma **Agentivo** describe un horizonte cualitativamente distinto. En el
 
 El paradigma agentivo es **transformación fundamental**. La forma de trabajar cambia. La habilidad requerida se redefine: ya no se trata de saber operar aplicaciones sino de **dirigir agentes** — formular bien las solicitudes, validar respuestas, gobernar lo que los agentes deciden y ejecutan. El analista que en el Mundo Agéntico se preciaba de saber Excel a fondo, en el Mundo Agentivo se precia de saber **plantear preguntas analíticas** que el agente puede responder. La aplicación específica — Excel, Power BI, Salesforce — pasa a ser detalle de implementación que el humano no toca.
 
-El Mundo Agentivo **no implica que las aplicaciones desaparezcan del todo**. Implica que dejan de ser la **interfaz** del humano. Salesforce, como sistema que almacena información de clientes, puede seguir operando perfectamente en el Mundo Agentivo — solo que el agente lo consulta vía API, no el humano vía UI. La aplicación se vuelve **infraestructura backend invisible**. Sobrevive como repositorio de datos y lógica de negocio, pero pierde su rol de superficie de trabajo. Esto distingue el escenario agentivo de uno apocalíptico donde "todo el software muere" — el software sobrevive, lo que muere es la **GUI** como interfaz primaria del trabajo cognitivo.
+El Mundo Agentivo **no implica que las aplicaciones desaparezcan del todo**. Implica que dejan de ser la **interfaz** del humano. Salesforce, como sistema que almacena información de clientes, puede seguir operando perfectamente en el Mundo Agentivo — solo que el agente lo consulta vía API, no el humano vía UI. La aplicación se vuelve **infraestructura backend invisible**. Sobrevive un tiempo como repositorio de datos y lógica de negocio, pero pierde su rol de superficie de trabajo. Esto distingue el escenario agentivo de uno apocalíptico donde "todo el software muere de un día para otro" — el software no muere de golpe: se reemplaza por partes, y lo que muere con el cruce es la **GUI** como interfaz primaria del trabajo cognitivo.
 
 ## Mundo Agentivo y mundo agéntico — una distinción tipográfica deliberada
 
@@ -130,7 +130,7 @@ Para apoyo de lectura posterior, los dos lados de la línea sintetizados en una 
 
 | | **Mundo Agéntico** (pre-línea) | **Mundo Agentivo** (post-línea) |
 |---|---|---|
-| **Estado de las aplicaciones** | Persisten como interfaz primaria | Colapsan como interfaz; sobreviven como backend |
+| **Estado de las aplicaciones** | Persisten como interfaz primaria | Colapsan como interfaz; sobreviven un tiempo como backend, hasta que también se reemplazan |
 | **Pregunta operativa** | El humano abre aplicaciones para trabajar | El humano conversa con agentes que tienen acceso a sistemas |
 | **Rol de la IA** | Copilotos embebidos en cada aplicación | Agentes que reemplazan la interfaz tradicional |
 | **Habilidad humana valiosa** | Saber operar aplicaciones | Saber dirigir agentes |

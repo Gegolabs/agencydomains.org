@@ -104,7 +104,7 @@ Origin of the name: Satya Nadella on the BG2 podcast (December 2024) — *"The n
 ◄──── Agentic World ────┤├──── Agentive World ────►
 Apps complemented          Apps collapse
 by copilots                Conversation with agents
-Incremental evolution      Applications survive
+Incremental evolution      Apps stay for a while
                            as invisible backend
                            Fundamental transformation
 ```
@@ -190,7 +190,7 @@ The **seventh separation** is the initial crack through which the Agentive World
 
 **Four general patterns of the crossing**:
 
-1. **Layer 3 survives almost intact** — it becomes the substrate of the AgencyDomains.
+1. **Layer 3 is not replaced at one stroke** — it becomes the substrate of the AgencyDomains; what is preserved are its invariants, and when the piece that implements them today is replaced depends on each case.
 2. **Layer 2 transforms deeply** — Procedural contracts; Agentic dominates; both become Botlets that compose behavior from Capabilities.
 3. **Layer 1 bifurcates asymmetrically** — UI dies; API thrives as a **Connector** (Layer 4).
 4. **Trust Infrastructure appears as a new cross-cutting concern** — what in BCA was implicit and scattered is elevated to an explicit cross-cutting layer.

@@ -104,7 +104,7 @@ Origen del nombre: Satya Nadella en el podcast BG2 (diciembre 2024) — *"La noc
 ◄──── Mundo Agéntico ────┤├──── Mundo Agentivo ────►
 Apps complementadas        Apps colapsan
 por copilotos              Conversación con agentes
-Evolución incremental      Aplicaciones sobreviven
+Evolución incremental      Apps quedan un tiempo
                            como backend invisible
                            Transformación fundamental
 ```
@@ -190,7 +190,7 @@ La **séptima separación** es la grieta inicial por la cual el Mundo Agentivo e
 
 **Cuatro patrones generales del cruce**:
 
-1. La **Capa 3 sobrevive casi intacta** — se vuelve sustrato de los AgencyDomains.
+1. La **Capa 3 no se reemplaza de golpe** — se vuelve sustrato de los AgencyDomains; lo que se preserva son sus invariantes, y cuándo se reemplaza la pieza que hoy las implementa depende de cada caso.
 2. La **Capa 2 se transforma profundamente** — Procedural se contrae; Agentic domina; ambas se vuelven Botlets que componen comportamiento desde Capabilities.
 3. La **Capa 1 se bifurca asimétricamente** — UI muere; API prospera como **Conector** (Capa 4).
 4. **Trust Infrastructure aparece como concern transversal nuevo** — lo que en BCA estaba implícito y disperso se eleva a capa transversal explícita.

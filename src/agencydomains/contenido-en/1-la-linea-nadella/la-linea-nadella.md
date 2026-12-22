@@ -45,7 +45,7 @@ The **Agentive** paradigm describes a qualitatively different horizon. In the Ag
 
 The agentive paradigm is **fundamental transformation**. The way of working changes. The required skill is redefined: it is no longer about knowing how to operate applications but about **directing agents** — framing requests well, validating responses, governing what agents decide and execute. The analyst who in the Agentic World prided themselves on knowing Excel in depth, in the Agentive World prides themselves on knowing how to **pose analytical questions** the agent can answer. The specific application — Excel, Power BI, Salesforce — becomes an implementation detail the human never touches.
 
-The Agentive World **does not imply that applications disappear entirely**. It implies that they stop being the human's **interface**. Salesforce, as a system that stores customer information, can keep operating perfectly well in the Agentive World — only the agent queries it via API, not the human via UI. The application becomes **invisible backend infrastructure**. It survives as a repository of data and business logic, but loses its role as work surface. This distinguishes the agentive scenario from an apocalyptic one where "all software dies" — the software survives; what dies is the **GUI** as the primary interface of cognitive work.
+The Agentive World **does not imply that applications disappear entirely**. It implies that they stop being the human's **interface**. Salesforce, as a system that stores customer information, can keep operating perfectly well in the Agentive World — only the agent queries it via API, not the human via UI. The application becomes **invisible backend infrastructure**. It survives for a while as a repository of data and business logic, but loses its role as work surface. This distinguishes the agentive scenario from an apocalyptic one where "all software dies overnight" — the software does not die at one stroke: it is replaced piece by piece, and what dies with the crossing is the **GUI** as the primary interface of cognitive work.
 
 ## Agentive World and agentic world — a deliberate typographic distinction
 
@@ -130,7 +130,7 @@ For support in later reading, the two sides of the line synthesized in a compari
 
 | | **Agentic World** (pre-line) | **Agentive World** (post-line) |
 |---|---|---|
-| **State of applications** | Persist as primary interface | Collapse as interface; survive as backend |
+| **State of applications** | Persist as primary interface | Collapse as interface; survive for a while as backend, until they too are replaced |
 | **Operational question** | The human opens applications to work | The human converses with agents that have access to systems |
 | **Role of AI** | Copilots embedded in each application | Agents that replace the traditional interface |
 | **Valuable human skill** | Knowing how to operate applications | Knowing how to direct agents |
