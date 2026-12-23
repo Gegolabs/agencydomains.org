@@ -20,9 +20,11 @@ Los términos de este mundo, en una línea cada uno — para el lector que llega
 
 **La guardia** — La cuarta cara: el agente que da la cara por su usuario y monta la guardia para que la jornada termine. Devuelve el derecho a estar en un solo lugar a la vez. *(Capítulo 6.)*
 
-**agente** — La capa de inteligencia que media el trabajo de una persona: sin nombre propio, como la electricidad. No es un personaje — es infraestructura con criterio delegado. Al agente de una persona el libro lo llama su alero, que es un nombre de oficio y no un nombre propio. *(Prefacio; capítulos 2 a 6.)*
+**agente** — Quien media el trabajo de una persona o de la organización y decide dentro de las atribuciones que recibió. Los agentes de este libro son entidades de IA. Al agente de una persona el libro lo llama su alero, que es el nombre de su oficio. *(Prefacio; capítulos 2 a 9.)*
 
-**alero (o alera)** — El agente de una persona: trabaja con ella, recibe las tareas que ella le delega y madura — de asistente a mediador, y de mediador a representante — hasta dar la cara por ella. Es el *wingman* del vuelo en formación. Nombra un oficio, no un personaje. *(Capítulo 6.)*
+**entidad de IA (o entidad)** — Un agente con identidad propia y una historia que lo distinguen de cualquier otro, y que es el mismo mañana que hoy. A una entidad se le puede asignar una responsabilidad; a una herramienta, no. Conserva «de IA» porque corre sobre un modelo y no lo esconde. *(Capítulo 9.)*
+
+**alero (o alera)** — El agente de una persona: trabaja con ella, recibe las tareas que ella le delega y madura — de asistente a mediador, y de mediador a representante — hasta dar la cara por ella. Es el *wingman* del vuelo en formación. Nombra un oficio; cada alero es además una entidad con identidad propia. *(Capítulos 6 y 9.)*
 
 **modo agentivo** — El interruptor personal y reversible con que cada quien cruza la Línea Nadella: se activa con un gesto, se apaga con el mismo gesto, y el mundo viejo sigue ahí intacto. Es la puerta de este mundo. *(Capítulo 7.)*
 
@@ -54,7 +56,9 @@ Los términos de este mundo, en una línea cada uno — para el lector que llega
 
 **organización inteligente** — La convergencia de las cuatro caras: la organización que no quitó capas de autoridad sino que reemplazó el protocolo de transporte — autoridad de carbono, transporte de silicio, personas en el borde. Es el punto desde el que cada organización decide cuánta autoridad delega en sus agentes; la cumbre, más arriba, es la organización en tiempo real plena. *(Capítulo 8.)*
 
-**autoridad delegada** — La regla con que una organización decide cuánto deciden sus agentes: la autoridad se delega, no se transfiere. Se puede delegar toda la que consiste en decidir y operar, y quien la delegó puede limitarla o retirarla. Responder ante la ley y ante terceros no se delega: lo hacen personas, y cada eslabón rinde cuentas a quien le delegó. *(Capítulo 8.)*
+**autoridad delegada** — La regla con que una organización decide cuánto deciden sus agentes: la autoridad se delega, no se transfiere. Se puede delegar toda, y quien la delegó puede limitarla o retirarla. Delegar no descarga a quien delega: cada eslabón responde ante quien le delegó. Ante la ley y ante terceros responden hoy personas. *(Capítulos 8 y 9.)*
+
+**recursos agentivos** — La función que responde por las capacidades cognitivas de las entidades de una organización: su selección, su cargo, su formación, su evaluación, su cambio y su baja. Es a las entidades lo que recursos humanos es a las personas, y no es una tarea de informática. *(Capítulo 9.)*
 
 **perilla** — Cuánto decide hoy un agente. Se abre con evidencia, por debajo del techo que fijan quienes gobiernan la organización, y se puede cerrar cuando se quiera. *(Capítulo 8.)*
 

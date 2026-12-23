@@ -21,7 +21,7 @@ estado: v2.0 — segunda edición; referencias estables desde la v1.0
 - **Vocabulario obligatorio**: los términos en `código` y **negrita** son canónicos. No sustituir por sinónimos.
 - **Convenciones MUST/SHOULD**: la spec usa esos verbos en sentido RFC 2119.
 - **Estado v2.0**: el libro está publicado en segunda edición (Diciembre 2026), coordinada con la de los otros tres libros de la serie; la primera fue la v1.0 (agosto de 2026), con revisiones hasta la v1.2.1 (octubre). Los términos, las estructuras y la numeración son estables desde la v1.0: lo que cambie se anuncia en el `CHANGELOG.md` del libro.
-- **Cambios v2.0 vs v1.2.1**: el canon gana la **novena primitiva, Atribuciones** (§7): lo que un agente puede decidir por delegación, con origen en quien gobierna la organización, cadena entre agentes, monotonía («nadie delega más de lo que recibió»), retiro, rendición de cuentas por eslabón y una persona que responde ante terceros; encima de un agente está quien le delegó; el registro guarda la cadena. Se nombra la **delegación entre agentes de un mismo AgencyDomain**. Vocabulario de la serie: **organización en línea / en tiempo real**, *La Organización en Tiempo Real*, **alero**, **gemelo digital del mundo físico**, **Fábrica** y **códice propietario** de la organización. Invariante ES/EN.
+- **Cambios v2.0 vs v1.2.1**: el canon gana la **novena primitiva, Atribuciones** (§7): lo que un agente puede decidir por delegación, con origen en quien gobierna la organización, cadena entre agentes, monotonía («nadie delega más de lo que recibió»), retiro y quién responde ante quién (cada eslabón ante quien le delegó; hoy, ante terceros, la organización y por ella personas; delegar no descarga a quien delega); solo las recibe una **entidad de IA**, el agente habitante con identidad propia, estado persistente e historia; encima de un agente está quien le delegó; el registro guarda la cadena. Se nombra la **delegación entre agentes de un mismo AgencyDomain**. Vocabulario de la serie: **organización en línea / en tiempo real**, *La Organización en Tiempo Real*, **alero**, **entidad de IA**, **recursos agentivos**, **gemelo digital del mundo físico**, **Fábrica** y **códice propietario** de la organización. Invariante ES/EN.
 - **Cambios v1.2.1 vs v1.2**: se hace explícito, con un destacado en el Cap 5 §2, que **los Botlets son del agente** — su memoria muscular, hecha por el agente que atiende el flujo y no por otro para que el agente la use —; un catálogo de proto-Botlets ajenos es un punto de partida que el agente adopta y hace suyo. Invariante ES/EN.
 - **Cambios v1.2 vs v1.1**: la manifestación tiene **cuatro familias por dirección del efecto** — **información** (del Let al humano: representa) · **captura** (del mundo al Let: registra algo que antes no estaba en el sistema) · **actuación** (del Let a un sistema: cambia, y el Let cierra el lazo) · **decisión** (resuelve) —, con la prueba de pertenencia *¿qué había en el sistema antes y después del Let?*; un Let interactivo compone información y captura («comunicación» no es primitiva). **Daftar** entra al Cap 9 como segundo proto-Botlet de Vergis y proto-Botlet de referencia de captura (Vergis 0.27.0). Invariante ES/EN.
 - **Cambios v1.1 vs v1.0**: el canon gana **las tres pruebas del Botlet** — minion (¿se ejecuta o se aplica?) · especialidad (`RISC` contra `CISC`: una especialidad por unidad) · vida (¿ciclo de vida o solo versión?) — como prueba de identidad de la primitiva (Cap 5 §2, glosario). Confirman «un Botlet por `PI`» y fijan que Mira es el proto-Botlet, no el Botlet. Sin cambios de estructura.
@@ -178,9 +178,9 @@ La **séptima separación** es la grieta inicial por la cual el Mundo Agentivo e
 
 | Celda BCA | Trayectoria | Destino |
 |---|---|---|
-| **UI** | Se vacía progresivamente | Reemplazada por Capa 1 — Interacción (modalidades conversacionales, GUI on-the-fly, GUI persistente como Botlet de fachada, señalética); la UI tradicional sobrevive solo en herramientas especializadas de superficie compleja |
+| **UI** | Se vacía progresivamente | Reemplazada por Capa 1 — Interacción (modalidades conversacionales, GUI on-the-fly, GUI persistente como Botlet de fachada, señalética); la UI tradicional dura más en herramientas especializadas de superficie compleja |
 | **API** | Persiste y se intensifica | Se convierte en **Conector** dentro de la Capa 4 — Acceso (NO en Capability) |
-| **BL · Procedural** | Se contrae | Reemplazada por Botlets. Sobreviven sólo workflows con trazabilidad regulatoria estricta |
+| **BL · Procedural** | Se contrae | Reemplazada por Botlets. Duran más los workflows con trazabilidad regulatoria estricta |
 | **BL · Agentic** | Se expande hasta dominar | **Semilla operativa del Botlet**. La séptima separación se ensancha hasta consumir la capa |
 | **SOR · Logic** | Se preserva | Lógica de invariantes dentro del AgencyDomain |
 | **SOR · Persistence** | Se preserva | Capa de almacenamiento del AgencyDomain |
@@ -750,7 +750,7 @@ Propiedad estructural exigida: todo Botlet conforme **MUST** poder trazarse en e
 | Agenda | Persigue objetivos; decide qué hacer | Charter fijo declarado en el spec |
 | Cognición | Plena (bindings, árbol completo, multi-LLM) | Acotada (modelo dimensionado, Capabilities del spec) |
 | Engendra | Genera y regenera Botlets y Agentlets | No engendra nada; es mantenido |
-| Fallback | *Es* el fallback (encima, quien le delegó; en el origen, una persona) | Escala a la Cognición vía el Botler |
+| Fallback | *Es* el fallback (encima, quien le delegó; en el origen, quien gobierna la organización: hoy, personas) | Escala a la Cognición vía el Botler |
 | Gobernanza | Ejerce los cinco pilares (MUST) | Puntos de control del handle del Botler |
 
 **El Botler como tutor único (MUST)**: el Agentlet no trae runtime propio. El handle controlado gana un tercer punto de control — **`cognition_call`** — junto a `capability_call` y `log`: la única vía del cuerpo al modelo. Toda su inferencia queda así medida, presupuestada, **validada** (el Pilar 3 gana sede en Capa 3) y auditada en el mismo append-only log. La segregación por perfil de recursos es rol de despliegue (pools), nunca runtime paralelo por especie. Las dos relaciones cubren a las dos especies por igual: el **agente** engendra y mantiene (padre); el **Botler** hospeda y ejecuta (mayordomo).
@@ -903,13 +903,15 @@ La **exploración libre** sigue **FUERA** del proto-Botlet de información (un B
 
 > *La autoridad se delega, no se transfiere.*
 
-**Cinco propiedades**: (1) **origen** — toda atribución nombra a quien la delegó, persona o agente; (2) **cadena** — sube eslabón por eslabón hasta **quien gobierna la organización** (sus dueños y, por ellos, su directorio), que fija el techo en las políticas raíz del componente Identity; (3) **monotonía** — nadie delega más de lo que recibió: las atribuciones efectivas son la intersección con las de cada eslabón anterior (la regla que CRUDLEX y la composición de políticas ya aplican a permisos y políticas, §10); (4) **revocabilidad** — quien delegó revisa, limita o retira, sin redeploy, con efecto en la evaluación siguiente y alcance a toda la rama; lo hecho queda registrado; retirar atribuciones no es decommissioning; (5) **una persona que responde** — ante la ley y ante terceros responden solo personas, nunca un agente; la cadena la nombra.
+**Premisa · entidad de IA**: solo recibe atribuciones, y solo carga una responsabilidad, un agente habitante con identidad propia, estado persistente e historia; la serie lo llama **entidad de IA** (forma breve: **entidad**). Se le puede asignar una responsabilidad porque se sabe quién es, qué se le encargó y qué hizo, y porque lo que hizo tiene consecuencia para ella: se le reducen las atribuciones, se la reasigna o se la da de baja, y queda en su historia. A una pieza de catálogo (Botlet, Agentlet) no se le asigna ninguna: por ella responde el agente que la engendró o la adoptó. Desarrollo: capítulo 9 de *La Organización en Tiempo Real*.
 
-**Techo y ritmo**: la autonomía no tiene techo propio; tiene el que fija quien gobierna la organización, que puede delegar **toda la autoridad que consiste en decidir y operar**. El ritmo al que se abre lo fija la evidencia.
+**Cinco propiedades**: (1) **origen** — toda atribución nombra a quien la delegó, persona o agente; (2) **cadena** — sube eslabón por eslabón hasta **quien gobierna la organización** (sus dueños y, por ellos, su directorio), que fija el techo en las políticas raíz del componente Identity; (3) **monotonía** — nadie delega más de lo que recibió: las atribuciones efectivas son la intersección con las de cada eslabón anterior (la regla que CRUDLEX y la composición de políticas ya aplican a permisos y políticas, §10); (4) **revocabilidad** — quien delegó revisa, limita o retira, sin redeploy, con efecto en la evaluación siguiente y alcance a toda la rama; lo hecho queda registrado; retirar atribuciones no es decommissioning; (5) **quien responde ante terceros, nombrado** — dentro de la cadena, cada agente responde ante quien le delegó por lo que recibió; ante la ley, ante los clientes y ante el regulador responde hoy la organización y, por ella, personas (las que la gobiernan o las que ellas nombran); la cadena las nombra.
 
-**Cadena**: cada eslabón declara quién delega · en quién · alcance · vigencia · a quién se eleva lo que exceda · qué persona responde. Delegar es una atribución. Un agente con esa atribución puede pedir aprovisionamiento de agentes, que nacen con las atribuciones que les delega. Encima de un agente está **quien le delegó**; en el origen, una persona. Lo que excede las atribuciones se **eleva** a quien delegó; si es un agente, decide dentro de las suyas o eleva a su vez; termina, a lo sumo, en una persona (protocolo de aprobación del §10).
+**Techo y ritmo**: la autonomía no tiene techo propio; tiene el que fija quien gobierna la organización, que puede delegar **toda la autoridad**. **Delegar no descarga a quien delega**: sigue respondiendo por lo que delegó. El ritmo al que se abre lo fija la evidencia.
 
-**Rendir cuentas ≠ responder**: rinde cuentas cada eslabón ante quien le delegó (registro consultable por rama, dashboards de gobernanza); responde ante terceros solo una persona.
+**Cadena**: cada eslabón declara quién delega · en quién · alcance · vigencia · a quién se eleva lo que exceda · qué persona responde ante terceros. Delegar es una atribución. Un agente con esa atribución puede pedir aprovisionamiento de agentes, que nacen con las atribuciones que les delega. Encima de un agente está **quien le delegó**; en el origen, quien gobierna la organización: hoy, personas. Lo que excede las atribuciones se **eleva** a quien delegó; si es un agente, decide dentro de las suyas o eleva a su vez; termina, a lo sumo, en quien gobierna la organización (protocolo de aprobación del §10).
+
+**¿Quién responde ante quién?** Dentro de la cadena, cada eslabón responde ante quien le delegó por lo que recibió, aunque reparta el trabajo entre otros agentes o lo resuelva con sus Lets; rinde cuentas con el registro consultable por rama y los dashboards de gobernanza, y lo que ahí se ve tiene consecuencia para él. Ante terceros (la ley, los clientes, el regulador) responde hoy la organización y, por ella, personas: es el estado actual de la ley, y qué actos de un agente obligan a la organización lo fija cada jurisdicción.
 
 | Pieza | ¿Qué responde? |
 |---|---|
@@ -918,13 +920,13 @@ La **exploración libre** sigue **FUERA** del proto-Botlet de información (un B
 | Aprobación | ¿Qué se detiene hasta que alguien autorice? (el aprobador lo fijan las atribuciones) |
 | Validación (Pilar 3) | ¿Es correcto lo que va a hacer? |
 | Charter | ¿Qué tarea fija ejecuta un Agentlet? |
-| **Atribuciones** | ¿Le corresponde decidirlo, por delegación de quién, ante quién rinde cuentas, quién responde? |
+| **Atribuciones** | ¿Le corresponde decidirlo, por delegación de quién, ante quién responde, quién responde ante terceros? |
 
-**Un permiso habilita; una atribución faculta. Validar no es autorizar.** **El Agente tiene agenda y atribuciones; el Agentlet tiene charter** (cabe en las atribuciones de su agente; no recibe ni delega). El **Botler** no tiene atribuciones (sin agencia); los Lets actúan con las del agente que los engendró. El **alero** es el primer eslabón de la cadena de una persona.
+**Un permiso habilita; una atribución faculta. Validar no es autorizar.** **El Agente tiene agenda y atribuciones; el Agentlet tiene charter** (cabe en las atribuciones de su agente; no recibe ni delega). El **Botler** no tiene atribuciones (sin agencia); los Lets actúan con las del agente que los engendró, que responde por ellos. **Asistente y Agente Autónomo** son los dos modos en que opera un agente habitante: sus atribuciones son las mismas en los dos. El **alero** es el primer eslabón de la cadena de una persona.
 
-**Relación con la Trust Infrastructure**: Gobernanza (son la respuesta a «¿quién decide qué puede hacer el agente?»; registro de IA) · Auditoría (actos de delegación, cambios y retiros en el log; cadena y persona que responde en cada traza) · Validación (compuerta distinta, se suma) · Resiliencia (encima del agente, quien le delegó) · Transparencia (dashboards con la cadena).
+**Relación con la Trust Infrastructure**: Gobernanza (son la respuesta a «¿quién decide qué puede hacer el agente?»; registro de IA) · Auditoría (actos de delegación, cambios y retiros en el log; cadena y persona que responde ante terceros en cada traza) · Validación (compuerta distinta, se suma) · Resiliencia (encima del agente, quien le delegó) · Transparencia (dashboards con la cadena).
 
-**Propiedades exigidas**: atribuciones declaradas para todo agente habitante (MUST) · origen nombrado (MUST) · cadena trazable hasta quien gobierna la organización (MUST) · monotonía por intersección (MUST) · evaluación antes de ejecutar (MUST) · delegar exige la atribución de delegar (MUST) · retiro sin redeploy con alcance a la rama (MUST) · elevación a quien delegó (MUST) · delegación, cambios y retiros en el log; cadena en cada traza (MUST) · persona que responde nombrada (MUST) · registro de IA con delegante y responsable (MUST) · distinción atribuciones / políticas / permisos / charter en API y documentación (MUST) · consulta por rama (SHOULD) · dashboards con la cadena (SHOULD) · aprovisionamiento pedido por un agente (MAY).
+**Propiedades exigidas**: atribuciones declaradas para todo agente habitante (MUST) · solo las recibe una entidad de IA, agente habitante con identidad propia, estado persistente e historia registrada desde su aprovisionamiento; Botlets, Agentlets y Botler no (MUST) · origen nombrado (MUST) · cadena trazable hasta quien gobierna la organización (MUST) · monotonía por intersección (MUST) · evaluación antes de ejecutar (MUST) · delegar exige la atribución de delegar (MUST) · retiro sin redeploy con alcance a la rama (MUST) · elevación a quien delegó (MUST) · delegación, cambios y retiros en el log; cadena en cada traza (MUST) · persona que responde ante terceros nombrada (MUST) · registro de IA con delegante y persona que responde ante terceros (MUST) · distinción atribuciones / políticas / permisos / charter en API y documentación (MUST) · consulta por rama (SHOULD) · dashboards con la cadena (SHOULD) · aprovisionamiento pedido por un agente (MAY).
 
 **Frontera**: cadena entre AgencyDomains (sobre la federación, abierta) · apertura por evidencia (trust scoring) · representación ante la ley (de cada jurisdicción, no de la arquitectura).
 
@@ -1171,7 +1173,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 
 - **A2A — Agent-to-Agent** — nombre reservado a la **relación entre agentes que viven en AgencyDomains distintos** (federación). La comunicación dentro de un mismo AgencyDomain **no es "A2A interna"**: es **coordinación intra-AgencyDomain** entre Botlers del mismo agente, o **delegación** entre agentes del mismo espacio, y cuando usa ese transporte se dice **vía el protocolo `A2A`**. La interfaz Capa 2 → Capa 3 va por `MCP`, no por `A2A`.
 - **AgencyDomain** — ámbito computacional con identidad propia donde habitan agentes autónomos y Botlets, **donde se alojan y ejecutan las Capabilities**, y donde viven los recursos que los sostienen. Unidad mínima de despliegue.
-- **Agente** — término paraguas que cubre tres miembros: el **Asistente** (Capa 2, reactivo), el **Agente Autónomo** (Capa 3, proactivo, habitante) y el **Agentlet** (Capa 3, empaquetado, pieza de catálogo). La distinción no es jerárquica.
+- **Agente** — quien decide y actúa con iniciativa propia dentro de las atribuciones que se le delegan. Habitante del AgencyDomain, con identidad propia, estado persistente e historia: una **entidad de IA**. Opera en dos modos, **Asistente** (Capa 2, reactivo) y **Agente Autónomo** (Capa 3, proactivo); la distinción no es jerárquica. El término paraguas cubre además el **Agentlet** (Capa 3, empaquetado, pieza de catálogo, sin atribuciones).
 - **Agentlet** — **octava primitiva canónica**. Unidad empaquetada de Capa 3, hermana del Botlet, cuyo cuerpo invoca **inferencia acotada** dentro de un charter declarado en el spec. Casa de la tarea recurrente en forma pero interpretativa en cada instancia. **El Agente tiene agenda; el Agentlet tiene charter.** Instancia de un proto-Agentlet; hospedado por el Botler (`cognition_call`); fallback a la Cognición plena. Peldaño económico intermedio entre Botlet y Cognición.
 - **Agente Autónomo** — proactivo, vida persistente, mantiene Botlets. Capa 3.
 - **Agéntico** — mundo de agentes complementarios. Evolución incremental.
@@ -1183,9 +1185,9 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 - **Aprobación humana** — autorización antes de ejecutar operación crítica; el aprobador lo fijan las atribuciones.
 - **Arquetipo estratégico** — patrón de posicionamiento en el espacio cobertura × profundidad de la cadena de valor. Cuatro canónicos: Plataforma integral (cobertura amplia; Core en su eslabón nativo y Plataforma en los adyacentes) · Especialista vertical (cobertura focal, profundidad Core) · Infraestructura de dominio (cobertura zonal, Core en varios eslabones) · Proveedor de sustrato (cobertura mínima, profundidad Infraestructura).
 - **Arquitectura Agentiva** — diseño técnico que materializa el Mundo Agentivo. Cuatro capas (Interacción, Cognición, Autonomía, Acceso), gobernadas por Trust Infrastructure transversal y ordenadas por el principio Agent First.
-- **Asistente** — agente reactivo, sin Botlets, sin vida persistente. Capa 2.
+- **Asistente** — modo reactivo del agente, sin Botlets, sin vida persistente. Capa 2.
 - **Atención** — uno de los **tres tiempos del agente**. Tiempo en que el agente interactúa con usuarios o eventos en tiempo real. Capa 1 activa, camino crítico, prioritario.
-- **Atribuciones** — **novena primitiva canónica**. Lo que un agente puede decidir por delegación. Origen · cadena hasta quien gobierna la organización · monotonía (nadie delega más de lo que recibió) · revocables · una persona que responde. El Agente tiene agenda y atribuciones; el Agentlet tiene charter.
+- **Atribuciones** — **novena primitiva canónica**. Lo que un agente puede decidir por delegación. Origen · cadena hasta quien gobierna la organización · monotonía (nadie delega más de lo que recibió) · revocables · nombran a la persona que responde ante terceros. Solo las recibe una **entidad de IA**. Cada eslabón responde ante quien le delegó; delegar no descarga a quien delega. El Agente tiene agenda y atribuciones; el Agentlet tiene charter.
 - **Auditoría** — Pilar 2 de Trust Infrastructure. Reconstruir después del hecho **qué hizo el agente, cuándo, por qué y sobre qué datos**. Mecanismo central: append-only log; lo completan trace, lineage e identity tagging.
 
 ### B
@@ -1208,7 +1210,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 
 ### C
 
-- **Cadena de delegación** — sucesión de actos de delegación de la que salen las atribuciones de un agente; el log y el registro de IA la guardan; encima de un agente, quien le delegó; en el origen, una persona.
+- **Cadena de delegación** — sucesión de actos de delegación de la que salen las atribuciones de un agente; el log y el registro de IA la guardan; encima de un agente, quien le delegó; en el origen, quien gobierna la organización: hoy, personas.
 - **Cadena de valor de IA** — modelo bidimensional 11 eslabones × 4 profundidades.
 - **Capa 1 — Interacción** — interfaz humano-IA con tres regímenes de GUI.
 - **Capa 2 — Cognición** — cerebro del agente.
@@ -1246,6 +1248,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 ### E
 
 - **Edge computing** — distribución de Capa 3 cerca del proceso físico.
+- **Entidad de IA** — agente con identidad propia y una historia que lo distinguen de cualquier otro y lo hacen el mismo mañana que hoy; forma breve, **entidad**. En este libro: el agente habitante del AgencyDomain, con identidad propia, estado persistente e historia; el único que recibe atribuciones y al que se le asigna una responsabilidad. Botlets, Agentlets y Botler no lo son. No afirma que piense, sienta ni sea persona. EN *AI entity*. La define *La Organización en Tiempo Real* (capítulo 9).
 - **Eslabón** — capa funcional de la cadena de valor (1 a 11).
 
 ### F
@@ -1329,6 +1332,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 ### R
 
 - **RAG — Retrieval-Augmented Generation**.
+- **Recursos agentivos** — la función que responde por las capacidades cognitivas de las entidades de IA de una organización, como recursos humanos responde por las de las personas: alta, selección, cargo, formación, evaluación, cambio y baja. No es informática. El gerente sigue respondiendo por el resultado de su área. EN *agentive resources*. La define *La Organización en Tiempo Real* (capítulo 9).
 - **Régimen** — modo de despliegue de AgencyDomain según frontera de acceso. **Estructura técnica equivalente; cambia el régimen, no la capacidad.**
 - **Resiliencia** — Pilar 4 de Trust Infrastructure.
 - **Runtime** — eslabón 6. Ambiente operativo del agente. Corresponde a Capa 3.

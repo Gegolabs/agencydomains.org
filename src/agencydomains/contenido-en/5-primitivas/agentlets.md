@@ -44,7 +44,7 @@ What the table does **not** contain matters as much as what it does: proto-/inst
 
 ### Agentlet vs Agent — agenda vs charter
 
-The primitive's name claims membership in the **Agent** family, and the spec grants it: the umbrella term *Agent* covers, from this version of the canon onward, **three members** — the **Assistant** (Layer 2, reactive), the **Autonomous Agent** (Layer 3, proactive, an inhabitant) and the **Agentlet** (Layer 3, packaged). The concession is honest — the creature genuinely reasons, with a genuine model — but it demands drawing the border with the Autonomous Agent with the same rigor with which the canon drew Facet vs Botlet, because the two live in the same layer and both use inference.
+The primitive's name claims membership in the **Agent** family, and the spec grants it: the umbrella term *Agent* covers, from this version of the canon onward, **three members** — the **Assistant** (Layer 2, reactive) and the **Autonomous Agent** (Layer 3, proactive), the two modes of the inhabitant agent, and the **Agentlet** (Layer 3, packaged). The concession is honest — the creature genuinely reasons, with a genuine model — but it demands drawing the border with the Autonomous Agent with the same rigor with which the canon drew Facet vs Botlet, because the two live in the same layer and both use inference.
 
 The border fits in one line: **the Agent has an agenda; the Agentlet has a charter.** The Autonomous Agent pursues goals — it decides what to do, when, with what means, and engenders the units it needs. The Agentlet executes the task its spec declares — its judgment operates within the charter, never over the charter.
 
@@ -55,7 +55,7 @@ The border fits in one line: **the Agent has an agenda; the Agentlet has a chart
 | **Agenda** | Pursues goals; decides what to do and when | Fixed charter declared in the spec |
 | **Cognition** | Full: its own bindings, complete Capability tree, multi-LLM | Bounded: sized model, the Capabilities the spec declares |
 | **Engenders** | Generates and regenerates Botlets and Agentlets | Engenders nothing; it is maintained |
-| **Fallback** | *Is* the fallback — above it, whoever delegated to it; at the origin of the chain, a person | Escalates to Cognition via the Botler |
+| **Fallback** | *Is* the fallback — above it, whoever delegated to it; at the origin of the chain, whoever governs the organization: today, people | Escalates to Cognition via the Botler |
 | **Governance** | Exercises the five Trust Infrastructure pillars (MUST) | Governed through the control points of the Botler's handle |
 
 The **border test** protects the category from bleeding upward. Three questions; any answer on the side of autonomy means the piece is an Agent, not an Agentlet:

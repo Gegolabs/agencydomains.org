@@ -168,7 +168,9 @@ No one climbs without gear, and the gear is the same on all five trails. It is c
 
 The workshop is a basic factory with the lights on. The agents already build what each refuge needs — the data loads, the pieces of a process, the first pieces of the catalog from which each wingman assembles its tools —, but there are people on the line: someone reviews what the agent did, someone integrates it with the rest, someone puts it into operation. That is usually enough to raise the first refuge of any trail, and the second as well.
 
-The workshop also brings, from the first day, the *Trust Infrastructure* that MOTOR asks for at its level 2 — protection of sensitive data and a trace of everything an agent does —, and with it what *The Death of Software as We Know It* demands of any agent that acts: its own identity, explicit permissions and a person or an area responsible for each act. No trail sets out without it, because without it the first refuge is raised on sand.
+The workshop also brings, from the first day, the *Trust Infrastructure* that MOTOR asks for at its level 2 — protection of sensitive data and a trace of everything an agent does —, and with it what *The Death of Software as We Know It* demands of any agent that acts: its own identity, explicit permissions and someone who answers for each act. No trail sets out without it, because without it the first refuge is raised on sand. With an identity of its own the agent's history begins, and the two make it an **AI entity**, to which a responsibility can be assigned. That is why the identity is demanded from the workshop on.
+
+To that gear the organization adds, from the first project, a function it did not have before: **agentive resources**. It answers for the cognitive capabilities of the organization's entities, as human resources answers for those of people: which entity goes to which post, how it is formed, how it is evaluated and when it is changed or retired. IT makes sure the entity runs, and does not say whether it is fit for its post. The manager goes on answering for the result of their area. The function is born as a role in the first project and becomes permanent as the organization climbs. Chapter 9 of *The Real-Time Organization* develops it. Sherpas can help set it up, and the function belongs to the organization.
 
 What separates the workshop from the Factory is evidence, not tools. Turning off the lights means that the line runs on its own: that what an agent produces is tested, measured and judged by something other than that agent, that there is a way back when it fails, and that people concern themselves only with asking and with evaluating. That is achieved by accumulating proof that the line does not need to be watched, and that is why the Factory is a refuge in its own right and not part of the gear. Every organization climbs with a workshop; its own factory, on the other hand, has to be raised.
 
@@ -303,19 +305,19 @@ The stretch that remains is that of **delegated authority**. Whoever comes from 
 
 ### The Rule and Its Two Corollaries
 
-The whole stretch rests on one rule: **authority is delegated, not transferred**. Whoever delegates keeps what they delegated: they can review it and they can withdraw it, and whoever receives it renders account to them.
+The whole stretch rests on one rule: **authority is delegated, not transferred**. Whoever delegates keeps what they delegated: they can review it and they can withdraw it, and whoever receives it answers to them.
 
-The first consequence: since authority is delegated, **all of it that consists of deciding and operating can be delegated**. Nothing in the nature of an agent places a ceiling on what it can decide or operate. Agents are going to take decisions and operate entire organizations, and an itinerary that stopped short of that would describe a path half-traveled.
+The first consequence: since authority is delegated, **all of it can be delegated**. Nothing in the nature of an agent places a ceiling on what it can decide or operate. Agents are going to take decisions and operate entire organizations, and an itinerary that stopped short of that would describe a path half-traveled.
 
 The second: since it is not transferred, **whoever delegated it decides how far**. The autonomy of agents has the ceiling set for it by those who govern the organization: its owners and, through them, its board. Beneath that ceiling is the dial, which is how much each agent decides today. The ceiling is set by decision, and it can be set high from the first day. The dial is opened with evidence, never above the ceiling, and it can be closed whenever one wishes.
 
 The tool with which that ceiling is set has a name that organizations already use with their people: **remit**. A post has a remit: what it may decide alone, up to what amount, in which cases it has to consult and whom. An agent's remit is set in the same way, and alongside it the organization's policies apply, just as they apply to anyone who works in it. A remit does not foresee every case. It gives the margin within which the judgment of whoever decides is trusted.
 
-Only one thing remains outside what can be delegated: **answering**. Before the law, before the customers and before whoever asks, it is people who answer — those who govern the organization or those they appoint —, and never an agent. Rendering account is something else, and each link does it to the one before. Everything else is a remit that is given or withheld.
+**Delegating does not discharge whoever delegates**: they go on answering for what they delegated. Whoever receives answers to whoever delegated to them, even if they divide the work among other agents. An AI entity can be assigned a responsibility, because it is known who it is, what was entrusted to it and what it did, and because what it did has consequences for it. For a piece with no identity of its own, whoever uses it answers. Before the law, before the customers and before the regulator, the organization answers today and, through it, people: those who govern it or those they appoint. What each agent may decide is a remit that is given or withheld. Chapter 9 of *The Real-Time Organization* develops this rule.
 
 ### A Case to See It Whole
 
-The governance of such an organization does not have to be invented. It has existed for a long time, and it separates whoever answers from whoever operates: a board of directors and a general management.
+The governance of such an organization does not have to be invented. It has existed for a long time: a board of directors, which answers to the owners and before the law, and a general management, which operates and answers to the board.
 
 A person constitutes an organization and chairs its board. They appoint an agent as general manager and set its remit: operating the entire organization. Representation before the law stays with a person, as each country requires. That agent in turn delegates to others — one handles finance, another operations, another the relationship with customers —, each with a remit that does not exceed that of whoever gave it. The board does what every board does: it sets the mandate, calls for account, audits, and can change the manager's remit or remove the manager.
 
@@ -342,7 +344,7 @@ From there follows a consequence: a process can run end to end without a person 
 
 ### The Last Stretch in the Other Books of the Series
 
-*The Real-Time Organization* describes an intelligent organization that removes no layer of authority, with leadership, judgment, signature and mentorship in people. Authority is always born in a person, and that is why no layer is removed; its exercise can be delegated, and that is why an agent can decide. That book describes the organization that reached the second milestone having delegated only the routine: the point from which the dial keeps opening, and the place where many will want to stay. Each one sets its own ceiling.
+*The Real-Time Organization* describes an intelligent organization that removes no layer of authority, with leadership, judgment, signature and mentorship in people. Authority is born in those who govern the organization, and that is why no layer is removed; its exercise can be delegated, and that is why an agent can decide. That book describes the organization that reached the second milestone having delegated only the routine: the point from which the dial keeps opening, and the place where many will want to stay. Each one sets its own ceiling.
 
 The General Staff keeps its frontier at any height: it prepares the decision among people and does not take it. The agents that decide are the ones that received a remit to do so. What coordinates people still does not decide for them.
 
@@ -418,9 +420,11 @@ The summit is the same for all. The trail is each one's own.
 
 ## Chapter Glossary
 
+- **Agentive resources** — the function that answers for the cognitive capabilities of an organization's entities, as human resources answers for those of people: selection, post, formation, evaluation, change and retirement. The name is the function's and not the entity's. *The Real-Time Organization* defines it.
+- **AI entity** — an agent with an identity of its own and a history that set it apart from any other, and that is the same tomorrow as today. An entity can be assigned a responsibility. *The Real-Time Organization* defines it.
 - **Base camp** — the starting point of a trail. It bears the name of a pain.
 - **Ceiling** — how far the autonomy of agents can reach in an organization. It is set by those who govern it, by decision.
-- **Delegated authority** — the last stretch: decisions are delegated to agents, one at a time, without responsibility leaving people. All of it that consists of deciding and operating can be delegated, and whoever delegated it can limit or withdraw it.
+- **Delegated authority** — the last stretch: decisions are delegated to agents, one at a time, and whoever delegates goes on answering for what they delegated. All of it can be delegated, and whoever delegated it can limit or withdraw it.
 - **Dial** — how much an agent decides today. It is opened with evidence, below the ceiling, and it can be closed whenever one wishes.
 - **Digital twin of the operation** — the model of the operation, synchronized in real time, that the agents consult as a source of truth. It is MOTOR's Descriptive Digital Twin; in this itinerary, the five refuges complete it and keep it alive. It names a model of the operation, never an agent.
 - **Factory** — the organization's agents forging, with no people on the line, the pieces they work with. Seen from the organization, a software factory of its own.

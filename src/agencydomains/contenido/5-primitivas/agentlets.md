@@ -44,7 +44,7 @@ Lo que la tabla **no** contiene es tan importante como lo que contiene: proto-/i
 
 ### Agentlet vs Agente — agenda vs charter
 
-El nombre de la primitiva reclama membresía en la familia del **Agente**, y la spec se la concede: el término paraguas *Agente* cubre, desde esta versión del canon, **tres miembros** — el **Asistente** (Capa 2, reactivo), el **Agente Autónomo** (Capa 3, proactivo, habitante) y el **Agentlet** (Capa 3, empaquetado). La concesión es honesta — la criatura razona de verdad, con un modelo de verdad — pero exige trazar la frontera con el Agente Autónomo con el mismo rigor con que el canon trazó Faceta vs Botlet, porque los dos viven en la misma capa y los dos usan inferencia.
+El nombre de la primitiva reclama membresía en la familia del **Agente**, y la spec se la concede: el término paraguas *Agente* cubre, desde esta versión del canon, **tres miembros** — el **Asistente** (Capa 2, reactivo) y el **Agente Autónomo** (Capa 3, proactivo), los dos modos del agente habitante, y el **Agentlet** (Capa 3, empaquetado). La concesión es honesta — la criatura razona de verdad, con un modelo de verdad — pero exige trazar la frontera con el Agente Autónomo con el mismo rigor con que el canon trazó Faceta vs Botlet, porque los dos viven en la misma capa y los dos usan inferencia.
 
 La frontera cabe en una línea: **el Agente tiene agenda; el Agentlet tiene charter.** El Agente Autónomo persigue objetivos — decide qué hacer, cuándo, con qué medios, y engendra las unidades que necesita. El Agentlet ejecuta la tarea que su spec declara — su juicio opera dentro del charter, jamás sobre el charter.
 
@@ -55,7 +55,7 @@ La frontera cabe en una línea: **el Agente tiene agenda; el Agentlet tiene char
 | **Agenda** | Persigue objetivos; decide qué hacer y cuándo | Charter fijo declarado en el spec |
 | **Cognición** | Plena: bindings propios, árbol completo de Capabilities, multi-LLM | Acotada: modelo dimensionado, Capabilities que el spec declara |
 | **Engendra** | Genera y regenera Botlets y Agentlets | No engendra nada; es mantenido |
-| **Fallback** | *Es* el fallback — encima de él, quien le delegó; en el origen de la cadena, una persona | Escala a la Cognición vía el Botler |
+| **Fallback** | *Es* el fallback — encima de él, quien le delegó; en el origen de la cadena, quien gobierna la organización: hoy, personas | Escala a la Cognición vía el Botler |
 | **Gobernanza** | Ejerce los cinco pilares de Trust Infrastructure (MUST) | Gobernado por los puntos de control del handle del Botler |
 
 El **test de frontera** protege la categoría de desangrarse hacia arriba. Tres preguntas; cualquier respuesta del lado de la autonomía significa que la pieza es un Agente, no un Agentlet:

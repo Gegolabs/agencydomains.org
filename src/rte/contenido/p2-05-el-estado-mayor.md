@@ -26,7 +26,7 @@ El agente mantiene la memoria organizacional no como historial buscable sino com
 
 ## Ciclo cerrado
 
-En un canal, un mensaje puede quedar sin respuesta para siempre; el seguimiento es trabajo humano no remunerado. Aquí el agente **persigue el cierre**: la notificación que requería acción se monitorea hasta que la acción ocurre o el plazo vence; la pregunta sin respuesta se reitera; el compromiso adquirido agenda su propia revisión. No hay mensajes perdidos ni promesas olvidadas — el sistema es el responsable de la persecución, y las personas dejan de gastarse en ella. El cierre de las 17:00 de la película es este mecanismo visto desde el lado bueno: la jornada puede terminar porque la persecución quedó de turno.
+En un canal, un mensaje puede quedar sin respuesta para siempre; el seguimiento es trabajo humano no remunerado. Aquí el agente **persigue el cierre**: la notificación que requería acción se monitorea hasta que la acción ocurre o el plazo vence; la pregunta sin respuesta se reitera; el compromiso adquirido agenda su propia revisión. No hay mensajes perdidos ni promesas olvidadas — la persecución queda a cargo del agente, y las personas dejan de gastarse en ella. El cierre de las 17:00 de la película es este mecanismo visto desde el lado bueno: la jornada puede terminar porque la persecución quedó de turno.
 
 ## Lo que el Estado Mayor no toca
 

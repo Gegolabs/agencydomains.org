@@ -24,13 +24,13 @@ Tres regímenes posibles: **privado**, **público**, **híbrido**.
 
 ### Agente
 
-Sistema computacional que actúa con cierto grado de iniciativa para producir resultados en nombre de un usuario u organización. El término paraguas cubre tres miembros:
+Quien decide y actúa con iniciativa propia dentro de las atribuciones que se le delegan. Corre sobre un modelo de IA y es habitante del AgencyDomain: tiene identidad propia, estado persistente e historia, que lo distinguen de cualquier otro. Con ellas recibe atribuciones y carga una responsabilidad, y la serie lo llama **entidad de IA**. Opera en dos modos, y el término paraguas cubre además una pieza de catálogo:
 
-- **Asistente** — agente reactivo (Capa 2).
-- **Agente Autónomo** — agente proactivo con vida persistente (Capa 3); habitante del AgencyDomain.
-- **Agentlet** — agente empaquetado de charter acotado (Capa 3); pieza de catálogo, no habitante.
+- **Asistente** — modo reactivo del agente (Capa 2).
+- **Agente Autónomo** — modo proactivo del agente, con vida persistente (Capa 3).
+- **Agentlet** — agente empaquetado de charter acotado (Capa 3); pieza de catálogo, no habitante. No recibe atribuciones: por él responde el agente que lo engendró o lo adoptó.
 
-*Ver: Capítulo 5 §5 (los dos modos) y §7 (el Agentlet).*
+*Ver: Capítulo 5 §5 (los dos modos), §7 (el Agentlet) y §8 (Atribuciones); entrada **Entidad de IA**.*
 
 ### Agent First
 
@@ -111,9 +111,9 @@ Uno de los **tres tiempos del agente** (Cap 4). Tiempo en que el agente interact
 
 ### Atribuciones
 
-**Novena primitiva canónica.** Lo que un agente puede decidir por delegación: qué decide solo, hasta dónde, en qué casos eleva la decisión y a quién. Se fijan como las de un cargo. Tienen origen (quien las delegó, persona o agente), forman cadena hasta quien gobierna la organización — que fija su techo en las políticas raíz —, son monótonas (nadie delega más de lo que recibió: las efectivas son la intersección con las de cada eslabón anterior), son revocables (quien delegó las limita o retira sin redeploy, con alcance a toda la rama) y tienen una persona que responde ante terceros. Cada eslabón rinde cuentas ante quien le delegó. No son una categoría de políticas ni un nivel de CRUDLEX: son el acto de delegación del que esas piezas toman su origen. **El Agente tiene agenda y atribuciones; el Agentlet tiene charter.**
+**Novena primitiva canónica.** Lo que un agente puede decidir por delegación: qué decide solo, hasta dónde, en qué casos eleva la decisión y a quién. Se fijan como las de un cargo. Tienen origen (quien las delegó, persona o agente), forman cadena hasta quien gobierna la organización — que fija su techo en las políticas raíz —, son monótonas (nadie delega más de lo que recibió: las efectivas son la intersección con las de cada eslabón anterior), son revocables (quien delegó las limita o retira sin redeploy, con alcance a toda la rama) y nombran a la persona que responde ante terceros. Solo las recibe una **entidad de IA**: un agente habitante con identidad propia, estado persistente e historia. Cada eslabón responde ante quien le delegó, y delegar no descarga a quien delega. No son una categoría de políticas ni un nivel de CRUDLEX: son el acto de delegación del que esas piezas toman su origen. **El Agente tiene agenda y atribuciones; el Agentlet tiene charter.**
 
-*Ver: Capítulo 5 §8; Capítulo 8; entradas **Cadena de delegación**, **CRUDLEX**, **Aprobación humana**, **Agentlet**.*
+*Ver: Capítulo 5 §8; Capítulo 8; entradas **Cadena de delegación**, **Entidad de IA**, **CRUDLEX**, **Aprobación humana**, **Agentlet**.*
 
 ### Auditoría
 
@@ -223,7 +223,7 @@ Patrón configurable de la Capa 2 mediante el cual el cliente sustituye el prove
 
 ### Cadena de delegación
 
-La sucesión de actos de delegación de la que salen las atribuciones de un agente: de quien gobierna la organización a un agente, y de ese agente a otros. Cada eslabón declara quién delega, en quién, qué alcance, por cuánto tiempo, a quién se eleva lo que exceda y qué persona responde; el append-only log y el registro de IA la guardan completa. Encima de un agente está quien le delegó; en el origen de toda cadena, una persona.
+La sucesión de actos de delegación de la que salen las atribuciones de un agente: de quien gobierna la organización a un agente, y de ese agente a otros. Cada eslabón declara quién delega, en quién, qué alcance, por cuánto tiempo, a quién se eleva lo que exceda y qué persona responde ante terceros; el append-only log y el registro de IA la guardan completa. Encima de un agente está quien le delegó; en el origen de toda cadena está quien gobierna la organización: hoy, personas.
 
 *Ver: Capítulo 5 §8; entrada **Atribuciones**.*
 
@@ -416,6 +416,12 @@ Concepto institucional emergente: Domain conseguido por un agente en un AgencyDo
 Distribución de la Capa 3 (Autonomía) a dispositivos cerca del proceso físico, para evitar latencia de cognición remota e independizarse de conectividad intermitente. Patrón canónico para mundo de carbono.
 
 *Ver: Capítulo 6 §3.*
+
+### Entidad de IA
+
+Agente con identidad propia y una historia (el registro de su vida, su memoria) que lo distinguen de cualquier otro y lo hacen el mismo mañana que hoy. Forma breve: **entidad**. En este libro es el agente habitante de un AgencyDomain, con identidad propia, estado persistente e historia, y es el único que recibe atribuciones. A una entidad se le puede asignar una responsabilidad porque se sabe quién es, qué se le encargó y qué hizo, y porque lo que hizo tiene consecuencia para ella: se le reducen las atribuciones, se la reasigna o se la da de baja. Un Botlet o un Agentlet no lo son: por ellos responde el agente que los engendró o los adoptó. Tampoco lo es el Botler, que no tiene agencia. La palabra no afirma que piense, sienta ni sea persona, y conserva «de IA» porque corre sobre un modelo. En inglés, *AI entity*. El término lo define *La Organización en Tiempo Real* (capítulo 9).
+
+*Ver: Capítulo 5 §1 y §8; entradas **Agente**, **Atribuciones**, **Recursos agentivos**.*
 
 ### Eslabón
 
@@ -747,6 +753,12 @@ Régimen de AgencyDomain donde el espacio es accesible públicamente. Agentes, B
 ### RAG — Retrieval-Augmented Generation
 
 Técnica donde un modelo de cognición consulta una base de documentos antes de responder, para citar fuentes y reducir alucinaciones.
+
+### Recursos agentivos
+
+La función que responde por las capacidades cognitivas de las entidades de IA de una organización, como recursos humanos responde por las de las personas: alta, selección, cargo, formación, evaluación, cambio y baja. No es informática, que asegura que la entidad corra y no dice si sirve para su cargo. El gerente sigue respondiendo por el resultado de su área. Nace como rol de un proyecto y se vuelve permanente. «Recursos» nombra a la función, no a la entidad. En inglés, *agentive resources*. El término lo define *La Organización en Tiempo Real* (capítulo 9).
+
+*Ver: entradas **Entidad de IA**, **Atribuciones**.*
 
 ### Régimen
 

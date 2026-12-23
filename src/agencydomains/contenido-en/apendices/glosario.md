@@ -24,13 +24,13 @@ Three possible regimes: **private**, **public**, **hybrid**.
 
 ### Agent
 
-Computational system that acts with some degree of initiative to produce results on behalf of a user or organization. The umbrella term covers three members:
+Whoever decides and acts on its own initiative within the remit delegated to it. It runs on an AI model and is an inhabitant of the AgencyDomain: it has an identity of its own, persistent state, and a history, which set it apart from any other. With them it receives a remit and carries a responsibility, and the series calls it an **AI entity**. It operates in two modes, and the umbrella term also covers a catalog piece:
 
-- **Assistant** — reactive agent (Layer 2).
-- **Autonomous Agent** — proactive agent with persistent life (Layer 3); an inhabitant of the AgencyDomain.
-- **Agentlet** — packaged agent of bounded charter (Layer 3); a catalog piece, not an inhabitant.
+- **Assistant** — the agent's reactive mode (Layer 2).
+- **Autonomous Agent** — the agent's proactive mode, with persistent life (Layer 3).
+- **Agentlet** — packaged agent of bounded charter (Layer 3); a catalog piece, not an inhabitant. It receives no remit: the agent that spawned or adopted it answers for it.
 
-*See: Chapter 5 §5 (the two modes) and §7 (the Agentlet).*
+*See: Chapter 5 §5 (the two modes), §7 (the Agentlet), and §8 (Remit); entry **AI entity**.*
 
 ### Agent First
 
@@ -111,9 +111,9 @@ One of the **agent's three times** (Ch. 4). The time in which the agent interact
 
 ### Remit
 
-**Ninth canonical primitive.** What an agent may decide by delegation: what it decides on its own, how far, in which cases it raises the decision, and to whom. It is set as for a post. It has an origin (whoever delegated it, person or agent), forms a chain up to whoever governs the organization — who sets its ceiling in the root policies —, is monotonic (nobody delegates more than they received: the effective remit is the intersection with that of each previous link), is revocable (whoever delegated limits or withdraws it without redeploy, reaching the whole branch), and has a person who answers before third parties. Each link renders account to whoever delegated to it. It is not a category of policies nor a level of CRUDLEX: it is the act of delegation from which those pieces take their origin. **The Agent has an agenda and a remit; the Agentlet has a charter.**
+**Ninth canonical primitive.** What an agent may decide by delegation: what it decides on its own, how far, in which cases it raises the decision, and to whom. It is set as for a post. It has an origin (whoever delegated it, person or agent), forms a chain up to whoever governs the organization — who sets its ceiling in the root policies —, is monotonic (nobody delegates more than they received: the effective remit is the intersection with that of each previous link), is revocable (whoever delegated limits or withdraws it without redeploy, reaching the whole branch), and names the person who answers before third parties. Only an **AI entity** receives one: an inhabitant agent with an identity of its own, persistent state, and a history. Each link answers to whoever delegated to it, and delegating does not discharge whoever delegates. It is not a category of policies nor a level of CRUDLEX: it is the act of delegation from which those pieces take their origin. **The Agent has an agenda and a remit; the Agentlet has a charter.**
 
-*See: Chapter 5 §8; Chapter 8; entries **Delegation chain**, **CRUDLEX**, **Human approval**, **Agentlet**.*
+*See: Chapter 5 §8; Chapter 8; entries **Delegation chain**, **AI entity**, **CRUDLEX**, **Human approval**, **Agentlet**.*
 
 ### Audit
 
@@ -223,7 +223,7 @@ Configurable Layer 2 pattern by which the client substitutes the AgencyDomain's 
 
 ### Delegation chain
 
-The succession of acts of delegation from which an agent's remit comes: from whoever governs the organization to an agent, and from that agent to others. Each link declares who delegates, to whom, what scope, for how long, to whom whatever exceeds it is raised, and which person answers; the append-only log and the AI registry keep it whole. Above an agent is whoever delegated to it; at the origin of every chain, a person.
+The succession of acts of delegation from which an agent's remit comes: from whoever governs the organization to an agent, and from that agent to others. Each link declares who delegates, to whom, what scope, for how long, to whom whatever exceeds it is raised, and which person answers before third parties; the append-only log and the AI registry keep it whole. Above an agent is whoever delegated to it; at the origin of every chain is whoever governs the organization: today, people.
 
 *See: Chapter 5 §8; entry **Remit**.*
 
@@ -416,6 +416,12 @@ Emergent institutional concept: a Domain obtained by an agent in a public Agency
 Distribution of Layer 3 (Autonomy) to devices near the physical process, to avoid the latency of remote cognition and become independent of intermittent connectivity. Canonical pattern for the Carbon World.
 
 *See: Chapter 6 §3.*
+
+### AI entity
+
+An agent with an identity of its own and a history (the record of its life, its memory) that set it apart from any other and make it the same tomorrow as today. Short form: **entity**. In this book it is the inhabitant agent of an AgencyDomain, with an identity of its own, persistent state, and a history, and it is the only one that receives a remit. An entity can be assigned a responsibility because it is known who it is, what it was entrusted with, and what it did, and because what it did has consequences for it: its remit is reduced, it is reassigned, or it is retired. A Botlet or an Agentlet is not one: the agent that spawned or adopted it answers for it. Nor is the Botler, which has no agency. The word does not claim that it thinks, feels, or is a person, and it keeps "AI" because it runs on a model. In Spanish, *entidad de IA*. The term is defined by *The Real-Time Organization* (chapter 9).
+
+*See: Chapter 5 §1 and §8; entries **Agent**, **Remit**, **Agentive resources**.*
 
 ### Link
 
@@ -747,6 +753,12 @@ AgencyDomain regime where the space is publicly accessible. Agents, Botlets, and
 ### RAG — Retrieval-Augmented Generation
 
 Technique where a cognition model consults a base of documents before responding, to cite sources and reduce hallucinations.
+
+### Agentive resources
+
+The function that answers for the cognitive capabilities of an organization's AI entities, as human resources answers for those of people: entry, selection, post, formation, evaluation, change, and retirement. It is not IT, which makes sure the entity runs and does not say whether it is fit for its post. The manager goes on answering for the result of their area. It is born as a role within a project and becomes permanent. "Resources" names the function, not the entity. In Spanish, *recursos agentivos*. The term is defined by *The Real-Time Organization* (chapter 9).
+
+*See: entries **AI entity**, **Remit**.*
 
 ### Regime
 

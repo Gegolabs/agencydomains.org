@@ -213,7 +213,7 @@ Datos & Arquitectura · Capacidades Analíticas · Personas & Cultura · Goberna
 - **Secuencialidad**: no se pueden saltar niveles. Operar en Nivel 4 sin la gobernanza del Nivel 2 genera riesgo, no valor. La secuencialidad gobierna el recorrido, no el techo.
 - **El nivel general lo fija la dimensión más baja** (mismas reglas de cuello de botella que IRIS; dimensiones: Infraestructura & Agentes · Autonomía Operacional · Personas & Cultura · Gobernanza · Digital Twins · Valor de Negocio).
 - **Sweet Spot**: el Nivel 4 (Analista) maximiza el balance retorno/riesgo/inversión y será el baseline competitivo hacia 2030. Las estimaciones de distribución de mercado del libro son referenciales.
-- **La autoridad se delega, no se transfiere** (MUST): la autoridad de los Niveles 6 y 7 es delegada, dentro de **atribuciones** que fija quien gobierna la organización (sus dueños y, por ellos, su directorio); se puede delegar toda la que consiste en decidir y operar; quien delega puede revisarla y retirarla; un agente puede delegar en otro, y nadie delega más de lo que recibió. **Responder** ante la ley y ante terceros queda siempre en personas; **rendir cuentas** lo hace cada eslabón ante quien le delegó. El techo lo fija quien gobierna; el ritmo, la evidencia.
+- **La autoridad se delega, no se transfiere** (MUST): la autoridad de los Niveles 6 y 7 es delegada, dentro de **atribuciones** que fija quien gobierna la organización (sus dueños y, por ellos, su directorio); se puede delegar toda; quien delega puede revisarla y retirarla, y sigue respondiendo por lo que delegó; un agente puede delegar en otro, y nadie delega más de lo que recibió. Cada eslabón **responde** ante quien le delegó, aunque reparta el trabajo. A una **entidad de IA** (un agente con identidad propia y una historia) se le puede asignar una responsabilidad; por una pieza sin identidad propia responde quien la usa. Ante la ley y ante terceros responde hoy la organización y, por ella, personas; qué actos de una entidad la obligan lo fija cada país. El techo lo fija quien gobierna; el ritmo, la evidencia.
 
 ---
 
@@ -224,7 +224,7 @@ IRIS y MOTOR son **ortogonales**: una organización puede estar alta en uno y ba
 - **Sabe todo, hace manual** (IRIS alto, MOTOR bajo): dashboards impecables, decisiones embotelladas.
 - **No sabe, pero automatiza a ciegas** (MOTOR alto, IRIS bajo): velocidad sin dirección — el cuadrante de riesgo.
 - **No sabe, no hace**: el punto de partida.
-- **Sabe todo y ejecuta solo**: el destino — la organización en tiempo real, gobernada por personas: ellas fijan las atribuciones de sus agentes y responden por lo que se decide.
+- **Sabe todo y ejecuta solo**: el destino — la organización en tiempo real, gobernada por personas: ellas fijan las atribuciones de sus agentes. Cada agente responde ante quien le delegó, y ante terceros responde hoy la organización y, por ella, personas.
 
 **Un diagnóstico AURA completo tiene tres componentes:** posición IRIS + posición MOTOR + mix de prioridad Citizen/City/DUAL para el roadmap (§8). El dolor que elige el sendero de La Montaña (§9) no es un componente del diagnóstico: lo nombra quien dirige, después de él.
 
@@ -395,7 +395,7 @@ El sendero se elige **por contexto y no por ideología**; si la organización se
 
 - **Diagnosticar primero**: IRIS y MOTOR dicen dónde está la organización; el itinerario no los reemplaza.
 - **Subir por rebanadas**: un proceso de punta a punta por el sendero completo antes de abrir el siguiente, con un **modelo común de datos** desde la primera rebanada que toque el refugio Conocimiento.
-- **El equipo**: todo sendero sale con el **taller** (una fábrica básica con personas en la línea) y la **Trust Infrastructure**. Al taller y a la Fábrica los separa la evidencia, no las herramientas.
+- **El equipo**: todo sendero sale con el **taller** (una fábrica básica con personas en la línea) y la **Trust Infrastructure**. Al taller y a la Fábrica los separa la evidencia, no las herramientas. Desde el primer proyecto la organización suma los **recursos agentivos** (§10).
 - **El campamento alto**: los cinco refugios en pie para al menos un proceso sostienen el **gemelo digital de la operación** (el DT Descriptivo de MOTOR, más cómo viaja el trabajo y quién puede tocar qué); para ese proceso, umbral del Nivel 4. De ahí sale la evidencia con que se abre la perilla.
 - **El último tramo es de autoridad delegada**: la autoridad se delega, no se transfiere (§4). Se abre de a poco con tres hitos — aprobar solo las excepciones, reordenar los cargos, los agentes deciden dentro de sus atribuciones y las personas auditan —, y cada apertura pasa antes por la **sombra**. Avanza con evidencia, no con presupuesto.
 - **La cumbre** es la organización en tiempo real plena (IRIS etapa 10). La autonomía llega hasta donde la fijan quienes gobiernan la organización.
@@ -416,7 +416,7 @@ Nadie ha recorrido ningún sendero hasta la cumbre: órdenes, escollos y caracte
 - **AURA** — Arquitectura Unificada de Referencia Agentiva: dos ejes diagnósticos (IRIS · MOTOR) + instrumentos (Data Canon · Wingmap) + marco de decisión (Casos de Uso) + itinerario (La Montaña). Diagnostica y ordena; no recomienda productos, inversiones ni plazos.
 - **Autopilot** — operación autónoma 24/7 con intervención humana solo en excepciones. Característica definitoria del Nivel 4 de MOTOR.
 - **Autoridad del canon** — órgano central *delgado* que custodia el canon (semántica de reporte, reglas de supervivencia, política de calidad, calibración agentiva). Ratifica; no opera.
-- **Autoridad delegada** — la autoridad con que un agente decide: se delega, no se transfiere; quien la delega puede revisarla y retirarla; responder queda en personas. Es la de los Niveles 6 y 7 de MOTOR y el último tramo de La Montaña.
+- **Autoridad delegada** — la autoridad con que un agente decide: se delega, no se transfiere; quien la delega puede revisarla y retirarla, y sigue respondiendo por lo que delegó; quien la recibe responde ante quien se la delegó; ante la ley y ante terceros responde hoy la organización y, por ella, personas. Es la de los Niveles 6 y 7 de MOTOR y el último tramo de La Montaña.
 - **BYOA (Bring Your Own Agent)** — patrón del Nivel 1 de MOTOR: cada empleado elige su herramienta de IA sin coordinación.
 - **Campamento alto** — punto de La Montaña donde se juntan los cinco senderos: los cinco refugios en pie sostienen el gemelo digital de la operación. Para ese proceso, umbral del Nivel 4 de MOTOR.
 - **Canon (el)** — cuerpo central no discrecional al que todo se conforma: estándares adoptados + reglas de supervivencia + política de calidad. Ningún dominio puede redefinirlo.
@@ -429,6 +429,7 @@ Nadie ha recorrido ningún sendero hasta la cumbre: órdenes, escollos y caracte
 - **Data Mesh** — patrón de Dehghani (2019–2022): ownership por dominio, datos como producto, plataforma self-serve, gobierno federado. Data Canon no lo refuta: lo datea.
 - **Digital Twin (DT)** — modelo digital sincronizado de un sistema, organización o ecosistema. Indicador transversal de madurez MOTOR: **Descriptivo** (N4) → **Predictivo/Prescriptivo** (N5) → **Organizacional** (N6) → **del Ecosistema** (N7). Nombra siempre un modelo de algo, nunca a un agente. El Descriptivo describe; los demás simulan.
 - **El Salto Cuántico** — colapso del costo de la pregunta analítica de semanas a segundos. En IRIS, el salto 4→5: frontera entre fundamentos y organización en tiempo real.
+- **Entidad de IA** — un agente con identidad propia y una historia que lo distinguen de cualquier otro, y que es el mismo mañana que hoy. A una entidad se le puede asignar una responsabilidad, porque se sabe quién es, qué se le encargó y qué hizo, y porque lo que hizo tiene consecuencia para ella; por una pieza sin identidad propia responde quien la usa. La palabra no afirma que piense, sienta ni sea persona. Forma breve: entidad. La define *La Organización en Tiempo Real*.
 - **Era agentiva** — estado del arte en que sistemas de IA ejecutan autónomamente mapeo de esquemas, resolución de entidades, transformación y mantenimiento de pipelines a escala impracticable para equipos humanos.
 - **Estándar-mosaico** — el estándar corporativo ensamblado: estándares externos por capa + modelo propio para el core que ningún cuerpo cubre.
 - **Fábrica** — refugio de los sistemas: los agentes de la organización forjando, sin personas en la línea, las piezas con que trabajan. Vista desde la organización, una fábrica de software propia. No son las «fábricas de agentes» del modelo operativo.
@@ -446,11 +447,12 @@ Nadie ha recorrido ningún sendero hasta la cumbre: órdenes, escollos y caracte
 - **MOTOR** — Modelo de Madurez de Automatización Organizacional: 7 niveles, eje HACER.
 - **Organización Autónoma** — agentes gestionan procesos y personas con métricas objetivas y simulación sobre el DT Organizacional. Señal de la transición MOTOR 5→6.
 - **Organización en línea** — accede a información actualizada pero depende de humanos para interpretar y actuar.
-- **Organización en tiempo real** — detecta, interpreta, decide y actúa de forma continua y autónoma, con gobernanza humana: las personas fijan las atribuciones de sus agentes y responden por lo que se decide. Empieza en la etapa 5 de IRIS y es plena en la 10; la plena es la cumbre de La Montaña.
+- **Organización en tiempo real** — detecta, interpreta, decide y actúa de forma continua y autónoma, con gobernanza humana: las personas fijan las atribuciones de sus agentes. Cada agente responde ante quien le delegó, y ante terceros responde hoy la organización y, por ella, personas. Empieza en la etapa 5 de IRIS y es plena en la 10; la plena es la cumbre de La Montaña.
 - **Perilla** — cuánto decide hoy un agente. Se abre con evidencia, por debajo del techo, y se puede cerrar cuando se quiera.
 - **Pirámide del Valor (de los Datos)** — DATOS → INFORMACIÓN → CONOCIMIENTO → ACCIÓN.
 - **Problema de agencia** — (Jensen & Meckling, 1976) conflicto estructural: quien gestiona recursos ajenos tiende a presentar su gestión de la forma que más lo favorece. La crítica de gobierno a Data Mesh deriva de aquí.
 - **Quick Win** — caso de uso con alta visibilidad, baja complejidad y ROI rápido (típicamente <6 meses); genera momentum en transiciones tempranas.
+- **Recursos agentivos** — la función que responde por las capacidades cognitivas de las entidades de una organización, como recursos humanos responde por las de las personas: selección, cargo, formación, evaluación, cambio y baja. Informática asegura que la entidad corra, y no dice si sirve para su cargo. El gerente sigue respondiendo por el resultado de su área. Nace como rol de un proyecto y se vuelve permanente. El nombre es de la función y no de la entidad. La define *La Organización en Tiempo Real*.
 - **Refugio** — capacidad que queda construida en un pilar: Delegación, Fábrica, Conocimiento, Coordinación, Mirador.
 - **Reglas de supervivencia** — reglas pre-especificadas (parte del canon) que deciden qué valor prevalece en el registro dorado cuando varias fuentes discrepan.
 - **Sendero** — el orden en que una organización recorre los refugios; lo decide su dolor.

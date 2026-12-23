@@ -3,7 +3,7 @@
 ::: glosario
 The book's terms, one line each. The development of each term lives in the chapter indicated. The terms the trilogy has already defined, such as the Nadella Line or Trust Infrastructure, keep their definition in the book that coined them; here the definition of those this book uses most is repeated, in one line.
 
-**software as we know it** — The business frozen in a piece of software: described once, and changed only when someone opens a project. It makes no difference how it is held: rented as a service, licensed and operated on one's own infrastructure or in one's own cloud, or custom-built. It is what dies; not all software dies. *(Chapter 1.)*
+**software as we know it** — The business frozen in a piece of software: described once, and changed only when someone opens a project. It makes no difference how it is held: rented as a service, licensed and operated on one's own infrastructure or in one's own cloud, or custom-built. It is what dies. In time everything is replaced, though not all at once. *(Chapter 1.)*
 
 **second phase** — The stretch of the crossing in which, with the business logic already in the agent layer, organizations start replacing their own underlying systems. The first phase collapses the interface; the second, the way of holding the software: the business described once and changed by project. *(Chapter 1; the first phase, in AgencyDomains.)*
 
@@ -53,11 +53,13 @@ The book's terms, one line each. The development of each term lives in the chapt
 
 **truth (layer)** — The first control layer: the system of truth, with its two guarantors, for the records the organization is accountable to others for. It answers whether the numbers and the records are correct. *(Chapter 6.)*
 
-**identity and authority (layer)** — The second control layer: every agent with an identity of its own, explicit permissions and an explicit remit and someone on whose behalf it acts, and every act with a person who answers for it. *(Chapter 6.)*
+**identity and authority (layer)** — The second control layer: every agent with an identity of its own and a history that set it apart, explicit permissions and an explicit remit and someone who delegated to it, to whom it answers for what it received; and today, before third parties, every act with a person who answers for it. *(Chapter 6.)*
 
 **movement (layer)** — The third control layer: the agents and the platform they run on, with a written remit, supervision by whoever delegated it and an autonomy granted by degrees, process by process, up to the ceiling set by those who govern the organization. *(Chapter 6.)*
 
 **remit** — What an agent may decide on its own, how far, and in which cases it must raise the decision, set as for a post. With it, those who govern the organization put a ceiling on the autonomy of each agent, and nobody delegates more than they received. It is not the permissions, which say what an agent may touch, nor the business rules, which always do the same thing. The term is from *AgencyDomains*. *(Chapter 6.)*
+
+**AI entity** — An agent with an identity of its own and a history that set it apart from any other, and that is the same tomorrow as today. An entity can be assigned a responsibility, and answers for it to whoever assigned it; a piece without an identity of its own is assigned none, and whoever uses it answers for it. Short form: entity. The term does not claim that it thinks, feels or is a person. It is from *The Real-Time Organization*, which develops it in its chapter 9. *(Chapter 6.)*
 
 **measurement (layer)** — The fourth control layer: every agent is tested against known cases before operating and keeps being measured while it operates. Trust in an agent is not declared: it is measured. *(Chapter 6.)*
 
