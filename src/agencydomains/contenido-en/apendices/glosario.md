@@ -223,7 +223,7 @@ Configurable Layer 2 pattern by which the client substitutes the AgencyDomain's 
 
 ### Delegation chain
 
-The succession of acts of delegation from which an agent's remit comes: from whoever governs the organization to an agent, and from that agent to others. Each link declares who delegates, to whom, what scope, for how long, to whom whatever exceeds it is raised, and which person answers before third parties; the append-only log and the AI registry keep it whole. Above an agent is whoever delegated to it; at the origin of every chain, a person.
+The succession of acts of delegation from which an agent's remit comes: from whoever governs the organization to an agent, and from that agent to others. Each link declares who delegates, to whom, what scope, for how long, to whom whatever exceeds it is raised, and which person answers before third parties; the append-only log and the AI registry keep it whole. Above an agent is whoever delegated to it; at the origin of every chain is whoever governs the organization: today, people.
 
 *See: Chapter 5 §8; entry **Remit**.*
 

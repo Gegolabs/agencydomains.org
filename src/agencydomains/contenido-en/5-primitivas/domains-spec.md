@@ -115,7 +115,7 @@ The **proactive operation** phase corresponds to the agent operating in Autonomo
 
 The **hibernation** phase is where the agent is left paused but persistent. State saved. It consumes no active compute. This phase is useful when an agent need not operate for extended periods — a support agent that only operates during business hours, for example, hibernates overnight and reactivates with the start of the next day. Hibernation preserves the context without spending resources.
 
-The **decommissioning** phase is where the AgencyDomain retires the agent. The agent's state is archived or deleted according to policy. The Capabilities it had assigned are released. The agent's identity remains recorded in the historical log, but the agent ceases to exist as an operative entity. The decommissioning phase is important because it formally closes the cycle — a "decommissioned" agent is not the same as a "forgotten" agent. The record of the decommissioning is what allows, weeks or months later, an auditable reconstruction that the agent existed, what it did, and why it ceased to exist.
+The **decommissioning** phase is where the AgencyDomain retires the agent. The agent's state is archived or deleted according to policy. Its history is kept in the append-only log. The Capabilities it had assigned are released. The agent's identity remains recorded in the historical log, but the agent ceases to operate. The decommissioning phase is important because it formally closes the cycle — a "decommissioned" agent is not the same as a "forgotten" agent. The record of the decommissioning is what allows, weeks or months later, an auditable reconstruction that the agent existed, what it did, and why it ceased to exist.
 
 ### Communication between agents
 

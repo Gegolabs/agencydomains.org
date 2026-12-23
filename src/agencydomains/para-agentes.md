@@ -750,7 +750,7 @@ Propiedad estructural exigida: todo Botlet conforme **MUST** poder trazarse en e
 | Agenda | Persigue objetivos; decide qué hacer | Charter fijo declarado en el spec |
 | Cognición | Plena (bindings, árbol completo, multi-LLM) | Acotada (modelo dimensionado, Capabilities del spec) |
 | Engendra | Genera y regenera Botlets y Agentlets | No engendra nada; es mantenido |
-| Fallback | *Es* el fallback (encima, quien le delegó; en el origen, una persona) | Escala a la Cognición vía el Botler |
+| Fallback | *Es* el fallback (encima, quien le delegó; en el origen, quien gobierna la organización: hoy, personas) | Escala a la Cognición vía el Botler |
 | Gobernanza | Ejerce los cinco pilares (MUST) | Puntos de control del handle del Botler |
 
 **El Botler como tutor único (MUST)**: el Agentlet no trae runtime propio. El handle controlado gana un tercer punto de control — **`cognition_call`** — junto a `capability_call` y `log`: la única vía del cuerpo al modelo. Toda su inferencia queda así medida, presupuestada, **validada** (el Pilar 3 gana sede en Capa 3) y auditada en el mismo append-only log. La segregación por perfil de recursos es rol de despliegue (pools), nunca runtime paralelo por especie. Las dos relaciones cubren a las dos especies por igual: el **agente** engendra y mantiene (padre); el **Botler** hospeda y ejecuta (mayordomo).
@@ -909,7 +909,7 @@ La **exploración libre** sigue **FUERA** del proto-Botlet de información (un B
 
 **Techo y ritmo**: la autonomía no tiene techo propio; tiene el que fija quien gobierna la organización, que puede delegar **toda la autoridad**. **Delegar no descarga a quien delega**: sigue respondiendo por lo que delegó. El ritmo al que se abre lo fija la evidencia.
 
-**Cadena**: cada eslabón declara quién delega · en quién · alcance · vigencia · a quién se eleva lo que exceda · qué persona responde ante terceros. Delegar es una atribución. Un agente con esa atribución puede pedir aprovisionamiento de agentes, que nacen con las atribuciones que les delega. Encima de un agente está **quien le delegó**; en el origen, una persona. Lo que excede las atribuciones se **eleva** a quien delegó; si es un agente, decide dentro de las suyas o eleva a su vez; termina, a lo sumo, en una persona (protocolo de aprobación del §10).
+**Cadena**: cada eslabón declara quién delega · en quién · alcance · vigencia · a quién se eleva lo que exceda · qué persona responde ante terceros. Delegar es una atribución. Un agente con esa atribución puede pedir aprovisionamiento de agentes, que nacen con las atribuciones que les delega. Encima de un agente está **quien le delegó**; en el origen, quien gobierna la organización: hoy, personas. Lo que excede las atribuciones se **eleva** a quien delegó; si es un agente, decide dentro de las suyas o eleva a su vez; termina, a lo sumo, en quien gobierna la organización (protocolo de aprobación del §10).
 
 **¿Quién responde ante quién?** Dentro de la cadena, cada eslabón responde ante quien le delegó por lo que recibió, aunque reparta el trabajo entre otros agentes o lo resuelva con sus Lets; rinde cuentas con el registro consultable por rama y los dashboards de gobernanza, y lo que ahí se ve tiene consecuencia para él. Ante terceros (la ley, los clientes, el regulador) responde hoy la organización y, por ella, personas: es el estado actual de la ley, y qué actos de un agente obligan a la organización lo fija cada jurisdicción.
 
@@ -922,11 +922,11 @@ La **exploración libre** sigue **FUERA** del proto-Botlet de información (un B
 | Charter | ¿Qué tarea fija ejecuta un Agentlet? |
 | **Atribuciones** | ¿Le corresponde decidirlo, por delegación de quién, ante quién responde, quién responde ante terceros? |
 
-**Un permiso habilita; una atribución faculta. Validar no es autorizar.** **El Agente tiene agenda y atribuciones; el Agentlet tiene charter** (cabe en las atribuciones de su agente; no recibe ni delega). El **Botler** no tiene atribuciones (sin agencia); los Lets actúan con las del agente que los engendró, que responde por ellos. **Asistente y Agente Autónomo** son modos del agente habitante: sus atribuciones son las mismas en los dos. El **alero** es el primer eslabón de la cadena de una persona.
+**Un permiso habilita; una atribución faculta. Validar no es autorizar.** **El Agente tiene agenda y atribuciones; el Agentlet tiene charter** (cabe en las atribuciones de su agente; no recibe ni delega). El **Botler** no tiene atribuciones (sin agencia); los Lets actúan con las del agente que los engendró, que responde por ellos. **Asistente y Agente Autónomo** son los dos modos en que opera un agente habitante: sus atribuciones son las mismas en los dos. El **alero** es el primer eslabón de la cadena de una persona.
 
 **Relación con la Trust Infrastructure**: Gobernanza (son la respuesta a «¿quién decide qué puede hacer el agente?»; registro de IA) · Auditoría (actos de delegación, cambios y retiros en el log; cadena y persona que responde ante terceros en cada traza) · Validación (compuerta distinta, se suma) · Resiliencia (encima del agente, quien le delegó) · Transparencia (dashboards con la cadena).
 
-**Propiedades exigidas**: atribuciones declaradas para todo agente habitante (MUST) · solo las recibe una entidad de IA, agente habitante con identidad propia, estado persistente e historia; Botlets, Agentlets y Botler no (MUST) · origen nombrado (MUST) · cadena trazable hasta quien gobierna la organización (MUST) · monotonía por intersección (MUST) · evaluación antes de ejecutar (MUST) · delegar exige la atribución de delegar (MUST) · retiro sin redeploy con alcance a la rama (MUST) · elevación a quien delegó (MUST) · delegación, cambios y retiros en el log; cadena en cada traza (MUST) · persona que responde ante terceros nombrada (MUST) · registro de IA con delegante y persona que responde ante terceros (MUST) · distinción atribuciones / políticas / permisos / charter en API y documentación (MUST) · consulta por rama (SHOULD) · dashboards con la cadena (SHOULD) · aprovisionamiento pedido por un agente (MAY).
+**Propiedades exigidas**: atribuciones declaradas para todo agente habitante (MUST) · solo las recibe una entidad de IA, agente habitante con identidad propia, estado persistente e historia registrada desde su aprovisionamiento; Botlets, Agentlets y Botler no (MUST) · origen nombrado (MUST) · cadena trazable hasta quien gobierna la organización (MUST) · monotonía por intersección (MUST) · evaluación antes de ejecutar (MUST) · delegar exige la atribución de delegar (MUST) · retiro sin redeploy con alcance a la rama (MUST) · elevación a quien delegó (MUST) · delegación, cambios y retiros en el log; cadena en cada traza (MUST) · persona que responde ante terceros nombrada (MUST) · registro de IA con delegante y persona que responde ante terceros (MUST) · distinción atribuciones / políticas / permisos / charter en API y documentación (MUST) · consulta por rama (SHOULD) · dashboards con la cadena (SHOULD) · aprovisionamiento pedido por un agente (MAY).
 
 **Frontera**: cadena entre AgencyDomains (sobre la federación, abierta) · apertura por evidencia (trust scoring) · representación ante la ley (de cada jurisdicción, no de la arquitectura).
 
@@ -1210,7 +1210,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 
 ### C
 
-- **Cadena de delegación** — sucesión de actos de delegación de la que salen las atribuciones de un agente; el log y el registro de IA la guardan; encima de un agente, quien le delegó; en el origen, una persona.
+- **Cadena de delegación** — sucesión de actos de delegación de la que salen las atribuciones de un agente; el log y el registro de IA la guardan; encima de un agente, quien le delegó; en el origen, quien gobierna la organización: hoy, personas.
 - **Cadena de valor de IA** — modelo bidimensional 11 eslabones × 4 profundidades.
 - **Capa 1 — Interacción** — interfaz humano-IA con tres regímenes de GUI.
 - **Capa 2 — Cognición** — cerebro del agente.

@@ -115,7 +115,7 @@ La fase de **operación proactiva** corresponde al agente operando en modo Agent
 
 La fase de **hibernación** es donde el agente queda en pausa pero persistente. Estado guardado. No consume cómputo activo. Esta fase es útil cuando un agente no necesita operar durante períodos extendidos — un agente de soporte que solo opera durante horario hábil, por ejemplo, hiberna durante la noche y se reactiva con el inicio del día siguiente. La hibernación preserva el contexto sin gastar recursos.
 
-La fase de **decommissioning** es donde el AgencyDomain retira al agente. El estado del agente se archiva o se elimina según política. Las Capabilities que tenía asignadas se liberan. La identidad del agente queda registrada en el log histórico, pero el agente deja de existir como entidad operativa. La fase de decommissioning es importante porque cierra el ciclo formalmente — un agente "decommissioned" no es lo mismo que un agente "olvidado". El registro del decommissioning es lo que permite, semanas o meses después, reconstruir auditablemente que el agente existió, qué hizo, y por qué dejó de existir.
+La fase de **decommissioning** es donde el AgencyDomain retira al agente. El estado del agente se archiva o se elimina según política. Su historia se conserva en el append-only log. Las Capabilities que tenía asignadas se liberan. La identidad del agente queda registrada en el log histórico, pero el agente deja de operar. La fase de decommissioning es importante porque cierra el ciclo formalmente — un agente "decommissioned" no es lo mismo que un agente "olvidado". El registro del decommissioning es lo que permite, semanas o meses después, reconstruir auditablemente que el agente existió, qué hizo, y por qué dejó de existir.
 
 ### Comunicación entre agentes
 

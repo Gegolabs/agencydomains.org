@@ -224,7 +224,7 @@ IRIS y MOTOR son **ortogonales**: una organización puede estar alta en uno y ba
 - **Sabe todo, hace manual** (IRIS alto, MOTOR bajo): dashboards impecables, decisiones embotelladas.
 - **No sabe, pero automatiza a ciegas** (MOTOR alto, IRIS bajo): velocidad sin dirección — el cuadrante de riesgo.
 - **No sabe, no hace**: el punto de partida.
-- **Sabe todo y ejecuta solo**: el destino — la organización en tiempo real, gobernada por personas: ellas fijan las atribuciones de sus agentes. Cada agente responde ante quien le delegó, y ante terceros responden hoy ellas.
+- **Sabe todo y ejecuta solo**: el destino — la organización en tiempo real, gobernada por personas: ellas fijan las atribuciones de sus agentes. Cada agente responde ante quien le delegó, y ante terceros responde hoy la organización y, por ella, personas.
 
 **Un diagnóstico AURA completo tiene tres componentes:** posición IRIS + posición MOTOR + mix de prioridad Citizen/City/DUAL para el roadmap (§8). El dolor que elige el sendero de La Montaña (§9) no es un componente del diagnóstico: lo nombra quien dirige, después de él.
 
@@ -447,7 +447,7 @@ Nadie ha recorrido ningún sendero hasta la cumbre: órdenes, escollos y caracte
 - **MOTOR** — Modelo de Madurez de Automatización Organizacional: 7 niveles, eje HACER.
 - **Organización Autónoma** — agentes gestionan procesos y personas con métricas objetivas y simulación sobre el DT Organizacional. Señal de la transición MOTOR 5→6.
 - **Organización en línea** — accede a información actualizada pero depende de humanos para interpretar y actuar.
-- **Organización en tiempo real** — detecta, interpreta, decide y actúa de forma continua y autónoma, con gobernanza humana: las personas fijan las atribuciones de sus agentes. Cada agente responde ante quien le delegó, y ante terceros responden hoy ellas. Empieza en la etapa 5 de IRIS y es plena en la 10; la plena es la cumbre de La Montaña.
+- **Organización en tiempo real** — detecta, interpreta, decide y actúa de forma continua y autónoma, con gobernanza humana: las personas fijan las atribuciones de sus agentes. Cada agente responde ante quien le delegó, y ante terceros responde hoy la organización y, por ella, personas. Empieza en la etapa 5 de IRIS y es plena en la 10; la plena es la cumbre de La Montaña.
 - **Perilla** — cuánto decide hoy un agente. Se abre con evidencia, por debajo del techo, y se puede cerrar cuando se quiera.
 - **Pirámide del Valor (de los Datos)** — DATOS → INFORMACIÓN → CONOCIMIENTO → ACCIÓN.
 - **Problema de agencia** — (Jensen & Meckling, 1976) conflicto estructural: quien gestiona recursos ajenos tiende a presentar su gestión de la forma que más lo favorece. La crítica de gobierno a Data Mesh deriva de aquí.

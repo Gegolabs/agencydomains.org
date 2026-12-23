@@ -223,7 +223,7 @@ Patrón configurable de la Capa 2 mediante el cual el cliente sustituye el prove
 
 ### Cadena de delegación
 
-La sucesión de actos de delegación de la que salen las atribuciones de un agente: de quien gobierna la organización a un agente, y de ese agente a otros. Cada eslabón declara quién delega, en quién, qué alcance, por cuánto tiempo, a quién se eleva lo que exceda y qué persona responde ante terceros; el append-only log y el registro de IA la guardan completa. Encima de un agente está quien le delegó; en el origen de toda cadena, una persona.
+La sucesión de actos de delegación de la que salen las atribuciones de un agente: de quien gobierna la organización a un agente, y de ese agente a otros. Cada eslabón declara quién delega, en quién, qué alcance, por cuánto tiempo, a quién se eleva lo que exceda y qué persona responde ante terceros; el append-only log y el registro de IA la guardan completa. Encima de un agente está quien le delegó; en el origen de toda cadena está quien gobierna la organización: hoy, personas.
 
 *Ver: Capítulo 5 §8; entrada **Atribuciones**.*
 

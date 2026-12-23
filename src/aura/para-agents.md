@@ -224,7 +224,7 @@ IRIS and MOTOR are **orthogonal**: an organization can be high on one and low on
 - **Knows everything, does it manually** (high IRIS, low MOTOR): impeccable dashboards, bottlenecked decisions.
 - **Doesn't know, but automates blindly** (high MOTOR, low IRIS): speed without direction — the risk quadrant.
 - **Doesn't know, doesn't do**: the starting point.
-- **Knows everything and executes on its own**: the destination — the real-time organization, governed by people: they set their agents' remit. Each agent answers to whoever delegated to it, and before third parties, today, they answer.
+- **Knows everything and executes on its own**: the destination — the real-time organization, governed by people: they set their agents' remit. Each agent answers to whoever delegated to it, and before third parties the organization answers today and, through it, people.
 
 **A complete AURA diagnosis has three components:** IRIS position + MOTOR position + Citizen/City/DUAL priority mix for the roadmap (§8). The pain that chooses the trail of The Mountain (§9) is not a component of the diagnosis: whoever leads names it, after the diagnosis.
 
@@ -447,7 +447,7 @@ No one has traveled any trail to the summit: orders, hazards, and characters are
 - **Organizational intelligence** — the capability to transform data into knowledge and action continuously and autonomously (all four layers of the Pyramid, not just the first two).
 - **Quantum Leap (the)** — collapse of the cost of an analytical question from weeks to seconds. In IRIS, the 4→5 leap: the boundary between foundations and the real-time organization.
 - **Quick Win** — use case with high visibility, low complexity, and fast ROI (typically <6 months); generates momentum in early transitions.
-- **Real-time organization** — detects, interprets, decides, and acts continuously and autonomously, under human governance: people set their agents' remit. Each agent answers to whoever delegated to it, and before third parties, today, they answer. It begins at IRIS Stage 5 and is full at Stage 10; the full one is the summit of The Mountain.
+- **Real-time organization** — detects, interprets, decides, and acts continuously and autonomously, under human governance: people set their agents' remit. Each agent answers to whoever delegated to it, and before third parties the organization answers today and, through it, people. It begins at IRIS Stage 5 and is full at Stage 10; the full one is the summit of The Mountain.
 - **Refuge** — a capability left built in a pillar: Delegation, Factory, Knowledge, Coordination, Lookout.
 - **Remit** — what an agent may decide on its own, how far, and in which cases it must raise the decision. It is set as for a post; with it, whoever governs the organization puts a ceiling on autonomy. In *AgencyDomains*, a primitive of the architecture.
 - **Shadow** — operating in parallel, with no effect, until what the agents do matches what the people do. The gate before withdrawing a human job or opening the dial.
