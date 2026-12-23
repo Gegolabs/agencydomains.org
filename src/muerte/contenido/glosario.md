@@ -3,7 +3,7 @@
 ::: glosario
 Los términos de este libro, en una línea cada uno. El desarrollo de cada término vive en el capítulo indicado. Los términos que la trilogía ya definió, como la Línea Nadella o Trust Infrastructure, conservan su definición en el libro que los acuñó; aquí se repite, en una línea, la de los que este libro usa más.
 
-**software como lo conocemos** — El negocio congelado en un software: descrito una vez, y cambiado solo cuando alguien abre un proyecto. Da lo mismo cómo se tenga: arrendado como servicio, licenciado y operado en la propia infraestructura o en la propia nube, o desarrollado a medida. Es lo que muere; no muere todo el software. *(Capítulo 1.)*
+**software como lo conocemos** — El negocio congelado en un software: descrito una vez, y cambiado solo cuando alguien abre un proyecto. Da lo mismo cómo se tenga: arrendado como servicio, licenciado y operado en la propia infraestructura o en la propia nube, o desarrollado a medida. Es lo que muere. Con el tiempo se reemplaza todo, aunque no todo a la vez. *(Capítulo 1.)*
 
 **segunda fase** — El tramo del cruce en que, con la lógica del negocio ya en la capa de agentes, las organizaciones empiezan a reemplazar los propios sistemas de debajo. La primera fase colapsa la interfaz; la segunda, la forma de tener el software: el negocio descrito una vez y cambiado por proyecto. *(Capítulo 1; la primera fase, en AgencyDomains.)*
 
@@ -53,11 +53,13 @@ Los términos de este libro, en una línea cada uno. El desarrollo de cada térm
 
 **la verdad (capa)** — La primera capa de control: el sistema de la verdad, con sus dos garantes, para los registros de los que la organización responde ante otros. Responde si los números y los registros son correctos. *(Capítulo 6.)*
 
-**la identidad y la autoridad (capa)** — La segunda capa de control: cada agente con identidad propia, permisos y atribuciones explícitos y alguien en cuyo nombre actúa, y cada acto con una persona que responde por él. *(Capítulo 6.)*
+**la identidad y la autoridad (capa)** — La segunda capa de control: cada agente con identidad propia y una historia que lo distinguen, permisos y atribuciones explícitos y alguien que le delegó, ante quien responde por lo que recibió; y hoy, ante terceros, cada acto con una persona que responde por él. *(Capítulo 6.)*
 
 **el movimiento (capa)** — La tercera capa de control: los agentes y la plataforma en que corren, con atribuciones escritas, la supervisión de quien las delegó y una autonomía que se concede por grados, proceso por proceso, hasta el techo que fija quien gobierna la organización. *(Capítulo 6.)*
 
 **atribuciones** — Lo que un agente puede decidir solo, hasta dónde y en qué casos debe elevar la decisión, fijado como las de un cargo. Con ellas quien gobierna la organización le pone techo a la autonomía de sus agentes, y nadie delega más de lo que recibió. No son los permisos, que dicen qué puede tocar un agente, ni las reglas del negocio, que hacen siempre lo mismo. El término es de *AgencyDomains*. *(Capítulo 6.)*
+
+**entidad de IA** — Un agente con identidad propia y una historia que lo distinguen de cualquier otro, y que es el mismo mañana que hoy. A una entidad se le puede asignar una responsabilidad, y responde por ella ante quien se la asignó; a una pieza sin identidad propia no se le asigna ninguna, y por ella responde quien la usa. Forma breve: entidad. El término no afirma que piense, sienta ni sea persona. Es de *La Organización en Tiempo Real*, que lo desarrolla en su capítulo 9. *(Capítulo 6.)*
 
 **la medición (capa)** — La cuarta capa de control: cada agente se prueba contra casos conocidos antes de operar y se sigue midiendo mientras opera. La confianza en un agente no se declara: se mide. *(Capítulo 6.)*
 
