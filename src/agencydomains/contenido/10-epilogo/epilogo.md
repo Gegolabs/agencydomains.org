@@ -166,7 +166,7 @@ El segundo son las **revisiones por capítulo**. Cuando un capítulo necesita ac
 
 El tercero son los **volúmenes complementarios**. Temas que el libro no aborda — verticales específicos, deep-dives en eslabones particulares, manuales de implementación — pueden producirse como volúmenes hermanos. Estos volúmenes pueden surgir tanto de ultraBASE como de la comunidad más amplia que adopte la arquitectura.
 
-La versión es **1.0**. Versiones 2.0, 3.0 evolucionarán según lo demande la categoría.
+La versión es **2.0**. Las siguientes evolucionarán según lo demande la categoría.
 
 ## Cierre
 

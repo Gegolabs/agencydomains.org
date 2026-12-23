@@ -166,7 +166,7 @@ The second is **per-chapter revisions**. When a chapter needs a deep update — 
 
 The third is the **companion volumes**. Topics the book does not address — specific verticals, deep dives into particular links, implementation manuals — can be produced as sibling volumes. These volumes can arise both from ultraBASE and from the broader community that adopts the architecture.
 
-The version is **1.0**. Versions 2.0, 3.0 will evolve as the category demands.
+The version is **2.0**. Later ones will evolve as the category demands.
 
 ## Closing
 
