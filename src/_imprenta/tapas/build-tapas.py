@@ -231,6 +231,9 @@ def girado(texto, clase, cuerpo, y, lomo, lectura):
             f'transform:rotate({giro}deg)">{texto}</div>')
 
 
+SIN_BARRAS = False
+
+
 def compone(libro, lomo, sangrado, paginas, lectura, numeral, fondo_png, tinta=False):
     L = LIBROS[libro]; F = L["fondo"]; k = oscuro(F)
     W, H = 2 * (ANCHO + sangrado) + lomo, ALTO + 2 * sangrado
@@ -262,7 +265,7 @@ def compone(libro, lomo, sangrado, paginas, lectura, numeral, fondo_png, tinta=F
     bandas = "" if tinta else (
         f'<div class="banda" style="top:{sangrado+.58}in;border-color:{lineas[0]}"></div>'
         f'<div class="banda" style="top:{sangrado+ALTO-.58-.075}in;border-color:{lineas[1]}"></div>')
-    barras = "" if tinta else '<div class="barras"></div>'
+    barras = "" if (tinta or SIN_BARRAS) else '<div class="barras"></div>'
     img = "" if tinta else f'<img class="fondo" src="{fondo_png}" style="width:{W+.014:.4f}in;height:{H+.014:.4f}in">'
     fuentes = "".join(
         f'@font-face{{font-family:"STIX Tapa";src:url("{(FUENTES/a).as_uri()}");font-weight:{p};font-style:{e}}}'
@@ -387,8 +390,11 @@ def main():
     ap.add_argument("--imprenta", default="lulu", help="sufijo del archivo")
     ap.add_argument("--lectura", choices=("sube", "baja"), default="sube")
     ap.add_argument("--sin-numeral", nargs="+", default=[], metavar="libro", help="lomo solo con la pila de colores")
+    ap.add_argument("--sin-barras", action="store_true", help="sin el recuadro del código de barras (ejemplar sin ISBN)")
     ap.add_argument("--salida", type=pathlib.Path, default=AQUI / "_dist")
     a = ap.parse_args()
+    global SIN_BARRAS
+    SIN_BARRAS = a.sin_barras
     for l in [*a.libros, *a.sin_numeral]:
         if l not in LIBROS:
             falla(f"libro desconocido: {l}")
