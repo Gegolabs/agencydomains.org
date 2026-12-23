@@ -356,7 +356,7 @@ La diferencia con el nivel anterior: en Nivel 4, un agente reacciona cuando un e
 ## Nivel 6 · Gerente / Manager
 ### Agentes gestionan equipos, presupuestos y recursos con autoridad organizacional
 
-Los agentes no solo operan procesos — gestionan la organización. Tienen autoridad para asignar trabajo a humanos, optimizar presupuestos, evaluar desempeño, y tomar decisiones de gestión. La organización tiene un **Digital Twin Organizacional**: un modelo completo que incluye personas, finanzas, operaciones e interdependencias — no solo infraestructura técnica. Esa autoridad es delegada: los agentes la ejercen dentro de las atribuciones que les fija quien gobierna la organización, que puede ampliarlas, reducirlas o retirarlas, y por lo que decidan responden personas (ver «La Autoridad Delegada»). *La Montaña* lee como uno de este nivel el caso de una junta que nombra gerente general a un agente.
+Los agentes no solo operan procesos — gestionan la organización. Tienen autoridad para asignar trabajo a humanos, optimizar presupuestos, evaluar desempeño, y tomar decisiones de gestión. La organización tiene un **Digital Twin Organizacional**: un modelo completo que incluye personas, finanzas, operaciones e interdependencias — no solo infraestructura técnica. Esa autoridad es delegada: los agentes la ejercen dentro de las atribuciones que les fija quien gobierna la organización, que puede ampliarlas, reducirlas o retirarlas. Cada agente tiene identidad propia y responde por lo que decide ante quien le delegó, y ante la ley y ante los clientes responde hoy la organización y, por ella, personas (ver «La Autoridad Delegada»). *La Montaña* lee como uno de este nivel el caso de una junta que nombra gerente general a un agente.
 
 Los agentes simulan decisiones de gestión antes de ejecutarlas: "¿reasigno 50 técnicos de norte a sur?" se evalúa en el Digital Twin con todos los impactos en SLAs, costos, satisfacción. La diferencia con el nivel anterior: de DT de dominio técnico a DT de toda la organización.
 
@@ -421,9 +421,9 @@ Los agentes simulan decisiones de gestión antes de ejecutarlas: "¿reasigno 50 
 ## Nivel 7 · Autoridad / Authority
 ### Agentes como socios estratégicos con visión del ecosistema completo
 
-Los agentes participan en decisiones estratégicas. La organización tiene un **Digital Twin del Ecosistema**: un modelo que incluye no solo la organización sino también competidores, reguladores, proveedores, mercado y fuerzas externas. Los agentes simulan futuros a 5-10 años, detectan oportunidades estratégicas, evalúan fusiones y adquisiciones, y proponen nuevos negocios. Como en el Nivel 6, la autoridad con que participan es delegada: hasta dónde llega — recomendar al directorio, o decidir dentro de un mandato estratégico — lo fijan las atribuciones que les dan quienes gobiernan la organización, y por la estrategia responde siempre una persona.
+Los agentes participan en decisiones estratégicas. La organización tiene un **Digital Twin del Ecosistema**: un modelo que incluye no solo la organización sino también competidores, reguladores, proveedores, mercado y fuerzas externas. Los agentes simulan futuros a 5-10 años, detectan oportunidades estratégicas, evalúan fusiones y adquisiciones, y proponen nuevos negocios. Como en el Nivel 6, la autoridad con que participan es delegada: hasta dónde llega — recomendar al directorio, o decidir dentro de un mandato estratégico — lo fijan las atribuciones que les dan quienes gobiernan la organización. El agente responde por lo que decide ante quien le dio el mandato, y ante la ley y ante los dueños responden hoy personas.
 
-Los agentes tienen identidad digital verificable — un track record inmutable de logros y decisiones. Pueden ser "contratados" por otras organizaciones para proyectos específicos. La frontera entre organizaciones se difumina a medida que los agentes colaboran en redes inter-organizacionales.
+La identidad propia que cada agente tiene desde que se le asigna algo se puede verificar aquí también desde fuera de la organización: es un track record inmutable de logros y decisiones. Los agentes pueden ser "contratados" por otras organizaciones para proyectos específicos. La frontera entre organizaciones se difumina a medida que los agentes colaboran en redes inter-organizacionales.
 
 **Características observables:**
 
@@ -553,11 +553,11 @@ Desde el Nivel 4 los agentes de MOTOR deciden, y en los Niveles 6 y 7 asignan tr
 
 ### La regla
 
-**La autoridad se delega, no se transfiere.** Un agente decide porque alguien le delegó la decisión, y quien delega conserva lo que delegó: puede revisarlo, puede retirarlo, y quien lo recibe le rinde cuentas. La autoridad nace siempre en personas — en última instancia, en quienes gobiernan la organización: sus dueños y, por ellos, su directorio —, y su ejercicio puede pasar a un agente.
+**La autoridad se delega, no se transfiere.** Un agente decide porque alguien le delegó la decisión, y quien delega conserva lo que delegó: puede revisarlo, puede retirarlo, y quien lo recibe responde ante él. La autoridad nace en quienes gobiernan la organización, que hoy son personas: sus dueños y, por ellos, su directorio. Su ejercicio puede pasar a un agente.
 
 ### Los dos corolarios
 
-**Se puede delegar toda la autoridad que consiste en decidir y operar.** Nada en la naturaleza de un agente le pone techo a lo que puede decidir u operar. Los Niveles 6 y 7 son autoridad delegada, y una organización puede llevar la delegación hasta su gestión completa.
+**Se puede delegar toda la autoridad.** Nada en la naturaleza de un agente le pone techo a lo que puede decidir u operar. Los Niveles 6 y 7 son autoridad delegada, y una organización puede llevar la delegación hasta su gestión completa.
 
 **Quien la delegó decide hasta dónde.** El techo de la autonomía de los agentes lo fijan quienes gobiernan la organización, por decisión, y pueden fijarlo alto desde el primer día. Lo que se abre con evidencia es cuánto decide hoy cada agente por debajo de ese techo, y se puede cerrar cuando se quiera.
 
@@ -567,7 +567,7 @@ La herramienta con que se fija ese techo es la misma que las organizaciones usan
 
 ### La delegación en cadena
 
-Un agente con atribuciones puede delegar a su vez en otros agentes: el que gestiona la operación de una región reparte entre otros las finanzas, la asignación de técnicos o la relación con los clientes. La regla vale en cada eslabón: se delega, no se transfiere, y **nadie delega más de lo que recibió**. Cada eslabón rinde cuentas ante quien le delegó, y la organización lleva registro de la cadena completa: quién delegó qué en quién, con qué atribuciones y desde cuándo.
+Un agente con atribuciones puede delegar a su vez en otros agentes: el que gestiona la operación de una región reparte entre otros las finanzas, la asignación de técnicos o la relación con los clientes. La regla vale en cada eslabón: se delega, no se transfiere, y **nadie delega más de lo que recibió**. Cada eslabón responde ante quien le delegó, y la organización lleva registro de la cadena completa: quién delegó qué en quién, con qué atribuciones y desde cuándo.
 
 ### El retiro
 
@@ -575,7 +575,11 @@ Lo delegado se puede retirar entero o en parte, y retirarlo no requiere que el a
 
 ### ¿Quién responde?
 
-Una sola cosa queda fuera de lo delegable: **responder**. Ante la ley, ante los clientes y ante quien pregunte responden personas — las que gobiernan la organización o las que ellas nombran —, nunca un agente. Rendir cuentas es otra cosa, y lo hace cada eslabón ante el anterior. Que un agente gestione un presupuesto en el Nivel 6 no cambia quién responde por ese presupuesto; cambia quién lo opera.
+**Delegar no descarga a quien delega**: sigue respondiendo por lo que delegó, ante quien se lo delegó a él. Quien recibe responde ante quien le delegó por lo que recibió, aunque reparta el trabajo entre otros agentes o lo resuelva con herramientas. Un agente al que se le asigna un presupuesto en el Nivel 6 responde por ese presupuesto ante quien se lo asignó, y quien se lo asignó sigue respondiendo por él.
+
+A un agente se le puede asignar una responsabilidad cuando es una **entidad de IA**: tiene identidad propia y una historia, el registro de lo que se le encargó y de lo que hizo, que lo distinguen de cualquier otro y hacen que sea el mismo mañana que hoy. De una entidad se sabe quién es, qué se le encargó y qué hizo, y lo que hizo tiene consecuencia para ella: se le reducen las atribuciones, se la reasigna o se la da de baja, y eso queda en su historia. A una pieza sin identidad propia no se le asigna ninguna responsabilidad: por ella responde quien la usa. Por eso la identidad propia es condición desde que a un agente se le asigna algo, en cualquier nivel de este modelo. El Nivel 7 agrega que esa identidad se puede verificar también desde fuera de la organización.
+
+Ante la ley, ante los clientes y ante el regulador responde hoy la organización y, por ella, personas: las que la gobiernan o las que ellas nombran. Qué actos de una entidad obligan a la organización frente a terceros lo fija cada país. Ese «hoy» describe el estado de la ley. El desarrollo completo está en el capítulo 9 de *La Organización en Tiempo Real*, «Los recursos agentivos: la entidad y su responsabilidad».
 
 ### El techo y el ritmo
 
@@ -691,7 +695,7 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 
 **Autopilot.** Modo de operación donde agentes ejecutan tareas de forma autónoma 24/7 sin supervisión humana en tiempo real, con intervención solo en excepciones. Característica definitoria del Nivel 4.
 
-**Autoridad delegada.** La autoridad con que un agente decide: se delega, no se transfiere. Quien la delega puede revisarla y retirarla, quien la recibe le rinde cuentas, y responder ante la ley y ante terceros queda siempre en personas. Es la autoridad de los Niveles 6 y 7.
+**Autoridad delegada.** La autoridad con que un agente decide: se delega, no se transfiere. Quien la delega puede revisarla y retirarla, y sigue respondiendo por lo que delegó. Quien la recibe responde ante quien se la delegó. Ante la ley y ante terceros responde hoy la organización y, por ella, personas. Es la autoridad de los Niveles 6 y 7.
 
 **BYOA (Bring Your Own Agent).** Patrón observable del Nivel 1 donde cada empleado elige y usa su propia herramienta de IA sin coordinación organizacional.
 
@@ -704,6 +708,8 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 **DT Organizacional.** Digital Twin que modela toda la organización (personas, finanzas, operaciones, interdependencias). Señal diagnóstica del Nivel 6.
 
 **DT del Ecosistema.** Digital Twin que modela el ecosistema completo (competencia, reguladores, mercado, fuerzas externas). Señal diagnóstica del Nivel 7.
+
+**Entidad de IA.** Un agente con identidad propia y una historia que lo distinguen de cualquier otro, y que es el mismo mañana que hoy. A una entidad se le puede asignar una responsabilidad; por una pieza sin identidad propia responde quien la usa. *La Organización en Tiempo Real* define el término.
 
 **Moat (Ventaja Competitiva Sostenible).** Capacidad propietaria difícil de replicar. En MOTOR, emerge en Nivel 5 cuando los datos propietarios (5-10 años) alimentan agentes especialistas con capacidad predictiva.
 

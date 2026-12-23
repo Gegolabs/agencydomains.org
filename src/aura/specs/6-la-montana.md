@@ -168,7 +168,9 @@ Nadie sube sin equipo, y el equipo es el mismo en los cinco senderos. Se llama *
 
 El taller es una fábrica básica con las luces encendidas. Los agentes ya construyen lo que cada refugio necesita — las cargas de datos, las piezas de un proceso, las primeras piezas del catálogo del que cada alero arma sus herramientas —, pero hay personas en la línea: alguien revisa lo que el agente hizo, alguien lo integra con lo demás, alguien lo pone en marcha. Con eso suele alcanzar para levantar el primer refugio de cualquier sendero, y también el segundo.
 
-El taller trae además, desde el primer día, la *Trust Infrastructure* que MOTOR pide en su nivel 2 — protección de los datos sensibles y rastro de todo lo que un agente hace —, y con ella lo que *La muerte del software como lo conocemos* exige de cualquier agente que actúa: identidad propia, permisos explícitos y una persona o un área responsable de cada acto. Ningún sendero sale sin ella, porque sin ella el primer refugio se levanta sobre arena.
+El taller trae además, desde el primer día, la *Trust Infrastructure* que MOTOR pide en su nivel 2 — protección de los datos sensibles y rastro de todo lo que un agente hace —, y con ella lo que *La muerte del software como lo conocemos* exige de cualquier agente que actúa: identidad propia, permisos explícitos y alguien que responde por cada acto. Ningún sendero sale sin ella, porque sin ella el primer refugio se levanta sobre arena. La identidad propia es lo que hace de un agente una **entidad de IA**, alguien a quien se le puede asignar algo, y por eso se exige desde el taller.
+
+A ese equipo la organización le suma, desde el primer proyecto, una función que antes no tenía: los **recursos agentivos**. Responden por las capacidades cognitivas de las entidades de la organización, como recursos humanos responde por las de las personas: qué entidad va a qué cargo, cómo se forma, cómo se evalúa y cuándo se la cambia o se la da de baja. Informática asegura que la entidad corra, y no dice si sirve para su cargo. El gerente sigue respondiendo por el resultado de su área. La función nace como un rol del primer proyecto y se vuelve permanente a medida que la organización sube. La desarrolla el capítulo 9 de *La Organización en Tiempo Real*.
 
 Al taller y a la Fábrica los separa la evidencia, no las herramientas. Apagar las luces quiere decir que la línea corre sola: que lo que un agente produce lo prueba, lo mide y lo juzga algo distinto de ese agente, que hay vuelta atrás cuando falla, y que las personas se ocupan solo de pedir y de evaluar. Eso se consigue acumulando pruebas de que la línea no necesita que la miren, y por eso la Fábrica es un refugio por derecho propio y no parte del equipo. Toda organización sube con un taller; la fábrica propia, en cambio, hay que levantarla.
 
@@ -303,19 +305,19 @@ El tramo que queda es el de la **autoridad delegada**. Quien viene de construir 
 
 ### La regla y sus dos corolarios
 
-Todo el tramo descansa en una regla: **la autoridad se delega, no se transfiere**. Quien delega conserva lo que delegó: puede revisarlo y puede retirarlo, y quien recibe le rinde cuentas.
+Todo el tramo descansa en una regla: **la autoridad se delega, no se transfiere**. Quien delega conserva lo que delegó: puede revisarlo y puede retirarlo, y quien recibe responde ante él.
 
-La primera consecuencia: como la autoridad se delega, **se puede delegar toda la que consiste en decidir y operar**. Nada en la naturaleza de un agente le pone techo a lo que puede decidir u operar. Los agentes van a tomar decisiones y a operar organizaciones enteras, y un itinerario que se detuviera antes describiría un camino a medias.
+La primera consecuencia: como la autoridad se delega, **se puede delegar toda**. Nada en la naturaleza de un agente le pone techo a lo que puede decidir u operar. Los agentes van a tomar decisiones y a operar organizaciones enteras, y un itinerario que se detuviera antes describiría un camino a medias.
 
 La segunda: como no se transfiere, **quien la delegó decide hasta dónde**. La autonomía de los agentes tiene el techo que le fijan quienes gobiernan la organización: sus dueños y, por ellos, su directorio. Debajo de ese techo está la perilla, que es cuánto decide hoy cada agente. El techo se fija por decisión, y puede fijarse alto desde el primer día. La perilla se abre con evidencia, nunca por encima del techo, y se puede cerrar cuando se quiera.
 
 La herramienta con que se fija ese techo tiene un nombre que las organizaciones ya usan con su gente: **atribuciones**. Un cargo tiene atribuciones: qué puede decidir solo, hasta qué monto, en qué casos tiene que consultar y a quién. A un agente se le fijan de la misma manera, y junto con ellas rigen las políticas de la organización, igual que rigen para cualquiera que trabaja en ella. Las atribuciones no prevén cada caso. Dan el margen dentro del cual se confía en el juicio de quien decide.
 
-Una sola cosa queda fuera de lo delegable: **responder**. Ante la ley, ante los clientes y ante quien pregunte responden personas, las que gobiernan la organización o las que ellas nombran, y nunca un agente. Rendir cuentas es otra cosa, y lo hace cada eslabón ante el anterior. Todo lo demás es una atribución que se da o se retiene.
+**Delegar no descarga a quien delega**: sigue respondiendo por lo que delegó. Quien recibe responde ante quien le delegó, aunque reparta el trabajo entre otros agentes. A una entidad de IA se le puede asignar una responsabilidad, porque se sabe quién es, qué se le encargó y qué hizo, y porque lo que hizo tiene consecuencia para ella. Por una pieza sin identidad propia responde quien la usa. Ante la ley, ante los clientes y ante el regulador responde hoy la organización y, por ella, personas: las que la gobiernan o las que ellas nombran. Lo que cada agente puede decidir es una atribución que se da o se retiene. El capítulo 9 de *La Organización en Tiempo Real* desarrolla esta regla.
 
 ### Un caso para verlo entero
 
-El gobierno de una organización así no hay que inventarlo. Existe desde hace mucho, y separa a quien responde de quien opera: una junta directiva y una gerencia general.
+El gobierno de una organización así no hay que inventarlo. Existe desde hace mucho: una junta directiva, que responde ante los dueños y ante la ley, y una gerencia general, que opera y responde ante la junta.
 
 Una persona constituye una organización y preside su junta. Nombra gerente general a un agente y le fija sus atribuciones: operar la organización completa. La representación ante la ley queda en una persona, como cada país lo exija. Ese agente delega a su vez en otros — uno lleva las finanzas, otro la operación, otro la relación con los clientes —, cada uno con atribuciones que no exceden las de quien se las dio. La junta hace lo que hace toda junta: fija el mandato, pide cuentas, audita, y puede cambiar las atribuciones del gerente o removerlo.
 
@@ -342,7 +344,7 @@ De ahí sale una consecuencia: un proceso puede correr de punta a punta sin que 
 
 ### El último tramo en los otros libros de la serie
 
-*La Organización en Tiempo Real* describe una organización inteligente que no quita ninguna capa de autoridad, con liderazgo, juicio, firma y mentoría en las personas. La autoridad nace siempre en una persona, y por eso ninguna capa se quita; su ejercicio puede delegarse, y por eso un agente puede decidir. Aquel libro describe la organización que llegó al segundo hito habiendo delegado solo lo rutinario: el punto desde el que se sigue abriendo la perilla, y el lugar donde muchas van a querer quedarse. El techo lo pone cada una.
+*La Organización en Tiempo Real* describe una organización inteligente que no quita ninguna capa de autoridad, con liderazgo, juicio, firma y mentoría en las personas. La autoridad nace en quienes gobiernan la organización, y por eso ninguna capa se quita; su ejercicio puede delegarse, y por eso un agente puede decidir. Aquel libro describe la organización que llegó al segundo hito habiendo delegado solo lo rutinario: el punto desde el que se sigue abriendo la perilla, y el lugar donde muchas van a querer quedarse. El techo lo pone cada una.
 
 El Estado Mayor conserva su frontera a cualquier altura: prepara la decisión entre personas y no la toma. Los agentes que deciden son los que recibieron atribuciones para hacerlo. Lo que coordina a las personas sigue sin decidir por ellas.
 
@@ -420,11 +422,12 @@ La cumbre es la misma para todas. El sendero es el de cada una.
 
 - **Alero** (o alera) — el agente de una persona: trabaja con ella y recibe las tareas que ella le delega. Es el *wingman* de Wingworking.
 - **Atribuciones** — lo que un agente puede decidir solo, hasta dónde y en qué casos debe elevar la decisión. Se fijan como las de un cargo, y con ellas quien gobierna la organización le pone techo a la autonomía.
-- **Autoridad delegada** — el último tramo: las decisiones se delegan en agentes, de a una, sin que la responsabilidad salga de las personas. Se puede delegar toda la que consiste en decidir y operar, y quien la delegó puede limitarla o retirarla.
+- **Autoridad delegada** — el último tramo: las decisiones se delegan en agentes, de a una, y quien delega sigue respondiendo por lo que delegó. Se puede delegar toda, y quien la delegó puede limitarla o retirarla.
 - **Campamento alto** — el punto donde se juntan los cinco senderos. Ahí los cinco refugios sostienen el gemelo digital de la operación: todo se ve en vivo. Para ese proceso, umbral del nivel 4 de MOTOR.
 - **Campamento base** — el punto de partida de un sendero. Lleva el nombre de un dolor.
 - **Cortafuegos** — el tramo del Mirador a Delegación, que comparten cuatro senderos: el paso de mirar un proceso a delegarlo.
 - **Cumbre** — la organización en tiempo real, plena. La inteligencia artificial decide y opera, hasta donde se lo fijan las personas que la gobiernan.
+- **Entidad de IA** — un agente con identidad propia y una historia que lo distinguen de cualquier otro, y que es el mismo mañana que hoy. A una entidad se le puede asignar una responsabilidad. La define *La Organización en Tiempo Real*.
 - **Escollo** — un paso difícil propio de un sendero: de entrada, por el pilar por el que empieza, o de orden, por el recorrido que eligió.
 - **Fábrica** — los agentes de la organización forjando, sin personas en la línea, las piezas con que trabajan. Vista desde la organización, una fábrica de software propia.
 - **Gemelo digital de la operación** — el modelo de la operación, sincronizado en tiempo real, que los agentes consultan como fuente de verdad. Es el Digital Twin Descriptivo de MOTOR; en este itinerario, los cinco refugios lo completan y lo mantienen vivo. Nombra un modelo de la operación, nunca a un agente.
@@ -432,6 +435,7 @@ La cumbre es la misma para todas. El sendero es el de cada una.
 - **Perilla** — cuánto decide hoy un agente. Se abre con evidencia, por debajo del techo, y se puede cerrar cuando se quiera.
 - **Pilar** — una de las cinco cosas sobre las que se sostiene una organización: personas, sistemas, datos, gobierno y procesos. No son los cinco pilares de la *Trust Infrastructure* de *AgencyDomains*, que nombran lo que hace confiable a un agente.
 - **Rebanada** — un proceso llevado de punta a punta por el sendero completo.
+- **Recursos agentivos** — la función que responde por las capacidades cognitivas de las entidades de una organización, como recursos humanos responde por las de las personas: selección, cargo, formación, evaluación, cambio y baja. El nombre es de la función y no de la entidad. La define *La Organización en Tiempo Real*.
 - **Refugio** — la capacidad que queda construida en un pilar: Delegación, Fábrica, Conocimiento, Coordinación, Mirador.
 - **Sendero** — el orden en que una organización recorre los refugios. Lo decide su dolor.
 - **Sherpas** — quienes llevan el equipo de la subida cuando la organización no lo carga sola. Conocen la montaña; lo construido queda de la organización.
