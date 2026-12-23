@@ -58,7 +58,7 @@ The terms of this world, one line each — for the reader arriving from any page
 
 **delegated authority** — The rule by which an organization decides how much its agents decide: authority is delegated, not transferred. All of it can be delegated, and whoever delegated it can limit or withdraw it. Delegating does not discharge whoever delegates: each link answers to whoever delegated to it. Before the law and before third parties, today, people answer. *(Chapters 8 and 9.)*
 
-**agentive resources** — The function that answers for the cognitive capabilities of an organization's entities: their selection, their post, their formation, their evaluation, and their change. It is to entities what human resources is to people, and it is not an IT task. *(Chapter 9.)*
+**agentive resources** — The function that answers for the cognitive capabilities of an organization's entities: their selection, their post, their training, their evaluation, their change, and their retirement. It is to entities what human resources is to people, and it is not an IT task. *(Chapter 9.)*
 
 **the dial** — How much an agent decides today. It opens on evidence, below the ceiling set by those who govern the organization, and can be closed at any time. *(Chapter 8.)*
 
