@@ -1,0 +1,16 @@
+[
+  {
+    "id": "segunda-edicion-v2.0",
+    "fecha": "2026-12-22",
+    "es": {
+      "titulo": "Segunda edición de la serie (v2.0)",
+      "texto": "Los cuatro libros salen juntos en su versión 2.0. El Libro II se titula «La Organización en Tiempo Real» y suma el capítulo 9, «Los recursos agentivos: la entidad y su responsabilidad»: a una entidad de IA, un agente con identidad propia e historia, se le puede asignar una responsabilidad, y responde ante quien se la asignó. AURA suma su sexta especificación, «La Montaña». AgencyDomains tiene nueve primitivas.",
+      "url": "/es/"
+    },
+    "en": {
+      "titulo": "Second edition of the series (v2.0)",
+      "texto": "The four books are released together in version 2.0. Book II is titled “The Real-Time Organization” and gains chapter 9, “Agentive Resources: The Entity and Its Responsibility”: an AI entity, an agent with its own identity and history, can be assigned a responsibility, and answers to whoever assigned it. AURA gains its sixth specification, “The Mountain”. AgencyDomains has nine primitives.",
+      "url": "/"
+    }
+  }
+]

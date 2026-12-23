@@ -61,14 +61,18 @@ STRINGS = {
            'fb_q': '¿Comentarios, dudas o una corrección? Este libro se escribe en público y busca crítica.',
            'fb_mail_k': 'Sin cuenta ·', 'fb_mail': 'escríbeme directo',
            'fb_issue_k': 'En GitHub ·', 'fb_issue': 'abre un tema',
-           'fb_pr_k': 'A fondo ·', 'fb_pr': 'cómo proponer un cambio (GFDL)'},
+           'fb_pr_k': 'A fondo ·', 'fb_pr': 'cómo proponer un cambio (GFDL)',
+           'fb_feed_k': 'El libro evoluciona ·', 'fb_feed': 'la edición vigente es la de este sitio; sigue los cambios (RSS)',
+           'feed': '/es/feed.xml'},
     'en': {'cover': 'Cover', 'prev': '← Previous', 'next': 'Next →',
            'nav_aria': 'Book contents', 'book': 'The book',
            'zoom': 'Enlarge figure', 'close': 'Close (Esc)',
            'fb_q': 'Comments, questions, or a correction? This book is written in public and invites critique.',
            'fb_mail_k': 'No account ·', 'fb_mail': 'email me directly',
            'fb_issue_k': 'On GitHub ·', 'fb_issue': 'open an issue',
-           'fb_pr_k': 'Go deeper ·', 'fb_pr': 'how to propose a change (GFDL)'},
+           'fb_pr_k': 'Go deeper ·', 'fb_pr': 'how to propose a change (GFDL)',
+           'fb_feed_k': 'The book evolves ·', 'fb_feed': 'the current edition is the one on this site; follow the changes (RSS)',
+           'feed': '/feed.xml'},
 }
 
 # Pie de feedback por página: correo sin login (para todos) + issue + cómo contribuir.
@@ -80,6 +84,7 @@ def feedback(ui, name, version):
         f'<a href="mailto:{CONTACT_EMAIL}?subject={subj}"><span class="k">{ui["fb_mail_k"]}</span> {ui["fb_mail"]} →</a>'
         f'<a href="{REPO_URL}/issues/new"><span class="k">{ui["fb_issue_k"]}</span> {ui["fb_issue"]} →</a>'
         f'<a href="{REPO_URL}/blob/main/CONTRIBUTING.md"><span class="k">{ui["fb_pr_k"]}</span> {ui["fb_pr"]} →</a>'
+        f'<a href="{ui["feed"]}"><span class="k">{ui["fb_feed_k"]}</span> {ui["fb_feed"]} →</a>'
         f'</footer>\n')
 
 # Lightbox: las figuras se renderizan reducidas al ancho de la columna; un clic
