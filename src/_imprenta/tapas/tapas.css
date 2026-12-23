@@ -1,0 +1,67 @@
+/* Tapa extendida 6×9 de la Trilogía. La portada es la aprobada en carta
+ * (../../trilogia/portada/portada.css): las posiciones se reducen con la página
+ * (×0,706 a lo ancho, ×0,818 a lo alto) y los cuerpos ×0,74, sin deformar nada.
+ * Los colores que dependen del fondo los pone build-tapas.py, ya mezclados:
+ * Lulu pide transparencias acopladas. */
+html, body { margin: 0; }
+p { margin: 0; }
+.pliego { position: relative; font-family: "STIX Tapa"; color: #ece4d4; }
+.fondo { position: absolute; left: 0; top: 0; }
+.contra, .lomo, .portada { position: absolute; height: 9in; }
+.contra, .portada { width: 6in; }
+
+/* Bandas dobles: cruzan contratapa, lomo y portada, y salen a sangre */
+.banda { position: absolute; left: 0; right: 0; height: 0.075in; border-top: 0.6pt solid; border-bottom: 0.6pt solid; box-sizing: border-box; }
+.p-banda { display: none; }
+
+/* Portada */
+.p-serie { position: absolute; top: 24.5mm; left: 19.8mm; font-size: 7.2pt; letter-spacing: 2.3pt; text-transform: uppercase; white-space: nowrap; }
+.p-sep { margin: 0 2pt; }
+.p-titulo { position: absolute; top: 60.5mm; left: 19.8mm; right: 12.7mm; }
+.p-t1 { font-size: 44pt; line-height: 1.02; letter-spacing: -0.3pt; color: #f3ecdf; white-space: nowrap; }
+.p-t2 { font-size: 20.6pt; font-style: italic; margin-top: 3mm; color: #ece2d0; }
+.p-filete { width: 25mm; border-top: 0.9pt solid; margin: 8.4mm 0 6.2mm; }
+.p-sub { font-size: 11pt; font-style: italic; line-height: 1.45; }
+.p-pila { position: absolute; left: 19.8mm; bottom: 54mm; width: 34mm; }
+.p-l { display: block; height: 1.92mm; margin-bottom: 0.96mm; border-radius: 0.37mm; }
+.p-l1 { width: 31mm; margin-left: 1.5mm; }
+.p-l2 { width: 32.5mm; }
+.p-l3 { width: 30.3mm; margin-left: 2.2mm; }
+.p-l4 { width: 34mm; }
+.p-hl { height: 2.66mm; margin-top: 0.74mm; margin-bottom: 1.7mm; outline: 1.1pt solid #f6efe2; outline-offset: 0.52mm; }
+.p-autor { position: absolute; left: 19.8mm; bottom: 34.4mm; font-size: 12pt; letter-spacing: 0.45pt; color: #f3ecdf; }
+.p-sello { position: absolute; left: 19.8mm; bottom: 25.4mm; font-size: 7pt; letter-spacing: 1pt; text-transform: uppercase; }
+
+/* Los cuatro colores de la pila */
+.p-l1, .b1 { background: #2e2d2b; }
+.libro-muerte .p-l1, .libro-muerte .b1 { background: #3a3936; }
+.p-l2, .b2 { background: #d38f6d; }
+.p-l3, .b3 { background: #7e9f81; }
+.p-l4, .b4 { background: #846a9c; }
+
+/* Lomo: numeral y pila a la misma altura en los cuatro */
+.l-num { position: absolute; top: 0.86in; left: 0; right: 0; text-align: center; font-size: 12pt; line-height: 16pt; color: #f6efe2; }
+.l-pila { position: absolute; top: 1.24in; }
+.b { position: absolute; left: 0; right: 0; height: 4.4pt; }
+.b.propio { outline: 0.9pt solid #f6efe2; outline-offset: 0.7pt; }
+.g { position: absolute; white-space: nowrap; }
+.l-tit { color: #f6efe2; }
+.l-aut { color: #f6efe2; letter-spacing: 0.4pt; }
+.l-sel { color: #f6efe2; letter-spacing: 0.4pt; }
+
+/* Contratapa */
+.c-texto { position: absolute; top: 24.5mm; color: #f6efe2; font-size: 10.4pt; line-height: 15pt; hyphens: auto; hyphenate-limit-chars: 7 3 3; }
+.c-texto em { hyphens: manual; }
+.c-texto p + p { margin-top: 8pt; }
+.c-pie { position: absolute; width: 2.2in; }
+.c-serie { font-size: 6.2pt; letter-spacing: 1.2pt; text-transform: uppercase; white-space: nowrap; margin-bottom: 7pt; }
+.s { position: relative; padding-left: 32pt; margin-bottom: 3.5pt; font-size: 8pt; line-height: 11pt; white-space: nowrap; }
+.s-b { position: absolute; left: 0; top: 3.6pt; width: 11pt; height: 4pt; }
+.s-n { position: absolute; left: 17pt; }
+.s.actual { color: #f6efe2; font-weight: 700; }
+.actual .s-b { outline: 0.8pt solid #f6efe2; outline-offset: 0.9pt; }
+.c-web { position: absolute; left: 0; bottom: 0; font-size: 9.5pt; line-height: 11pt; }
+.barras { position: absolute; background: #fff; }
+
+/* Variante de medición: solo la tinta, en negro sobre blanco */
+.tinta * { color: #000 !important; }
