@@ -24,4 +24,7 @@ python3 "$SCRIPT_DIR/web-build.py" \
   --md "$MD" --figuras "$LIBRO_DIR/figuras" \
   --agents "$AGENTS" ${PDF:+--pdf "$PDF"} \
   --lang es --base /es/agencydomains --out "$OUT" --version "$VERSION"
+# La portada del PDF (página 1) se guarda también como portada.png del libro-web:
+# la usa la tarjeta del libro en la portada del sitio.
+if [ -n "${PDF:-}" ] && [ -f "$PDF" ]; then pdftoppm -png -r 60 -f 1 -l 1 -singlefile "$PDF" "$OUT/portada"; fi
 echo "✓ libro-web en: $OUT"
