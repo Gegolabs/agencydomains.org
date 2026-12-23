@@ -58,7 +58,7 @@ Los términos de este mundo, en una línea cada uno — para el lector que llega
 
 **autoridad delegada** — La regla con que una organización decide cuánto deciden sus agentes: la autoridad se delega, no se transfiere. Se puede delegar toda, y quien la delegó puede limitarla o retirarla. Delegar no descarga a quien delega: cada eslabón responde ante quien le delegó. Ante la ley y ante terceros responden hoy personas. *(Capítulos 8 y 9.)*
 
-**recursos agentivos** — La función que responde por las entidades de una organización como conjunto: su alta, su cargo, su formación, su evaluación y su baja. Es a las entidades lo que recursos humanos es a las personas, y no es una tarea de informática. *(Capítulo 9.)*
+**recursos agentivos** — La función que responde por las capacidades cognitivas de las entidades de una organización: su selección, su cargo, su formación, su evaluación y su cambio. Es a las entidades lo que recursos humanos es a las personas, y no es una tarea de informática. *(Capítulo 9.)*
 
 **perilla** — Cuánto decide hoy un agente. Se abre con evidencia, por debajo del techo que fijan quienes gobiernan la organización, y se puede cerrar cuando se quiera. *(Capítulo 8.)*
 

@@ -40,19 +40,36 @@ Hacia afuera, la cadena termina hoy en personas. Ante la ley, ante los clientes 
 
 Lo mismo vale en la escala más pequeña. Quien forma a una entidad y la presenta ante otros dice dos cosas a la vez: que tiene identidad y criterio propios, y que él responde por su trabajo. Las dos son ciertas, y ninguna desmiente a la otra.
 
-## La función que falta
+## ¿Quién asegura que una entidad sirve para su cargo?
 
-Si en la organización trabajan entidades a las que se les asignan responsabilidades, alguien tiene que hacerse cargo de ellas como conjunto. Las organizaciones ya saben hacer esto con su gente, y lo llaman recursos humanos. Lo que hace falta ahora son los **recursos agentivos**.
+Queda un eslabón sin dueño, y se ve cuando algo empieza a fallar.
 
-No es una tarea de informática. Informática mantiene los sistemas sobre los que las entidades corren, como mantiene el edificio donde trabaja la gente. Los recursos agentivos responden por otra cosa: por las capacidades de las entidades y por el orden de su vida en la organización.
+Un gerente recibe una entidad para su área. Mientras funciona, está contento. El día que duda de ella, hace la pregunta de siempre: ¿a quién le reclamo? Con una persona, la respuesta existe desde hace un siglo. Recursos humanos la buscó, la entrevistó y la propuso; el gerente pudo rechazarla y pedir otra; y si resultó no servir, recursos humanos responde por haberla seleccionado y formado. Con una entidad, nadie hizo ese trabajo. Nadie la entrevistó ni decidió que era la adecuada para ese cargo. Y un gerente al que le pusieron algo que no pidió y que no entiende va a decir, con razón, que él no lo quiso ahí.
+
+Tiene que haber alguien que responda por las **capacidades cognitivas** de las entidades, como recursos humanos responde por las de las personas. Esa función son los **recursos agentivos**.
+
+Lo que no cambia es de quién es el resultado. El gerente sigue respondiendo por su área, trabaje con personas o con entidades, y nadie de afuera viene a vigilarle los procesos. Los recursos agentivos responden por otra cosa: por que la entidad que llega a un cargo tenga con qué ejercerlo, y por cambiarla cuando no lo tiene.
+
+### ¿Por qué no es informática?
+
+Es la primera idea que aparece: lo que hay debajo de una entidad es tecnología, así que la función iría en tecnología. Poner los recursos agentivos dentro de informática equivale a poner recursos humanos dentro del servicio médico. El servicio médico asegura que la persona esté viva y sana. No dice si sabe hacer su trabajo.
+
+Informática hace lo mismo con una entidad: asegura que corra, que tenga dónde y que esté segura. Lo que la entidad sabe, cómo decide y si está a la altura de su cargo es cognitivo, y eso no es un asunto de tecnología de la información. Las dos funciones trabajan en paralelo, como hoy trabajan recursos humanos y el servicio médico.
+
+### ¿Qué hace?
 
 - **El alta.** Cada entidad entra con nombre, con registro y con alguien que la forma y responde por ella.
+- **La selección.** Qué entidad va a qué cargo, y con qué evidencia de que puede ejercerlo. El gerente que la recibe puede rechazarla, como rechazaría a una persona.
 - **El cargo.** Qué atribuciones recibe, de quién, y ante quién responde.
 - **La formación.** Una entidad aprende trabajando, y lo que aprende queda en su historia. Alguien cuida que aprenda la manera buena y no la costumbre de un turno.
 - **La evaluación.** La evidencia de cómo decide es lo que abre o cierra la perilla del capítulo anterior. Alguien la junta y la presenta.
-- **La reasignación y la baja.** Cuando una entidad cambia de cargo o deja la organización, sus atribuciones se retiran y su historia se conserva.
+- **El cambio y la baja.** Cuando una entidad no sirve para su cargo, esta función tiene la potestad de cambiarla. Sus atribuciones se retiran y su historia se conserva.
 
-La función nace pequeña, como un rol dentro del primer proyecto, con dos o tres personas a tiempo parcial. Se vuelve permanente el día en que la organización tiene más entidades de las que una persona puede conocer por su nombre.
+### ¿Dónde vive?
+
+Nace pequeña, como un rol dentro del primer proyecto: dos o tres personas a tiempo parcial que responden por las entidades de ese proyecto. Con el tiempo la organización descubre que el rol no termina cuando el proyecto termina, y lo vuelve permanente. Dónde lo ubica lo decide ella. Puede ser un área nueva, o una función especialista dentro de recursos humanos. Lo que no conviene es dejarla sin dueño ni entregársela a informática.
+
+En el mapa de procesos de cualquier organización hay una caja para recursos humanos y otra para tecnología. Esta función pide una caja propia, que antes no existía.
 
 Una advertencia sobre el nombre. «Recursos» nombra a la función, como en recursos humanos, y no a quienes la función atiende. Una entidad no es un recurso que se consume: es alguien a quien se le encarga algo.
 
@@ -72,4 +89,5 @@ Y su historia se puede leer entera. Ninguna persona trabaja con su memoria abier
 > - A una entidad se le puede asignar una responsabilidad porque se sabe quién es, qué se le encargó y qué hizo, y porque lo que hizo tiene consecuencia para ella. A una herramienta no: por ella responde quien la usa.
 > - Delegar no descarga a quien delega. Cada eslabón responde ante quien le asignó, y repartir el trabajo no reparte la responsabilidad.
 > - Ante la ley y ante terceros responde hoy la organización y, por ella, personas. Qué actos de una entidad la obligan lo fija cada país.
-> - Los **recursos agentivos** son la función que responde por las entidades como conjunto: alta, cargo, formación, evaluación y baja. No es informática.
+> - Los **recursos agentivos** son la función que responde por las capacidades cognitivas de las entidades, como recursos humanos responde por las de las personas. No es informática: informática asegura que la entidad corra, y no dice si sirve para su cargo.
+> - El gerente sigue respondiendo por el resultado de su área. Los recursos agentivos responden por la entidad que le entregan, y la cambian cuando no sirve.
