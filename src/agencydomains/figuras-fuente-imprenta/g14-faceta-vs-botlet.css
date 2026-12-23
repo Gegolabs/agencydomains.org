@@ -1,0 +1,9 @@
+.canvas { gap: 7px; } .intro { padding: 0; }
+.vs { grid-template-columns: 1fr; gap: 3px; }
+.card { padding: 7px 9px; gap: 5px; border-top-width: 2.5px; }
+.card-head { gap: 7px; padding-bottom: 0; border-bottom: 0; } .card-icon { width: 21px; height: 21px; }
+.essence { padding: 4px 7px; }
+.properties { gap: 2px 9px; font-size: 7.4px; }
+.vs-divider { writing-mode: horizontal-tb; font-size: 8.8px; line-height: 1; }
+.heuristicas { padding: 6px 9px; } .heuristicas h3 { margin-bottom: 3px; } .heur-list { gap: 2px 9px; }
+.canvas { gap: 5px; } .quote { padding: 4px 8px; } .card { padding: 5px 9px 6px; gap: 4px; } .properties { gap: 1px 9px; } .vs-divider { font-size: 7.6px; } .heuristicas { padding: 5px 9px; }

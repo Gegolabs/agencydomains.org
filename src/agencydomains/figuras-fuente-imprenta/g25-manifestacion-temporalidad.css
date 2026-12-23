@@ -1,0 +1,7 @@
+.canvas { gap: 8px; }
+.manif { padding: 8px 9px; grid-template-columns: 88px 1fr; gap: 10px; } .manif .term { font-size: 12px; line-height: 1.1; }
+.manif .rhs { font-size: 8px; } .pot-act { margin-top: 4px; display: flex; gap: 5px; } .pot-act .chip { padding: 1px 6px; }
+.temps { gap: 7px; } .temp { padding: 8px; gap: 6px; } .temp-head { flex-wrap: wrap; gap: 2px 6px; } .temp-head .name { font-size: 10px; } .temp-head .tag { padding: 0 4px; }
+.tl { height: 46px; margin: 0; } .tl svg { height: 34px; } .tl .cap { letter-spacing: .02em; bottom: 0; }
+.temp .vinc { padding: 4px 5px; } .temp .vinc code { padding: 0 2px; }
+.clave { grid-template-columns: 1fr; padding: 8px 10px; gap: 5px; } .clave .nb { max-width: none; padding-left: 6px; }

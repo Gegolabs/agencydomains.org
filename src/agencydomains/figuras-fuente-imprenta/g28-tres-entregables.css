@@ -1,0 +1,4 @@
+.canvas { gap: 8px; } .cards { grid-template-columns: 1fr; gap: 7px; }
+.card { padding: 8px 10px; gap: 5px; border-width: 1px; } .card-head { gap: 0; } .card-def { font-size: 7.8px; }
+.esquema { padding: 5px 7px; gap: 3px; } .steps { gap: 3px; } .step { padding: 1px 5px; }
+.feature { padding: 5px 7px; gap: 1px; } .nota { padding: 4px 7px; margin: 0; } .spacer { margin: 0; }

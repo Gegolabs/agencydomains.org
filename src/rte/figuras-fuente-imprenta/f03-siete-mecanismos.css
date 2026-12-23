@@ -1,0 +1,4 @@
+.mecanismos { gap: 6px; } .mec { padding: 7px; gap: 4px; }
+.mec .num { letter-spacing: 0; display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 2px; } .num .grp { float: none; padding: 0 4px; }
+.mec h3 { line-height: 1.15; } .mec.agora { padding: 8px 7px; gap: 7px; } .regla { padding-top: 5px; }
+.principio { margin-top: 8px; padding: 8px 11px; display: block; text-align: center; } .principio .der { text-align: center; margin-top: 3px; }

@@ -1,0 +1,7 @@
+.canvas { grid-template-rows: auto auto; gap: 6px; }
+.arq { padding: 7px 7px 7px 8px; gap: 5px; } .frase { margin: -2px 0 0; min-height: 19px; }
+.titulo { font-size: 9.6px; }
+.silueta { padding: 5px; } .barras { height: 42px; gap: 1.5px; } .barras .b { width: 8px; }
+.props { grid-template-columns: 1fr; gap: 1px; } .props .k { margin-top: 1px; justify-self: start; } .props .v { padding: 1.5px 5px; }
+.ejs { padding: 4px 6px; }
+.arq { gap: 4px; padding: 6px 7px 6px 8px; } .barras { height: 38px; } .silueta { padding: 4px; }

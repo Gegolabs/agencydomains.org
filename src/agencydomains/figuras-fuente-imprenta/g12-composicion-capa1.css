@@ -1,0 +1,9 @@
+.canvas { gap: 8px; } .intro { padding: 0; }
+.composicion { gap: 7px; }
+.capa1-box, .capa3-box { padding: 13px 8px 8px !important; }
+.capa1-box { margin-top: 5px; } .capa3-box { margin-top: 4px; }
+.capa-tag { left: 8px; top: -6px; }
+.shell-row { padding: 6px 7px; gap: 7px; } .shell-icon { width: 22px; height: 22px; }
+.vistas-row { gap: 5px; margin-top: 5px; } .vista, .op { padding: 5px 6px; }
+.ops-row { grid-template-columns: 1fr 1fr; gap: 5px; }
+.conector { font-size: 9px; line-height: 1.1; } .conector .label { margin-top: 1px; }

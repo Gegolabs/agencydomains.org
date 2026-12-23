@@ -1,0 +1,7 @@
+.canvas { gap: 7px; }
+.scene { display: grid; grid-template-columns: 66px 1fr; gap: 5px; padding: 7px; }
+.esl-bar { grid-template-columns: 1fr; grid-template-rows: repeat(11, 19px); gap: 3px; margin: 23px 0 0; }
+.esl-bar .e { display: flex; align-items: center; gap: 5px; padding: 0 4px; border-top: 0; border-left: 2px solid; border-radius: 2px; text-align: left; } .esl-bar .e .n { width: 11px; text-align: right; } .esl-bar .e .nm { margin: 0; }
+.gigantes { grid-template-columns: repeat(4, 1fr); gap: 4px; padding: 0; }
+.g-row { display: block; } .g-row .nm { height: 18px; margin-bottom: 5px; padding: 0 5px; display: flex; align-items: center; }
+.g-row .traj { grid-template-columns: 1fr; grid-template-rows: repeat(11, 19px); gap: 3px; } .g-row .pt { height: 19px; }

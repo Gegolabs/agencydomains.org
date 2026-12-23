@@ -1,0 +1,7 @@
+.flow { gap: 9px; }
+.ramas { width: 100%; gap: 9px; }
+.rama { gap: 7px; }
+.arrow { width: 1px; height: 13px; }
+.arrow::after { left: -2px; }
+.consecuencia { flex: 1; padding: 7px 8px; }
+.consecuencia ul { padding-left: 9px; }

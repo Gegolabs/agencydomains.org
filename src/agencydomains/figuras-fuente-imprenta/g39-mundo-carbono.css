@@ -1,0 +1,10 @@
+/* En pantalla, el segundo <div> vacío de .quad ocupa la celda del primer
+   cuadrante y empuja a los cuatro: «Mundo biológico» cae en una fila implícita,
+   en la columna de 60 px del eje. Aquí se quita y vuelve la matriz de 2×2. */
+.quad > div:nth-child(3) { display: none; }
+.canvas { gap: 7px; }
+.quad { grid-template-columns: 12px 1fr 1fr; grid-template-rows: 12px auto auto; gap: 5px; }
+.axis-x, .axis-y { letter-spacing: .04em; }
+.cell { padding: 8px; gap: 5px; border-width: 1px; } .cell .tag { letter-spacing: .02em; }
+.dot-mad { width: 6px; height: 6px; } .madurez { gap: 2px; }
+.cell .actores { padding: 4px 5px; } .cell .actores strong { margin-bottom: 0; }

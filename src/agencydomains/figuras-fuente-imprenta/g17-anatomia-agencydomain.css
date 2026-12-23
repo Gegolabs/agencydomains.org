@@ -1,0 +1,11 @@
+.canvas { grid-template-columns: 1fr; gap: 9px; padding-top: 7px; }
+.domain-box { padding: 11px 7px 7px; gap: 5px; border-width: 1.2px; }
+.domain-tag { left: 8px; top: -7px; padding: 2px 7px; }
+.row2 { margin-top: 0 !important; } .row1, .row2 { gap: 5px; }
+.id-box, .cog-box, .agents-box, .registry-box { padding: 5px 6px; }
+.id-box h4, .cog-box h4, .agents-box h4, .registry-box h4 { margin-bottom: 3px; }
+.id-box code, .cog-box code { padding: 2px 4px; margin: 2px 0; letter-spacing: -.02em; }
+.agent-item { padding: 3px 5px; } .agents-list { gap: 3px; }
+.reg-items { gap: 3px; } .reg-items .it { padding: 1px 5px; }
+.trust-strip { padding: 5px 7px; gap: 1px 7px; grid-template-columns: auto 1fr; } .trust-strip > span:last-child { grid-column: 2; }
+.comm-side { gap: 5px; } .comm-side h3 { margin: 0; } .comm-card, .comm-side > div:last-child { padding: 5px 8px !important; }

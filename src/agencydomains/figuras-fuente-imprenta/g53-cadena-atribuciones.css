@@ -1,0 +1,7 @@
+.canvas { grid-template-columns: 1fr 66px; grid-template-rows: auto auto auto; gap: 7px; }
+.corta { grid-area: 1 / 1; padding: 6px 9px; } .corta strong { margin-bottom: 1px; } .corta .mini { margin: 0; }
+.cadena { grid-area: 2 / 1; padding: 9px 8px; gap: 7px; } .eslabon { padding: 7px 9px; border-left-width: 2.5px; } .eslabon .lvl { font-size: 10px; margin-bottom: 1px; } .eslabon .det { font-size: 7.8px; }
+.e-gg { width: 88%; } .fila { gap: 5px; } .e-esp { padding: 7px 3px; } .e-esp .lvl { font-size: 8.4px; margin: 0; }
+.flechas { font-size: 7.8px; gap: 9px; } .sube { font-size: 7.4px; }
+.banda { grid-area: 1 / 2 / 4 / 3; padding: 6px 4px; font-size: 9.4px; } .base { grid-area: 3 / 1; gap: 5px; } .registro { padding: 5px 8px; font-size: 7.8px; } .retiro { font-size: 7.6px; }
+.conclu { padding: 6px; font-size: 9px; }

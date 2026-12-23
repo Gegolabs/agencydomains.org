@@ -1,0 +1,3 @@
+.canvas { grid-template-columns: 1fr; gap: 12px; }
+.piramide { gap: 4px; } .nivel { padding: 7px 8px; } .nivel .des { margin-top: 1px; } .sube { font-size: 8px; line-height: 1; }
+.n-accion { width: 40%; } .notas { gap: 7px; } .nota { padding-left: 7px; } .nota .salto { margin-bottom: 1px; }

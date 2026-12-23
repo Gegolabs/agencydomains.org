@@ -1,0 +1,6 @@
+.canvas { gap: 8px; }
+.matriz { grid-template-columns: 90px repeat(6, 1fr); gap: 2px; } .cell { padding: 4px 1px; display: flex; align-items: center; justify-content: center; }
+.cell.h { padding: 4px 0; flex-direction: column; } .cell.h:first-child { padding-left: 6px !important; align-items: flex-start; } .cell.h .nm { letter-spacing: 0; margin: 0; }
+.cell.h-row { padding: 5px 6px; gap: 0; align-items: flex-start; }
+.descs { grid-template-columns: 1fr; gap: 5px; } .desc-card { padding: 5px 8px; font-size: 7.4px; } .desc-card strong { margin-bottom: 1px; }
+.matriz { grid-template-columns: 82px repeat(6, 1fr); } .cell.h .nm { font-size: 6.6px; }

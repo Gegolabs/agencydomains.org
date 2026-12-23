@@ -208,7 +208,11 @@ function Blocks(bs)
       pend:insert(b)                         -- flota: el título se queda con el texto que sigue
     elseif b.t == 'Table' then
       local r, alto = tabla(b)
-      vuelca(alto)
+      -- la figura que acaba de flotar puede quedarse con el sitio, aquí o en la página siguiente
+      if bs[k - 1] and bs[k - 1].t == 'Figure' then
+        if #pend > 0 then vuelca(alto) end
+        out:insert(raw(string.format('\\imprReservaTrasFigura{%.0fpt}', alto)))
+      else vuelca(alto) end
       out:extend(r)
     elseif b.t == 'Para' and sig and sig.t == 'Table' then
       local l = math.ceil(ancho_txt(pandoc.utils.stringify(b)) * 5.3 / CAJA)

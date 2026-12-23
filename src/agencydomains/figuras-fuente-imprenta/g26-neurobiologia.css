@@ -1,0 +1,6 @@
+.canvas { gap: 7px; }
+.header-bar { padding: 5px 8px; gap: 6px; } .header-bar .h-title { font-size: 8.8px; }
+.cols { gap: 5px; } .col { padding: 7px 6px; gap: 5px; border-top-width: 2px; }
+.col .speed { letter-spacing: 0; } .col h3 { font-size: 8.8px; }
+.pregunta { padding: 4px; } .pareo { padding: 5px; gap: 5px; flex: 1; } .pareo .neuro em, .pareo .ag em { margin-top: 1px; } .pareo .neuro { flex: 1; } .pareo .ag { flex: 1; }
+.pareo .div { height: .5px; } .salida { padding: 4px 5px; min-height: 36px; }

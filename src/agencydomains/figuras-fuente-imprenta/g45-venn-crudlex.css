@@ -1,0 +1,3 @@
+.canvas { grid-template-columns: 1fr; gap: 9px; } .venn { width: 216px; height: 194px; margin: 0 auto; }
+.body { gap: 6px; } .dim { padding: 5px 8px; font-size: 7.6px; } .ej { padding: 7px 9px; font-size: 7.6px; } .ej code { padding: 0 3px; }
+.center-lab { padding: 3px 5px; line-height: 1.15; } .lab { padding: 2px 5px; }

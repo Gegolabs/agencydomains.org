@@ -1,0 +1,6 @@
+.canvas { gap: 7px; } .modos { grid-template-columns: 1fr; gap: 7px; }
+.modo { padding: 8px 10px; gap: 6px; border-width: 1px; } .modo .frase { margin: 0; }
+.flujo { padding: 6px; gap: 4px; } .nodo { padding: 4px 7px; min-width: 0; }
+.props { gap: 2.5px; } .props .p { grid-template-columns: 76px 1fr; gap: 4px; } .props .v { padding: 2px 6px; }
+.uso { padding: 4px 7px; } .uso strong { margin-bottom: 1px; }
+.botlet-bar { grid-template-columns: 1fr; gap: 3px; padding: 7px 10px; }

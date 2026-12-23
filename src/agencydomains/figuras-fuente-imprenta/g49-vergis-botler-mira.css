@@ -1,0 +1,4 @@
+.canvas { gap: 8px; } .tabla { gap: 5px; }
+.thead, .trow { grid-template-columns: 86px 1fr 98px; gap: 5px; } .thead .th { padding: 0 3px; letter-spacing: .02em; align-self: end; }
+.cell { padding: 7px 8px; gap: 2px; } .c-capa .capa-tag, .cell .lbl { letter-spacing: .02em; }
+.key { grid-template-columns: 1fr; padding: 8px 10px; gap: 7px; } .key .bins { gap: 7px; } .bin { flex: 1; min-width: 0; padding: 5px 8px; } .bin .bin-h { margin-bottom: 2px; letter-spacing: .02em; }

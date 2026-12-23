@@ -1,0 +1,6 @@
+.transito-canvas { gap: 8px; } .pregunta { font-size: 11px; padding: 6px 14px; }
+.mundo { padding: 16px 9px; gap: 7px; } .mundo-eyebrow { font-size: 7.4px; } .mundo-linea { font-size: 8.6px; }
+.linea { margin: 0 9px; width: 1.6px; } .linea-label { padding: 6px 2.5px; font-size: 7.2px; }
+.flecha { gap: 4px; } .flecha .shaft { font-size: 6px; white-space: nowrap; } .flecha span { white-space: nowrap; font-size: 7.4px; }
+.trilogia { grid-template-columns: 1fr 1fr; gap: 6px; padding-top: 7px; }
+.flecha .shaft { font-size: 7px; letter-spacing: -.1em; } .flecha span { font-size: 7.2px; }

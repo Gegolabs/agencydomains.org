@@ -1,0 +1,12 @@
+.bca-stack { gap: 6px; }
+.bca-layer { padding: 6px; column-gap: 6px; }
+.layer-label { padding: 0; font-size: 9px; line-height: 1.15; }
+.layer-label .layer-num { margin-bottom: 0; }
+.layer-cells, .layer-3 .layer-cells { gap: 5px; }
+.cell { padding: 6px; }
+.layer-3 .domain-block { padding: 5px; gap: 4px; }
+.layer-3 .domain-block .block-title { font-size: 8.2px; }
+.layer-3 .domain-block .block-cells { gap: 4px; }
+.layer-3 .domain-block .cell { padding: 4px; }
+.legend { margin-top: 1px; }
+.legend .marker-dot { width: 7px; height: 7px; }

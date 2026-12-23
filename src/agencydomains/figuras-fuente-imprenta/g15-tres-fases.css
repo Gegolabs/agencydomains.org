@@ -1,0 +1,13 @@
+.canvas { grid-template-columns: 1fr; gap: 7px; }
+.fase { padding: 7px 9px 8px; gap: 5px; border-top-width: 2.5px; position: relative; }
+.fase-num { position: absolute; right: 10px; top: 6px; line-height: 1; }
+.fase-frase { margin-top: -4px; }
+.diagrama { padding: 7px; }
+.agente { min-width: 44px; padding: 3px 7px; }
+.diag-f2 { gap: 3px; } .conex { width: 1px; height: 7px; }
+.diag-f3 { display: flex; align-items: center; justify-content: center; gap: 14px; }
+.diag-f3 .core { min-width: 0; min-height: 0; width: 62px; height: 62px; padding: 2px; line-height: 1.15; flex-shrink: 0; font-size: 7px; }
+.diag-f3 .ramas { margin-top: 0; }
+.badge { padding: 1px 6px; } .badges { gap: 3px; }
+.estado-mercado { padding: 4px 6px; }
+.canvas { gap: 5px; } .fase { gap: 4px; }

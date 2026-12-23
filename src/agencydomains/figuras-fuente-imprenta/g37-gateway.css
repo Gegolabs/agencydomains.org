@@ -1,0 +1,5 @@
+.canvas { gap: 7px; } .gw { padding: 9px; gap: 7px; border-width: 1.2px; }
+.top-row { gap: 5px; } .panel { padding: 7px; } .panel h3 { margin-bottom: 4px; } .panel .esls { gap: 3px; } .panel .e { padding: 3px 5px; }
+.vs { gap: 3px; } .vs .lbl { letter-spacing: 0; }
+.down-arrow { line-height: 1; } .layer { padding: 6px 9px; border-left-width: 2px; } .layer h4 { margin-bottom: 1px; }
+.compare { gap: 6px; } .compare .lado { padding: 5px 7px; border: .5px solid var(--rule); border-top: 1.4px solid; }

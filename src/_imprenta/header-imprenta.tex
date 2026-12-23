@@ -34,6 +34,11 @@
 \newcommand{\imprReserva}[1]{\par\penalty0\begingroup
   \setlength{\dimen@}{#1}\dimen@ii\pagegoal\advance\dimen@ii-\pagetotal
   \ifdim\dimen@>\dimen@ii\ifdim\dimen@ii>\z@\vfil\fi\break\fi\endgroup}
+% Tabla justo después de una figura: si no cabe, la figura pendiente sale primero
+% (con \break compartirían la página siguiente y la tabla se saldría de la caja).
+\newcommand{\imprReservaTrasFigura}[1]{\par\penalty0\begingroup
+  \setlength{\dimen@}{#1}\dimen@ii\pagegoal\advance\dimen@ii-\pagetotal
+  \ifdim\dimen@>\dimen@ii\aftergroup\clearpage\fi\endgroup}
 \makeatother
 \newcommand{\imprTit}{\rightskip=0pt plus 1fil\relax\hyphenpenalty=10000 \exhyphenpenalty=10000 }
 \titleformat{\chapter}[display]{\normalfont\bfseries}{}{0pt}{\LARGE\imprTit}
@@ -55,12 +60,15 @@
 \makeatletter\renewcommand{\@pnumwidth}{1.8em}\renewcommand{\@tocrmarg}{3.6em plus 1fil}\makeatother
 
 % Figuras dentro de la caja, y flotantes que no dejen páginas medio vacías.
+% (pandoc no carga graphicx si todas las figuras del libro van giradas)
+\usepackage{graphicx}
 \setkeys{Gin}{width=\linewidth,height=0.7\textheight,keepaspectratio}
 \renewcommand{\topfraction}{0.85}
 \renewcommand{\bottomfraction}{0.7}
 \renewcommand{\textfraction}{0.1}
 \renewcommand{\floatpagefraction}{0.75}
-\usepackage{rotating}
+% figuresright: todas giran hacia el mismo lado, también en páginas enfrentadas
+\usepackage[figuresright]{rotating}
 % El ancho de la caja: dentro de sidewaysfigure, \textwidth vale otra cosa.
 \newlength{\imprAncho}\AtBeginDocument{\setlength{\imprAncho}{\textwidth}}
 \usepackage{caption}

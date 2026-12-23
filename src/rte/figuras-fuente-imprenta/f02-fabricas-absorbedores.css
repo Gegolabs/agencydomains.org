@@ -1,0 +1,4 @@
+.especies { grid-template-columns: 1fr; gap: 8px; }
+.especie { padding: 9px 11px; gap: 6px; } .modelo { font-size: 8.4px; }
+.diagrama { padding: 6px 8px; font-size: 7.8px; } .metrica { padding-top: 5px; margin: 0; }
+.sentencia { margin-top: 9px; font-size: 9.6px; }

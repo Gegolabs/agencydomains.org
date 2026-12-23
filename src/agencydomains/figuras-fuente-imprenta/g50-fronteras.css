@@ -1,0 +1,4 @@
+.canvas { gap: 5px; } .horizon-axis { height: 17px; } .horizon-axis .axis-line { height: 1.6px; }
+.horizon-axis .tick { padding: 1.5px 5px; } .horizon-axis .tick:nth-child(2) { left: 14.5% !important; } .horizon-axis .tick:nth-child(4) { left: 87% !important; }
+.fronteras { grid-template-columns: 1fr 1fr; gap: 6px; } .frontera { padding: 7px; gap: 4px; border-top-width: 2.5px; }
+.num { margin: 0; line-height: .9; } .titulo { font-size: 9.2px; } .que { padding: 5px 6px; flex: 1 0 auto; } .que strong { margin-bottom: 1px; } .horizon-tag { padding: 3px; }

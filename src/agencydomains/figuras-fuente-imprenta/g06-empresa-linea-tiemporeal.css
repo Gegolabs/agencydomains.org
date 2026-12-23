@@ -1,0 +1,8 @@
+.canvas { gap: 8px; }
+.timeline { padding: 14px 0 8px; }
+.axis { height: 2px; }
+.salto { top: 6px; }
+.lado { padding: 9px 9px 10px; }
+.lado .props { gap: 4px; }
+.lado .prop { padding: 4px 6px; }
+.lado .prop strong { font-size: 7.8px; }

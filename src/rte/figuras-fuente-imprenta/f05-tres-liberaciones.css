@@ -1,0 +1,3 @@
+.liberaciones { gap: 6px; } .lib { grid-template-columns: 82px 1fr 58px 36px; padding: 8px 9px; gap: 8px; }
+.lib .ord { letter-spacing: .02em; } .lib h3 { line-height: 1.12; } .conexion { margin: 0; }
+.resultado { margin-top: 9px; padding: 9px 12px; } .resultado h3 { margin-bottom: 3px; }

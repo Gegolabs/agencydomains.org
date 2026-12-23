@@ -1,0 +1,12 @@
+.canvas { gap: 9px; }
+.pair { grid-template-columns: 1fr 54px 1fr; }
+.ad { padding: 7px; gap: 6px; border-width: 1px; }
+.ad .ad-head { flex-direction: column; align-items: flex-start; gap: 0; padding-bottom: 4px; }
+.node { padding: 6px 7px; gap: 1px; }
+.v-arrow { padding: 2px 0; } .v-arrow .line { height: 6px; width: 1px; } .v-arrow .head { font-size: 6.5px; line-height: 1; } .v-arrow .sub { margin-top: 1px; text-align: center; }
+.botlets { flex-direction: column; align-items: flex-start; gap: 3px; margin-top: 0; padding-left: 0; } .botlets .bl { padding: 2px 5px; }
+.botlets .bl::before { width: 4px; height: 4px; }
+.a2a { gap: 4px; } .a2a .sub { max-width: 52px; } .a2a .tag { padding: 2px 7px; }
+.a2a .h-line { height: 1px; }
+.footer-band { gap: 6px; } .band { padding: 7px 8px; font-size: 7.6px; }
+.nota { margin: 2px 0 0; }

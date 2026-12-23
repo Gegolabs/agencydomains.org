@@ -1,0 +1,13 @@
+.canvas { grid-template-columns: 1fr; gap: 6px; }
+.plot { height: 322px; margin: 0 0 50px 13px; border-width: 1px; }
+.y-label { left: -13px; top: 50%; writing-mode: vertical-rl; transform: translateY(-50%) rotate(180deg); }
+.y-ticks { left: 2px; padding: 2px 0; } .y-ticks span { padding-left: 1px; }
+.x-ticks { top: calc(100% + 2px); bottom: auto; padding: 0; justify-content: flex-start; } .x-ticks span { writing-mode: vertical-rl; transform: rotate(180deg); text-align: right; line-height: 1; padding: 0 0 0 0; display: flex; align-items: center; justify-content: flex-end; height: 37px; }
+.x-label { bottom: -50px; white-space: nowrap; }
+.actor { padding: 0 4px; line-height: 1.15; border-width: .7px; }
+.ventana { border-width: 1px; } .ventana-label { top: auto; bottom: 2px; left: 2px; right: 2px; text-align: center; padding: 1px 2px; letter-spacing: 0; }
+.legend { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 8px; padding: 6px 8px; } .legend h3 { grid-column: 1 / -1; margin: 0; }
+.legend > div:last-child { grid-column: 1 / -1; margin: 0 !important; padding-top: 3px !important; }
+.legend-item { grid-template-columns: 7px 1fr; gap: 4px; } .legend-item .dot { width: 6px; height: 6px; margin-top: 2px; border-width: 1.2px; } .legend-item .body { line-height: 1.15; } .legend-item .body span { line-height: 1.15; }
+.plot { height: 312px; } .legend { padding: 5px 8px; gap: 3px 8px; }
+.y-label { transform-origin: center; }

@@ -1,0 +1,11 @@
+/* Común a las variantes de imprenta. 1px = 1 punto impreso. Se aplica después
+   de los estilos de pantalla ya escalados y antes de la hoja de cada figura. */
+:root { --serif: "STIX Two Text", serif; --sans: "Liberation Sans", Arial, sans-serif; --mono: "Source Code Pro", monospace; }
+html, body { font-size: 7.5px; line-height: 1.28; overflow-wrap: break-word; }
+.figure { width: var(--ancho); height: auto; padding: 1px; overflow: visible; background: #fff; }
+.figure-body { display: block; }
+.figure-body > * { width: 100% !important; height: auto !important; }
+.figure-eyebrow { font-size: 7px; letter-spacing: .06em; }
+p { margin: 0; }
+code { font-size: inherit !important; }
+b, strong { font-weight: 700; }

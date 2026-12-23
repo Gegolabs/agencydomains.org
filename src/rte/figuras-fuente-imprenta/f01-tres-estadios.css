@@ -1,0 +1,4 @@
+.estadios { grid-template-columns: 1fr 12px 1fr 12px 1.12fr; }
+.estadio { padding: 8px 7px; gap: 6px; border-left-width: 2.2px; } .estadio h2 { line-height: 1.1; }
+.era { letter-spacing: .02em; } .flujo { font-size: 8px; } .controla { padding-top: 5px; }
+.flecha { font-size: 11px; } .punch { margin-top: 10px; font-size: 9.6px; }

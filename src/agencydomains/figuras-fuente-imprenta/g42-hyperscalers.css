@@ -1,0 +1,5 @@
+.canvas { gap: 6px; }
+.matriz { grid-template-columns: 54px repeat(4, 1fr); gap: 2px; }
+.cell, .cell.role, .cell.h { padding: 5px 1px; letter-spacing: 0; } .cell.h { font-size: 7px; display: flex; align-items: center; justify-content: center; } .cell.h-row { padding: 5px 3px; font-size: 7.6px; }
+.cell.role .nm { font-size: 7px; display: block; line-height: 1.15; } .cell.role .role-tag { font-size: 6.5px; letter-spacing: -.01em; line-height: 1.15; }
+.gap-note { margin: 0; padding: 7px 9px; }

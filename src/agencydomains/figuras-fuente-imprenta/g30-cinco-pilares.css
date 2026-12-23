@@ -1,0 +1,4 @@
+.canvas { grid-template-columns: 1fr; gap: 9px; }
+.penta { width: 200px; height: 190px; margin: 0 auto; } .pillar-label { padding: 3px 7px; white-space: nowrap; }
+.center-trust { width: 66px; height: 66px; padding: 2px; line-height: 1.15; }
+.pilares-list { gap: 5px; } .pilar-row { grid-template-columns: 82px 1fr; padding: 4px 8px; gap: 6px; border-left-width: 2.5px; } .pilar-row .nombre { font-size: 8.4px; }

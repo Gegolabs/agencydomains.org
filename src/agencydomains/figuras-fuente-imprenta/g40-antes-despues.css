@@ -1,0 +1,9 @@
+.canvas { gap: 8px; } .row { grid-template-columns: 78px 1fr; gap: 6px; }
+.row .lab { padding: 7px; } .lab .frase { margin-top: 2px; }
+.timeline { padding: 7px; gap: 6px; }
+.seq { flex-direction: column; height: auto; gap: 2px; } .row.before .seq { height: 172px; } .row.after .seq { height: 24px; }
+.step { flex-direction: row; justify-content: space-between; align-items: center; padding: 0 7px; min-height: 0; } .step .dur { margin: 0; }
+.row.after .step { flex-direction: column; align-items: flex-start; justify-content: center; }
+.total span { font-size: 8.2px; } .conclu { padding: 7px; font-size: 8.8px; }
+.lab h3 { font-size: 9.6px; }
+.row { grid-template-columns: 86px 1fr; } .lab h3 { font-size: 9.4px; }

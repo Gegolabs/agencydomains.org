@@ -1,0 +1,17 @@
+.canvas { gap: 9px; }
+.pi { padding: 8px 9px 9px; }
+.pi-head { gap: 2px 6px; margin-bottom: 7px; flex-wrap: wrap; }
+.tabs { margin-bottom: -.6px; padding-left: 3px; gap: 3px; } .tab { padding: 3px 7px; }
+.views { grid-template-columns: 1fr; }
+.view { padding: 7px 8px; }
+.view .v-sub { margin-bottom: 4px; }
+th, td { padding: 2.5px 5px; }
+.drill { padding: 3px 0; gap: 2px; }
+.drill .dt-tag { padding: 2px 7px; }
+.drill .dt-line { width: 1.2px; height: 12px; order: 3; }
+.drill .dt-line::after { top: auto; bottom: -2px; right: -2.2px; border: 2.8px solid transparent; border-top: 5px solid var(--capa-1); border-bottom: 0; }
+.drill .dt-cap { max-width: none; order: 2; }
+.filter-banner { margin-bottom: 5px; padding: 4px 6px; }
+.detail-lines { gap: 3px; } .detail-lines .dl { padding: 3px 6px; }
+.footer-band { grid-template-columns: 1fr; gap: 7px; }
+.prop-crit, .nota-box { padding: 7px 9px; } .prop-crit .pc-h { margin-bottom: 4px; } .prop-crit p, .nota-box p { font-size: 7.8px; }

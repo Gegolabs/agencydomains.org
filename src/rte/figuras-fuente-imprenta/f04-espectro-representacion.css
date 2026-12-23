@@ -1,0 +1,4 @@
+.escalera { align-items: flex-end; }
+.caja { margin: 0 2px; padding: 7px 6px; gap: 4px; } .caja h3 { line-height: 1.12; font-size: 9.2px; }
+.p1 .caja { height: 148px; } .p2 .caja { height: 182px; } .p3 .caja { height: 216px; } .p4 .caja { height: 250px; }
+.caja .quien { padding-top: 5px; } .base { display: block; padding-top: 5px; text-align: center; border-top-width: 1.2px; } .base .lema { display: block; margin-top: 2px; }

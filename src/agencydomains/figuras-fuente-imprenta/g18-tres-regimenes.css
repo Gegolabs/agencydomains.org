@@ -1,0 +1,10 @@
+.canvas { gap: 7px; }
+.top { grid-template-columns: 1fr; gap: 7px; }
+.reg { display: grid; grid-template-columns: 140px 1fr; gap: 4px 8px; padding: 7px 9px; }
+.reg-titulo { grid-area: 1 / 1; } .reg-cloud-eq { grid-area: 1 / 2; align-self: center; }
+.reg-diagram { grid-area: 2 / 1 / 4 / 2; padding: 6px 4px; gap: 4px; }
+.reg-props { grid-area: 2 / 2; gap: 2.5px; align-self: end; } .reg-props .p { grid-template-columns: 42px 1fr; }
+.reg-props .v { padding: 1.5px 5px; }
+.reg-uso { grid-area: 3 / 2; margin: 0; padding: 4px 6px; align-self: start; }
+.perim { min-width: 0; padding: 6px; gap: 3px; } .ad-box { padding: 3px 5px; white-space: nowrap; }
+.nube { padding: 2px 5px; gap: 2px; border-radius: 9px; text-align: center; }

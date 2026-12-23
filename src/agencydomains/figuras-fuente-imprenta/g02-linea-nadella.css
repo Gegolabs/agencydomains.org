@@ -1,0 +1,8 @@
+.pregunta { padding: 2px 0 8px; font-size: 11px; }
+.lado { padding: 9px 7px; gap: 7px; }
+.lado-ag { padding-right: 12px; } .lado-agtv { padding-left: 12px; }
+.actores { gap: 5px; margin-top: 2px; }
+.actor { padding: 4px 6px; }
+.linea { width: 1.6px; }
+.linea-label { padding: 3px 7px; font-size: 7.5px; }
+.nadella-canvas { padding-bottom: 4px; }

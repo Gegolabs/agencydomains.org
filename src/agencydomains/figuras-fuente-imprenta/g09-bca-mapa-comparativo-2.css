@@ -1,0 +1,8 @@
+.mapa-canvas { display: block; }
+.plot { display: none; }
+.lectura { padding: 9px 10px; gap: 6px; font-size: 8px; }
+.lectura h2 { font-size: 9.4px; }
+.lectura .row { grid-template-columns: 8px 1fr; gap: 6px; }
+.lectura .swatch { width: 8px; height: 8px; margin-top: 1.5px; }
+.lectura .footnote { font-size: 7.5px; padding-top: 6px; }
+hr.fine { margin: 1px 0; width: 100%; }

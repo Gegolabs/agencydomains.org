@@ -1,0 +1,9 @@
+.canvas { grid-template-columns: 1fr; gap: 8px; }
+.lado { padding: 9px 10px; gap: 6px; border-width: 1px; }
+.lado h2 { display: inline; margin-left: 6px; } .lado .frase { margin: 3px 0 0; }
+.diagram { padding: 7px; }
+.diagram > div { gap: 5px !important; }
+.cluster-d { gap: 7px; width: 100%; align-items: stretch; } .cluster-d .inst { padding: 5px 4px; flex: 1; min-width: 0; }
+.cluster-d .inst .same { margin-top: 1px; } .cluster-d .lb { margin-bottom: 0; }
+.feder-d { gap: 6px; } .feder-d .ad { padding: 5px; } .feder-d .ad .agts { margin-top: 4px; gap: 2px; } .feder-d .ad .ag { padding: 1.5px 3px; }
+.props { gap: 3px; } .prop { padding: 3px 7px; grid-template-columns: 50px 1fr; }

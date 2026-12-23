@@ -1,0 +1,8 @@
+.canvas { gap: 7px; } .compare { gap: 6px; }
+.col { padding: 7px; gap: 6px; border-width: 1px; } .col h2 { font-size: 9.6px; } .col .sub { margin: 0; } .col .where { letter-spacing: 0; }
+.flow-box { padding: 5px; } .flow-box h4 { margin-bottom: 3px; } .flow { gap: 3px; } .step { padding: 3px 5px; }
+.props { grid-template-columns: 1fr; gap: 1px; } .props .k { margin-top: 2px; align-self: auto; justify-self: start; } .props .v { padding: 2px 5px; }
+.evolucion { padding: 8px 9px; } .evolucion h3 { margin-bottom: 5px; } .evolucion > div { gap: 4px !important; }
+.barras { grid-template-columns: 66px 1fr; gap: 4px; } .bar { height: 13px; }
+.bar-leg { flex-wrap: wrap; gap: 2px 8px; margin-top: 5px; } .bar-leg span { gap: 3px; } .bar-leg .sw { width: 6px; height: 6px; }
+.canvas { gap: 5px; } .step { padding: 2.5px 5px; }

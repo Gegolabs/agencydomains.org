@@ -1,0 +1,9 @@
+.canvas { gap: 7px; } .gens { gap: 4px; } .gen { padding: 6px; gap: 4px; } .gen .ghead { gap: 4px; } .gen .gtag { padding: 0 4px; } .gen-arrow { font-size: 9px; }
+.ejes-wrap { grid-template-columns: 1fr; gap: 5px; padding: 7px 8px; } .ejes-title { margin: 0; }
+.cross { height: 152px; padding: 0; } .cross svg .axlabel { font-size: 15.5PX; } .cross svg .axlabel.soft { font-size: 14PX; }
+.cross svg text:nth-of-type(3) { transform: translateY(5PX); } .cross svg text:nth-of-type(4) { transform: translateY(6PX); }
+.cross svg text:nth-of-type(2) { font-size: 13.8PX !important; }
+.central { gap: 5px; } .central .msg { padding: 6px 8px; } .central .terminal { padding: 1px 0 1px 6px; }
+.cross { height: 162px; }
+/* en pantalla, la punta del eje vertical sale girada */
+#av path { transform: rotate(90deg); transform-origin: 3PX 7PX; }

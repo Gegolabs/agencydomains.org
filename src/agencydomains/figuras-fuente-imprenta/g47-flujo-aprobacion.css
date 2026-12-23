@@ -1,0 +1,4 @@
+.canvas { grid-template-columns: 1fr; gap: 9px; }
+.flujo { padding: 7px; gap: 2px; } .nodo { padding: 4px 9px; min-width: 110px; } .arr { font-size: 9px; line-height: 1.1; margin: 0 !important; }
+.branches { gap: 7px; padding: 0; } .branches .nodo { margin-top: 2px !important; } .br-head { letter-spacing: .02em; }
+.lateral { gap: 5px; } .disparador { padding: 3px 8px; } .reglas { padding: 6px 8px; } .reglas h4 { margin-bottom: 2px; } .reglas .r { padding: 1px 0 1px 10px; }

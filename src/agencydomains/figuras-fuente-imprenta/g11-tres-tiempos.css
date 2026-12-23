@@ -1,0 +1,6 @@
+.canvas { gap: 8px; }
+.intro { padding: 0; }
+.tiempos { grid-template-columns: 1fr; gap: 7px; }
+.tiempo { padding: 7px 9px 8px; gap: 5px; border-top-width: 2.5px; }
+.tiempo-meta { gap: 2.5px; } .tiempo-meta .label { min-width: 48px; }
+.principio { font-size: 8.4px; }

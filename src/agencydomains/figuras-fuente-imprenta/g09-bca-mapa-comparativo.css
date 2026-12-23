@@ -1,0 +1,15 @@
+.mapa-canvas { display: block; }
+.lectura { display: none; }
+.plot { padding: 8px 6px 64px 34px; }
+.plot-area { height: 340px; margin-top: 8px; }
+.y-axis-label { left: -28px; top: 50%; writing-mode: vertical-rl; transform: translateY(-50%) rotate(180deg); font-size: 8.4px; }
+.y-pole { left: -14px; writing-mode: vertical-rl; transform: rotate(180deg); }
+.y-pole.top { top: 0; } .y-pole.bottom { bottom: 0; }
+.y-quote { width: 96%; } .y-quote.top { top: 1px; } .y-quote.bottom { bottom: 3px; }
+.x-tick { top: calc(100% + 3px); bottom: auto; width: 53px; line-height: 1.15; }
+.x-axis-title { top: calc(100% + 40px); bottom: auto; width: 220px; white-space: normal; text-align: center; font-size: 8px; line-height: 1.2; }
+.bubble { width: 43px !important; height: 43px !important; line-height: 1.08; }
+.bubble.bb-bca { width: 49px !important; height: 49px !important; }
+.bubble .b-name { font-size: 7.2px; } .bubble .b-sub { margin-top: 0; }
+.bubble-author { margin-top: 3px; background: #fff; line-height: 1.1; }
+.bubble.bb-bca + .bubble-author { white-space: normal; width: 60px; text-align: center; z-index: 2; background: none; left: 31% !important; }

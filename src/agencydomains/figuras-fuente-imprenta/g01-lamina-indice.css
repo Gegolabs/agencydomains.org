@@ -1,0 +1,8 @@
+.canvas { gap: 7px; }
+.top { padding: 2px; }
+.pilares { grid-template-columns: 1fr 1fr; gap: 6px; }
+.pilar { padding: 7px; gap: 4px; }
+.pilar-num { margin-bottom: 0; }
+.bottom-strip { grid-template-columns: 1fr; gap: 4px; }
+.principio-tag { justify-self: start; }
+.pilar { gap: 3px; padding: 6px 7px; } .pilar-num { position: absolute; right: 7px; top: 5px; line-height: 1; } .pilar { position: relative; } .contenidos div { padding: 1.5px 4px; margin-bottom: 1.5px; } .canvas { gap: 6px; }

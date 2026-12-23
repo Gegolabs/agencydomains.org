@@ -1,0 +1,5 @@
+.canvas { grid-template-columns: 1fr; gap: 8px; }
+.arbol { padding: 7px 10px; line-height: 1.16 !important; } .arbol * { line-height: 1.16 !important; } .arbol .raiz { margin-bottom: 1px; } .arbol .lvl1 { margin-top: 3px; }
+.ortog { gap: 6px; }
+.matriz .row { grid-template-columns: 52px 1fr 1fr 1fr 1fr; } .matriz .row > div { padding: 2.5px 4px; }
+.ej { padding: 5px 8px; } .reglas { padding: 6px 8px; gap: 2.5px; } .reglas .r { grid-template-columns: 11px 1fr; gap: 5px; } .reglas .r .n { width: 10px; height: 10px; }

@@ -1,0 +1,9 @@
+.canvas { grid-template-columns: 1fr 1fr; gap: 7px; }
+.ciclo { padding: 8px; gap: 7px; }
+.ciclo .frase { margin-top: -3px; }
+.step { padding: 4px 6px; gap: 5px; }
+.step .n { width: 11px; height: 11px; }
+.arrow-down { width: 1px; height: 6px; }
+.cont { width: 126px; height: 132px; }
+.cont-step { width: 43px; height: 43px; padding: 0; line-height: 1.1; }
+.conclu { margin-top: 0; padding: 6px; }

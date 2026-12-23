@@ -1,0 +1,14 @@
+.canvas { gap: 7px; }
+.trayectoria { grid-template-columns: 1fr; gap: 2px; }
+.fase { display: grid; grid-template-columns: 62px 1fr; gap: 4px 9px; padding: 6px 8px; }
+.fase-head { border: 0; padding: 0; } .fase-name { line-height: 1.1; }
+.fase > div:nth-child(2) { display: flex; align-items: baseline; gap: 7px; } .fase-rate-label { margin: 0; letter-spacing: .02em; } .fase-ratio { white-space: nowrap; }
+.fase-desc, .fase-traits, .fase-mode { grid-column: 1 / -1; }
+.fase-traits { flex-direction: row; flex-wrap: wrap; gap: 3px; } .fase-traits .trait { padding: 1.5px 5px; }
+.fase-mode { padding: 2.5px; }
+.fase-arrow { font-size: 9px; line-height: 1; transform: rotate(90deg); justify-self: center; width: 10px; height: 9px; }
+.motor { padding: 6px 8px; gap: 7px; } .motor-icon { width: 18px; height: 18px; }
+.impl { gap: 5px; margin: 0; } .impl-card { padding: 5px 6px; }
+.canvas { gap: 5px; } .fase { padding: 5px 8px; gap: 3px 9px; } .impl-card { padding: 4px 5px; } .motor { padding: 4px 8px; }
+.intro .sub { font-size: 7px; letter-spacing: -.01em; } .fase { grid-template-columns: 74px 1fr; gap: 3px 4px; padding: 4px 8px 5px; } .fase-name { font-size: 10px; white-space: nowrap; } .fase-rate-label { letter-spacing: 0; white-space: nowrap; } .fase > div:nth-child(2) { gap: 5px; justify-content: space-between; } .fase-ratio { font-size: 8.4px; }
+.fase-traits .trait { padding: 1px 4px; font-size: 7px; } .fase-traits { gap: 2px 3px; } .fase-mode { padding: 1.5px; } .canvas { gap: 4px; }

@@ -1,0 +1,7 @@
+.canvas { gap: 8px; }
+.flow { grid-template-columns: 1fr; gap: 6px; }
+.catalogo { padding: 7px 8px; gap: 6px; } .catalogo-head { padding-bottom: 3px; }
+.clases { gap: 6px; } .clase { padding: 6px 7px; gap: 4px; } .clase-name .dot { width: 5px; height: 5px; } .clase-name { gap: 4px; }
+.ejemplos { gap: 3px; } .chip { padding: 2px 4px; letter-spacing: -.02em; }
+.configura { flex-direction: row; min-width: 0; gap: 8px; } .configura .arrow { transform: rotate(90deg); line-height: 1; font-size: 13px; }
+.instancia { padding: 8px 9px; gap: 5px; } .instancia .icard { padding: 4px 6px; gap: 1px; }

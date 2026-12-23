@@ -1,0 +1,6 @@
+.canvas { grid-template-columns: 1fr; gap: 9px; }
+.arbol-pol { padding: 8px; gap: 3px; } .nodo-pol { max-width: none; padding: 5px 9px; } .nodo-pol .lvl { font-size: 8.4px; }
+.down { font-size: 7.6px; line-height: 1.1; } .props { padding: 1px 9px; margin: 0; } .nodo-pol .scope { letter-spacing: .03em; }
+.lado { gap: 6px; } .regla { padding: 5px 9px; } .regla strong { margin-bottom: 1px; }
+.ejemplo { padding: 6px 9px; } .ejemplo h4 { margin-bottom: 2px; } .ejemplo .step { grid-template-columns: 10px 1fr; gap: 5px; padding: 1.5px 0; } .ejemplo .step.bad .n { width: 9px; height: 9px; }
+.conclu { padding: 6px; } .lado > div:last-child { padding: 3px 8px !important; }

@@ -1,0 +1,6 @@
+.canvas { gap: 8px; }
+.matriz-grid { grid-template-columns: 78px repeat(4, 1fr); gap: 2px; }
+.cell { padding: 6px 1px; letter-spacing: 0; display: flex; align-items: center; justify-content: center; }
+.cell.h { font-size: 7px; letter-spacing: 0; padding: 5px 0; } .cell.h-row { padding: 5px 3px 5px 6px; display: block; }
+.leyenda { padding: 5px 8px; flex-wrap: wrap; gap: 3px 12px; } .leyenda .swatch { width: 8px; height: 8px; vertical-align: -1px; border-radius: 2px; }
+.lecturas { grid-template-columns: 1fr; gap: 5px; } .lectura { padding: 5px 8px; } .lectura strong { margin-bottom: 1px; }

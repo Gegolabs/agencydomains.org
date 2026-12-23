@@ -1,0 +1,5 @@
+.canvas { grid-template-columns: 1fr; gap: 14px; }
+.hex { width: 176px; height: 176px; margin: 4px auto 0; }
+.cmp { grid-template-columns: 72px 1fr 1fr; gap: 3px; }
+.cmp > * { padding: 4px 5px !important; }
+.warning { margin-top: 7px; padding: 7px; }

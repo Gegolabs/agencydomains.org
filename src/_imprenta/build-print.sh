@@ -26,7 +26,10 @@
 #
 # Campos que aún no existen (vacíos → hueco marcado «PENDIENTE» en los créditos):
 #   ISBN=978-...  COPYRIGHT='© 2026 …'
-# GIRAR_FIGURAS=todas (o una lista de prefijos: g09,g17) cambia qué figuras van
+# Figuras: si existe la variante de imprenta (src/<libro>/figuras-imprenta/, en AURA
+# src/aura/specs/figuras-imprenta/) se usa en lugar de la de pantalla. Se rehacen con
+# figuras-render.py <libro>; la medición está en figuras-medicion.md.
+# GIRAR_FIGURAS=todas (o una lista de prefijos) cambia qué figuras SIN variante van
 # giradas a página completa.
 # El DOI de concepto se lee de site/es/index.html (DOI_CONCEPTO lo reemplaza).
 #
@@ -58,7 +61,7 @@ case "$LIBRO" in
     EXTRA=(-H "$IMPRENTA/pies-sin-numero.tex")   # sus pies ya dicen «Figura 1 ·»
     PORTADILLA='La muerte del software\\ \LARGE como lo conocemos'
     NOMBRE=MuerteDelSoftware; TOMO=I; TITULO="La muerte del software como lo conocemos"
-    FORMATO=markdown-tex_math_dollars; GIRAR=oda-component
+    FORMATO=markdown-tex_math_dollars; GIRAR=oda-functional,oda-component   # © TM Forum: no se redibujan
     LIC="Las figuras 1 y 2 son © TM Forum y quedan fuera de esta licencia."
     MD="$TMP/libro.md"   # mismo orden que _build/libro.sh; la dedicatoria va aparte
     for f in contenido/{00-frontmatter,prefacio}.md contenido/0[1-9]-*.md contenido/{epilogo,glosario,referencias,colofon}.md; do
@@ -71,7 +74,7 @@ case "$LIBRO" in
     EXTRA=(-H _build/header-fusion.tex --lua-filter=_build/teaser.lua)
     bash _build/concat.sh; MD="_dist/$NOMBRE-$VERSION.md"; RAICES=(.) ;;
   aura)
-    NOMBRE=AURA; TOMO=III; TITULO="AURA"; TOCDEPTH=2; GIRAR=a04,a05,a06
+    NOMBRE=AURA; TOMO=III; TITULO="AURA"; TOCDEPTH=2
     # La fuente pega 19 listas a su párrafo, sin línea en blanco; en Markdown de
     # pandoc eso las vuelve texto corrido con guiones. Aquí se leen como listas.
     FORMATO=markdown+lists_without_preceding_blankline
@@ -79,7 +82,6 @@ case "$LIBRO" in
   agencydomains)
     NOMBRE=AgencyDomains; TOMO=IV; TITULO="AgencyDomains"; TOCDEPTH=2
     LIC="La sección invariante es el Prefacio."
-    GIRAR=g09,g17,g19,g20,g24,g33,g34,g36,g49   # las de letra más chica o más densas
     bash _build/concat.sh; MD="_dist/$NOMBRE-$VERSION-humanos.md"; RAICES=(.) ;;
   *) echo "✗ libro desconocido: $LIBRO" >&2; exit 2 ;;
 esac
