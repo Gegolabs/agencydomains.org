@@ -50,7 +50,7 @@ A **junior** Botlet is a freshly generated Botlet. It has just come out of cogni
 
 The typical proportion of a junior Botlet is something like `60 / 35 / 5`: only 60% of invocations are successful normal execution; 35% are failures due to environment variants the Botlet does not anticipate; 5% are regenerations when cognition decides the observed variant is structural and must be incorporated. The proportion is unfavorable, but it is not a problem — it is the normal phase of any freshly generated Botlet, and cognition is there precisely to rescue it.
 
-Operationally, a junior Botlet depends heavily on the availability of cognition (Layer 2). It cannot operate offline because too many of its invocations require rescue. Nor can it assume critical responsibilities without an explicit safety net.
+Operationally, a junior Botlet depends heavily on the availability of cognition (Layer 2). It cannot operate offline because too many of its invocations require rescue. Nor can it take on critical tasks without an explicit safety net.
 
 #### Learning phase
 
@@ -58,7 +58,7 @@ A **learning** Botlet is a Botlet that has already passed through its first real
 
 The learning phase is the longest phase of the Botlet's useful life — it can last weeks or months depending on invocation frequency and the environment's volatility. Each regeneration consolidates operational know-how: each variant incorporated is one less variant that can surprise the Botlet in the future.
 
-Operationally, a learning Botlet can operate with an intermittent safety net — failures are still frequent enough to need cognition available regularly, but not at every invocation. It can assume operational responsibilities under close human observation.
+Operationally, a learning Botlet can operate with an intermittent safety net — failures are still frequent enough to need cognition available regularly, but not at every invocation. It can take on operational tasks under close human observation.
 
 #### Senior phase
 
@@ -76,7 +76,7 @@ The distinction among the three phases has three implications worth keeping in m
 
 **Second**, the **agentic fallback guarantee is what produces maturity**. Each Botlet failure due to an environment change activates cognition; each activation of cognition regenerates the Botlet incorporating the variant. Without agentic fallback, the Botlet would be trapped in its initial version, with no way to learn. The connection with the operational business-continuity section of §4 is direct: the fallback guarantee resolves the junior phase and the transition toward senior; operational continuity resolves the exogenous failures of the senior phase.
 
-**Third**, a Botlet's maturity **is traceable**. The Trust Layer's append-only log records each invocation, each failure, each regeneration. The proportion of each phase is observable, and the trajectory of a Botlet from junior to senior is auditable. This traceability is what lets the organization make operational decisions — *"this Botlet is now senior, we can delegate critical responsibilities to it"* — on evidence, not on assumption.
+**Third**, a Botlet's maturity **is traceable**. The Trust Layer's append-only log records each invocation, each failure, each regeneration. The proportion of each phase is observable, and the trajectory of a Botlet from junior to senior is auditable. This traceability is what lets the organization make operational decisions — *"this Botlet is now senior, we can entrust critical tasks to it"* — on evidence, not on assumption.
 
 ### Seed Botlets vs emergent Botlets — the origin of the Botlet
 

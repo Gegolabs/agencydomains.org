@@ -209,7 +209,7 @@ Cada registro del log contiene un conjunto definido de campos:
 }
 ```
 
-Cada campo cumple un propósito específico. **log_id** es identificador único del registro. **timestamp** es momento de la operación con precisión milisegundo. **agent_id** identifica al agente. **trace_id** correlaciona con otros eventos del mismo trace (otras operaciones que parten de la misma solicitud original). **operation** describe qué se hizo. **context** captura quién pidió, qué Capability se aplicó, la cadena de delegación de la que salen las atribuciones con que actuó el agente y la persona que responde por él. **policy_evaluation** registra qué políticas se evaluaron y con qué decisión, incluyendo aprobación humana cuando se requirió. **outcome** registra el resultado de la operación. **previous_log_hash** es el hash del registro anterior — formando la cadena criptográfica.
+Cada campo cumple un propósito específico. **log_id** es identificador único del registro. **timestamp** es momento de la operación con precisión milisegundo. **agent_id** identifica al agente. **trace_id** correlaciona con otros eventos del mismo trace (otras operaciones que parten de la misma solicitud original). **operation** describe qué se hizo. **context** captura quién pidió, qué Capability se aplicó, la cadena de delegación de la que salen las atribuciones con que actuó el agente y la persona que responde por él ante terceros. **policy_evaluation** registra qué políticas se evaluaron y con qué decisión, incluyendo aprobación humana cuando se requirió. **outcome** registra el resultado de la operación. **previous_log_hash** es el hash del registro anterior — formando la cadena criptográfica.
 
 ### Propiedades exigidas
 
@@ -308,7 +308,7 @@ Una organización que opera agentes en producción debe tener, como **mínimo vi
 | Aprobación humana | Configurable por operación, con timeout y registro |
 | Detección de alucinaciones | Al menos self-consistency + domain guardrails, más constraint validation siempre activa en respuestas estructuradas |
 | Tokenización | Para PII y datos financieros si aplica |
-| Inventario de agentes | Quién opera, qué Capabilities, qué tools, quién aprobó, quién le delegó sus atribuciones y qué persona responde |
+| Inventario de agentes | Quién opera, qué Capabilities, qué tools, quién aprobó, quién le delegó sus atribuciones y qué persona responde ante terceros |
 | Dashboard de gobernanza | Visualización del inventario + métricas operativas |
 
 Lo crítico de este catálogo no es la lista en sí — es que está construida con la misma disciplina con que cualquier organización seria construye su sistema de control financiero o su sistema de seguridad. Trust Infrastructure no es subproducto de tener IA agentiva. Es disciplina específica que la organización adopta cuando decide operar agentes en producción.

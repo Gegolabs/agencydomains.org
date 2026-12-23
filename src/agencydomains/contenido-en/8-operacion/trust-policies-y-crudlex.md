@@ -209,7 +209,7 @@ Each log record contains a defined set of fields:
 }
 ```
 
-Each field serves a specific purpose. **log_id** is the record's unique identifier. **timestamp** is the moment of the operation with millisecond precision. **agent_id** identifies the agent. **trace_id** correlates with other events of the same trace (other operations that stem from the same original request). **operation** describes what was done. **context** captures who requested it, which Capability was applied, the delegation chain the agent's remit comes from, and the person who answers for it. **policy_evaluation** records which policies were evaluated and with what decision, including human approval when it was required. **outcome** records the result of the operation. **previous_log_hash** is the hash of the preceding record — forming the cryptographic chain.
+Each field serves a specific purpose. **log_id** is the record's unique identifier. **timestamp** is the moment of the operation with millisecond precision. **agent_id** identifies the agent. **trace_id** correlates with other events of the same trace (other operations that stem from the same original request). **operation** describes what was done. **context** captures who requested it, which Capability was applied, the delegation chain the agent's remit comes from, and the person who answers for it before third parties. **policy_evaluation** records which policies were evaluated and with what decision, including human approval when it was required. **outcome** records the result of the operation. **previous_log_hash** is the hash of the preceding record — forming the cryptographic chain.
 
 ### Properties demanded
 
@@ -308,7 +308,7 @@ An organization operating agents in production must have, as a **minimum viable*
 | Human approval | Configurable per operation, with timeout and record |
 | Hallucination detection | At least self-consistency + domain guardrails, plus constraint validation always active on structured responses |
 | Tokenization | For PII and financial data if applicable |
-| Agent inventory | Who operates, which Capabilities, which tools, who approved, who delegated its remit, and which person answers |
+| Agent inventory | Who operates, which Capabilities, which tools, who approved, who delegated its remit, and which person answers before third parties |
 | Governance dashboard | Visualization of the inventory + operational metrics |
 
 What is critical about this catalog is not the list itself — it is that it is built with the same discipline with which any serious organization builds its financial control system or its security system. Trust Infrastructure is not a byproduct of having agentive AI. It is specific discipline that the organization adopts when it decides to operate agents in production.
