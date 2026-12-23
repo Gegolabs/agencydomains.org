@@ -59,4 +59,4 @@ La mecánica completa de esta cara — la capa semántica que evita que el agent
 > - En el mundo agentivo no se operan aplicaciones: se expresan intenciones y el agente produce el artefacto. La interfaz no desaparece — deja de estar compilada.
 > - **El salto cuántico**: la pregunta de negocio pasa de semanas a segundos — tres órdenes de magnitud — porque el humano-cable sale del medio. La conversación reemplaza al proyecto.
 > - Lo cualitativo supera a lo cuantitativo: cuando preguntar es gratis, se hacen las preguntas que antes no se hacían — y ahí estaban los insights.
-> - Nada de lo invertido se bota: el almacén queda, los analistas suben de nivel. La formalización vive en *AgencyDomains*; la madurez se mide con *AURA*.
+> - Nada se bota de un día para otro: el almacén sigue hasta que también se reemplaza, y los analistas suben de nivel. La formalización vive en *AgencyDomains*; la madurez se mide con *AURA*.

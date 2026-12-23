@@ -46,4 +46,4 @@ Trabaja. Nada suena. Nada parpadea. Nadie la interrumpe durante tres horas.
 >
 > Seis minutos sin nada espectacular — y eso es lo espectacular. Toda la comunicación de la noche fue absorbida, clasificada y retenida; lo único que exigía respuesta ni siquiera interrumpió: esperó al briefing. Detrás hay una contabilidad — la atención como presupuesto finito, donde cada interrupción cuesta entre treinta y cincuenta veces su duración — y un culpable con nombre: el **&** de los M&Ms. Los M&Ms son *managers* y *meetings* — jefes que interrumpen y reuniones que fragmentan —; el & es la infraestructura que los volvió permanentes. El briefing es el antídoto: interrupciones agrupadas en momentos predecibles y silencio por defecto, impuestos por arquitectura. Y entre medio asomó otra cara: una pregunta sin precedente — nacida de un derrumbe que ningún reporte anticipó — respondida antes de que se enfriara el café. El conocimiento que responde en segundos, en superficies que no pertenecen a ninguna aplicación.
 >
-> *El comentario de esta escena: los capítulos 1, 2 y 4.*
+> *El comentario de esta escena: los capítulos 1, 2, 4 y 9.*

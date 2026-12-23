@@ -26,6 +26,8 @@ PARTE 2 · EL COMENTARIO
   Cap 6 · La guardia          cara 4 — la disponibilidad (representación)
   Cap 7 · La puerta           el modo agentivo (transversal)
   Cap 8 · La convergencia     la organización inteligente · la autoridad delegada
+  Cap 9 · Los recursos        la entidad de IA y su responsabilidad · la función
+          agentivos           que responde por las entidades
   Conclusión                  el marco de cuatro caras + la agenda ejecutiva
 Glosario · Referencias
 ```

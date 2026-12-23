@@ -74,7 +74,7 @@ Dos mil años empujaron a las personas hacia el centro de la red porque no habí
 
 ## La autoridad delegada
 
-Queda una pregunta que la historia de las capas deja abierta, y conviene contestarla antes de cerrar el libro. Si el transporte ya no necesita personas, ¿la autoridad sí?
+Queda una pregunta que la historia de las capas deja abierta, y conviene contestarla antes de cerrar el capítulo. Si el transporte ya no necesita personas, ¿la autoridad sí?
 
 Lo que este capítulo describe — la autoridad en las personas, el transporte en los agentes, las personas en el borde — es el punto al que llega toda organización que hace operar juntas las cuatro caras. Es también el punto desde el que empieza otra decisión, que ya no es de arquitectura sino de gobierno: cuánta de su autoridad delega en sus agentes. La consigna de este capítulo — autoridad de carbono, transporte de silicio — dice dónde nace la autoridad. No dice dónde tiene que quedarse.
 

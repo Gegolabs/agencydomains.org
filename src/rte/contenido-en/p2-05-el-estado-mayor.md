@@ -26,7 +26,7 @@ The agent maintains organizational memory not as a searchable history but as a *
 
 ## Closed loop
 
-In a channel, a message can go unanswered forever; follow-up is unpaid human labor. Here the agent **pursues closure**: the notification that required action is monitored until the action happens or the deadline expires; the unanswered question is reiterated; the commitment made schedules its own review. There are no lost messages and no forgotten promises — the system owns the pursuit, and people stop wearing themselves out on it. The 5:00 p.m. close in the film is this mechanism seen from the good side: the workday can end because the pursuit stayed on watch.
+In a channel, a message can go unanswered forever; follow-up is unpaid human labor. Here the agent **pursues closure**: the notification that required action is monitored until the action happens or the deadline expires; the unanswered question is reiterated; the commitment made schedules its own review. There are no lost messages and no forgotten promises — the pursuit is in the agent's hands, and people stop wearing themselves out on it. The 5:00 p.m. close in the film is this mechanism seen from the good side: the workday can end because the pursuit stayed on watch.
 
 ## What the General Staff does not touch
 

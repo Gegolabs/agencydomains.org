@@ -22,6 +22,7 @@ contenido-en/p2-05-el-estado-mayor.md
 contenido-en/p2-06-la-guardia.md
 contenido-en/p2-07-la-puerta.md
 contenido-en/p2-08-la-convergencia.md
+contenido-en/p2-09-los-recursos-agentivos.md
 contenido-en/p2-conclusion.md
 contenido-en/glosario.md
 contenido-en/referencias.md

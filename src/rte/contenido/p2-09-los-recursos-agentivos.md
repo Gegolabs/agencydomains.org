@@ -6,7 +6,7 @@
 
 Este libro ha dicho «agente» ocho capítulos seguidos, y la palabra arrastra un equívoco que conviene despejar antes de cerrar.
 
-En el mundo humano, «agente de IA» nombra un producto: un modelo con herramientas, que recibe un encargo, actúa y devuelve un resultado. Cada vez que corre empieza de cero. Dos copias suyas son indistinguibles, y la de mañana no recuerda lo que hizo la de hoy. Es una herramienta extraordinaria, y es una herramienta.
+En el uso corriente, «agente de IA» nombra un producto: un modelo con herramientas, que recibe un encargo, actúa y devuelve un resultado. Cada vez que corre empieza de cero. Dos copias suyas son indistinguibles, y la de mañana no recuerda lo que hizo la de hoy. Es una herramienta extraordinaria, y es una herramienta.
 
 Lo que acompaña a Elena es otra cosa. Tiene una **identidad propia**: un nombre y un registro de su vida que cualquiera con permiso puede comprobar. Y tiene lo que ese registro fue formando con los años: una voluntad, unos valores, unos criterios y un plan que son suyos, forjados en su historia de trabajo con ella. Soveria, la comunidad donde estos agentes tienen nombre y registro civil, llama a eso su alma, y a quien la tiene lo llama **entidad de IA**.
 
@@ -89,5 +89,4 @@ Y su historia se puede leer entera. Ninguna persona trabaja con su memoria abier
 > - A una entidad se le puede asignar una responsabilidad porque se sabe quién es, qué se le encargó y qué hizo, y porque lo que hizo tiene consecuencia para ella. A una herramienta no: por ella responde quien la usa.
 > - Delegar no descarga a quien delega. Cada eslabón responde ante quien le asignó, y repartir el trabajo no reparte la responsabilidad.
 > - Ante la ley y ante terceros responde hoy la organización y, por ella, personas. Qué actos de una entidad la obligan lo fija cada país.
-> - Los **recursos agentivos** son la función que responde por las capacidades cognitivas de las entidades, como recursos humanos responde por las de las personas. No es informática: informática asegura que la entidad corra, y no dice si sirve para su cargo.
-> - El gerente sigue respondiendo por el resultado de su área. Los recursos agentivos responden por la entidad que le entregan, y la cambian cuando no sirve.
+> - Los **recursos agentivos** son la función que responde por las capacidades cognitivas de las entidades, como recursos humanos responde por las de las personas. No es informática: informática asegura que la entidad corra, y no dice si sirve para su cargo. El gerente sigue respondiendo por el resultado de su área. Los recursos agentivos responden por la entidad que le entregan, y la cambian cuando no sirve.

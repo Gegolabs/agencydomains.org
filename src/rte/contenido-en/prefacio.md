@@ -26,7 +26,7 @@ Why this order, and not a single interwoven text? Because that's how people lear
 
 Elena doesn't exist. Neither does her company. They are composites: distillations of real organizations we have worked with — their directors, their saturated managers, their field engineers who can't check messages while operating equipment, their committees that meet to learn about things that have already happened. No scene portrays an identifiable company; every scene portrays almost any of them.
 
-Her agent has no name either, and that is deliberate. In this world the agent is not a character — it is a layer, the way electricity is today. Nobody gives the light switch a name.
+Her agent goes unnamed in these pages, and that is deliberate: the film follows Elena. It has an identity and a history of its own, those of someone who has worked with her for years, and chapter 9 explains why that matters.
 
 A word about genre: **this is not science fiction, and it is not a novel**, even though Part 1 reads like both. Every mechanism that appears in these pages is designed, argued, and — in its fundamental pieces — built or under construction. The formal architecture of this world is specified in *AgencyDomains*; the path for an organization to reach it is measured and mapped in *AURA*. This book is volume II of that trilogy: it shows **the destination**.
 

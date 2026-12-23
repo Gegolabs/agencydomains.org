@@ -20,6 +20,8 @@ In the first person, that same world is lived as the **three liberations** the f
 
 The aggregate consequence (chapter 8) is the change in the organization's nature: from the pyramid-network that consumed people as transmission infrastructure, to the **intelligent organization** — carbon authority, silicon transport, people at the edge. It is not a fifth face: it is what the organization *becomes* when the four operate together, and the point from which it decides how much authority it delegates to its agents.
 
+Whoever receives that authority (chapter 9) is an **AI entity**: an agent with an identity of its own and a history, which is why it can be assigned a responsibility. Delegating does not discharge whoever delegates, and for the capabilities of the entities that arrive at each post a new function answers: **agentive resources**.
+
 And so that no framework competes with another in your memory, the complete map on one sheet — what is thesis, what is face, and what is merely the machinery that serves them:
 
 <!-- FIG:f06-mapa-de-marcos -->
@@ -34,7 +36,7 @@ For the leadership team that takes this destination seriously, the agenda has an
 3. **Audit the mechanical intermediation.** What fraction of your organization's time is information transport — status meetings, relay reports, chasing acknowledgments? That fraction is your prize size, and it is the face of the General Staff waiting its turn.
 4. **Deploy by mode, not by mandate.** The unit of adoption is the voluntary user. Cultivate the desperate, measure mode retention, and let reality make the argument. The exception is coordination: the whole organization lives it, and nobody can switch on for themselves alone a way of coordinating everyone.
 5. **Diagnose your maturity and your terrain.** The four faces presuppose capabilities — governed data, known processes, instrumented trust — that are built, not declared. To measure where your organization stands, what it lacks, and which way to climb, this trilogy has an entire book: *AURA*, which diagnoses and sequences, with its two maturity models (IRIS and MOTOR), its instruments for the terrain and the portfolio, and *The Mountain*, the itinerary. For the architecture that makes everything described here operable and governable, the fourth: *AgencyDomains*.
-6. **Decide how far you open the dial.** Set your agents' remit as you would set a post's, and open it as the evidence allows. The ceiling is set by whoever governs your organization; answering before the law and before third parties remains with people.
+6. **Decide how far you open the dial.** Set your agents' remit as you would set a post's, and open it as the evidence allows. The ceiling is set by whoever governs your organization, who goes on answering for what they delegate; before the law and before third parties, today, people answer. And from the first project, name who answers for the entities that arrive at each post: agentive resources.
 
 ## The close
 

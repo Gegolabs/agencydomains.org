@@ -59,4 +59,4 @@ The full mechanics of this face — the semantic layer that keeps the agent from
 > - In the Agentive World, applications are not operated: intentions are expressed and the agent produces the artifact. The interface does not disappear — it stops being compiled.
 > - **The Quantum Leap**: the business question goes from weeks to seconds — three orders of magnitude — because the human-wire leaves the middle. The conversation replaces the project.
 > - The qualitative outweighs the quantitative: when asking is free, the questions that used to go unasked get asked — and that is where the insights were.
-> - Nothing invested gets thrown out: the warehouse stays, the analysts move up a level. The formalization lives in *AgencyDomains*; the maturity is measured with *AURA*.
+> - Nothing gets thrown out overnight: the warehouse stays until it too is replaced, and the analysts move up a level. The formalization lives in *AgencyDomains*; the maturity is measured with *AURA*.

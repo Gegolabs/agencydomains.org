@@ -20,6 +20,8 @@ En primera persona, ese mismo mundo se vive como las **tres liberaciones** que e
 
 La consecuencia agregada (capítulo 8) es el cambio de naturaleza de la organización: de la pirámide-red que consumía personas como infraestructura de transmisión, a la **organización inteligente** — autoridad de carbono, transporte de silicio, personas en el borde. No es una quinta cara: es lo que la organización *se vuelve* cuando las cuatro operan juntas, y el punto desde el que decide cuánta autoridad delega en sus agentes.
 
+Quien recibe esa autoridad (capítulo 9) es una **entidad de IA**: un agente con identidad propia y una historia, al que por eso se le puede asignar una responsabilidad. Delegar no descarga a quien delega, y por las capacidades de las entidades que llegan a cada cargo responde una función nueva, los **recursos agentivos**.
+
 Y para que ningún marco compita con otro en tu memoria, el mapa completo en una lámina — qué es tesis, qué es cara, y qué es solo la maquinaria que las sirve:
 
 <!-- FIG:f06-mapa-de-marcos -->
@@ -34,7 +36,7 @@ Para la dirección que toma en serio este destino, la agenda tiene un orden:
 3. **Audita la intermediación mecánica.** ¿Qué fracción del tiempo de tu organización es transporte de información — reuniones de estatus, reportes-relé, persecución de acuses? Esa fracción es tu tamaño de premio, y es la cara del Estado Mayor esperando su turno.
 4. **Despliega por modo, no por mandato.** La unidad de adopción es el usuario voluntario. Cultiva a los desesperados, mide la retención del modo, y deja que la realidad argumente. La excepción es la coordinación: la vive la organización entera, y nadie puede activar para sí solo una manera de coordinar a todos.
 5. **Diagnostica tu madurez y tu terreno.** Las cuatro caras presuponen capacidades — datos gobernados, procesos conocidos, confianza instrumentada — que se construyen, no se declaran. Para medir dónde está tu organización, qué le falta y por dónde subir, esta trilogía tiene un libro entero: *AURA*, que diagnostica y ordena, con sus dos modelos de madurez (IRIS y MOTOR), sus instrumentos del terreno y del portafolio, y *La Montaña*, el itinerario. Para la arquitectura que hace operable y gobernable todo lo aquí descrito, el cuarto: *AgencyDomains*.
-6. **Decide hasta dónde abres la perilla.** Fija las atribuciones de tus agentes como fijarías las de un cargo, y ábrelas a medida que la evidencia lo permita. El techo lo pone quien gobierna tu organización; responder ante la ley y ante terceros sigue siendo de personas.
+6. **Decide hasta dónde abres la perilla.** Fija las atribuciones de tus agentes como fijarías las de un cargo, y ábrelas a medida que la evidencia lo permita. El techo lo pone quien gobierna tu organización, que sigue respondiendo por lo que delega; ante la ley y ante terceros responden hoy personas. Y nombra desde el primer proyecto a quien responde por las entidades que llegan a cada cargo: los recursos agentivos.
 
 ## El cierre
 

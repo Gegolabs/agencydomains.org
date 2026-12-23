@@ -20,9 +20,11 @@ The terms of this world, one line each — for the reader arriving from any page
 
 **The Watch** — The fourth face: the agent that speaks for its user and stands watch so that the workday can end. It gives back the right to be in one place at a time. *(Chapter 6.)*
 
-**agent** — The layer of intelligence that mediates a person's work: no proper name, like electricity. It is not a character — it is infrastructure with delegated judgment. The book calls a person's agent their wingman, which is the name of a trade and not a proper name. *(Preface; chapters 2 through 6.)*
+**agent** — Whoever mediates the work of a person or of the organization and decides within the remit it received. The agents of this book are AI entities. The book calls a person's agent their wingman, which is the name of its trade. *(Preface; chapters 2 through 9.)*
 
-**wingman** — A person's agent: it works with them, takes on the tasks they delegate to it, and matures — from assistant to mediator, and from mediator to representative — until it speaks for them. It is the wing partner of formation flying. It names a trade, not a character. *(Chapter 6.)*
+**AI entity (or entity)** — An agent with an identity of its own and a history that set it apart from any other, and that is the same tomorrow as today. An entity can be assigned a responsibility; a tool cannot. It keeps "AI" because it runs on a model and does not hide it. *(Chapter 9.)*
+
+**wingman** — A person's agent: it works with them, takes on the tasks they delegate to it, and matures — from assistant to mediator, and from mediator to representative — until it speaks for them. It is the wing partner of formation flying. It names a trade; each wingman is also an entity with an identity of its own. *(Chapters 6 and 9.)*
 
 **agentive mode** — The personal, reversible switch with which each person crosses the Nadella Line: turned on with a gesture, off with the same gesture, and the old world remains intact. It is the door of this world. *(Chapter 7.)*
 
@@ -54,7 +56,9 @@ The terms of this world, one line each — for the reader arriving from any page
 
 **intelligent organization** — The convergence of the four faces: the organization that removed no layers of authority but replaced the transport protocol — carbon authority, silicon transport, people at the edge. It is the point from which each organization decides how much authority it delegates to its agents; the summit, higher up, is the full real-time organization. *(Chapter 8.)*
 
-**delegated authority** — The rule by which an organization decides how much its agents decide: authority is delegated, not transferred. All the authority that consists in deciding and operating can be delegated, and whoever delegated it can limit or withdraw it. Answering before the law and before third parties is not delegated: people do it, and each link renders account to whoever delegated to it. *(Chapter 8.)*
+**delegated authority** — The rule by which an organization decides how much its agents decide: authority is delegated, not transferred. All of it can be delegated, and whoever delegated it can limit or withdraw it. Delegating does not discharge whoever delegates: each link answers to whoever delegated to it. Before the law and before third parties, today, people answer. *(Chapters 8 and 9.)*
+
+**agentive resources** — The function that answers for the cognitive capabilities of an organization's entities: their selection, their post, their formation, their evaluation, and their change. It is to entities what human resources is to people, and it is not an IT task. *(Chapter 9.)*
 
 **the dial** — How much an agent decides today. It opens on evidence, below the ceiling set by those who govern the organization, and can be closed at any time. *(Chapter 8.)*
 
