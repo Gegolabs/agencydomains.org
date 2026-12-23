@@ -47,4 +47,7 @@ python3 "$WEBBUILD" \
   --md "$MD" --figuras "$LIBRO_DIR/specs/figuras-en" \
   --agents "$LIBRO_DIR/para-agents.md" --pdf "$PDF" \
   --name AURA --lang en --base /aura --out "$OUT" --version "$VERSION"
+# La portada del PDF (página 1) se guarda también como portada.png del libro-web:
+# la usa la tarjeta del libro en la portada del sitio.
+if [ -n "${PDF:-}" ] && [ -f "$PDF" ]; then pdftoppm -png -r 60 -f 1 -l 1 -singlefile "$PDF" "$OUT/portada"; fi
 echo "✓ edición inglesa AURA: MD + PDF + web en $OUT"
