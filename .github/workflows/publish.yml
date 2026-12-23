@@ -304,6 +304,11 @@ jobs:
       - name: Vocabulario canónico (derivado de los glosarios, ES + EN)
         run: python3 .github/scripts/gen-vocabulario.py _site
 
+      # Canal de cambios (Atom, ES + EN), derivado de site/novedades.json: los libros
+      # se corrigen y el canal es la forma de enterarse sin dejar ningún dato.
+      - name: Canal de cambios (Atom, ES + EN)
+        run: python3 .github/scripts/gen-feed.py _site
+
       - name: Sitemap (derivado del sitio ya ensamblado)
         run: python3 .github/scripts/gen-sitemap.py _site
 
