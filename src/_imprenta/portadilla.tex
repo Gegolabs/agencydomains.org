@@ -1,0 +1,65 @@
+% Portadilla y página de créditos de la edición impresa (compartida por los
+% cuatro libros). La incluye build-print.sh con -B, después de definir:
+%   \imprTitulo \imprTituloPortadilla (con sus cortes de línea) \imprSubtitulo \imprAutor \imprEditor \imprEdicion
+%   \imprCita   \imprDOI       \imprISBN  \imprCopyright  \imprSerie
+%   \imprLicenciaExtra (lo que la licencia del libro agrega: secciones
+%   invariantes, figuras excluidas)
+% Un campo vacío se imprime como hueco marcado («PENDIENTE»): la prueba deja
+% visible el lugar de lo que aún no existe en vez de inventarlo.
+\newcommand{\imprHueco}[1]{%
+  \fcolorbox{black!45}{black!6}{\parbox{0.86\linewidth}{\centering\footnotesize
+    \textsc{pendiente}\enspace #1}}}
+\newcommand{\imprCampo}[2]{\ifx#1\empty\imprHueco{#2}\else#1\fi}
+
+% --- Portadilla (recto) ---
+\begin{titlepage}
+\centering
+{\small\scshape\imprSerie\par}
+\vspace*{0.14\textheight}
+{\Huge\bfseries\hyphenpenalty=10000 \imprTituloPortadilla\par}
+\vspace{0.8em}
+{\Large\itshape\imprSubtitulo\par}
+\vspace{3.2em}
+{\large\imprAutor\par}
+\vfill
+% Lugar del DOI-concepto (Zenodo): uno por libro, estable entre versiones.
+{\small\textsc{doi}\par}
+\vspace{0.3em}
+{\small\imprCampo{\imprDOI}{DOI-concepto del libro (Zenodo)}\par}
+\vspace{2.4em}
+{\normalsize\scshape\imprEditor\par}
+\end{titlepage}
+
+% --- Créditos (verso) ---
+\thispagestyle{empty}
+\begingroup\small\raggedright
+\vspace*{\fill}
+\noindent\textbf{\imprTitulo}\\
+\imprSubtitulo\\
+\imprAutor
+
+\vspace{1.2em}
+\noindent\imprCampo{\imprCopyright}{Aviso de copyright: año y titular}
+
+\vspace{0.8em}
+\noindent\textbf{Edición:} \imprEdicion\\
+\textbf{Editor:} \imprEditor\\
+\textbf{DOI (todas las versiones):} \imprCampo{\imprDOI}{DOI-concepto}\\
+\textbf{ISBN:} \imprCampo{\imprISBN}{ISBN de esta edición impresa}
+
+\vspace{1.2em}
+\noindent Este libro se publica bajo la GNU Free Documentation License,
+versión 1.3, publicada por la Free Software Foundation. Se permite copiarlo,
+distribuirlo y modificarlo bajo los términos de esa licencia. Se incluye una
+copia de la licencia en el apéndice titulado «GNU Free Documentation License».
+\imprLicenciaExtra
+
+\vspace{1.2em}
+\noindent\textbf{Cómo citar:}\\
+\imprCita
+
+\vspace{1.2em}
+\noindent agencydomains.org\\
+github.com/gegolabs/agencydomains.org
+\endgroup
+\clearpage

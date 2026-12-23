@@ -1,0 +1,94 @@
+% Ajustes de la edición impresa (6×9 pulgadas), sobre el header común de los
+% libros (agencydomains/_build/header-libro-extra.tex). La caja y los márgenes
+% los fija build-print.sh vía geometry; aquí va lo que depende de imprimir en
+% papel y no en pantalla.
+
+% Columna angosta: dar holgura al justificado antes que desbordar el margen.
+\setlength{\emergencystretch}{3em}
+\setlength{\headheight}{14pt}
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\raggedbottom
+
+% Enlaces en negro: en papel el color no significa nada. Las URL se parten.
+\usepackage{xurl}
+\AtBeginDocument{\hypersetup{hidelinks}}
+
+% Las portadillas de parte (\partecon, en rte/_build/header-fusion.tex) abren en recto.
+\usepackage{etoolbox}
+\AtBeginDocument{\ifdefined\partecon\pretocmd{\partecon}{\cleardoublepage}{}{}\fi}
+
+% Cabeceras: si el título no cabe en una línea, se achica hasta que quepa.
+\newsavebox{\imprCaja}
+\newcommand{\imprRecorta}[1]{\sbox{\imprCaja}{\nouppercase{\small\itshape #1}}%
+  \ifdim\wd\imprCaja>\textwidth\resizebox{\textwidth}{!}{\usebox{\imprCaja}}\else\usebox{\imprCaja}\fi}
+\fancyhead[LE]{\imprRecorta{\leftmark}}
+% En recto va la sección; si no hay (glosarios), el capítulo.
+\fancyhead[RO]{\sbox{\imprCaja}{\rightmark}\ifdim\wd\imprCaja>0pt\imprRecorta{\rightmark}\else\imprRecorta{\leftmark}\fi}
+
+% Títulos proporcionados a la página de 6×9, en bandera y sin silabeo. Que no
+% queden solos al pie lo cuida imprenta.lua (\imprReserva).
+\usepackage{titlesec}
+\makeatletter
+% Como \needspace, pero sin sugerir un corte cuando sí hay lugar (ese corte
+% sugerido, seguido de una longtable, dejaba una cabecera de tabla huérfana).
+\newcommand{\imprReserva}[1]{\par\penalty0\begingroup
+  \setlength{\dimen@}{#1}\dimen@ii\pagegoal\advance\dimen@ii-\pagetotal
+  \ifdim\dimen@>\dimen@ii\ifdim\dimen@ii>\z@\vfil\fi\break\fi\endgroup}
+\makeatother
+\newcommand{\imprTit}{\rightskip=0pt plus 1fil\relax\hyphenpenalty=10000 \exhyphenpenalty=10000 }
+\titleformat{\chapter}[display]{\normalfont\bfseries}{}{0pt}{\LARGE\imprTit}
+\titlespacing*{\chapter}{0pt}{24pt}{22pt}
+\titleformat{\section}{\normalfont\Large\bfseries\imprTit}{}{0pt}{}
+\titleformat{\subsection}{\normalfont\large\bfseries\imprTit}{}{0pt}{}
+\titleformat{\subsubsection}{\normalfont\normalsize\bfseries\imprTit}{}{0pt}{}
+% Las partes de AURA (\part) llevan su introducción en la misma página, como
+% \partecon en el Libro II: sin dos páginas en blanco por parte.
+\AtBeginDocument{\renewcommand{\part}[1]{\cleardoublepage\phantomsection
+  \addcontentsline{toc}{part}{#1}\markboth{#1}{#1}\thispagestyle{plain}%
+  \vspace*{4.5em}{\centering\Huge\bfseries #1\par}\vspace{3.2em}}}
+% Sin corte de página entre el párrafo que presenta una lista y la lista.
+\makeatletter\@beginparpenalty=10000 \makeatother
+% Se puede cortar la línea después de una flecha.
+\newunicodechar{→}{\ensuremath{\rightarrow}\allowbreak{}}
+
+% Índice: los títulos largos se parten antes de tocar el número de página.
+\makeatletter\renewcommand{\@pnumwidth}{1.8em}\renewcommand{\@tocrmarg}{3.6em plus 1fil}\makeatother
+
+% Figuras dentro de la caja, y flotantes que no dejen páginas medio vacías.
+\setkeys{Gin}{width=\linewidth,height=0.7\textheight,keepaspectratio}
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.7}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.75}
+\usepackage{rotating}
+% El ancho de la caja: dentro de sidewaysfigure, \textwidth vale otra cosa.
+\newlength{\imprAncho}\AtBeginDocument{\setlength{\imprAncho}{\textwidth}}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=small}
+
+% Tablas: cuerpo menor, columnas en bandera con silabeo (los anchos los calcula
+% imprenta.lua) y apaisadas, giradas en su página, las que no caben de pie.
+% Las tablas llegan ya en LaTeX (imprenta.lua), así que pandoc no carga esto.
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{footnotehyper}
+\makesavenoteenv{longtable}
+\usepackage[newcommands]{ragged2e}
+\setlength{\tabcolsep}{4pt}
+\setlength{\extrarowheight}{3pt}
+\AtBeginDocument{\renewcommand{\arraystretch}{1.1}}
+\newcommand{\imprTabla}{\footnotesize}
+\AtBeginEnvironment{longtable}{\imprTabla\setlength{\parskip}{0pt}}
+\setlength{\LTpre}{6pt}\setlength{\LTpost}{10pt}
+
+% Código y diagramas de texto: cuerpo ajustado a la línea más larga (imprenta.lua).
+\usepackage{fvextra}
+\fvset{breaklines=true,breakanywhere=true}
+
+% Recuadro .destacado del Libro I (en libro.css: filete izquierdo y fondo gris).
+\usepackage[most]{tcolorbox}
+\newtcolorbox{destacado}{enhanced,breakable,colback=black!5,frame hidden,boxrule=0pt,arc=0pt,
+  borderline west={2.5pt}{0pt}{black!75},left=11pt,right=9pt,top=7pt,bottom=7pt,
+  before skip=10pt,after skip=12pt}
+
+% Número par de páginas: si el libro termina en recto, se agrega el verso.
+\AtEndDocument{\clearpage\ifodd\value{page}\else\thispagestyle{empty}\null\clearpage\fi}
