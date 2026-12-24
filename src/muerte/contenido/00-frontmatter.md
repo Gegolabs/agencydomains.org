@@ -5,11 +5,21 @@
 **Autor:** César Obach-Renner\
 **Editor:** Soveria Press\
 **Edición:** Segunda edición · Diciembre 2026 · v2.0\
-**Licencia:** GNU Free Documentation License v1.3. Las figuras 1 y 2 son © TM Forum y quedan fuera de esta licencia.
+**Licencia:** GNU Free Documentation License v1.3. Las figuras 1 y 2 son del TM Forum y quedan fuera de esta licencia: se reproducen con su permiso, en las condiciones de «TM Forum ODA Diagrams», más abajo.
 
 **Cómo citar:**
 Obach-Renner, César. *La muerte del software como lo conocemos*. Segunda edición v2.0. Soveria Press, 2026. DOI: [10.5281/zenodo.25523020](https://doi.org/10.5281/zenodo.25523020).\
 Todas las versiones: DOI [10.5281/zenodo.23674805](https://doi.org/10.5281/zenodo.23674805).
+
+**TM Forum ODA Diagrams**
+
+The two TM Forum Open Digital Architecture (ODA) diagrams reproduced in Chapter 7 are copyright © TM Forum 2024. All Rights Reserved.
+
+TM Forum permits their reproduction in this book, including its free electronic distribution, provided the diagrams remain unmodified and TM Forum's copyright attribution is retained.
+
+This permission is non-exclusive and does not transfer ownership of the diagrams or authorise their use in other publications. The diagrams are provided 'as is', without warranties of any kind, including warranties of accuracy, non-infringement, merchantability or fitness for a particular purpose.
+
+*En español:* los dos diagramas de la Open Digital Architecture (ODA) del TM Forum reproducidos en el capítulo 7 son copyright © TM Forum 2024, todos los derechos reservados. El TM Forum permite reproducirlos en este libro, incluida su distribución electrónica gratuita, siempre que los diagramas no se modifiquen y se conserve la atribución de copyright del TM Forum. El permiso no es exclusivo, y no transfiere la propiedad de los diagramas ni autoriza su uso en otras publicaciones. Los diagramas se entregan «tal cual», sin garantías de ningún tipo, incluidas las de exactitud, no infracción, comerciabilidad o idoneidad para un fin determinado. El texto que rige es el inglés.
 
 ## La trilogía
 

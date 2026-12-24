@@ -20,9 +20,9 @@ The question that fits in 2026 is broader: what suits it, buying a suite or buil
 
 Standards do enormous work here. TM Forum describes an operator's architecture in its Open Digital Architecture, ODA, which it presents as an architecture framework, a common language and design principles, with open interfaces that expose the business capabilities.[^oda] An operator can write its requirements on that map, and any offer answers on the same map.
 
-![Figure 1 · ODA's functional architecture: engagement management, party management, core commerce, production and intelligence. © TM Forum; falls outside this book's license.](../figuras/oda-functional-architecture-r24.png)
+![Figure 1 · ODA's functional architecture: engagement management, party management, core commerce, production and intelligence. Copyright © TM Forum 2024. All Rights Reserved.](../figuras/oda-functional-architecture-r24.png)
 
-![Figure 2 · ODA's components grouped by functional block, among them the product catalog, order orchestration, rating and billing-account management. © TM Forum; falls outside this book's license.](../figuras/oda-component-inventory-r24.png)
+![Figure 2 · ODA's components grouped by functional block, among them the product catalog, order orchestration, rating and billing-account management. Copyright © TM Forum 2024. All Rights Reserved.](../figuras/oda-component-inventory-r24.png)
 
 ## What is not handed to a probability?
 

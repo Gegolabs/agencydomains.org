@@ -17,7 +17,7 @@ Los informes de TM Forum Insight están patrocinados por proveedores de la indus
 - TM Forum. *AI for billing, billing for AI*. Septiembre de 2026. ISBN 978-1-969387-14-2. Patrocinado por Aria, Calvi, LogiSense, LotusFlare, Netcracker y CSG.
 - TM Forum. *How order management is evolving to embrace agentic AI*. 2026. Patrocinado por Amdocs.
 - TM Forum e IBM Institute for Business Value. *Trust and assurance: the key to scaling AI deployments*. Julio de 2026. ISBN 978-1-969387-12-8. Patrocinado por Amdocs, Blue Planet (Ciena), Cloudera, Persistent y Tecnotree. Encuesta a 130 directivos de operadores, sin Latinoamérica.
-- TM Forum. *Open Digital Architecture*: láminas de la arquitectura funcional y del inventario de componentes (figuras 1 y 2). © TM Forum.
+- TM Forum. *Open Digital Architecture*: láminas de la arquitectura funcional y del inventario de componentes (figuras 1 y 2). Copyright © TM Forum 2024. All Rights Reserved. Reproducidas con permiso del TM Forum.
 
 ## De la Trilogía del Mundo Agentivo
 

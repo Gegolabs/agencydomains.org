@@ -5,11 +5,19 @@
 **Author:** César Obach-Renner\
 **Publisher:** Soveria Press\
 **Edition:** Second edition · December 2026 · v2.0\
-**License:** GNU Free Documentation License v1.3. Figures 1 and 2 are © TM Forum and fall outside this license.
+**License:** GNU Free Documentation License v1.3. Figures 1 and 2 belong to TM Forum and fall outside this license: they are reproduced with its permission, under the terms in “TM Forum ODA Diagrams” below.
 
 **How to cite:**
 Obach-Renner, César. *The Death of Software as We Know It*. Second edition v2.0. Soveria Press, 2026. DOI: [10.5281/zenodo.25523020](https://doi.org/10.5281/zenodo.25523020).\
 All versions: DOI [10.5281/zenodo.23674805](https://doi.org/10.5281/zenodo.23674805).
+
+**TM Forum ODA Diagrams**
+
+The two TM Forum Open Digital Architecture (ODA) diagrams reproduced in Chapter 7 are copyright © TM Forum 2024. All Rights Reserved.
+
+TM Forum permits their reproduction in this book, including its free electronic distribution, provided the diagrams remain unmodified and TM Forum's copyright attribution is retained.
+
+This permission is non-exclusive and does not transfer ownership of the diagrams or authorise their use in other publications. The diagrams are provided 'as is', without warranties of any kind, including warranties of accuracy, non-infringement, merchantability or fitness for a particular purpose.
 
 ## The Trilogy
 

@@ -17,7 +17,7 @@ TM Forum Insight reports are sponsored by industry vendors. The sponsorship is d
 - TM Forum. *AI for billing, billing for AI*. September 2026. ISBN 978-1-969387-14-2. Sponsored by Aria, Calvi, LogiSense, LotusFlare, Netcracker and CSG.
 - TM Forum. *How order management is evolving to embrace agentic AI*. 2026. Sponsored by Amdocs.
 - TM Forum and IBM Institute for Business Value. *Trust and assurance: the key to scaling AI deployments*. July 2026. ISBN 978-1-969387-12-8. Sponsored by Amdocs, Blue Planet (Ciena), Cloudera, Persistent and Tecnotree. Survey of 130 operator leaders, without Latin America.
-- TM Forum. *Open Digital Architecture*: diagrams of the functional architecture and of the component inventory (figures 1 and 2). © TM Forum.
+- TM Forum. *Open Digital Architecture*: diagrams of the functional architecture and of the component inventory (figures 1 and 2). Copyright © TM Forum 2024. All Rights Reserved. Reproduced with TM Forum's permission.
 
 ## From the Agentive World Trilogy
 

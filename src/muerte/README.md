@@ -21,7 +21,7 @@ el suyo, y qué lo vuelve adoptable a escala: el sistema de la verdad.
 | `para-agentes.md` · `para-agents.md` | Manifiestos canónicos para agentes (ES · EN) |
 | `portada.html` · `portada-en.html` | La portada: el tomo I de la pila |
 | `libro.css` · `notas-al-pie.lua` | Diseño del PDF (WeasyPrint) y notas al pie de página |
-| `figuras/` | Las dos láminas ODA del TM Forum (© TM Forum, fuera de la GFDL) |
+| `figuras/` | Las dos láminas ODA del TM Forum (Copyright © TM Forum 2024, fuera de la GFDL; no se modifican) |
 | `_build/` | `build-pdf.sh` (ES) · `build-en.sh` (EN: PDF + web) · `build-web.sh` (ES web) |
 
 ## Publicación
@@ -38,4 +38,4 @@ el DOI de su propia versión, que el PDF depositado no puede contener antes de e
 
 ## Licencia
 
-GNU Free Documentation License v1.3. Las figuras 1 y 2 son © TM Forum y quedan fuera de esta licencia.
+GNU Free Documentation License v1.3. Las figuras 1 y 2 son del TM Forum (Copyright © TM Forum 2024. All Rights Reserved.) y quedan fuera de esta licencia: se reproducen con su permiso, en las condiciones que el libro transcribe en «TM Forum ODA Diagrams».
