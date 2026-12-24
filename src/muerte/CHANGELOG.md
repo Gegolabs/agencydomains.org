@@ -26,6 +26,8 @@ No cambian cifras, fuentes ni figuras.
 
 Además, «Cómo citar» con el DOI de esta versión, 10.5281/zenodo.25523020, y el de todas las versiones, 10.5281/zenodo.23674805.
 
+**Corrección del 24-12-2026, sin cambio de versión.** Las figuras 1 y 2 (capítulo 7) se reproducen con permiso del TM Forum: cada una lleva debajo «Copyright © TM Forum 2024. All Rights Reserved.», y la página de créditos transcribe las condiciones del permiso bajo «TM Forum ODA Diagrams».
+
 ## v1.1 — El determinismo, dicho explícitamente
 
 Tres cambios, en español y en inglés, a partir de comentarios de lectores de la v1.0.

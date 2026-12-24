@@ -20,9 +20,9 @@ La pregunta que cabe en 2026 es más amplia: qué le conviene, si comprar una su
 
 Los estándares hacen aquí un trabajo enorme. El TM Forum describe la arquitectura de un operador en su Open Digital Architecture, ODA, que presenta como un marco de arquitectura, un lenguaje común y unos principios de diseño, con interfaces abiertas que exponen las capacidades del negocio.[^oda] Un operador puede escribir sus requisitos sobre ese mapa, y cualquier oferta responde sobre el mismo mapa.
 
-![Figura 1 · La arquitectura funcional de ODA: compromiso con el cliente, gestión de las partes, comercio, producción e inteligencia. © TM Forum; queda fuera de la licencia de este libro.](../figuras/oda-functional-architecture-r24.png)
+![Figura 1 · La arquitectura funcional de ODA: compromiso con el cliente, gestión de las partes, comercio, producción e inteligencia. Copyright © TM Forum 2024. All Rights Reserved.](../figuras/oda-functional-architecture-r24.png)
 
-![Figura 2 · Los componentes de ODA agrupados por bloque funcional, entre ellos el catálogo de productos, la orquestación de las órdenes, la tasación y la gestión de las cuentas de facturación. © TM Forum; queda fuera de la licencia de este libro.](../figuras/oda-component-inventory-r24.png)
+![Figura 2 · Los componentes de ODA agrupados por bloque funcional, entre ellos el catálogo de productos, la orquestación de las órdenes, la tasación y la gestión de las cuentas de facturación. Copyright © TM Forum 2024. All Rights Reserved.](../figuras/oda-component-inventory-r24.png)
 
 ## ¿Qué no se le entrega a una probabilidad?
 
