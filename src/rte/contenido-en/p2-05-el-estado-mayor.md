@@ -14,7 +14,9 @@ That fraction is your prize size.
 
 The name of the face comes from military history — from the Prussian corps of officers that, after the catastrophe of 1806, processed the dispatches from the field, kept the maps current, and prepared the options *so that the commander could decide*. The full story of that invention — and of how it became the middle management you inhabit — is told in chapter 8. Here the functional definition suffices: the **General Staff** of this world is the agent performing, for each person and for the whole organization, the trade of processing, coordinating, remembering, and pursuing — leaving judgment and signature with the command, which is where they were.
 
-Three mechanisms make it up.
+This trade cannot be handed off by one person alone, because it changes how everyone coordinates. It goes through the shadow: the entias coordinate in parallel, without commanding, until whoever gave the mandate decides the handover; chapter 9 tells how.
+
+Three mechanisms make up the General Staff.
 
 ## Orchestrated decision
 
@@ -30,7 +32,7 @@ In a channel, a message can go unanswered forever; follow-up is unpaid human lab
 
 ## What the General Staff does not touch
 
-The definition of the mechanism is also that of its boundary. The General Staff prepares the decision — it does not make it. It remembers the commitments — it does not contract them. It pursues closure — it does not sign. Everything that requires judgment, authority, or a given word stays with whoever holds the command: the person in charge, or the agent the organization gave a remit to decide. It is the boundary of a role, not of a species, and chapter 8 will show why it matters: separating whoever prepares from whoever decides is what allows decisions to be delegated without losing sight of who made them. One question is left hanging — what if a person's General Staff, besides processing the world for them, could *answer for them* when they are away? That is the fourth face, and it has the next chapter.
+The definition of the mechanism is also that of its boundary. The General Staff prepares the decision — it does not make it. It remembers the commitments — it does not contract them. It pursues closure — it does not sign. Everything that requires judgment, authority, or a given word stays with whoever holds the command: the person in charge, or the entia the organization gave a remit to decide. It is the boundary of a role, not of a species, and chapter 8 will show why it matters: separating whoever prepares from whoever decides is what allows decisions to be delegated without losing sight of who made them. One question is left hanging — what if a person's General Staff, besides processing the world for them, could *answer for them* when they are away? That is the fourth face, and it has the next chapter.
 
 > **The essentials**
 >

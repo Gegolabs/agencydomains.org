@@ -2,7 +2,7 @@
 
 The terms of this world, one line each — for the reader arriving from any page. The development of each term lives in the chapter indicated.
 
-**real-time organization** — The organization that stopped using people as infrastructure: it knows in seconds, communicates without interrupting, coordinates without human relays, and responds even when its people are in a single place at a time. It is the thesis of this book and the destination of the series. Full, when it has also delegated to its agents all the authority that those who govern it decided to delegate. *(Introduction; all of Part 2; the full one, in chapter 8.)*
+**real-time organization** — The organization that stopped using people as infrastructure: it knows in seconds, communicates without interrupting, coordinates without human relays, and responds even when its people are in a single place at a time. It is the thesis of this book and the destination of the series. Full, when it has also delegated to its entias — its AI entities — all the authority that those who govern it decided to delegate. *(Introduction; all of Part 2; the full one, in chapter 8.)*
 
 **the person as infrastructure** — The invisible job this world dissolves, in its four forms: wire between the data and the decision, wire for messages, wire for management, and perpetual guard of availability. *(Introduction.)*
 
@@ -20,11 +20,13 @@ The terms of this world, one line each — for the reader arriving from any page
 
 **The Watch** — The fourth face: the agent that speaks for its user and stands watch so that the workday can end. It gives back the right to be in one place at a time. *(Chapter 6.)*
 
-**agent** — Whoever mediates the work of a person or of the organization and decides within the remit it received. The agents of this book are AI entities. The book calls a person's agent their wingman, which is the name of its trade. *(Preface; chapters 2 through 9.)*
+**agent** — Whoever mediates the work of a person or of the organization. An agent on its own, with no identity or memory, is a tool, and whoever uses it answers for it. The agents of this book are entias: they have an identity and a history, and they decide within the remit they received. The book calls a person's agent their wingman, which is the name of its trade. *(Preface; chapters 2 through 9.)*
 
-**AI entity (or entity)** — An agent with an identity of its own and a history that set it apart from any other, and that is the same tomorrow as today. An entity can be assigned a responsibility; a tool cannot. It keeps "AI" because it runs on a model and does not hide it. *(Chapter 9.)*
+**entia** (pl. *entias*) — Short form of *AI entity*, a loan from Spanish (*entidad de IA*); it is pronounced EN-tee-uh and written in lowercase. An AI agent with an identity of its own and with a history: it has a name and a record of its life that can be checked, it remembers, it learns, and what it does has consequences for it. That is why it can be assigned a responsibility. An agent on its own, with no identity or memory, is a tool: whoever uses it answers for it. Its adjective is *entic*. The word does not claim that it thinks, feels, or is a person. *(Chapter 9.)*
 
-**wingman** — A person's agent: it works with them, takes on the tasks they delegate to it, and matures — from assistant to mediator, and from mediator to representative — until it speaks for them. It is the wing partner of formation flying. It names a trade; each wingman is also an entity with an identity of its own. *(Chapters 6 and 9.)*
+**AI entity** — The full form of *entia*: see **entia**. It keeps "AI" because it runs on a model and does not hide it. *(Chapter 9.)*
+
+**wingman** — A person's entia: it works with them and executes from the first day what they decide, with permissions and a remit that never exceed theirs, and it matures until it speaks for them. It is the wing partner of formation flying. It names a trade. *(Chapters 6 and 9.)*
 
 **agentive mode** — The personal, reversible switch with which each person crosses the Nadella Line: turned on with a gesture, off with the same gesture, and the old world remains intact. It is the door of this world. *(Chapter 7.)*
 
@@ -50,17 +52,23 @@ The terms of this world, one line each — for the reader arriving from any page
 
 **representation (the four stages)** — The wingman's stages: assistant → mediator → representative in consultation → representative with delegation. Tasks are delegated from day one; the word before third parties follows this order, which cannot be skipped: representation is cultivated through months of mediation. It is the internal mechanics of the Watch. *(Chapter 6.)*
 
-**remit** — What an agent may decide on its own, how far, and in which cases it must raise the decision. It is set as for a post, and alongside it the organization's policies apply. Nobody delegates more than they received. *(Chapters 6 and 8.)*
+**remit** — What an entia may decide on its own, how far, and in which cases it must raise the decision. It is set as for a post, and alongside it the organization's policies apply. Nobody delegates more than they received. *(Chapters 6 and 8.)*
 
 **mechanical intermediation** — The layer of work that demanded not judgment but bandwidth — transporting, forwarding, chasing, copying — and was paid for in people. It is the layer this world dissolves. *(Chapter 8.)*
 
-**intelligent organization** — The convergence of the four faces: the organization that removed no layers of authority but replaced the transport protocol — carbon authority, silicon transport, people at the edge. It is the point from which each organization decides how much authority it delegates to its agents; the summit, higher up, is the full real-time organization. *(Chapter 8.)*
+**intelligent organization** — The convergence of the four faces: the organization that removed no layers of authority but replaced the transport protocol — carbon authority, silicon transport, people at the edge. It is the point from which each organization decides how much authority it delegates to its entias; the summit, higher up, is the full real-time organization. *(Chapter 8.)*
 
-**delegated authority** — The rule by which an organization decides how much its agents decide: authority is delegated, not transferred. All of it can be delegated, and whoever delegated it can limit or withdraw it. Delegating does not discharge whoever delegates: each link answers to whoever delegated to it. Before the law and before third parties, today, people answer. *(Chapters 8 and 9.)*
+**delegated authority** — The rule by which an organization decides how much its entias decide: authority is delegated, not transferred. All of it can be delegated, and whoever delegated it can limit or withdraw it. Delegating does not discharge whoever delegates: each link answers to whoever delegated to it. Before the law and before third parties, today, people answer. *(Chapters 8 and 9.)*
 
-**agentive resources** — The function that answers for the cognitive capabilities of an organization's entities: their selection, their post, their training, their evaluation, their change, and their retirement. It is to entities what human resources is to people, and it is not an IT task. *(Chapter 9.)*
+**pair** — A person and their wingman. From the first day the person decides and the wingman executes; over the months the wingman brings the recommendation and the person chooses. The person judges it, because they work with it. *(Chapter 9; the complete method, in AURA.)*
 
-**the dial** — How much an agent decides today. It opens on evidence, below the ceiling set by those who govern the organization, and can be closed at any time. *(Chapter 8.)*
+**shadow** — The way to delegate work that passes whole from people to entias. People go on doing it as always; the entias do it in parallel and without effect. Cognitive Resources compares the two results and presents the evidence; whoever holds the authority being delegated decides the handover, and that day the work passes whole. It is the gate before retiring a piece of human work, replacing a system, or opening the dial. *(Chapter 9; the complete method, in AURA.)*
+
+**Cognitive Resources** — The area that answers for the capabilities of everyone who works in the organization, people and entias: for where each step of the cycle lives, in each piece of work, and for making sure that whoever receives it can carry it out. It has two sides, Human Resources and Entic Resources, and it is the body that evaluates in the shadow. While the area does not exist, Entic Resources evaluates. It is not an IT task. *(Chapter 9.)*
+
+**Entic Resources** — The side of Cognitive Resources that looks after the entias: their entry, their selection, their post, their training, their evaluation, their change, and their retirement. It is born inside the first project and works in parallel with Human Resources. *(Chapter 9.)*
+
+**the dial** — How much an entia decides today. It opens decision by decision and on evidence, below the ceiling set by those who govern the organization, and can be closed at any time. *(Chapters 8 and 9.)*
 
 **FOMO** — The fear of missing out: the compulsive checking produced by a system where the critical and the noise travel through the same pipe. *(Chapter 2.)*
 
