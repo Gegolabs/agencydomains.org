@@ -23,11 +23,11 @@ The book's terms, one line each. The development of each term lives in the chapt
 
 **three-rung ladder** — The way of ordering the agent's work by what it costs to attend to it: the Botlet (code, no model), the Agentlet (a model sized to the task, with a budget) and full reasoning (the frontier model, reserved for what is new). It orders three things: cost, response time and dependency on outside vendors. It says where cost should come down, not by how much. *(Chapter 3.)*
 
-**Wingworking** — The practice of work between a person and an artificial-intelligence agent with which this book was written: the person sets the problem, decides and judges; the agent proposes, drafts and verifies, like a *wingman* flying alongside the leader. *AURA* describes it as the step from using artificial intelligence as an assistant to delegating work to it. *(Preface and colophon.)*
+**Wingworking** — The practice of work between a person and an entia with which this book was written: the person sets the problem, decides and judges; the entia proposes, drafts and verifies, like a *wingman* flying alongside the leader. *AURA* describes it as the step from using artificial intelligence as an assistant to delegating work to it. *(Preface and colophon.)*
 
-**wingman** — A person's agent: it works with them and receives the tasks they delegate to it, with permissions and a remit that never exceed theirs. It is the wingman of Wingworking. The term is from *The Real-Time Organization*. *(Chapter 6; preface.)*
+**wingman** — A person's entia: it works with them and executes from the first day what they decide, with permissions and a remit that never exceed theirs. It is the wingman of Wingworking. The term is from *The Real-Time Organization*. *(Chapter 6; preface.)*
 
-**wingcoding** — Wingworking applied to building software: the person specifies and decides as an architect, and the agent programs. It is where the practice was born. *(Chapter 1.)*
+**wingcoding** — Wingworking applied to building software: the person specifies and decides as an architect, and the entia programs. It is where the practice was born. *(Chapter 1.)*
 
 **harness** — The environment an agent works in: the tools, the permissions, the memory and the rules that surround it while it attends to the work. *(Chapter 1.)*
 
@@ -53,13 +53,17 @@ The book's terms, one line each. The development of each term lives in the chapt
 
 **truth (layer)** — The first control layer: the system of truth, with its two guarantors, for the records the organization is accountable to others for. It answers whether the numbers and the records are correct. *(Chapter 6.)*
 
-**identity and authority (layer)** — The second control layer: every agent with an identity of its own and a history that set it apart, explicit permissions and an explicit remit and someone who delegated to it, to whom it answers for what it received; and today, before third parties, every act with a person who answers for it. *(Chapter 6.)*
+**identity and authority (layer)** — The second control layer: every entia with an identity of its own and a history that set it apart, explicit permissions and an explicit remit and someone who delegated to it, to whom it answers for what it received; and today, before third parties, every act with a person who answers for it. *(Chapter 6.)*
 
-**movement (layer)** — The third control layer: the agents and the platform they run on, with a written remit, supervision by whoever delegated it and an autonomy granted by degrees, process by process, up to the ceiling set by those who govern the organization. *(Chapter 6.)*
+**movement (layer)** — The third control layer: the agents and the platform they run on. The work is delegated whole from the first day; decisions pass to each entia one by one and on evidence, with a written remit and the supervision of whoever delegated it, up to the ceiling set by those who govern the organization. *(Chapter 6.)*
 
-**remit** — What an agent may decide on its own, how far, and in which cases it must raise the decision, set as for a post. With it, those who govern the organization put a ceiling on the autonomy of each agent, and nobody delegates more than they received. It is not the permissions, which say what an agent may touch, nor the business rules, which always do the same thing. The term is from *AgencyDomains*. *(Chapter 6.)*
+**remit** — What an entia may decide on its own, how far, and in which cases it must raise the decision, set as for a post. With it, those who govern the organization put a ceiling on the autonomy of each entia, and nobody delegates more than they received. It is not the permissions, which say what it may touch, nor the business rules, which always do the same thing. The term is from *AgencyDomains*. *(Chapter 6.)*
 
-**AI entity** — An agent with an identity of its own and a history that set it apart from any other, and that is the same tomorrow as today. An entity can be assigned a responsibility, and answers for it to whoever assigned it; a piece without an identity of its own is assigned none, and whoever uses it answers for it. Short form: entity. The term does not claim that it thinks, feels or is a person. It is from *The Real-Time Organization*, which develops it in its chapter 9. *(Chapter 6.)*
+**entia** (pl. *entias*) — Short form of *AI entity*, a loan from Spanish, where it shortens *entidad de IA*; it is pronounced EN-tee-uh and written in lowercase. An AI agent with an identity of its own and with a history: it has a name and a record of its life that can be checked, it remembers, it learns, and what it does has a consequence for it. That is why it can be assigned a responsibility. An agent on its own, with neither identity nor memory, is a tool: whoever uses it answers for it. Its adjective is *entic*. The word does not claim that it thinks, feels or is a person. The term is from *The Real-Time Organization*, which develops it in its chapter 9. *(Chapter 6.)*
+
+**AI entity** — The full form of **entia**. *(Chapter 6.)*
+
+**Cognitive Resources** — The area that answers for the capabilities of everyone who works in the organization, people and entias. It has two sides, Human Resources and Entic Resources. It gathers and presents the evidence on which decisions pass to an entia, and it does not decide what belongs to someone else. While the area does not exist, Entic Resources does the evaluating. The term is from *The Real-Time Organization*, which develops it in its chapter 9. *(Chapter 6.)*
 
 **measurement (layer)** — The fourth control layer: every agent is tested against known cases before operating and keeps being measured while it operates. Trust in an agent is not declared: it is measured. *(Chapter 6.)*
 

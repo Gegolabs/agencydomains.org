@@ -52,9 +52,9 @@ Con esa encuesta a la vista, el marco del capítulo 6 se puede llenar capa por c
 
 **La verdad.** El sistema de la verdad sostiene el consumo tasado, los saldos, los cargos, las facturas y los pagos; los contratos de abonado, las órdenes y el parque vendido; los registros de uso, los reclamos y sus plazos, la portabilidad y los consentimientos que exige el regulador. Una suite licenciada y operada por el operador cumple esta capa con su núcleo de registros; una arrendada la cumple a medias, porque el núcleo lo opera el proveedor. Una construcción la cumple con una tecnología que permita auditar sus registros, la haga un proveedor o los agentes del operador, y en los dos casos hace falta quien atestigüe.
 
-**La identidad y la autoridad.** Cada agente que toca una orden, un reclamo o un ajuste tiene identidad y permisos propios, y cada acto tiene un área que responde. El 23 % de los operadores encuestados ya tuvo en el último año un incidente de lo que la industria llama «agencia excesiva»: un agente que hizo más de lo que debía.[^trust19]
+**La identidad y la autoridad.** Cada entia que toca una orden, un reclamo o un ajuste tiene identidad y permisos propios, y cada acto tiene un área que responde. El 23 % de los operadores encuestados ya tuvo en el último año un incidente de lo que la industria llama «agencia excesiva»: un agente que hizo más de lo que debía.[^trust19]
 
-**El movimiento.** Los agentes trabajan en la atención, en las excepciones de las órdenes y en la conciliación, con autonomía concedida por grados. La autonomía plena es rara: en la facturación y el aseguramiento del ingreso, solo el 4 % de los encuestados declara operaciones totalmente autónomas.[^trust12]
+**El movimiento.** Los agentes trabajan en la atención, en las excepciones de las órdenes y en la conciliación: ejecutan desde el primer día, y las decisiones les pasan una por una. La autonomía plena es rara: en la facturación y el aseguramiento del ingreso, solo el 4 % de los encuestados declara operaciones totalmente autónomas.[^trust12]
 
 **La medición.** Solo uno de cada cuatro encuestados dice verificar sus controles de forma continua y automatizada.[^trust37]
 

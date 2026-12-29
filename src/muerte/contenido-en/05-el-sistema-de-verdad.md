@@ -12,7 +12,7 @@ Six properties.
 
 **Nothing is deleted; it is corrected.** Every correction is a new record that leaves the previous one in view. It is the oldest rule in accounting, the one that requires correcting an entry with another entry, and it is the first to be lost when a system is built quickly on a database that allows overwriting.
 
-**The origin is traceable.** Every record says who made it, when and with what evidence. If the one recording is an agent, it says which agent it was and on whose behalf it acted.
+**The origin is traceable.** Every record says who made it, when and with what evidence. If the one recording is an entia, it says which one it was and on whose behalf it acted.
 
 **It is verifiable by a third party.** An auditor can take any figure back to its origin without asking permission or explanations from whoever recorded it.
 
@@ -34,7 +34,7 @@ A task board, a meeting agenda or the draft of a presentation do not need it. Th
 
 They read from it and write to it only through its contract. An agent can propose a charge, record a payment or correct a piece of data, but it cannot delete, nor record without leaving its origin, nor declare as verified what it only inferred.
 
-The contract does not take work away from them; it fixes the way they do it. An agent that reconciles an account does not touch the balance: it records the difference it found, with its evidence, and proposes the adjustment, which enters as a new entry under its authorship. An agent that reads an invoice it had never seen records what it extracted as inferred, and so it stays until someone, a person or an independent process, verifies it against the source. A Botlet that records a payment received writes with the identity of the agent that crystallized it and on behalf of whoever that agent acts for. None of this requires the agent to be trustworthy on its own: it requires the record to be so even if the agent fails.
+The contract does not take work away from them; it fixes the way they do it. An agent that reconciles an account does not touch the balance: it records the difference it found, with its evidence, and proposes the adjustment, which enters as a new entry under its authorship. An agent that reads an invoice it had never seen records what it extracted as inferred, and so it stays until someone, a person or an independent process, verifies it against the source. A Botlet that records a payment received writes with the identity of the entia that crystallized it and on behalf of whoever that entia acts for. None of this requires the agent to be trustworthy on its own: it requires the record to be so even if the agent fails.
 
 That is what makes the system of truth compatible with the agentive reading of chapter 3, in which agents learn, make mistakes and get replaced. Agents can change every day; the truth does not change without leaving a trace.
 
@@ -62,7 +62,7 @@ The pieces existed separately. Double-entry bookkeeping is a system of truth wit
 
 What is new is the need. As long as software was bought, peace of mind came with it. When software is the agent and every organization has its own, it has to be asked for separately, and what is asked for is a system of truth with its contract and its two guarantors. Without it, software being the agent stays with those who dare to believe a system its agents change every day. With it, any organization can adopt it, because it can show a third party that what is recorded is true.
 
-I have a close example that the pattern works outside finance, and I declare that it is from my own house. Soveria, the platform where the agents I write with work, records what those agents learn and decide under these rules: every fact declares whether it was measured, whether someone reported it or whether it is a conjecture, and in that case what would refute it; every decision keeps what was discarded and how it is reversed; nothing is deleted, it is amended. It applies several properties of the contract, but it does not yet have an independent second guarantor, so I do not call it a system of truth. The reader cannot verify it from here, and so I do not present it as proof, but as the place where I learned that the contract is practicable.
+I have a close example that the pattern works outside finance, and I declare that it is from my own house. Soveria, the platform where the entias I write with work, records what they learn and decide under these rules: every fact declares whether it was measured, whether someone reported it or whether it is a conjecture, and in that case what would refute it; every decision keeps what was discarded and how it is reversed; nothing is deleted, it is amended. It applies several properties of the contract, but it does not yet have an independent second guarantor, so I do not call it a system of truth. The reader cannot verify it from here, and so I do not present it as proof, but as the place where I learned that the contract is practicable.
 
 With the system of truth, the question of chapter 4 is answered: who vouches for it. But the board that asked it has others, and not all of them are about the truth of the records. They are about who acts, how far it decides on its own, how one knows it does it well and whether course can be changed. The next chapter orders them, and puts the system of truth in its place among them.
 

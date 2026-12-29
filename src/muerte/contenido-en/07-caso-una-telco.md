@@ -52,9 +52,9 @@ With that survey in view, the framework of chapter 6 can be filled in layer by l
 
 **Truth.** The system of truth holds the rated usage, the balances, the charges, the invoices and the payments; the subscriber contracts, the orders and the installed base sold; the usage records, the complaints and their deadlines, the number portability and the consents the regulator requires. A suite licensed and operated by the operator meets this layer with its core of records; a rented one meets it halfway, because the core is operated by the vendor. A construction meets it with a technology that lets its records be audited, whether made by a vendor or by the operator's agents, and in both cases someone to attest is needed.
 
-**Identity and authority.** Every agent that touches an order, a complaint or an adjustment has an identity and permissions of its own, and every act has an area that answers. 23% of the operators surveyed already had, in the last year, an incident of what the industry calls "excessive agency": an agent that did more than it should have.[^trust19]
+**Identity and authority.** Every entia that touches an order, a complaint or an adjustment has an identity and permissions of its own, and every act has an area that answers. 23% of the operators surveyed already had, in the last year, an incident of what the industry calls "excessive agency": an agent that did more than it should have.[^trust19]
 
-**Movement.** The agents work in customer care, in order exceptions and in reconciliation, with autonomy granted by degrees. Full autonomy is rare: in billing and revenue assurance, only 4% of respondents report fully autonomous operations.[^trust12]
+**Movement.** The agents work in customer care, in order exceptions and in reconciliation: they execute from the first day, and decisions pass to them one by one. Full autonomy is rare: in billing and revenue assurance, only 4% of respondents report fully autonomous operations.[^trust12]
 
 **Measurement.** Only one in four respondents says they verify their controls continuously and automatically.[^trust37]
 
