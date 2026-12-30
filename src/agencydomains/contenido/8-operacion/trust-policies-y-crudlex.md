@@ -242,7 +242,7 @@ Tres disparadores típicos activan el flujo de aprobación humana. El primero es
 
 ### Flujo canónico
 
-Cuando un disparador activa la necesidad de aprobación, el flujo canónico es el siguiente. El agente decide ejecutar acción. La política evalúa si requiere aprobación. Si no requiere, el agente ejecuta y registra. Si requiere, el sistema crea solicitud de aprobación, notifica al aprobador o aprobadores configurados, espera respuesta con timeout. Si la respuesta es aprobación, ejecuta. Si la respuesta es rechazo o vence el timeout, aborta. En cualquier caso, registra en el append-only log toda la cadena. Las atribuciones del agente fijan quién aprueba: quien se las delegó o quien esa persona designe. Si el aprobador es un agente, aprueba dentro de sus propias atribuciones o eleva a su vez, por el mismo protocolo y con su identidad; la aprobación que la política declara humana la da siempre una persona.
+Cuando un disparador activa la necesidad de aprobación, el flujo canónico es el siguiente. El agente se dispone a ejecutar una acción. La política evalúa si requiere aprobación. Si no requiere, el agente ejecuta y registra. Si requiere, el sistema crea solicitud de aprobación, notifica al aprobador o aprobadores configurados, espera respuesta con timeout. Si la respuesta es aprobación, ejecuta. Si la respuesta es rechazo o vence el timeout, aborta. En cualquier caso, registra en el append-only log toda la cadena. Las atribuciones del agente fijan quién aprueba: quien se las delegó o quien este designe. Si el aprobador es un agente, aprueba dentro de sus propias atribuciones o eleva a su vez, por el mismo protocolo y con su identidad; la aprobación que la política declara humana la da siempre una persona.
 
 ### Reglas de la aprobación
 

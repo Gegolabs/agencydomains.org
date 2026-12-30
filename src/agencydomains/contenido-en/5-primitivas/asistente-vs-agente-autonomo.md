@@ -1,11 +1,11 @@
 ## Assistant vs Autonomous Agent
 
 <!-- FIG:g32-asistente-vs-agente -->
-![Assistant vs. Autonomous Agent · distinct roles](figuras/g32-asistente-vs-agente.png)
+![Assistant vs. Autonomous Agent · distinct modes](figuras/g32-asistente-vs-agente.png)
 
 The industry talks about "AI agents" as if they were a single thing. They are not. Beneath that generic term coexist two distinct operating modes, with distinct purposes, distinct economic models, distinct governance models. Conflating the two is probably the most recurrent source of agentive projects that fail in the move from pilot to production.
 
-The two modes are the **Assistant** and the **Autonomous Agent**. This section develops the distinction with the detail it deserves, because the practical consequences of maintaining it — or of ignoring it — are enormous.
+The two modes of an **entia** —an AI entity, the inhabitant agent of an AgencyDomain (§8)— are the **Assistant** and the **Autonomous Agent**. This section develops the distinction with the detail it deserves, because the practical consequences of maintaining it — or of ignoring it — are enormous.
 
 ### The distinction
 
@@ -17,11 +17,11 @@ The **Autonomous Agent** lives in Layer 3 (Autonomy). It is **proactive**: it ac
 
 The canonical phrase captures the operational difference well. The Assistant is a shift worker: it shows up when called, it responds, it leaves. The Autonomous Agent is a permanent worker: it lives in the system, it monitors continuously, it executes when warranted, it escalates when necessary.
 
-The distinction is **not hierarchical**. An Autonomous Agent is not an upgraded Assistant. They are **distinct roles** with distinct purposes. A mature agentive system contains **both modes** and composes them. The organization that operates only Assistants falls short because its agents cannot operate in the background; the organization that operates only Autonomous Agents falls short because it cannot handle conversational human requests. Serious systems need both.
+The distinction is **not hierarchical**. An Autonomous Agent is not an upgraded Assistant. They are **distinct modes** with distinct purposes. A mature agentive system contains **both modes** and composes them. The organization that operates only Assistants falls short because its agents cannot operate in the background; the organization that operates only Autonomous Agents falls short because it cannot handle conversational human requests. Serious systems need both.
 
-The umbrella term **Agent** covers a third member beyond these two modes: the **Agentlet** — the packaged agent of bounded charter, living as a catalog unit in Layer 3 alongside the Botlet. It is not a third mode on the same axis — the modes describe how the full agent operates; the Agentlet is a piece the full agent engenders and maintains. Its formalization, and the border that separates it from the Autonomous Agent, live in §7 of this chapter.
+The umbrella term **Agent** covers a third member beyond these two modes: the **Agentlet** — the packaged agent of bounded charter, living as a catalog unit in Layer 3 alongside the Botlet. It is not a third mode on the same axis — the modes describe how the entia operates; the Agentlet is a piece the entia engenders and maintains. Its formalization, and the border that separates it from the Autonomous Agent, live in §7 of this chapter.
 
-Neither mode is the **wingman** — a person's agent; *The Real-Time Organization* gives it that name —. The wingman is a role, not a mode nor a primitive: it is an inhabitant agent that acts on behalf of a person, with a remit she delegates to it and that never exceeds her own (§8). It operates in both modes: as an Assistant when she talks to it, as an Autonomous Agent when it works without her watching. Nor is it the Botler, which is the runtime without agency where its Botlets run.
+Neither mode is the **wingman** — a person's entia; *The Real-Time Organization* gives it that name —. The wingman is a role, not a mode nor a primitive: it is an entia that works with a person and executes from the first day what she decides, with permissions and a remit that never exceed her own (§8). The two form the **pair**. The wingman operates in both modes: as an Assistant when she talks to it, as an Autonomous Agent when it works without her watching. In either one it acts with an identity, permissions, and a record of its own (§8). Nor is it the Botler, which is the runtime without agency where its Botlets run.
 
 ### Why does the distinction matter?
 

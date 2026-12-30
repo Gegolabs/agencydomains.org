@@ -12,7 +12,7 @@ A name reserved for the **relation** between agents that live in distinct Agency
 
 ### AgencyDomain
 
-Computational scope with its own identity where autonomous agents and Botlets dwell in execution, where the Capabilities that give them their know-how are hosted and run, and where the resources that sustain them live. It constitutes the minimal unit of deployment of a productive agentive system.
+Computational scope with its own identity where entias dwell, where their Botlets and Agentlets run, where the Capabilities that give them their know-how are hosted and run, and where the resources that sustain them live. It constitutes the minimal unit of deployment of a productive agentive system.
 
 Words carry corporeality. **Space** and **WorkSpace** (work space: Google Workspace, Microsoft 365, Notion) carry human corporeality. The agent has no body: it has jurisdiction. Where the human has a Space (WorkSpace), the agent has a **Domain (AgencyDomain)** — the computational scope where it exercises agency. The Latin word that names exactly that is Domain (`dominium`: scope of belonging and sovereignty).
 
@@ -24,13 +24,13 @@ Three possible regimes: **private**, **public**, **hybrid**.
 
 ### Agent
 
-Whoever decides and acts on its own initiative within the remit delegated to it. It runs on an AI model and is an inhabitant of the AgencyDomain: it has an identity of its own, persistent state, and a history, which set it apart from any other. With them it receives a remit and carries a responsibility, and the series calls it an **AI entity**. It operates in two modes, and the umbrella term also covers a catalog piece:
+What runs on an AI model and acts. The word covers three things, and the difference between them is a deep one: the entia, the Agentlet, and the loose agent. Where this book says "agent" and nothing more, and asks memory, a remit, or responsibility of it, it speaks of an entia.
 
-- **Assistant** — the agent's reactive mode (Layer 2).
-- **Autonomous Agent** — the agent's proactive mode, with persistent life (Layer 3).
-- **Agentlet** — packaged agent of bounded charter (Layer 3); a catalog piece, not an inhabitant. It receives no remit: the agent that spawned or adopted it answers for it.
+- **Entia** — the AI entity that inhabits the AgencyDomain, with an identity of its own, persistent state, and a history. It receives a remit and carries a responsibility. It operates in two modes: **Assistant**, reactive (Layer 2), and **Autonomous Agent**, proactive (Layer 3).
+- **Agentlet** — a catalog piece of bounded charter (Layer 3), not an inhabitant. It receives no remit: the entia that spawned or adopted it answers for it.
+- **Loose agent** — without identity or memory in the organization. It is a tool, and whoever uses it answers for it.
 
-*See: Chapter 5 §5 (the two modes), §7 (the Agentlet), and §8 (Remit); entry **AI entity**.*
+*See: Chapter 5 §5 (the two modes), §7 (the Agentlet), and §8 (Remit); entry **Entia**.*
 
 ### Agent First
 
@@ -66,9 +66,9 @@ The defining distinction between Agentic and Agentive: *does the human open appl
 
 ### Wingman
 
-A person's agent: it works with her, receives the tasks she delegates to it, and acts on her behalf with a remit that never exceeds her own. It is a role, not a mode nor a primitive: it operates as an Assistant when she talks to it and as an Autonomous Agent when it works without her watching. It is not the **Botler**, which is the runtime without agency where its Botlets run, nor the **Assistant**, which is a mode. In Spanish, *alero* (or *alera*). The term is defined by *The Real-Time Organization*.
+A person's entia: it works with her and executes from the first day what she decides, with permissions and a remit that never exceed her own. With her it forms the **pair**. It is a role, not a mode nor a primitive: it operates as an Assistant when she talks to it and as an Autonomous Agent when it works without her watching. It is not the **Botler**, which is the runtime without agency where its Botlets run, nor the **Assistant**, which is a mode. In Spanish, *alero* (or *alera*). The term is defined by *The Real-Time Organization*.
 
-*See: Chapter 5 §5 and §8; entries **Assistant**, **Autonomous Agent**, **Remit**.*
+*See: Chapter 5 §5 and §8; entries **Agent**, **Assistant**, **Remit**, **Pair**, **Entia**.*
 
 ### Append-only log
 
@@ -99,7 +99,7 @@ Technical design that materializes the Agentive World. A four-layer specificatio
 
 ### Assistant
 
-Mode of the agent: reactive, responds when asked, without Botlets of its own, without persistent life. Lives in Layer 2 (Cognition). Distinct from the Autonomous Agent.
+Mode of the agent: reactive, responds when asked, without Botlets of its own, without persistent life. Lives in Layer 2 (Cognition). What does not persist is the conversation: the entia that operates in this mode keeps its identity, its state, and its history. Distinct from the Autonomous Agent.
 
 *See: Chapter 5 §5.*
 
@@ -111,9 +111,9 @@ One of the **agent's three times** (Ch. 4). The time in which the agent interact
 
 ### Remit
 
-**Ninth canonical primitive.** What an agent may decide by delegation: what it decides on its own, how far, in which cases it raises the decision, and to whom. It is set as for a post. It has an origin (whoever delegated it, person or agent), forms a chain up to whoever governs the organization — who sets its ceiling in the root policies —, is monotonic (nobody delegates more than they received: the effective remit is the intersection with that of each previous link), is revocable (whoever delegated limits or withdraws it without redeploy, reaching the whole branch), and names the person who answers before third parties. Only an **AI entity** receives one: an inhabitant agent with an identity of its own, persistent state, and a history. Each link answers to whoever delegated to it, and delegating does not discharge whoever delegates. It is not a category of policies nor a level of CRUDLEX: it is the act of delegation from which those pieces take their origin. **The Agent has an agenda and a remit; the Agentlet has a charter.**
+**Ninth canonical primitive.** What an entia may decide by delegation: what it decides on its own, how far, in which cases it raises the decision, and to whom. It is set as for a post. It has an origin (whoever delegated it, person or entia), forms a chain up to whoever governs the organization — who sets its ceiling in the root policies —, is monotonic (nobody delegates more than they received: the effective remit is the intersection with that of each previous link), is revocable (whoever delegated limits or withdraws it without redeploy, reaching the whole branch), and names the person who answers before third parties. Only an **entia** receives one: an inhabitant agent with an identity of its own, persistent state, and a history. Each link answers to whoever delegated to it, and delegating does not discharge whoever delegates. It is not a category of policies nor a level of CRUDLEX: it is the act of delegation from which those pieces take their origin. **The Agent has an agenda and a remit; the Agentlet has a charter.**
 
-*See: Chapter 5 §8; Chapter 8; entries **Delegation chain**, **AI entity**, **CRUDLEX**, **Human approval**, **Agentlet**.*
+*See: Chapter 5 §8; Chapter 8; entries **Delegation chain**, **Entia**, **CRUDLEX**, **Human approval**, **Agentlet**.*
 
 ### Audit
 
@@ -223,7 +223,7 @@ Configurable Layer 2 pattern by which the client substitutes the AgencyDomain's 
 
 ### Delegation chain
 
-The succession of acts of delegation from which an agent's remit comes: from whoever governs the organization to an agent, and from that agent to others. Each link declares who delegates, to whom, what scope, for how long, to whom whatever exceeds it is raised, and which person answers before third parties; the append-only log and the AI registry keep it whole. Above an agent is whoever delegated to it; at the origin of every chain is whoever governs the organization: today, people.
+The succession of acts of delegation from which an entia's remit comes: from whoever governs the organization to an entia, and from that entia to others. Each link declares who delegates, to whom, what scope, for how long, to whom whatever exceeds it is raised, and which person answers before third parties; the append-only log and the AI registry keep it whole. Above an agent is whoever delegated to it; at the origin of every chain is whoever governs the organization: today, people.
 
 *See: Chapter 5 §8; entry **Remit**.*
 
@@ -409,6 +409,12 @@ Emergent institutional concept: a Domain obtained by an agent in a public Agency
 
 *See: Epilogue, section "Frontier 4 — the institutional horizon."*
 
+### Pair
+
+A person and her wingman. From the first day she decides and it executes; over the months it brings the recommendation and she chooses. She is the one who judges it, because she works with it. In Spanish, *dupla*. The term is defined by *AURA* ("The Mountain").
+
+*See: entries **Wingman**, **Shadow**, **Wingworking**.*
+
 ## E
 
 ### Edge computing
@@ -417,11 +423,19 @@ Distribution of Layer 3 (Autonomy) to devices near the physical process, to avoi
 
 *See: Chapter 6 §3.*
 
+### Entia
+
+(plural *entias*) Short form of *AI entity*; a loan from Spanish, pronounced *EN-tee-uh* and written in lowercase. An AI agent with an identity of its own and a history: it has a name and a record of its life that can be verified, it remembers, it learns, and what it does has consequences for it: its remit is reduced, it is reassigned, or it is retired. That is why it can be assigned a responsibility. A loose agent, without identity or memory, is a tool: whoever uses it answers for it. The word does not claim that it thinks, feels, or is a person.
+
+In this book it is the inhabitant agent of an AgencyDomain, with an identity of its own, persistent state, and a history, and the only one that receives a remit. A Botlet or an Agentlet is not one: the entia that spawned or adopted it answers for it. Nor is the Botler, which has no agency. The two kinds together are named "people and entias". *Entic* is the adjective of *entia* ("the human and the entic"). It is not a clipping of *agentic* nor a synonym of *agentive*. In Spanish, *entia* (adjective *éntico*; full form, *entidad de IA*). The term is defined by *The Real-Time Organization* (chapter 9).
+
+*See: Chapter 5 §1 and §8; entries **Agent**, **Remit**, **Cognitive Resources**.*
+
 ### AI entity
 
-An agent with an identity of its own and a history (the record of its life, its memory) that set it apart from any other and make it the same tomorrow as today. Short form: **entity**. In this book it is the inhabitant agent of an AgencyDomain, with an identity of its own, persistent state, and a history, and it is the only one that receives a remit. An entity can be assigned a responsibility because it is known who it is, what it was entrusted with, and what it did, and because what it did has consequences for it: its remit is reduced, it is reassigned, or it is retired. A Botlet or an Agentlet is not one: the agent that spawned or adopted it answers for it. Nor is the Botler, which has no agency. The word does not claim that it thinks, feels, or is a person, and it keeps "AI" because it runs on a model. In Spanish, *entidad de IA*. The term is defined by *The Real-Time Organization* (chapter 9).
+The full form of **entia**.
 
-*See: Chapter 5 §1 and §8; entries **Agent**, **Remit**, **Agentive resources**.*
+*See: entry **Entia**.*
 
 ### Link
 
@@ -451,7 +465,7 @@ Two canonical uses: (1) cognition invokes it directly during conversation to com
 
 ### Manifestation families
 
-The four specializations of the genus **manifestation**, distinguished by the **direction of the effect**: **information** (from the Let to the human: it represents), **capture** (from the world to the Let: it records), **action** (from the Let to a system: it changes, and the Let closes the loop), **decision** (it resolves). They are primitives of direction, not of domain: an interactive Let composes information and capture without being a new family ("communication" was evaluated and discarded for that reason). There are no Botler subtypes by family.
+The four specializations of the genus **manifestation**, distinguished by the **direction of the effect**: **information** (from the Let to the human: it represents), **capture** (from the world to the Let: it records), **action** (from the Let to a system: it changes, and the Let closes the loop), **decision** (it resolves, under the remit of the entia that spawned the Let). They are primitives of direction, not of domain: an interactive Let composes information and capture without being a new family ("communication" was evaluated and discarded for that reason). There are no Botler subtypes by family.
 
 *See: Chapter 5 §2, "Manifestation and temporality of the Botlet".*
 
@@ -754,11 +768,17 @@ AgencyDomain regime where the space is publicly accessible. Agents, Botlets, and
 
 Technique where a cognition model consults a base of documents before responding, to cite sources and reduce hallucinations.
 
-### Agentive resources
+### Cognitive Resources
 
-The function that answers for the cognitive capabilities of an organization's AI entities, as human resources answers for those of people: entry, selection, post, formation, evaluation, change, and retirement. It is not IT, which makes sure the entity runs and does not say whether it is fit for its post. The manager goes on answering for the result of their area. It is born as a role within a project and becomes permanent. "Resources" names the function, not the entity. In Spanish, *recursos agentivos*. The term is defined by *The Real-Time Organization* (chapter 9).
+The area that answers for the capabilities of everyone who works in the organization, people and entias: for where each step of the cycle —perceiving, interpreting, deciding, acting, and learning— lives, in each piece of work, and for whoever receives it being able to exercise it. It has two sides, Human Resources and **Entic Resources**, and it is the body that evaluates in the shadow: it gathers the evidence and presents it, and whoever holds the authority being delegated decides. As long as the area does not exist, Entic Resources evaluates. It is not IT, which makes sure the entia runs and does not say whether it knows how to do its work. The manager goes on answering for the result of their area. "Resources" names the function, not those the function attends to. In Spanish, *Recursos Cognitivos*. The term is defined by *The Real-Time Organization* (chapter 9).
 
-*See: entries **AI entity**, **Remit**.*
+*See: Chapter 5 §8; entries **Entia**, **Entic Resources**, **Shadow**.*
+
+### Entic Resources
+
+The side of Cognitive Resources that attends to entias: their entry, selection, post, formation, evaluation, change, and retirement. It is born within the first project and works in parallel with Human Resources, which keeps its name and what is its own. In Spanish, *Recursos Énticos*. The term is defined by *The Real-Time Organization* (chapter 9).
+
+*See: entries **Entia**, **Cognitive Resources**.*
 
 ### Regime
 
@@ -790,7 +810,7 @@ Link 6 of the value chain: the operating environment where agents live and opera
 
 ### Quantum Leap
 
-Threshold enabled by the collapse of the cost of the analytical question: when asking the data stops being expensive, slow, or mediated by a human, the organization crosses from an **online organization** (data current to the day but dependent on humans to look, interpret, and decide) to a **real-time organization** (it detects, interprets, decides, and acts continuously and autonomously). It is not an incremental improvement of BI but a change of operating regime — the online-organization → real-time-organization frontier.
+Threshold enabled by the collapse of the cost of the analytical question: when asking the data stops being expensive, slow, or mediated by a human, the organization can cross from an **online organization** (data current to the day but dependent on humans to look, interpret, and decide) to a **real-time organization** (it detects, interprets, decides, and acts continuously and autonomously): the Leap enables it. Its entias deciding comes later, decision by decision. It is not an incremental improvement of BI but a change of operating regime — the online-organization → real-time-organization frontier.
 
 *See: Chapter 2, section "From the classic cycle to the continuous intelligence cycle"; entries **Online organization**, **Real-time organization**.*
 
@@ -818,6 +838,12 @@ The human expert whose knowledge is transferred to the agent in the Capability c
 
 *See: Chapter 5 §3; entries **Capability**, **Wingtraining**, **feature**.*
 
+### Shadow
+
+The way of delegating work that passes whole from people to entias. People go on doing it as always; the entias do it in parallel and without effect. Cognitive Resources compares the two results and presents the evidence; whoever holds the authority being delegated decides the handover, and that day the work passes whole. In Spanish, *sombra*. The term is defined by *AURA* ("The Mountain").
+
+*See: Chapter 5 §8; entries **Remit**, **Pair**, **Cognitive Resources**.*
+
 ### Space
 
 Physical human habitat. The word carries corporeality: office, desk, home, city. In this specification, **Space is reserved for humans**. The agent's computational scope is never named Space — it is named Domain (AgencyDomain).
@@ -842,7 +868,7 @@ Replacement of sensitive data with tokens before they reach the cognition model.
 
 Instrument that an agent can invoke to touch external systems. Link 9 of the value chain. The contemporary canonical protocol is MCP.
 
-It is NOT a Capability. The Capability is knowledge; the tool is action. The Capability **decides** which tool to invoke.
+It is NOT a Capability. The Capability is knowledge; the tool is action. The entia, with its Capability, **decides** which tool to invoke.
 
 *See: Chapter 6 §1, Chapter 5 §3.*
 
@@ -924,7 +950,9 @@ Canonical development scheme of a Capability in five steps: **workshop with the 
 
 ### Wingworking
 
-Collaborative practice between human and AI, a generalization of *wingcoding* (programming with an AI copilot) to any discipline of professional work. It is the methodological frame under which this book was produced — human author and AI agent working in parallel, with an explicit division of roles and a common quality contract. The methodology lives outside the architectural scope of the book; it appears declared in the Colophon as an attribution of the production process.
+The way of working of a person and her **wingman**, an entia: the person decides and the wingman executes, from the first day. The name comes from formation flying. It is also the practice with which this book was written (Colophon). It is defined by *AURA*.
+
+*See: entries **Wingman**, **Pair**.*
 
 ### WorkSpace
 

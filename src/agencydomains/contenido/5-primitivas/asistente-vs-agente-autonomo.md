@@ -1,11 +1,11 @@
 ## Asistente vs Agente Autónomo
 
 <!-- FIG:g32-asistente-vs-agente -->
-![Asistente vs. Agente Autónomo · roles distintos](figuras/g32-asistente-vs-agente.png)
+![Asistente vs. Agente Autónomo · modos distintos](figuras/g32-asistente-vs-agente.png)
 
 La industria habla de "agentes de IA" como si fueran una sola cosa. No lo son. Bajo ese término genérico conviven dos modos operativos distintos, con propósitos distintos, modelos económicos distintos, modelos de gobernanza distintos. Confundir los dos es probablemente la fuente más recurrente de proyectos agentivos que fracasan al pasar de piloto a producción.
 
-Los dos modos son el **Asistente** y el **Agente Autónomo**. Esta sección desarrolla la distinción con el detalle que merece, porque las consecuencias prácticas de mantenerla — o de ignorarla — son enormes.
+Los dos modos de una **entia** —una entidad de IA, el agente habitante de un AgencyDomain (§8)— son el **Asistente** y el **Agente Autónomo**. Esta sección desarrolla la distinción con el detalle que merece, porque las consecuencias prácticas de mantenerla — o de ignorarla — son enormes.
 
 ### La distinción
 
@@ -17,11 +17,11 @@ El **Agente Autónomo** vive en Capa 3 (Autonomía). Es **proactivo**: actúa po
 
 La frase canónica resume bien la diferencia operativa. El Asistente es trabajador de turno: aparece cuando se le llama, responde, se va. El Agente Autónomo es trabajador permanente: vive en el sistema, monitorea continuamente, ejecuta cuando corresponde, escala cuando es necesario.
 
-La distinción **no es jerárquica**. Un Agente Autónomo no es un Asistente mejorado. Son **roles distintos** con propósitos distintos. Un sistema agentivo maduro contiene **ambos modos** y los compone. La organización que solo opera Asistentes se queda corta porque sus agentes no pueden operar en background; la organización que solo opera Agentes Autónomos se queda corta porque no puede atender solicitudes humanas conversacionales. Sistemas serios necesitan los dos.
+La distinción **no es jerárquica**. Un Agente Autónomo no es un Asistente mejorado. Son **modos distintos** con propósitos distintos. Un sistema agentivo maduro contiene **ambos modos** y los compone. La organización que solo opera Asistentes se queda corta porque sus agentes no pueden operar en background; la organización que solo opera Agentes Autónomos se queda corta porque no puede atender solicitudes humanas conversacionales. Sistemas serios necesitan los dos.
 
-El término paraguas **Agente** cubre un tercer miembro además de estos dos modos: el **Agentlet** — el agente empaquetado, de charter acotado, que vive como unidad de catálogo en la Capa 3 junto al Botlet. No es un tercer modo del mismo eje — los modos describen cómo opera el agente pleno; el Agentlet es una pieza que el agente pleno engendra y mantiene. Su formalización, y la frontera que lo separa del Agente Autónomo, viven en el §7 de este capítulo.
+El término paraguas **Agente** cubre un tercer miembro además de estos dos modos: el **Agentlet** — el agente empaquetado, de charter acotado, que vive como unidad de catálogo en la Capa 3 junto al Botlet. No es un tercer modo del mismo eje — los modos describen cómo opera la entia; el Agentlet es una pieza que la entia engendra y mantiene. Su formalización, y la frontera que lo separa del Agente Autónomo, viven en el §7 de este capítulo.
 
-Ninguno de los dos modos es el **alero** — el agente de una persona, o su alera; *La Organización en Tiempo Real* le da ese nombre, y en inglés es su *wingman* —. El alero es un rol, no un modo ni una primitiva: es un agente habitante que actúa en nombre de una persona, con atribuciones que ella le delega y que nunca exceden las suyas (§8). Opera en los dos modos: como Asistente cuando ella le habla, como Agente Autónomo cuando trabaja sin que lo mire. Tampoco es el Botler, que es el runtime sin agencia donde corren sus Botlets.
+Ninguno de los dos modos es el **alero** — la entia de una persona, o su alera; *La Organización en Tiempo Real* le da ese nombre, y en inglés es su *wingman* —. El alero es un rol, no un modo ni una primitiva: es una entia que trabaja con una persona y ejecuta desde el primer día lo que ella decide, con permisos y atribuciones que nunca exceden los suyos (§8). Los dos forman la **dupla**. El alero opera en los dos modos: como Asistente cuando ella le habla, como Agente Autónomo cuando trabaja sin que lo mire. En cualquiera de los dos actúa con identidad, permisos y registro propios (§8). Tampoco es el Botler, que es el runtime sin agencia donde corren sus Botlets.
 
 ### ¿Por qué la distinción importa?
 

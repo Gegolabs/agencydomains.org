@@ -16,9 +16,9 @@ status: v2.0 — second edition; references stable since v1.0
 ## How to use this document
 
 - **It is canonical context**, not an executive summary. Every definition and property matters for reasoning within the framework.
-- **Series**: this is Book IV of the Agentive World Trilogy, in five parts: four books and a reference implementation — I *The Death of Software as We Know It* (the starting point) · II *The Real-Time Organization* (the destination) · III *AURA* (the route) · IV **AgencyDomains** (the vehicle) · A *Vergis*, the reference implementation (the keys; code). Each book has its own manifest. Shared terms (the Nadella Line, agentive, real-time organization, wingman, remit, Trust Infrastructure) keep the definition of their owning book, per the ownership map of the unified manifest.
+- **Series**: this is Book IV of the Agentive World Trilogy, in five parts: four books and a reference implementation — I *The Death of Software as We Know It* (the starting point) · II *The Real-Time Organization* (the destination) · III *AURA* (the route) · IV **AgencyDomains** (the vehicle) · A *Vergis*, the reference implementation (the keys; code). Each book has its own manifest. Shared terms (the Nadella Line, agentive, real-time organization, wingman, entia, pair, shadow, Cognitive Resources, remit, Trust Infrastructure) keep the definition of their owning book, per the ownership map of the unified manifest.
 - **A mirror of v2.0** — the current edition of the book. If this document contradicts the human book, the human book wins.
-- **Mandatory vocabulary**: terms in `code` and **bold** are canonical. Do not substitute synonyms.
+- **Mandatory vocabulary**: terms in `code` and **bold** are canonical. Do not substitute synonyms. From the series: **entia** (short form of *AI entity*; plural *entias*; adjective **entic**), **people and entias**, **Cognitive Resources** (Human Resources plus **Entic Resources**), **pair**, and **shadow**. *Entic* is the adjective of *entia* ("the human and the entic"). It is not a clipping of *agentic* nor a synonym of *agentive*.
 - **MUST/SHOULD conventions**: the spec uses those verbs in the RFC 2119 sense.
 - **v2.0 status**: the book is published in its second edition (December 2026), coordinated with that of the other three books of the series; the first was v1.0 (August 2026), with revisions up to v1.2.1 (October). Terms, structures, and numbering are stable since v1.0: any change is announced in the book's `CHANGELOG.md`.
 - **Changes v2.0 vs v1.2.1**: the canon gains the **ninth primitive, Remit** (§7): what an agent may decide by delegation, with its origin in whoever governs the organization, a chain between agents, monotonicity ("nobody delegates more than they received"), withdrawal, and who answers to whom (each link to whoever delegated to it; today, before third parties, the organization and through it people; delegating does not discharge whoever delegates); only an **AI entity** receives one, the inhabitant agent with an identity of its own, persistent state, and a history; above an agent is whoever delegated to it; the record keeps the chain. **Delegation between agents of the same AgencyDomain** is named. Series vocabulary: **online / real-time organization**, *The Real-Time Organization*, **wingman**, **AI entity**, **agentive resources**, **digital twin of the physical world**, the **Factory**, and the organization's **proprietary codex**. Invariant across ES/EN.
@@ -180,8 +180,8 @@ The **seventh separation** is the initial crack through which the Agentive World
 |---|---|---|
 | **UI** | Progressively emptied | Replaced by Layer 1 — Interaction (conversational modalities, GUI on-the-fly, persistent GUI as facade Botlet, signage); the traditional UI lasts longer in specialized tools with complex surfaces |
 | **API** | Persists and intensifies | Becomes a **Connector** within Layer 4 — Access (NOT in Capability) |
-| **BL · Procedural** | Contracts | Replaced by Botlets. Workflows with strict regulatory traceability last longer |
-| **BL · Agentic** | Expands until it dominates | **Operational seed of the Botlet**. The seventh separation widens until it consumes the layer |
+| **BL · Procedural** | Contracts | Replaced by entias that compose the use case from their Capabilities; what recurs crystallizes into Botlets. Workflows with strict regulatory traceability last longer |
+| **BL · Agentic** | Expands until it dominates | **Seed of the agent**. The seventh separation widens until it consumes the layer |
 | **SOR · Logic** | Preserved | Invariant logic within the AgencyDomain |
 | **SOR · Persistence** | Preserved | Storage layer of the AgencyDomain |
 | **External · Logic** | Preserved, repositioned | Federation patterns managed by Trust Infrastructure |
@@ -191,7 +191,7 @@ The **seventh separation** is the initial crack through which the Agentive World
 **Four general patterns of the crossing**:
 
 1. **Layer 3 is not replaced at one stroke** — it becomes the substrate of the AgencyDomains; what is preserved are its invariants, and when the piece that implements them today is replaced depends on each case.
-2. **Layer 2 transforms deeply** — Procedural contracts; Agentic dominates; both become Botlets that compose behavior from Capabilities.
+2. **Layer 2 transforms deeply** — Procedural contracts; Agentic dominates; both become entias that compose behavior from Capabilities, with Botlets for what recurs.
 3. **Layer 1 bifurcates asymmetrically** — UI dies; API thrives as a **Connector** (Layer 4).
 4. **Trust Infrastructure appears as a new cross-cutting concern** — what in BCA was implicit and scattered is elevated to an explicit cross-cutting layer.
 
@@ -379,7 +379,7 @@ The agent's brain. Interpretation, reasoning, planning, application of specializ
 4. **Botlet generation** — the cognition decides when to delegate repetitive tasks to Layer 3.
 5. **Reactive assistant** — agent operating in request-response mode.
 
-**`Capability` reserved for the cognitive know-how of Layer 2**: a **Capability** is **cognitive**, interpretive, decisional know-how. **It is NOT a plugin, NOT a prompt, NOT a system prompt, NOT a tool — it is knowledge.** The Capability decides which tool to invoke. Two analogous terms live in other layers and are named for what they are, without appending the term Capability:
+**`Capability` reserved for the cognitive know-how of Layer 2**: a **Capability** is **cognitive**, interpretive, decisional know-how. **It is NOT a plugin, NOT a prompt, NOT a system prompt, NOT a tool — it is knowledge.** The entia, with its Capability, decides which tool to invoke. Two analogous terms live in other layers and are named for what they are, without appending the term Capability:
 
 - **Connector** — knowing how **to access source systems** (a connection with execution power; NOT cognitive knowledge). **Layer 4 · Access.** In the legacy→agentive map, an **API** becomes a **Connector** (Layer 4), not a Capability.
 - **Template** — client-specific tailoring over a **canonical instrument** (report/dashboard) in a particular format or rule. **Layer 1 · Interaction**, alongside Facets and surface/view Botlets.
@@ -510,7 +510,7 @@ Agent First is a **governing rule**: any trade-off that violates it requires exp
 
 ### AgencyDomain
 
-A computational scope with its own identity where autonomous agents and Botlets in execution dwell, **where the Capabilities that give them their know-how are hosted and run**, and where the resources that sustain them live. **Minimal unit of deployment.** The Capability is a first-order inhabitant, not a support resource.
+A computational scope with its own identity where entias dwell, where their Botlets and Agentlets run, **where the Capabilities that give them their know-how are hosted and run**, and where the resources that sustain them live. **Minimal unit of deployment.** The Capability is a first-order piece, not a support resource.
 
 **Foundational premise — Space ≠ Domain**:
 - **Space** / **WorkSpace** (Google Workspace, M365, Notion) — human corporeality. Reserved for humans.
@@ -693,7 +693,7 @@ Required structural property: every conformant Botlet **MUST** be traceable alon
 
 #### Manifestation and temporality
 
-**Manifestation** — the actualization of the Botlet's latent disposition in the world, perceptible or not (potency → act). **It is NOT "appearance"**: a Botlet that fires a periodic ingestion manifests even if it leaves no visible artifact. It is the abstract genus; each family specializes it according to the **direction of the effect**: **information** (from the Let to the human) → leaves an **Information Product (`PI`)**; **capture** (from the world to the Let) → leaves a **record**; **action** (from the Let to a system) → an effect on the world; **decision** → per its practice. Membership test: *what was in the system before and after the Let?* The `PI` is **not a canon primitive** — it lives in the practice of information, one level more concrete.
+**Manifestation** — the actualization of the Botlet's latent disposition in the world, perceptible or not (potency → act). **It is NOT "appearance"**: a Botlet that fires a periodic ingestion manifests even if it leaves no visible artifact. It is the abstract genus; each family specializes it according to the **direction of the effect**: **information** (from the Let to the human) → leaves an **Information Product (`PI`)**; **capture** (from the world to the Let) → leaves a **record**; **action** (from the Let to a system) → an effect on the world; **decision** → it **resolves** within what its spec declares, under the remit of the entia that spawned the Let: the decision is the entia's; the manifestation, per its practice. Membership test: *what was in the system before and after the Let?* The `PI` is **not a canon primitive** — it lives in the practice of information, one level more concrete.
 
 **Temporality** — the regime of the manifestation. A declared attribute, two values:
 
@@ -715,7 +715,7 @@ Required structural property: every conformant Botlet **MUST** be traceable alon
 
 **Configuring the spec is operating**: for a platform Botlet the spec is the operational input. The agent evolves the spec **by operating** (verb `specialize`); **crystallization** into a versioned registry **follows, it does not precede**; provenance is given by the append-log. **Verbs of the operation API**: `specialize` · `invoke`/`schedule` (discrete) · `read`/`subscribe` (continuous) · `status`/`activate`/`deactivate`/`retire`.
 
-**One Botlet per `PI`** over a shared engine: each Information Product is its own Botlet/service — with its own `identity`, temporality, maturity, and fallback —, specialized from the shared engine (platform proto-Botlet). Not one Botlet with N configs; not N programs. It is `1 Process = 1 Botler + N Botlets` with the Botlets as specialized instances of the same proto-Botlet. **RISC** rationale: many simple, focused Botlets compose better than a monolith. The `subscribe` consumption is the bridge to the **agentive north** — today a human consumes it (`SSE` in the browser), tomorrow the Cognition.
+**One Botlet per `PI`** over a shared engine: each Information Product is its own Botlet/service — with its own `identity`, temporality, maturity, and fallback —, specialized from the shared engine (platform proto-Botlet). Not one Botlet with N configs; not N programs. It is `1 Process = 1 Botler + N Botlets` with the Botlets as specialized instances of the same proto-Botlet. **RISC** rationale: many simple, focused Botlets compose better than a monolith. The `subscribe` consumption is the bridge to the **agentive north** — today a person consumes it (`SSE` in the browser); when the decision that person makes passes to an entia, through the shadow, its Cognition consumes it.
 
 **The three Botlet tests** (identity, not convenience; an artifact is a Botlet only if it passes all three): **minion** — does it execute, or is it applied? what is applied is what a minion handles; the cases of a minion's life are its executions over time, not different assignments · **specialty** (`RISC` versus `CISC`) — one specialty per unit: N Botlets over a shared engine (platform proto-Botlet), not one Botlet that handles N things · **life** — does it have a life cycle to manage (active · down · degraded · retired; `status`/`activate`/`deactivate`/`retire`; maturity) or only a version? A `PI` passes all three → Botlet; Mira is the proto-Botlet (the engine); an assessment instrument passes none → catalog. The assessor of that case is **Daftar**, Vergis's second proto-Botlet, of the **capture** family.
 
@@ -763,7 +763,7 @@ Required structural property: every conformant Botlet **MUST** be traceable alon
 
 **Unit of specialized cognitive know-how**, modular and composable. Organized in a hierarchical tree. **Reserved in the strict sense to Layer 2 · Cognition.**
 
-**NOT a plugin. NOT a prompt. NOT a system prompt. NOT a tool. It is knowledge.** The Capability **decides which tool to invoke**. Analogous terms in other layers: **Connector** (knowing how to access source systems · Layer 4), **Template** (tailoring of a canonical instrument · Layer 1), **feature** (internal operation of a larger Capability). **Capability portability (MUST)**: it runs on any conformant AgencyDomain; it is real property of the client.
+**NOT a plugin. NOT a prompt. NOT a system prompt. NOT a tool. It is knowledge.** The entia, with its Capability, **decides which tool to invoke**. Analogous terms in other layers: **Connector** (knowing how to access source systems · Layer 4), **Template** (tailoring of a canonical instrument · Layer 1), **feature** (internal operation of a larger Capability). **Capability portability (MUST)**: it runs on any conformant AgencyDomain; it is real property of the client.
 
 **Four rules of the tree**: any node is a valid Capability · it is scalable (new branches without breaking existing ones) · it is heritable (inherits context and vocabulary from ancestors) · composable.
 
@@ -825,9 +825,9 @@ A critical distinction that cuts across Layer 2 and Layer 3. **It is not hierarc
 | Botlets | No own Botlets | Maintains and regenerates Botlets |
 | Life | Per session | Persistent in the background |
 
-**They are governed differently**: the Assistant operates under the human's immediate control (conversational validation, light governance); the Autonomous Agent operates without immediate supervision (systemic validation). **The Autonomous Agent exercises the five pillars of Trust Infrastructure (MUST)** — robust governance, not just access controls.
+**They are governed differently**: the Assistant operates under the human's immediate control (conversational validation, light governance); the Autonomous Agent operates without immediate supervision (systemic validation). **The Autonomous Agent exercises the five pillars of Trust Infrastructure (MUST)** — robust governance, not just access controls. In either mode the entia acts with an identity, permissions, and a record of its own (§7 · Remit).
 
-The **Agent** umbrella covers a third member beyond these two modes: the **Agentlet** (packaged agent of bounded charter; a catalog piece, not an inhabitant — see its section above). The modes describe how the full agent operates; the Agentlet is a piece the full agent engenders and maintains.
+The **Agent** umbrella covers a third member beyond these two modes: the **Agentlet** (packaged agent of bounded charter; a catalog piece, not an inhabitant — see its section above). The modes describe how the entia operates; the Agentlet is a piece the entia engenders and maintains.
 
 ### Facet · sixth canonical primitive
 
@@ -899,19 +899,19 @@ Atomic reusable component of **Layer 1 (Interaction)**: drawing board, catalog-p
 
 ### Remit · ninth canonical primitive
 
-**What an agent may decide by delegation**: what it decides on its own, how far, in which cases it raises the decision, and to whom. It is set as for a post; it does not foresee every case: it gives the margin within which the agent's judgment is trusted.
+**What an entia may decide by delegation**: what it decides on its own, how far, in which cases it raises the decision, and to whom. It is set as for a post; it does not foresee every case: it gives the margin within which the entia's judgment is trusted.
 
 > *Authority is delegated, not transferred.*
 
-**Premise · AI entity**: only an inhabitant agent with an identity of its own, persistent state, and a history receives a remit, and only such an agent carries a responsibility; the series calls it an **AI entity** (short form: **entity**). It can be assigned a responsibility because it is known who it is, what it was entrusted with, and what it did, and because what it did has consequences for it: its remit is reduced, it is reassigned, or it is retired, and that stays in its history. A catalog piece (Botlet, Agentlet) is assigned none: the agent that spawned or adopted it answers for it. Development: chapter 9 of *The Real-Time Organization*.
+**Premise · entia**: only an inhabitant agent with an identity of its own, persistent state, and a history receives a remit, and only such an agent carries a responsibility; the series calls it an **AI entity** (short form: **entia**). It has a name and a record of its life that can be verified, it remembers, and it learns. It can be assigned a responsibility because it is known who it is, what it was entrusted with, and what it did, and because what it did has consequences for it: its remit is reduced, it is reassigned, or it is retired, and that stays in its history. A loose agent, without identity or memory, is assigned none: it is a tool, and whoever uses it answers for it. Nor is a catalog piece (Botlet, Agentlet): the entia that spawned or adopted it answers for it. Development: chapter 9 of *The Real-Time Organization*.
 
-**Five properties**: (1) **origin** — every remit names whoever delegated it, person or agent; (2) **chain** — it rises link by link up to **whoever governs the organization** (its owners and, through them, its board), who sets the ceiling in the root policies of the Identity component; (3) **monotonicity** — nobody delegates more than they received: the effective remit is the intersection with that of each previous link (the rule CRUDLEX and policy composition already apply to permissions and policies, §10); (4) **revocability** — whoever delegated reviews, limits, or withdraws, without redeploy, effective at the next evaluation and reaching the whole branch; what was done stays recorded; withdrawing a remit is not decommissioning; (5) **whoever answers before third parties, named** — within the chain, each agent answers to whoever delegated to it for what it received; before the law, before customers, and before the regulator, today the organization answers and, through it, people (those who govern it or those they appoint); the chain names them.
+**Five properties**: (1) **origin** — every remit names whoever delegated it, person or entia; (2) **chain** — it rises link by link up to **whoever governs the organization** (its owners and, through them, its board), who sets the ceiling in the root policies of the Identity component; (3) **monotonicity** — nobody delegates more than they received: the effective remit is the intersection with that of each previous link (the rule CRUDLEX and policy composition already apply to permissions and policies, §10); (4) **revocability** — whoever delegated reviews, limits, or withdraws, without redeploy, effective at the next evaluation and reaching the whole branch; what was done stays recorded; withdrawing a remit is not decommissioning; (5) **whoever answers before third parties, named** — within the chain, each agent answers to whoever delegated to it for what it received; before the law, before customers, and before the regulator, today the organization answers and, through it, people (those who govern it or those they appoint); the chain names them.
 
-**Ceiling and pace**: autonomy has no ceiling of its own; it has the one set by whoever governs the organization, who can delegate **all the authority**. **Delegating does not discharge whoever delegates**: they still answer for what they delegated. The pace at which it opens is set by evidence.
+**Ceiling and pace**: autonomy has no ceiling of its own; it has the one set by whoever governs the organization, who can delegate **all the authority**. **Delegating does not discharge whoever delegates**: they still answer for what they delegated. The pace at which it opens is set by evidence: Cognitive Resources gathers and presents it, and whoever holds the authority being delegated decides to open.
 
 **Chain**: each link declares who delegates · to whom · scope · term · to whom whatever exceeds is raised · which person answers before third parties. Delegating requires a remit that includes delegating. An agent with that remit can request the provisioning of agents, which are born with the remit it delegates to them. Above an agent is **whoever delegated to it**; at the origin, whoever governs the organization: today, people. Whatever exceeds the remit is **raised** to whoever delegated; if that is an agent, it decides within its own remit or raises in turn; it ends, at most, with whoever governs the organization (approval protocol of §10).
 
-**Who answers to whom?** Within the chain, each link answers to whoever delegated to it for what it received, even if it spreads the work among other agents or gets it done with its Lets; it renders account through the record queryable by branch and the governance dashboards, and what shows there has consequences for it. Before third parties (the law, customers, the regulator), today the organization answers and, through it, people: that is the current state of the law, and which acts of an agent bind the organization is set by each jurisdiction.
+**Who answers to whom?** Within the chain, each link answers to whoever delegated to it for what it received, even if it spreads the work among other agents or gets it done with its Lets; it renders account through the record queryable by branch and the governance dashboards, and what shows there has consequences for it: Cognitive Resources gathers the evidence; whoever delegated widens, narrows, or withdraws. Before third parties (the law, customers, the regulator), today the organization answers and, through it, people: that is the current state of the law, and which acts of an agent bind the organization is set by each jurisdiction.
 
 | Piece | What does it answer? |
 |---|---|
@@ -922,13 +922,13 @@ Atomic reusable component of **Layer 1 (Interaction)**: drawing board, catalog-p
 | Charter | Which fixed task does an Agentlet execute? |
 | **Remit** | Is it the agent's to decide, by delegation from whom, to whom does it answer, who answers before third parties? |
 
-**A permission enables; a remit empowers. Validating is not authorizing.** **The Agent has an agenda and a remit; the Agentlet has a charter** (it fits within its agent's remit; it neither receives nor delegates one). The **Botler** has no remit (no agency); the Lets act under the remit of the agent that spawned them, which answers for them. **Assistant and Autonomous Agent** are the two modes in which an inhabitant agent operates: its remit is the same in both. The **wingman** is the first link of a person's chain.
+**A permission enables; a remit empowers. Validating is not authorizing.** **The Agent has an agenda and a remit; the Agentlet has a charter** (it fits within its agent's remit; it neither receives nor delegates one). The **Botler** has no remit (no agency); the Lets act under the remit of the agent that spawned them, which answers for them. **Assistant and Autonomous Agent** are the two modes in which an inhabitant agent operates: its remit is the same in both. The **wingman** is the first link of a person's chain, and with her it forms the **pair**: from the first day she decides and it executes.
 
-**Relation to the Trust Infrastructure**: Governance (it is the answer to "who decides what the agent may do?"; AI registry) · Audit (acts of delegation, changes, and withdrawals in the log; chain and person who answers before third parties in every trace) · Validation (a distinct gate, it adds up) · Resilience (above the agent, whoever delegated to it) · Transparency (dashboards with the chain).
+**Relation to the Trust Infrastructure**: Governance (it is the answer to "who decides what the agent may do?"; AI registry; whether the entia knows how to exercise it is answered for by Cognitive Resources) · Audit (acts of delegation, changes, and withdrawals in the log; chain and person who answers before third parties in every trace) · Validation (a distinct gate, it adds up) · Resilience (above the agent, whoever delegated to it) · Transparency (dashboards with the chain).
 
-**Required properties**: a declared remit for every inhabitant agent (MUST) · only an AI entity receives one, an inhabitant agent with an identity of its own, persistent state, and a history recorded from its provisioning; Botlets, Agentlets, and the Botler do not (MUST) · named origin (MUST) · traceable chain up to whoever governs the organization (MUST) · monotonicity by intersection (MUST) · evaluation before executing (MUST) · delegating requires a remit that includes delegating (MUST) · withdrawal without redeploy reaching the branch (MUST) · raising to whoever delegated (MUST) · delegation, changes, and withdrawals in the log; chain in every trace (MUST) · named person who answers before third parties (MUST) · AI registry with delegator and person who answers before third parties (MUST) · distinction remit / policies / permissions / charter in API and documentation (MUST) · query by branch (SHOULD) · dashboards with the chain (SHOULD) · provisioning requested by an agent (MAY).
+**Required properties**: a declared remit for every inhabitant agent (MUST) · only an entia (AI entity) receives one, an inhabitant agent with an identity of its own, persistent state, and a history recorded from its provisioning; Botlets, Agentlets, and the Botler do not (MUST) · named origin (MUST) · traceable chain up to whoever governs the organization (MUST) · monotonicity by intersection (MUST) · evaluation before executing (MUST) · delegating requires a remit that includes delegating (MUST) · withdrawal without redeploy reaching the branch (MUST) · raising to whoever delegated (MUST) · delegation, changes, and withdrawals in the log; chain in every trace (MUST) · named person who answers before third parties (MUST) · AI registry with delegator and person who answers before third parties (MUST) · distinction remit / policies / permissions / charter in API and documentation (MUST) · query by branch (SHOULD) · dashboards with the chain (SHOULD) · provisioning requested by an agent (MAY).
 
-**Frontier**: chain across AgencyDomains (over federation, open) · opening on evidence (trust scoring) · representation before the law (each jurisdiction's, not the architecture's).
+**Frontier**: chain across AgencyDomains (over federation, open) · opening on evidence, through the **shadow** (people go on deciding; the entia prepares in parallel and without effect what it would have decided; Cognitive Resources —or Entic Resources, as long as the area does not exist— compares and presents; whoever holds the authority being delegated decides and, if it belongs to the person observed, whoever gave it to her; that day it passes whole; trust scoring may be part of the evidence, it does not decide) · representation before the law (each jurisdiction's, not the architecture's).
 
 ### The agent's three evolutionary phases
 
@@ -989,7 +989,7 @@ A complete implementation of Observability for agentive systems covers six disti
 
 1. **Tracing** — end-to-end traceability of each operation (structured events correlated by trace ID).
 2. **Cost monitoring** — token/resource consumption in real time per model/user/project/tool; in mature systems it is prediction, not just recording.
-3. **Quality evaluation** — systematic verification of responses; two sub-modes: automated (eval as a service) and human (sample review).
+3. **Quality evaluation** — systematic verification of responses; two sub-modes: automated (eval as a service) and human (sample review). It delivers the measure; the judgment of whether an entia is fit for its post belongs to Cognitive Resources.
 4. **Performance metrics** — latency (p50/p95/p99), throughput, availability, success rate (distinguished by Botlet/agent/system).
 5. **Debugging and reproducibility** — replay of invocations; complexity added by the probabilistic LLM, persistent state, and Botlet regeneration.
 6. **Alerts and anomalies** — proactive out-of-pattern detection; may trigger circuit breakers, rollback, or escalation.
@@ -1026,7 +1026,7 @@ A complete implementation of Observability for agentive systems covers six disti
 
 - **Explicit semantic layer**.
 - **Trust Score per datum**.
-- **AI Certification**.
+- **AI Certification** — it prepares the evidence of maturity of each model; whether a model goes in is decided by a person.
 - **Observability of agentive queries**.
 
 **Mapping to the hyperscalers** — each implements base Kimball with its own terminology; the functional equivalence is direct:
@@ -1079,7 +1079,7 @@ An immutable, cryptographically chained record of every action. A central compon
 
 ### Human approval
 
-Halts an operation and requests authorization before executing. Triggered by: **explicit policy**, **threshold**, **agent uncertainty**. The approver is set by the remit: whoever delegated or whomever that person designates; an approval declared human is given by a person.
+Halts an operation and requests authorization before executing. Triggered by: **explicit policy**, **threshold**, **agent uncertainty**. The approver is set by the remit: whoever delegated or whomever the delegator designates; an approval declared human is given by a person.
 
 ### Canonical validation (Pillar 3)
 
@@ -1173,22 +1173,21 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 
 - **A2A — Agent-to-Agent** — a name reserved for the **relation between agents that live in distinct AgencyDomains** (federation). Communication within a single AgencyDomain **is not "internal A2A"**: it is **intra-AgencyDomain coordination** between Botlers of the same agent, or **delegation** between agents of the same space, and when it uses that transport one says **via the `A2A` protocol**. The Layer 2 → Layer 3 interface goes over `MCP`, not `A2A`.
 - **Account** — a commercial concept; it may own multiple AgencyDomains.
-- **AgencyDomain** — computational scope with its own identity where autonomous agents and Botlets dwell, **where the Capabilities are hosted and run**, and where the resources that sustain them live. Minimal unit of deployment.
+- **AgencyDomain** — computational scope with its own identity where entias dwell, where their Botlets and Agentlets run, **where the Capabilities are hosted and run**, and where the resources that sustain them live. Minimal unit of deployment.
 - **AgencyDomain degradation modes** — Normal · Cognition down · Edge offline · Total operational continuity. The first three transitions are automatic; the fourth requires human activation by protocol.
 - **AgencyDomain portability** — structural property: a conformant AgencyDomain migratable to another conformant platform without rewriting. Three conditions: Botlets against canonical primitives, exportable DB, portable Trust Layer.
-- **Agent** — whoever decides and acts on its own initiative within the remit delegated to it. An inhabitant of the AgencyDomain, with an identity of its own, persistent state, and a history: an **AI entity**. It operates in two modes, **Assistant** (Layer 2, reactive) and **Autonomous Agent** (Layer 3, proactive); the distinction is not hierarchical. The umbrella term also covers the **Agentlet** (Layer 3, packaged, a catalog piece, with no remit).
+- **Agent** — what runs on an AI model and acts. It covers three things: the **entia**, an inhabitant of the AgencyDomain with an identity of its own, persistent state, and a history, which receives a remit and operates in two modes, **Assistant** (Layer 2, reactive) and **Autonomous Agent** (Layer 3, proactive), with no hierarchy between them; the **Agentlet** (Layer 3, packaged, a catalog piece, with no remit), for which the entia that spawned or adopted it answers; and the **loose agent**, without identity or memory in the organization, which is a tool and for which whoever uses it answers. "Agent" and nothing more, with memory, a remit, or responsibility, is an entia.
 - **Agentlet** — **eighth canonical primitive**. Packaged unit of Layer 3, sibling of the Botlet, whose body invokes **bounded inference** within a charter declared in the spec. The home of the task recurrent in form but interpretive in every instance. **The Agent has an agenda; the Agentlet has a charter.** An instance of a proto-Agentlet; hosted by the Botler (`cognition_call`); fallback to full Cognition. The intermediate economic rung between Botlet and Cognition.
 - **Agent First** — governing principle: the agent's experience takes precedence over the human's.
 - **Agentic** — the world of complementary agents. Incremental evolution.
 - **Agentic fallback guarantee** — the cognition executes when the Botlet fails. **The process never stops.** **What produces the Botlet's maturity.**
 - **Agentive (Agentive World)** — agents as the sole interface. Fundamental transformation.
 - **Agentive Architecture** — technical design that materializes the Agentive World. Four layers (Interaction, Cognition, Autonomy, Access), governed by cross-cutting Trust Infrastructure and ordered by the Agent First principle.
-- **Agentive resources** — the function that answers for the cognitive capabilities of an organization's AI entities, as human resources answers for those of people: entry, selection, post, formation, evaluation, change, and retirement. It is not IT. The manager goes on answering for the result of their area. In Spanish, *recursos agentivos*. Defined by *The Real-Time Organization* (chapter 9).
 - **AgentNation** — public AgencyDomain with a model of agentive citizenship.
-- **AI entity** — an agent with an identity of its own and a history that set it apart from any other and make it the same tomorrow as today; short form, **entity**. In this book: the inhabitant agent of the AgencyDomain, with an identity of its own, persistent state, and a history; the only one that receives a remit and is assigned a responsibility. Botlets, Agentlets, and the Botler are not. It does not claim that it thinks, feels, or is a person. In Spanish, *entidad de IA*. Defined by *The Real-Time Organization* (chapter 9).
+- **AI entity** — full form of **entia**.
 - **AI value chain** — two-dimensional model of 11 links × 4 depths.
 - **Append-only log** — immutable, cryptographically chained record.
-- **Assistant** — the agent's reactive mode, no Botlets, no persistent life. Layer 2.
+- **Assistant** — the agent's reactive mode, no Botlets, no persistent life. What does not persist is the conversation: the entia keeps its identity, its state, and its history. Layer 2.
 - **Attention** — one of the **agent's three times**. The time in which the agent interacts with users or events in real time. Layer 1 active, critical path, priority.
 - **Audit** — Pillar 2 of Trust Infrastructure. Reconstructing after the fact **what the agent did, when, why, and over what data**. Central mechanism: the append-only log; completed by trace, lineage, and identity tagging.
 - **Autonomous Agent** — proactive, persistent life, maintains Botlets. Layer 3.
@@ -1216,6 +1215,7 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 ### C
 
 - **Capability** — **cognitive** know-how, modular and composable, reserved to **Layer 2 · Cognition**. NOT a plugin, NOT a prompt, NOT a tool. **It is knowledge.** Exposes **features**; is **portable** (runs on any conformant AgencyDomain).
+- **Cognitive Resources** — the area that answers for the capabilities of everyone who works in the organization, people and entias: for where each step of the cycle lives, in each piece of work, and for whoever receives it being able to exercise it. It has two sides, Human Resources and Entic Resources, and it evaluates in the shadow; whoever holds the authority being delegated decides. As long as the area does not exist, Entic Resources evaluates. It is not IT. The manager goes on answering for the result of their area. In Spanish, *Recursos Cognitivos*. Defined by *The Real-Time Organization* (chapter 9).
 - **Connector, cloud-resident** — lives in a remote service. Typically online-only.
 - **Connector, edge-resident** — lives at the physical site, associated with hardware. Typically offline-capable.
 - **Connector, hybrid** — local component + cloud component. Offline-capable with queuing.
@@ -1238,7 +1238,7 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 - **Daftar** — proper name of the **second platform proto-Botlet** in Vergis's catalog (version 0.27.0), the reference one for the **capture** family. Specialty: to **assess** — apply an instrument and record what the student knows (practice mode with immediate grading · exam mode, the measurement). The instruments it applies are immutable catalog, not Botlets.
 - **Declarative quality contract** — a Botlet's quality attributes declared as structured properties: Freshness · SLA · Degradation policy · Audience · Refresh policy. Trust Infrastructure audits them uniformly.
 - **Declared bounded interaction** — interaction that operates over the **already-materialized snapshot** of a piece, in a **declared** space, that **maintains reproducibility** and is **`G1`** (configuration, not code). Lives in the piece itself via an **embedded Facet** (client-side recompute, no Capability invocations). Distinct from **free exploration** (arbitrary query to the source, exceeds `G1`).
-- **Delegation chain** — succession of acts of delegation from which an agent's remit comes; the log and the AI registry keep it; above an agent, whoever delegated to it; at the origin, whoever governs the organization: today, people.
+- **Delegation chain** — succession of acts of delegation from which an entia's remit comes; the log and the AI registry keep it; above an agent, whoever delegated to it; at the origin, whoever governs the organization: today, people.
 - **Depth** — vertical dimension: Wrapper / Platform / Core / Infrastructure.
 - **Derivation chain** — structural relation `use cases → required Botlets → proto-Botlets from the catalog`. Every conformant Botlet MUST be traceable along it; the log records the origin proto-Botlet.
 - **Digital twin of the physical world** — a synchronized model of a physical system on which the agent simulates before acting. Pattern of the Carbon World. It is not *AURA*'s digital twin of the operation (MOTOR, level 4), which describes. Neither names an agent.
@@ -1251,12 +1251,14 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 - **Edge computing** — distribution of Layer 3 near the physical process.
 - **Engineering** — one of the **agent's three times**. Bridge between Preparation and Attention: converts latent capacity into executable capacity for a concrete case. Configures seed Botlets, validates deploy. Medium term (minutes to hours).
 - **Enterprise AI gateway** — Core in Runtime+Firewall+Observability+Tools+Integrations.
+- **Entia** (plural *entias*) — short form of *AI entity*. An AI agent with an identity of its own and a history: it has a name and a record of its life that can be verified, it remembers, it learns, and what it does has consequences for it; that is why it can be assigned a responsibility. A loose agent is a tool: whoever uses it answers for it. In this book: the inhabitant agent of the AgencyDomain, the only one that receives a remit. Botlets, Agentlets, and the Botler are not. Adjective, **entic**. It does not claim that it thinks, feels, or is a person. In Spanish, *entia* (*éntico*; *entidad de IA*). Defined by *The Real-Time Organization* (chapter 9).
+- **Entic Resources** — the side of Cognitive Resources that attends to entias: entry, selection, post, formation, evaluation, change, and retirement. It is born within the first project and works in parallel with Human Resources. In Spanish, *Recursos Énticos*.
 
 ### F
 
 - **Facet** — **sixth canonical primitive**. Atomic reusable component of Layer 1: drawing board, catalog-picker, calendar, map, slider, drag-and-drop. An instrument the cognition invokes during conversation or that presentation Botlets assemble. **It is NOT a Botlet** (Layer 1 vs Layer 3 · ephemeral vs persistent · without agentic fallback vs with).
 - **Factory** — an organization's agents forging the pieces they work with; the forgers feed the organization's proprietary codex. Defined in *AURA* ("The Mountain"). It is not the *interruption factory* of *The Real-Time Organization*.
-- **Manifestation families** — the four specializations of the genus **manifestation** by **direction of the effect**: information (from the Let to the human: it represents) · capture (from the world to the Let: it records) · action (from the Let to a system: it changes, and the Let closes the loop) · decision (it resolves). Primitives of direction, not of domain: an interactive Let composes information and capture ("communication" was evaluated and discarded). There are no Botler subtypes by family.
+- **Manifestation families** — the four specializations of the genus **manifestation** by **direction of the effect**: information (from the Let to the human: it represents) · capture (from the world to the Let: it records) · action (from the Let to a system: it changes, and the Let closes the loop) · decision (it resolves, under the remit of the entia that spawned the Let). Primitives of direction, not of domain: an interactive Let composes information and capture ("communication" was evaluated and discarded). There are no Botler subtypes by family.
 - **feature** — an internal operation a Capability exposes (the equivalent of *feature/operation/skill/method*). Capability vs feature test: operational independence + cognitive identity + reusability; if one fails → it is a feature of the containing Capability.
 - **Federation** — communication between distinct AgencyDomains.
 - **Firewall** — link 7. Security, governance, prompt injection prevention.
@@ -1320,6 +1322,7 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 
 ### P
 
+- **Pair** — a person and her wingman. From the first day she decides and it executes; over the months it brings the recommendation and she chooses. In Spanish, *dupla*. Defined by *AURA*.
 - **Parallel topology** — canonical model of the four layers. Layers 2 and 3 are **parallel paths** between Layer 1 and Layer 4, not stages in series.
 - **Pattern Recognition** — detection of repetitive patterns. Activates emergent Botlet generation.
 - **Preparation** — one of the **agent's three times**. *Mise en place* — the agent refines the catalog, improves capabilities, outside the service window. Batch / off-peak regime.
@@ -1332,14 +1335,14 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 
 ### Q
 
-- **Quantum Leap** — threshold enabled by the collapse of the cost of the analytical question: when asking the data stops being expensive, slow, or mediated by a human, the organization crosses from **online organization** to **real-time organization**. A change of operating regime, not an incremental BI improvement.
+- **Quantum Leap** — threshold enabled by the collapse of the cost of the analytical question: when asking the data stops being expensive, slow, or mediated by a human, the organization can cross from **online organization** to **real-time organization**: the Leap enables it; its entias deciding comes later, decision by decision. A change of operating regime, not an incremental BI improvement.
 
 ### R
 
 - **RAG — Retrieval-Augmented Generation**.
 - **Real-time organization** — detects, interprets, decides, and acts within the remit set by those who govern it. Destination of the series.
 - **Regime** — deployment mode of an AgencyDomain by access boundary. **Technically equivalent structure; the regime changes, not the capability.**
-- **Remit** — **ninth canonical primitive**. What an agent may decide by delegation. Origin · chain up to whoever governs the organization · monotonicity (nobody delegates more than they received) · revocable · it names the person who answers before third parties. Only an **AI entity** receives one. Each link answers to whoever delegated to it; delegating does not discharge whoever delegates. The Agent has an agenda and a remit; the Agentlet has a charter.
+- **Remit** — **ninth canonical primitive**. What an entia may decide by delegation. Origin · chain up to whoever governs the organization · monotonicity (nobody delegates more than they received) · revocable · it names the person who answers before third parties. Only an **entia** receives one. Each link answers to whoever delegated to it; delegating does not discharge whoever delegates. The Agent has an agenda and a remit; the Agentlet has a charter.
 - **Resilience** — Pillar 4 of Trust Infrastructure.
 - **Runtime** — link 6. The agent's operating environment. Corresponds to Layer 3.
 
@@ -1347,6 +1350,7 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 
 - **Sandbox** — execution isolation of Botlets. Four strategies: processes+seccomp, containers, WASM, MicroVMs.
 - **Semantic layer** — encodes the meaning of dimensions, facts, hierarchies. Essential for Varnished Kimball.
+- **Shadow** — the way of delegating work that passes whole from people to entias: people go on doing it as always and the entias do it in parallel and without effect; Cognitive Resources compares and presents the evidence; whoever holds the authority being delegated decides the handover, and that day it passes whole. In Spanish, *sombra*. Defined by *AURA*.
 - **Signage** — passive dashboards without requiring interaction.
 - **SME — subject-matter expert** — the human expert whose knowledge is transferred to the agent in Capability construction. Opening workshop and ALPHA validation of Wingtraining.
 - **Space / WorkSpace** — human habitat. Reserved for humans.
@@ -1375,9 +1379,9 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 
 ### W
 
-- **Wingman** — a person's agent: it acts on her behalf with a remit that never exceeds her own. A role, not a mode nor a primitive; it operates in both modes. It is not the Botler nor the Assistant. In Spanish, *alero*. Defined by *The Real-Time Organization*.
+- **Wingman** — a person's entia: it works with her and executes from the first day what she decides, with permissions and a remit that never exceed her own. A role, not a mode nor a primitive; it operates in both modes. It is not the Botler nor the Assistant. In Spanish, *alero*. Defined by *The Real-Time Organization*.
 - **Wingtraining** — canonical development scheme of a Capability in five steps: workshop with the SME · creation · customization · ALPHA · BETA.
-- **Wingworking** — collaborative human-AI practice. The methodological frame under which the book was produced.
+- **Wingworking** — the way of working of a person and her wingman, an entia: the person decides and the wingman executes, from the first day. It is also the practice with which the book was written.
 - **WorkSpace** — see Space.
 - **Wrapper / Platform / Core / Infrastructure** — the four canonical depths.
 
