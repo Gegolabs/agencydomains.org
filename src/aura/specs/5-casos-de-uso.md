@@ -32,7 +32,7 @@ Cada caso del portafolio se clasifica en tres dimensiones ortogonales. Las tres 
 
 ### Dimensión 1 · Nivel de madurez requerido
 
-Cada CU exige un nivel mínimo de madurez organizacional para operar — el nivel MOTOR de la organización que puede ejecutarlo (y, según el caso, la etapa IRIS que su componente de información presupone). Un chatbot con datos enmascarados es ejecutable en los niveles tempranos; un agente que gestiona presupuesto con autoridad organizacional exige los niveles altos; una red inter-organizacional de agentes, el nivel máximo.
+Cada CU exige un nivel mínimo de madurez organizacional para operar — el nivel MOTOR de la organización que puede ejecutarlo (y, según el caso, la etapa IRIS que su componente de información presupone). Un chatbot con datos enmascarados es ejecutable en los niveles tempranos; una entidad de IA — una **entia** — que gestiona presupuesto con autoridad organizacional exige los niveles altos; una red inter-organizacional de agentes, el nivel máximo.
 
 Esta dimensión es la que ancla el portafolio al diagnóstico: **el nivel del caso se cruza con el nivel de la organización.** Los casos del nivel actual son ejecutables hoy — ahí viven los *quick wins*. Los casos un nivel por encima son la frontera alcanzable — el *sweet spot* donde la ambición tracciona la madurez sin romperla. (Este *sweet spot* es local al portafolio — tu nivel actual más uno —, distinto del Sweet Spot de mercado que MOTOR sitúa en el Nivel 4.) Los casos varios niveles por encima son visión de largo plazo: valiosos para mostrar el destino, peligrosos como compromiso inmediato.
 
@@ -100,7 +100,7 @@ El sistema completo — CU/SV, tres dimensiones, marco de priorización — se i
 | 3 (delegación de tareas) | 21 | Trámites de punta a punta, planificación multi-proyecto, casos complejos multi-sistema |
 | 4 (operación autónoma 24/7) | 19 | Detección de fraude en tiempo real, patrullaje predictivo, respuesta automática a emergencias |
 | 5 (capacidades predictivas propias) | 9 | Deterioro de pavimento, evaluación sísmica post-terremoto, optimización de tráfico |
-| 6 (agentes con autoridad de gestión) | 6 | Agentes que gerencian equipos de 25 funcionarios, coordinan 45 proyectos simultáneos, gestionan USD 45M de presupuesto |
+| 6 (agentes con autoridad de gestión) | 6 | Entias que gerencian equipos de 25 funcionarios, coordinan 45 proyectos simultáneos, gestionan USD 45M de presupuesto |
 | 7 (ecosistema inter-organizacional) | 11 | Redes regionales de seguridad y residuos, marketplace de agentes públicos, agentes que proponen políticas |
 
 La pirámide es elocuente: un tercio del portafolio es ejecutable en los niveles tempranos de madurez — ahí se construye el momentum — mientras la punta describe un horizonte donde agentes de distintas organizaciones cooperan en red. Y la distribución por beneficiario quedó razonablemente balanceada — 31 CITIZEN, 38 CITY, 31 DUAL — lo que permite servir ambas estrategias canónicas desde el mismo catálogo.

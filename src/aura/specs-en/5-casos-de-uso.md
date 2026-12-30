@@ -32,7 +32,7 @@ Every case in the portfolio is classified along three orthogonal dimensions. Tog
 
 ### Dimension 1 · Required maturity level
 
-Every UC demands a minimum level of organizational maturity to operate — the MOTOR level of the organization able to execute it (and, depending on the case, the IRIS stage its information component presupposes). A chatbot running on masked data is executable at the early levels; an agent managing a budget with organizational authority demands the high levels; an inter-organizational network of agents, the highest level of all.
+Every UC demands a minimum level of organizational maturity to operate — the MOTOR level of the organization able to execute it (and, depending on the case, the IRIS stage its information component presupposes). A chatbot running on masked data is executable at the early levels; an AI entity — an **entia** — managing a budget with organizational authority demands the high levels; an inter-organizational network of agents, the highest level of all.
 
 This dimension is what anchors the portfolio to the diagnosis: **the case's level is crossed against the organization's level.** Cases at the current level are executable today — that is where the *quick wins* live. Cases one level above are the reachable frontier — the *sweet spot* where ambition pulls maturity forward without breaking it. (This *sweet spot* is local to the portfolio — your current level plus one — distinct from the market Sweet Spot that MOTOR places at Level 4.) Cases several levels above are long-range vision: valuable for showing the destination, dangerous as an immediate commitment.
 
@@ -100,7 +100,7 @@ The complete system — UC/VS, three dimensions, prioritization framework — is
 | 3 (task delegation) | 21 | End-to-end public procedures, multi-project planning, complex multi-system cases |
 | 4 (autonomous 24/7 operation) | 19 | Real-time fraud detection, predictive patrolling, automatic emergency response |
 | 5 (in-house predictive capabilities) | 9 | Pavement deterioration, post-earthquake seismic assessment, traffic optimization |
-| 6 (agents with management authority) | 6 | Agents that manage teams of 25 staff, coordinate 45 simultaneous projects, administer a USD 45M budget |
+| 6 (agents with management authority) | 6 | Entias that manage teams of 25 staff, coordinate 45 simultaneous projects, administer a USD 45M budget |
 | 7 (inter-organizational ecosystem) | 11 | Regional security and waste networks, a marketplace of public agents, agents that propose policy |
 
 The pyramid speaks for itself: a third of the portfolio is executable at the early maturity levels — that is where momentum is built — while the tip describes a horizon where agents from different organizations cooperate in a network. And the distribution by beneficiary came out reasonably balanced — 31 CITIZEN, 38 CITY, 31 DUAL — which allows both canonical strategies to be served from the same catalog.

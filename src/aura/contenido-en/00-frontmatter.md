@@ -10,7 +10,8 @@
 > **Note on this version.** This is the second edition, coordinated with the other three
 > books of the series. Its Part IV, **The Itinerary**, contains the book's sixth
 > specification, **The Mountain**: the order in which an organization builds what it needs
-> to reach the real-time organization, decided by the pain it starts from. AURA answers
+> to reach the real-time organization, decided by the pain it starts from, and the method
+> with which it climbs. AURA answers
 > four questions — where am I?, on what ground?, what do I do first?, and which way do I
 > climb? —; it diagnoses and sequences, and does not recommend products, investments, or timelines.
 
@@ -44,7 +45,7 @@ Which way? — **the route.** For those who have to make the crossing: leaders a
 | **Data Canon** | The evolution of the decentralized data-management model (Data Mesh) | Defines how the organization's data is governed |
 | **Wingmap** | The evolution of business process management (BPM / process mining) | Reconstructs processes and information flows without interviews |
 | **Use Cases** | A portfolio framework, illustrated with 100 use cases and 30 value solutions | Prioritizes which cases to do first, according to your maturity |
-| **The Mountain** | An itinerary: five refuges to build and five trails that cover them | Sequences the route according to the pain your organization arrives with |
+| **The Mountain** | An itinerary: five refuges to build, five trails that cover them, and a method for climbing | Sequences the route according to the pain your organization arrives with |
 
 **IV · AgencyDomains — Agentive Architecture**
 How do we get there? — **the vehicle.** For architects, CTOs, and builders of

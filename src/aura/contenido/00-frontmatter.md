@@ -10,7 +10,8 @@
 > **Nota sobre la versión.** Esta es la segunda edición, coordinada con los otros tres
 > libros de la serie. Su Parte IV, **El Itinerario**, contiene la sexta especificación del
 > libro, **La Montaña**: el orden en que una organización levanta lo que necesita para
-> llegar a la organización en tiempo real, decidido por el dolor con que parte. AURA
+> llegar a la organización en tiempo real, decidido por el dolor con que parte, y el
+> método con que sube. AURA
 > responde cuatro preguntas — ¿dónde estoy?, ¿sobre qué terreno?, ¿qué hago primero? y
 > ¿por dónde subo? —; diagnostica y ordena, y no recomienda productos, inversiones ni plazos.
 
@@ -44,7 +45,7 @@ y qué lo vuelve adoptable a escala — el sistema de la verdad.
 | **Data Canon** | La evolución del modelo de gestión descentralizada de datos (Data Mesh) | Define cómo se gobiernan los datos de la organización |
 | **Wingmap** | La evolución de la gestión de procesos (BPM / *process mining*) | Reconstruye procesos y flujos de información sin entrevistas |
 | **Casos de Uso** | Un marco de portafolio, ilustrado con 100 casos de uso y 30 soluciones de valor | Prioriza qué casos hacer primero, según tu madurez |
-| **La Montaña** | Un itinerario: cinco refugios que levantar y cinco senderos que los recorren | Ordena el recorrido según el dolor con que llega tu organización |
+| **La Montaña** | Un itinerario: cinco refugios que levantar, cinco senderos que los recorren y un método para subir | Ordena el recorrido según el dolor con que llega tu organización |
 
 **IV · AgencyDomains — Arquitectura Agentiva**
 ¿Cómo llegamos? — **el vehículo.** Para arquitectos, CTOs y constructores de

@@ -62,7 +62,7 @@ The model assesses organizational automation maturity through **7 levels** that 
 
 **Focus on process automation, not technology adoption.** Each level is defined by who executes the work and with what degree of autonomy — not by which AI tools are used. Technology is the enabler, not the object of measurement.
 
-**Sequentiality.** Levels cannot be skipped. Each level builds on the foundations of the previous one. An organization that tries to operate at Level 4 without having resolved Level 2 governance will generate risk, not value. Sequentiality governs the route, not the ceiling: how far agents are allowed to go is set by the remit each receives from whoever governs the organization (see "Delegated Authority"), and no high ceiling exempts anyone from the foundations of the levels below it.
+**Sequentiality.** Levels cannot be skipped. Each level builds on the foundations of the previous one. An organization that tries to operate at Level 4 without having resolved Level 2 governance will generate risk, not value. Sequentiality governs the route, not the ceiling: how far agents are allowed to go is set by the remit each receives from whoever governs the organization (see "Delegated Authority"), and no high ceiling exempts anyone from the foundations of the levels below it. What is not skipped is the foundations of each level, not a season spent in it: an organization that puts Level 2 governance in place can delegate from that very day.
 
 **Evolutionary coexistence.** Each level subsumes the previous one. An organization at Level 4 did not eliminate the human-AI collaboration of Level 3 — it integrated it into a broader system where agents operate autonomously in the processes they already mastered as collaborators.
 
@@ -167,7 +167,7 @@ The qualitative leap: humans stop using AI as an assistant and begin delegating 
 
 ### Wingworking
 
-Wingworking is the human-AI collaboration methodology — developed by the author in ultraBASE's practice — in which the human acts as the "pilot" — making strategic decisions, defining objectives, and validating results — and the AI agent operates as the "wingman" — proposing execution plans, executing complete tasks, and reporting results. The name evokes the dynamic between a pilot and their wingman in aviation: mutual trust, clear roles, structured communication.
+Wingworking is the way of working of a person and their **wingman** — developed by the author in ultraBASE's practice —: the person decides and the wingman executes, from the first day. The wingman is an AI entity, an **entia**: it has an identity of its own and remembers how its person decides. It is their eyes, their ears, and their hands: it reads for them what is in the systems, receives for them what arrives, and executes for them what they decide. The name evokes formation flying — whoever leads and their wingman, in aviation —: clear roles, structured communication, and a trust that comes from flying together. *The Mountain* develops it in its section "The Method".
 
 ```
   Wingworking Pattern:
@@ -181,19 +181,19 @@ Wingworking is the human-AI collaboration methodology — developed by the autho
   Outcome (typical case): ~15 minutes of supervision vs ~3 days of manual execution
 ```
 
-Wingworking marks the transition from "using AI" to "working with AI." The difference is fundamental: at Level 2, the human asks for targeted help ("summarize this email"); at Level 3, the human delegates the complete result ("generate the monthly sales report, analyze deviations vs forecast, and send it to the team").
+Wingworking marks the transition from "using AI" to "working with AI." The difference is fundamental: at Level 2, the human asks for targeted help ("summarize this email"); at Level 3, the person delegates the complete result ("generate the monthly sales report, analyze deviations vs forecast, and send it to the team"). They delegate the work, not the decision: in each case the person decides.
 
-Agents are integrated with enterprise systems (ERP, CRM, databases) through standardized protocols. But they operate with pre-defined workflows: the process is deterministic and repeatable. The agent makes no autonomous decisions — it executes an approved plan.
+Agents are integrated with enterprise systems (ERP, CRM, databases) through standardized protocols. But they operate with pre-defined workflows: the process is deterministic and repeatable. The agent makes no autonomous decisions — it executes an approved plan. The fixed flow describes the process, not the pair: in each case the person decides.
 
 **Observable characteristics:**
 
 - Real delegation of complete tasks (not just targeted assistance)
 - Agents integrated with enterprise systems
 - Structured collaborative flows: human defines → agent proposes → human approves → agent executes
-- The human validates results before final execution
+- What cannot be undone is executed with the person's express authorization
 - The agent follows pre-defined workflows; it does not decide autonomously
 - Significant time reduction in delegated tasks (from days to hours)
-- Delegation matrices: what may be delegated according to risk level
+- Delegation matrices: what the wingman executes on instruction alone and what requires express authorization, because it is irreversible
 
 **Critical differentiator vs Level 2:**
 - Level 2: AI assists *within* the human's task — the human executes, the AI helps at specific points
@@ -356,7 +356,7 @@ The difference from the previous level: at Level 4, an agent reacts when an even
 ## Level 6 · Manager
 ### Agents manage teams, budgets, and resources with organizational authority
 
-Agents do not merely operate processes — they manage the organization. They have authority to assign work to humans, optimize budgets, evaluate performance, and make management decisions. The organization has an **Organizational Digital Twin**: a complete model that includes people, finances, operations, and interdependencies — not just technical infrastructure. That authority is delegated: agents exercise it within the remit set for them by whoever governs the organization, who can widen it, narrow it, or withdraw it. Each agent has an identity of its own and answers for what it decides to whoever delegated to it, and before the law and before customers the organization answers today and, through it, people (see "Delegated Authority"). *The Mountain* reads as one of this level the case of a board that appoints an agent as general manager.
+Agents do not merely operate processes — they manage the organization. They have authority to assign work to humans, optimize budgets, evaluate performance, and make management decisions. The organization has an **Organizational Digital Twin**: a complete model that includes people, finances, operations, and interdependencies — not just technical infrastructure. That authority is delegated: agents exercise it within the remit set for them by whoever governs the organization, who can widen it, narrow it, or withdraw it. Each one is an entia: it has an identity of its own and answers for what it decides to whoever delegated to it, and before the law and before customers the organization answers today and, through it, people (see "Delegated Authority"). *The Mountain* reads as one of this level the case of a board that appoints an entia as general manager. For the capabilities of those who work, people and entias, Cognitive Resources goes on answering.
 
 Agents simulate management decisions before executing them: "do I reassign 50 technicians from north to south?" is evaluated in the Digital Twin with all the impacts on SLAs, costs, and satisfaction. The difference from the previous level: from a DT of a technical domain to a DT of the entire organization.
 
@@ -421,9 +421,9 @@ Agents simulate management decisions before executing them: "do I reassign 50 te
 ## Level 7 · Authority
 ### Agents as strategic partners with a view of the complete ecosystem
 
-Agents participate in strategic decisions. The organization has an **Ecosystem Digital Twin**: a model that includes not just the organization but also competitors, regulators, suppliers, the market, and external forces. Agents simulate futures 5-10 years out, detect strategic opportunities, evaluate mergers and acquisitions, and propose new businesses. As at Level 6, the authority with which they take part is delegated: how far it reaches — advising the board, or deciding within a strategic mandate — is set by the remit given to them by those who govern the organization. The agent answers for what it decides to whoever gave it the mandate. Before the law, before customers, and before the regulator, the organization answers today and, through it, people.
+Agents participate in strategic decisions. The organization has an **Ecosystem Digital Twin**: a model that includes not just the organization but also competitors, regulators, suppliers, the market, and external forces. Agents simulate futures 5-10 years out, detect strategic opportunities, evaluate mergers and acquisitions, and propose new businesses. As at Level 6, the authority with which they take part is delegated: how far it reaches — advising the board, or deciding within a strategic mandate — is set by the remit given to them by those who govern the organization. The entia that decides answers for what it decides to whoever gave it the mandate. Before the law, before customers, and before the regulator, the organization answers today and, through it, people.
 
-The identity of its own and the history an agent has from the moment a responsibility is assigned to it can here also be verified from outside the organization: the history is an immutable track record of achievements and decisions. Agents can be "hired" by other organizations for specific projects. The boundary between organizations blurs as agents collaborate in inter-organizational networks.
+The identity and the history of an entia can here also be verified from outside the organization: the history is an immutable track record of achievements and decisions. Entias can be "hired" by other organizations for specific projects. The boundary between organizations blurs as entias collaborate in inter-organizational networks.
 
 **Observable characteristics:**
 
@@ -431,7 +431,7 @@ The identity of its own and the history an agent has from the moment a responsib
 - Simulation of strategic scenarios 5-10 years out
 - Agents propose new products/services with a business case
 - The board regularly considers agent recommendations
-- Agents with verifiable digital identity and reputation
+- Entias with verifiable identity and reputation
 - Inter-organizational agent networks
 - Detection of strategic opportunities and risk prevention
 
@@ -549,43 +549,43 @@ The construction of Digital Twins varies radically depending on the maturity of 
 
 ## Delegated Authority
 
-From Level 4 on, MOTOR's agents decide, and at Levels 6 and 7 they assign work, manage budgets, and take part in strategy. The model describes those states as observable capabilities; this section says where the authority with which an agent decides comes from, because how each level is governed depends on it.
+From Level 4 on, MOTOR's entias decide, and at Levels 6 and 7 they assign work, manage budgets, and take part in strategy. The model describes those states as observable capabilities; this section says where the authority with which an entia decides comes from, because how each level is governed depends on it.
 
 ### The Rule
 
-**Authority is delegated, not transferred.** An agent decides because someone delegated the decision to it, and whoever delegates keeps what they delegated: they can review it, they can withdraw it, and whoever receives it answers to them. Authority is born in those who govern the organization, who today are people: its owners and, through them, its board. Its exercise can pass to an agent.
+**Authority is delegated, not transferred.** An entia decides because someone delegated the decision to it, and whoever delegates keeps what they delegated: they can review it, they can withdraw it, and whoever receives it answers to them. Authority is born in those who govern the organization, who today are people: its owners and, through them, its board. Its exercise can pass to an entia.
 
 ### The Two Corollaries
 
-**All the authority can be delegated.** Nothing in an agent's nature puts a ceiling on what it can decide or operate. Levels 6 and 7 are delegated authority, and an organization can carry delegation all the way to its complete management.
+**All the authority can be delegated.** Nothing in an entia's nature puts a ceiling on what it can decide or operate. Levels 6 and 7 are delegated authority, and an organization can carry delegation all the way to its complete management.
 
-**Whoever delegated it decides how far.** The ceiling on the agents' autonomy is set by those who govern the organization, by decision, and they can set it high from the first day. What opens on evidence is how much each agent decides today below that ceiling, and it can be closed at any time.
+**Whoever delegated it decides how far.** The ceiling on the entias' autonomy is set by those who govern the organization, by decision, and they can set it high from the first day. What opens on evidence is how much each entia decides today below that ceiling, and it can be closed at any time. The evidence comes from the shadow — the entia decides in parallel and without effect while the person goes on deciding —; Cognitive Resources gathers it and presents it, and whoever holds the authority being delegated opens.
 
 ### Remit
 
-The tool with which that ceiling is set is the same one organizations use with their posts: **remit**. An agent's remit says what it may decide on its own, up to what amount or scope, in which cases it must consult, and to whom it raises what exceeds it. Alongside it, the organization's policies apply, as they do for anyone who works there. A remit does not foresee every case: it gives the margin within which the judgment of whoever decides is trusted. Level 3's delegation matrices are its first form, and they decide which tasks are delegated according to risk; at the high levels, what is delegated are decisions.
+The tool with which that ceiling is set is the same one organizations use with their posts: **remit**. An entia's remit says what it may decide on its own, up to what amount or scope, in which cases it must consult, and to whom it raises what exceeds it. Alongside it, the organization's policies apply, as they do for anyone who works there. A remit does not foresee every case: it gives the margin within which the judgment of whoever decides is trusted. Level 3's delegation matrices are its first form: they say what the wingman executes on instruction alone and what requires express authorization; at the high levels, what is delegated are decisions.
 
 ### Delegation in a Chain
 
-An agent with a remit can in turn delegate to other agents: the one that manages a region's operation divides among others the finances, the assignment of technicians, or the relationship with customers. The rule holds at every link: it is delegated, not transferred, and **nobody delegates more than they received**. Each link answers to whoever delegated to it, and the organization keeps a record of the complete chain: who delegated what to whom, with what remit, and since when.
+An entia with a remit can in turn delegate to others: the one that manages a region's operation divides among others the finances, the assignment of technicians, or the relationship with customers. The rule holds at every link: it is delegated, not transferred, and **nobody delegates more than they received**. Each link answers to whoever delegated to it, and the organization keeps a record of the complete chain: who delegated what to whom, with what remit, and since when.
 
 ### Withdrawal
 
-What was delegated can be withdrawn in whole or in part, and withdrawing it does not require the agent to have failed. An organization that narrows an agent's remit does not drop a level for that: it exercises an authority it never transferred. What withdrawal demands is to be possible — that there be a way back in the operation, and someone to receive what is withdrawn —, and that is why it is designed before delegating, not after.
+What was delegated can be withdrawn in whole or in part, and withdrawing it does not require the entia to have failed. An organization that narrows an entia's remit does not drop a level for that: it exercises an authority it never transferred. What withdrawal demands is to be possible — that there be a way back in the operation, and someone to receive what is withdrawn —, and that is why it is designed before delegating, not after.
 
 ### Who Answers?
 
-**Delegating does not discharge whoever delegates**: they go on answering for what they delegated, to whoever delegated it to them. Whoever receives answers to whoever delegated to them for what they received, even if they divide the work among other agents or carry it out with tools. An agent that is assigned a budget at Level 6 answers for that budget to whoever assigned it, and whoever assigned it goes on answering for it.
+**Delegating does not discharge whoever delegates**: they go on answering for what they delegated, to whoever delegated it to them. Whoever receives answers to whoever delegated to them for what they received, even if they divide the work among other entias or carry it out with tools. An entia that is assigned a budget at Level 6 answers for that budget to whoever assigned it, and whoever assigned it goes on answering for it.
 
-An agent can be assigned a responsibility when it is an **AI entity**: it has an identity of its own and a history, the record of what was entrusted to it and of what it did, that set it apart from any other and make it the same tomorrow as today. Of an entity it is known who it is, what was entrusted to it, and what it did, and what it did has consequences for it: its remit is reduced, it is reassigned, or it is retired, and that stays in its history. A piece with no identity of its own is assigned no responsibility: whoever uses it answers for it. That is why an identity of its own and a history are a condition from the moment a responsibility is assigned to an agent, at any level of this model. Level 7 adds that this identity can also be verified from outside the organization.
+An agent can be assigned a responsibility when it is an **AI entity**, an **entia**: it has an identity of its own and a history — the record of what was entrusted to it and of what it did —, it remembers, and it learns. Of an entia it is known who it is, what was entrusted to it, and what it did, and what it did has consequences for it: its remit is reduced, it is reassigned, or it is retired, and that stays in its history. A loose agent, with neither identity nor memory, is a tool: whoever uses it answers for it. That is why an identity of its own and a history are a condition from the moment a responsibility is assigned, at any level of this model. Level 7 adds that this identity can also be verified from outside the organization.
 
-Before the law, before customers, and before the regulator, the organization answers today and, through it, people: those who govern it or those they appoint. Which acts of an entity bind the organization before third parties is set by each country. That "today" describes the state of the law. The full development is in chapter 9 of *The Real-Time Organization*, "Agentive Resources: The Entity and Its Responsibility".
+Before the law, before customers, and before the regulator, the organization answers today and, through it, people: those who govern it or those they appoint. Which acts of an entia bind the organization before third parties is set by each country. That "today" describes the state of the law. The full development is in chapter 9 of *The Real-Time Organization*, "Cognitive Resources: the entia and its responsibility".
 
 ### The Ceiling and the Pace
 
-The ceiling is set by whoever governs the organization and the pace by evidence, and neither skips the other. An organization born today can give itself the highest ceiling from the first day; reaching it takes as long as the evidence takes. This model's sequentiality holds below any ceiling: an agent with a Level 6 remit over an organization without Level 2 governance still generates risk and not value, even if whoever governs it has allowed it to go that far. What the organization born today has in its favor is that it can lay those foundations from the start.
+The ceiling is set by whoever governs the organization and the pace by evidence, and neither skips the other. An organization born today can give itself the highest ceiling from the first day; reaching it takes as long as the evidence takes. This model's sequentiality holds below any ceiling: an entia with a Level 6 remit over an organization without Level 2 governance still generates risk and not value, even if whoever governs it has allowed it to go that far. What the organization born today has in its favor is that it can lay those foundations from the start.
 
-*The Mountain* travels this authority as the last stretch of its itinerary, with the complete case of an organization operated by agents.
+*The Mountain* travels this authority as the last stretch of its itinerary, with the complete case of an organization operated by entias.
 
 ---
 
@@ -680,8 +680,8 @@ These estimates are referential and based on observation of the market at the ti
 | 3 | Collaborator | Delegation of complete tasks | Humans delegate, agents execute under approval | → Agentic Infra + Descriptive DT |
 | 4 | Analyst | Autonomous 24/7 operation with a Descriptive DT | Agents (human only on exceptions) | → Marketplace + Predictive DT |
 | 5 | Specialist | Proprietary predictive capabilities (moat) | Specialist agents with simulation | → Autonomous Org + Organizational DT |
-| 6 | Manager | Organizational authority with a complete DT | Agents, with delegated authority, manage humans and resources | → Social Agentic + Ecosystem DT |
-| 7 | Authority | Strategic partner with an ecosystem view | Agents, with delegated authority, in leadership and inter-org networks | — |
+| 6 | Manager | Organizational authority with a complete DT | Entias, with delegated authority, manage humans and resources | → Social Agentic + Ecosystem DT |
+| 7 | Authority | Strategic partner with an ecosystem view | Entias, with delegated authority, in leadership and inter-org networks | — |
 
 ---
 
@@ -689,13 +689,15 @@ These estimates are referential and based on observation of the market at the ti
 
 **Agentic Infrastructure.** The set of protocols and services that allow multiple AI agents to communicate, coordinate, and execute tasks autonomously. Diagnostic signal of the 3→4 transition.
 
-**AI entity.** An agent with an identity of its own and a history that set it apart from any other, and that is the same tomorrow as today. An entity can be assigned a responsibility; for a piece with no identity of its own, whoever uses it answers. *The Real-Time Organization* defines the term.
+**AI entity.** The full form of *entia*.
 
 **Autopilot.** An operating mode in which agents execute tasks autonomously 24/7 without real-time human supervision, with intervention only on exceptions. Defining characteristic of Level 4.
 
 **BYOA (Bring Your Own Agent).** Observable pattern of Level 1 in which each employee chooses and uses their own AI tool without organizational coordination.
 
-**Delegated authority.** The authority with which an agent decides: it is delegated, not transferred. Whoever delegates it can review and withdraw it, and goes on answering for what they delegated. Whoever receives it answers to whoever delegated it. Before the law and before third parties the organization answers today and, through it, people. It is the authority of Levels 6 and 7.
+**Cognitive Resources.** The area that answers for the capabilities of everyone who works in the organization, people and entias, and the body that evaluates in the shadow. It has two sides, Human Resources and Entic Resources; as long as the area does not exist, Entic Resources evaluates. *The Real-Time Organization* defines the term.
+
+**Delegated authority.** The authority with which an entia decides: it is delegated, not transferred. Whoever delegates it can review and withdraw it, and goes on answering for what they delegated. Whoever receives it answers to whoever delegated it. Before the law and before third parties the organization answers today and, through it, people. It is the authority of Levels 6 and 7.
 
 **Digital Twin (DT).** A synchronized digital model of a system, organization, or ecosystem. A cross-cutting enabler that evolves from Descriptive (Level 4) to Strategic, of the Ecosystem (Level 7). It always names a model of something — infrastructure, operation, organization, ecosystem —, never an agent. The Descriptive twin describes; those of Levels 5 to 7 simulate.
 
@@ -707,13 +709,17 @@ These estimates are referential and based on observation of the market at the ti
 
 **Ecosystem DT.** A Digital Twin that models the complete ecosystem (competition, regulators, market, external forces). Diagnostic signal of Level 7.
 
+**Entia** (pl. *entias*). Short form of *AI entity*. An AI agent with an identity of its own and a history: it has a name and a record of its life that can be verified, it remembers, it learns, and what it does has consequences for it. That is why it can be assigned a responsibility. A loose agent, with neither identity nor memory, is a tool: whoever uses it answers for it. *The Real-Time Organization* defines the term.
+
 **Moat (Sustainable Competitive Advantage).** A proprietary capability that is hard to replicate. In MOTOR, it emerges at Level 5 when proprietary data (5-10 years) feeds specialist agents with predictive capability.
 
 **Autonomous Organization.** An organizational model in which agents manage processes and people based on objective metrics and simulations from the Organizational DT. Diagnostic signal of the 5→6 transition.
 
 **Quick Win.** An AI use case with high visibility, low technical complexity, and fast ROI (typically under six months), selected to build momentum and validate capability before larger investments. An operational concept applicable at any MOTOR level, particularly useful in early transitions (1→2, 2→3) where the organization needs visible evidence of return before committing larger budgets.
 
-**Remit.** What an agent may decide on its own, how far, and in which cases it must raise the decision. It is set as for a post, and with it whoever governs the organization puts a ceiling on the agents' autonomy. Level 3's delegation matrices are its first form.
+**Remit.** What an entia may decide on its own, how far, and in which cases it must raise the decision. It is set as for a post, and with it whoever governs the organization puts a ceiling on the entias' autonomy. Level 3's delegation matrices are its first form.
+
+**Shadow.** The way of delegating work that passes whole from people to entias: people go on doing it as always, and the entias do it in parallel and without effect, until whoever holds the authority being delegated decides the handover. *The Mountain* develops it. It is not *Shadow AI*, which is ungoverned AI use.
 
 **Shadow AI.** Unmanaged use of AI tools without governance, compliance, or organizational visibility. Defining state of Level 1.
 
@@ -725,9 +731,9 @@ These estimates are referential and based on observation of the market at the ti
 
 **Trust Infrastructure.** The set of technologies (tokenization, anti-prompt injection, audit trails, automated compliance) that make it possible to use AI in a governed, auditable way. Diagnostic signal of the 1→2 transition. It is the same primitive that *AgencyDomains* specifies formally in its canon; here it is used as a maturity threshold, not as a spec.
 
-**Wingman.** A person's agent: it works with them and receives the complete tasks they delegate to it. It is the companion of Wingworking. *The Real-Time Organization* defines the term. It is not equated with the Botler, which is a runtime, nor with the Assistant, which is a mode: both are *AgencyDomains* terms.
+**Wingman.** A person's entia: it works with them and executes from the first day what they decide, with permissions and a remit that never exceed theirs. Over the months it goes from receiving instructions to bringing the recommendation. It is the companion of Wingworking. *The Real-Time Organization* defines the term. It is not equated with the Botler, which is a runtime, nor with the Assistant, which is a mode: both are *AgencyDomains* terms.
 
-**Wingworking.** A human-AI collaboration methodology in which the human acts as the "pilot" (strategic decisions, validation) and the AI as the "wingman" (delegated tactical execution). An original ultraBASE practice. Diagnostic signal of the 2→3 transition and defining characteristic of Level 3.
+**Wingworking.** The way of working of a person and their **wingman**, an entia: the person decides and the wingman executes, from the first day. An original ultraBASE practice. Diagnostic signal of the 2→3 transition and defining characteristic of Level 3.
 
 ---
 
