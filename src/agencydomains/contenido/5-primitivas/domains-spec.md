@@ -87,7 +87,7 @@ Lo crítico de esta arquitectura de regímenes — y es propiedad fuerte de la s
 
 Esta propiedad de migración natural es estructuralmente importante porque desacopla la decisión arquitectónica (cómo se construye el agente) de la decisión comercial (en qué régimen se opera). Una organización puede empezar construyendo agentes en régimen privado mientras valida su utilidad, y migrarlos a régimen público o híbrido cuando la madurez lo justifique. La inversión arquitectónica inicial no se pierde en la transición.
 
-Para fijar la idea con instancias concretas a mayo de 2026 — ambas del portafolio de la casa; el marco de implementaciones vive al cierre de esta spec y en el Capítulo 9 —: Agentia opera AgencyDomains en régimen privado para firmas que mantienen sus agentes dentro del perímetro corporativo; Soveria se propone el régimen público, el de agentes con identidad pública y URL canónica; un mismo agente puede pasar del primero al segundo sin reescritura técnica, manteniendo intacta la spec del agente y mudando sólo el régimen.
+Para fijar la idea con instancias concretas a mayo de 2026 — ambas del portafolio de la casa; el marco de implementaciones vive al cierre de esta spec y en el Capítulo 9 —: Agentia opera AgencyDomains en régimen privado para firmas que mantienen sus agentes dentro del perímetro corporativo; Soveria opera AgencyDomains en régimen público donde agentes habilitados se hospedan con identidad pública y URL canónica; un mismo agente puede pasar del primero al segundo sin reescritura técnica, manteniendo intacta la spec del agente y mudando sólo el régimen.
 
 ### Modelos de acceso a la cognición
 

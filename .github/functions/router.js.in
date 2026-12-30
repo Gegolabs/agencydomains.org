@@ -46,6 +46,8 @@ var MUDANZAS = [
     ['/aura/motor-organizational-automation-maturity-model', '/aura/motor-organizational-automation-capability-model'],
     ['/es/aura/iris-modelo-de-madurez-de-inteligencia-organizacional', '/es/aura/iris-modelo-de-capacidad-de-inteligencia-organizacional'],
     ['/es/aura/motor-modelo-de-madurez-de-automatizacion-organizacional', '/es/aura/motor-modelo-de-capacidad-de-automatizacion-organizacional'],
+    ['/es/organizacion-tiempo-real/9-los-recursos-agentivos-la-entidad-y-su-responsabilidad', '/es/organizacion-tiempo-real/9-recursos-cognitivos-la-entia-y-su-responsabilidad'],
+    ['/real-time-organization/9-agentive-resources-the-entity-and-its-responsibility', '/real-time-organization/9-cognitive-resources-the-entia-and-its-responsibility'],
     ['/real-time-enterprise',   '/real-time-organization'],
     ['/es/empresa-tiempo-real', '/es/organizacion-tiempo-real']
 ];

@@ -87,7 +87,7 @@ What is critical about this regime architecture — and it is a strong property 
 
 This natural-migration property is structurally important because it decouples the architectural decision (how the agent is built) from the commercial decision (in which regime it operates). An organization can begin building agents in the private regime while it validates their usefulness, and migrate them to the public or hybrid regime when maturity justifies it. The initial architectural investment is not lost in the transition.
 
-To fix the idea with concrete instances as of May 2026 — both from the house portfolio; the general frame for implementations lives at the close of this spec and in Chapter 9 —: Agentia operates AgencyDomains in the private regime for firms that keep their agents within the corporate perimeter; Soveria aims at the public regime, that of agents with a public identity and a canonical URL; the same agent can move from the first to the second without a technical rewrite, keeping the agent's spec intact and moving only the regime.
+To fix the idea with concrete instances as of May 2026 — both from the house portfolio; the general frame for implementations lives at the close of this spec and in Chapter 9 —: Agentia operates AgencyDomains in the private regime for firms that keep their agents within the corporate perimeter; Soveria operates AgencyDomains in the public regime where enabled agents are hosted with a public identity and a canonical URL; the same agent can move from the first to the second without a technical rewrite, keeping the agent's spec intact and moving only the regime.
 
 ### Cognition access models
 
