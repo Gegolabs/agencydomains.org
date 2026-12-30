@@ -26,7 +26,7 @@ El trabajo de conocimiento recorre un ciclo: percibir, interpretar, decidir, act
 
 El martes de Elena no se sostiene con agentes sueltos. Su alero le trae la decisión preparada porque recuerda qué mira ella para decidir, y aprueba dos gastos porque la evidencia de cómo decide se juntó sobre alguien identificable. Sin identidad ni memoria no hay a quién delegarle una decisión.
 
-A medida que una organización avanza, cambia en quién vive cada paso. El primer día, percibir y actuar pasan a la entia; interpretar y decidir siguen en la persona. Con los meses, la entia interpreta y recomienda. Al final, decisiones concretas pasan a la entia, una por una.
+A medida que una organización avanza, cambia en quién vive cada paso. El camino que este libro recomienda es este: el primer día, percibir y actuar pasan a la entia, e interpretar y decidir siguen en la persona; con los meses, la entia interpreta y recomienda; al final, decisiones concretas pasan a la entia, una por una.
 
 ## ¿Por qué a una entia se le puede asignar una responsabilidad?
 

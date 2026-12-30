@@ -68,7 +68,7 @@ Los términos de este mundo, en una línea cada uno — para el lector que llega
 
 **Recursos Énticos** — El lado de Recursos Cognitivos que atiende a las entias: su alta, su selección, su cargo, su formación, su evaluación, su cambio y su baja. Nace dentro del primer proyecto y trabaja en paralelo con Recursos Humanos. *(Capítulo 9.)*
 
-**perilla** — Cuánto decide hoy una entia. Se abre decisión por decisión y con evidencia, por debajo del techo que fijan quienes gobiernan la organización, y se puede cerrar cuando se quiera. *(Capítulos 8 y 9.)*
+**perilla** — Cuánto decide hoy una entia. Se abre con evidencia, por debajo del techo que fijan quienes gobiernan la organización, y se puede cerrar cuando se quiera. *(Capítulos 8 y 9.)*
 
 **FOMO** — El miedo a estar perdiéndose algo (*fear of missing out*): la revisión compulsiva que produce un sistema donde lo crítico y el ruido viajan por el mismo tubo. *(Capítulo 2.)*
 

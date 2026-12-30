@@ -26,7 +26,7 @@ Knowledge work runs through a cycle: perceiving, interpreting, deciding, acting,
 
 Elena's Tuesday cannot be sustained with agents on their own. Her wingman brings her the decision already prepared because it remembers what she looks at in order to decide, and it approves two expenses because the evidence of how it decides was gathered on someone identifiable. Without identity or memory there is nobody to delegate a decision to.
 
-As an organization advances, where each step lives changes. On the first day, perceiving and acting pass to the entia; interpreting and deciding stay with the person. Over the months, the entia interprets and recommends. In the end, specific decisions pass to the entia, one by one.
+As an organization advances, where each step lives changes. The path this book recommends is this: on the first day, perceiving and acting pass to the entia, and interpreting and deciding stay with the person; over the months, the entia interprets and recommends; in the end, specific decisions pass to the entia, one by one.
 
 ## Why can an entia be assigned a responsibility?
 

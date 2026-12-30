@@ -68,7 +68,7 @@ The terms of this world, one line each — for the reader arriving from any page
 
 **Entic Resources** — The side of Cognitive Resources that looks after the entias: their entry, their selection, their post, their training, their evaluation, their change, and their retirement. It is born inside the first project and works in parallel with Human Resources. *(Chapter 9.)*
 
-**the dial** — How much an entia decides today. It opens decision by decision and on evidence, below the ceiling set by those who govern the organization, and can be closed at any time. *(Chapters 8 and 9.)*
+**the dial** — How much an entia decides today. It opens on evidence, below the ceiling set by those who govern the organization, and can be closed at any time. *(Chapters 8 and 9.)*
 
 **FOMO** — The fear of missing out: the compulsive checking produced by a system where the critical and the noise travel through the same pipe. *(Chapter 2.)*
 
