@@ -97,7 +97,7 @@ Perceive → Interpret → Decide → Act → Learn ─┐
 
 The critical change: the step from recommendation to action no longer waits for a human — an agent executes, monitors the outcome, and adjusts, within governed limits.
 
-The complete cycle happens in two places: in people and in **entias**. An agent on its own perceives, interprets, and acts on each run; it is not assigned a decision and it does not learn, because each run starts from zero. On the first day, perceiving and acting pass to the entia; over the months, it interprets and recommends; on the last stretch, specific decisions pass to it, one by one.
+The complete cycle happens in two places: in people and in **entias**. An agent on its own perceives, interprets, and acts on each run; it is not assigned a decision and it does not learn, because each run starts from zero. In the method that *The Mountain* proposes, on the first day perceiving and acting pass to the entia; over the months, it interprets and recommends; on the last stretch, specific decisions pass to it, one by one.
 
 ### Three axes of deep change
 
@@ -215,7 +215,7 @@ Data & Architecture · Analytical Capabilities · People & Culture · Governance
 - **Sequentiality**: levels cannot be skipped. Operating at Level 4 without Level 2's governance generates risk, not value. Sequentiality governs the route, not the ceiling.
 - **The overall level is set by the lowest dimension** (same bottleneck rules as IRIS; dimensions: Infrastructure & Agents · Operational Autonomy · People & Culture · Governance · Digital Twins · Business Value).
 - **Sweet Spot**: Level 4 (Analyst) maximizes the return/risk/investment balance and will be the competitive baseline toward 2030. The book's market-distribution estimates are referential.
-- **Authority is delegated, not transferred** (MUST): the authority of Levels 6 and 7 is delegated, within a **remit** set by whoever governs the organization (its owners and, through them, its board); all of it can be delegated; whoever delegates it can review and withdraw it, and goes on answering for what they delegated; an entia can delegate to another, and nobody delegates more than they received. Each link **answers** to whoever delegated to it, even if it divides the work. An **AI entity**, an **entia** (an agent with an identity of its own and a history, which remembers and learns), can be assigned a responsibility; for an agent on its own, with no identity or memory, whoever uses it answers. Before the law and before third parties the organization answers today and, through it, people; which acts of an entia bind it is set by each country. The ceiling is set by whoever governs; the pace, by evidence, which comes from the shadow (§9): Cognitive Resources gathers it and presents it, and whoever holds the authority being delegated opens.
+- **Authority is delegated, not transferred** (MUST): the authority of Levels 6 and 7 is delegated, within a **remit** set by whoever governs the organization (its owners and, through them, its board); all of it can be delegated; whoever delegates it can review and withdraw it, and goes on answering for what they delegated; an entia can delegate to another, and nobody delegates more than they received. Each link **answers** to whoever delegated to it, even if it divides the work. An **AI entity**, an **entia** (an agent with an identity of its own and a history, which remembers and learns), can be assigned a responsibility; for an agent on its own, with no identity or memory, whoever uses it answers. Before the law and before third parties the organization answers today and, through it, people; which acts of an entia bind it is set by each country. The ceiling is set by whoever governs; the pace, by evidence. *The Mountain* recommends gathering it in the shadow (§9).
 
 ---
 
@@ -398,16 +398,19 @@ The trail is chosen **by context and not by ideology**; if the organization reco
 - **Diagnose first**: IRIS and MOTOR say where the organization stands; the itinerary does not replace them.
 - **Climb in slices**: one process end to end along the complete trail before opening the next, with a **common data model** from the first slice that touches the Knowledge refuge.
 - **The gear**: every trail sets out with the **workshop** (a basic factory with people on the line) and the **Trust Infrastructure**. What separates the workshop from the Factory is evidence, not tools. From the first project the organization adds **Entic Resources** (§10).
-- **The method**: three rules. (1) The person decides and the entia executes, from the first day; one does not go little by little. (2) No one acts without being enabled: its own way in, an identity with permissions, and a record in each system. (3) One complete process at a time, and each post enters complete. Doing is not deciding: the decisions of a post are delegated on the last stretch, one by one.
-- **The two ways of delegating**: the **pair**, for the work of one person, from the first day; the **shadow**, for work that passes whole from people to entias. In the shadow, Cognitive Resources evaluates —as long as that area does not exist, Entic Resources— and whoever holds the authority being delegated decides; if that authority belongs to whoever does the work, whoever gave it to them decides.
-- **The five steps**: Diagnose (D), Train (T), Enable (E), Operate (O), and Measure (M). E always comes before O, and one closes by measuring. Order by trail: people, D → T and E at once → O → M; systems, D → E → T → O → M; data, D → E → O → T → M; governance, T → D → E → O → M; processes, E → O → D → T → M.
-- **The high camp**: the five refuges standing for at least one process sustain the **digital twin of the operation** (MOTOR's Descriptive DT, plus how work travels and who may touch what); for that process, the threshold of Level 4. The evidence with which the dial is opened is gathered in the shadow and looked at in the twin.
+- **The high camp**: the five refuges standing for at least one process sustain the **digital twin of the operation** (MOTOR's Descriptive DT, plus how work travels and who may touch what); for that process, the threshold of Level 4. From there comes the evidence with which the dial is opened.
 - **The last stretch is one of delegated authority**: authority is delegated, not transferred (§4). It opens decision by decision, through three milestones — approving only the exceptions, reordering the posts, entias deciding within their remit while people audit —, and each opening goes through the **shadow** first. It advances with evidence, not with budget.
 - **The summit** is the full real-time organization (IRIS Stage 10). Autonomy reaches as far as those who govern the organization set it.
 
 ### What it does not claim
 
 No one has traveled any trail to the summit: orders, hazards, and characters are working hypotheses. The method comes from the same experience, and not from a measurement. Falsifiers: reaching the high camp without one of the five refuges; that the order does not matter; that the last stretch turns out short for whoever arrives with their refuges standing. The correspondences with IRIS and MOTOR are readings of the itinerary, not claims of those models.
+
+**The method is a recommendation of the one who writes (SHOULD), not a rule of the framework.** It has three rules, two ways of delegating, and five steps.
+
+- **The three rules**: (1) The person decides and the entia executes, from the first day; one does not go little by little. (2) No one acts without being enabled: its own way in, an identity with permissions, and a record in each system. (3) One complete process at a time, and each post enters complete. Doing is not deciding: the decisions of a post are delegated on the last stretch, one by one.
+- **The two ways of delegating**: the **pair**, for the work of one person, from the first day; the **shadow**, for work that passes whole from people to entias. In the shadow, Cognitive Resources evaluates —as long as that area does not exist, Entic Resources— and whoever holds the authority being delegated decides; if that authority belongs to whoever does the work, whoever gave it to them decides. The evidence with which the dial is opened is gathered in the shadow and looked at in the digital twin of the operation.
+- **The five steps**: Diagnose (D), Train (T), Enable (E), Operate (O), and Measure (M). E always comes before O, and one closes by measuring. Order by trail: people, D → T and E at once → O → M; systems, D → E → T → O → M; data, D → E → O → T → M; governance, T → D → E → O → M; processes, E → O → D → T → M.
 
 ---
 
@@ -433,7 +436,7 @@ No one has traveled any trail to the summit: orders, hazards, and characters are
 - **Data Fabric** — integration layer with active metadata, inferred transformation, and a semantic layer; the technical underpinning the agentive era amplifies.
 - **Data Mesh** — Dehghani's pattern (2019–2022): domain ownership, data as a product, self-serve platform, federated governance. Data Canon does not refute it: it dates it.
 - **Delegated authority** — the authority with which an entia decides: it is delegated, not transferred; whoever delegates it can review and withdraw it, and goes on answering for what they delegated; whoever receives it answers to whoever delegated it; before the law and before third parties the organization answers today and, through it, people. It is that of MOTOR Levels 6 and 7 and the last stretch of The Mountain.
-- **Dial** — how much an entia decides today. It opens decision by decision and on evidence, below the ceiling set by those who govern the organization, and can be closed at any time.
+- **Dial** — how much an entia decides today. It opens on evidence, below the ceiling set by those who govern the organization, and can be closed at any time. The method of The Mountain recommends opening it decision by decision, with the evidence of the shadow.
 - **Digital Twin (DT)** — synchronized digital model of a system, organization, or ecosystem. Transversal indicator of MOTOR maturity: **Descriptive** (L4) → **Predictive/Prescriptive** (L5) → **Organizational** (L6) → **Ecosystem** (L7). It always names a model of something, never an agent. The Descriptive twin describes; the others simulate.
 - **Digital twin of the operation** — the model of the operation, synchronized in real time, that agents consult as a source of truth: MOTOR's Descriptive DT plus how work travels and who may touch what. It names a model, never an agent.
 - **Enable** — to give an entia, in each system its work uses, its own way in, an identity with permissions that do not exceed those of its person, and a record of what it does.
@@ -473,9 +476,9 @@ No one has traveled any trail to the summit: orders, hazards, and characters are
 - **Use Case (UC)** — atomic block of the portfolio: a specific, bounded, reusable capability.
 - **Value Pyramid (the (Data) Value Pyramid)** — DATA → INFORMATION → KNOWLEDGE → ACTION.
 - **Value Solution (VS)** — strategic configuration: integrated UCs that solve a complete business problem before a decision-maker.
-- **Wingman** — a person's entia: it works with them and executes from the first day what they decide, with permissions and a remit that never exceed theirs. Over the months it goes from receiving instructions to bringing the recommendation. Not equated with the Botler, which is a runtime, nor with the Assistant, which is a mode, of *AgencyDomains*. *The Real-Time Organization* defines it.
+- **Wingman** — a person's entia: it works with them and receives the tasks they delegate to it. Not equated with the Botler, which is a runtime, nor with the Assistant, which is a mode, of *AgencyDomains*. *The Real-Time Organization* defines it.
 - **Wingmap** — agentive discovery technique: two living, connected maps (process + information flow) reconstructed from digital traces, with no interviews.
-- **Wingworking** — the way of working of a person and their **wingman**, an entia: the person decides and the wingman executes, from the first day (César Obach). Signal of the MOTOR 2→3 transition and active mode of Wingmap.
+- **Wingworking** — the way of working of a person and their **wingman** (César Obach): the person holds the strategic decisions and the validation, and the wingman, the delegated tactical execution. Signal of the MOTOR 2→3 transition and active mode of Wingmap.
 - **Workshop** — the gear any trail sets out with: a basic factory with people on the line, plus the Trust Infrastructure.
 
 ---

@@ -149,7 +149,7 @@ The second: **a refuge is not a maturity level.** IRIS and MOTOR measure the org
 
 IRIS and MOTOR say where the organization stands; Data Canon and Wingmap, on what ground it treads; the portfolio, which case to tackle first. The itinerary does not repeat that work.
 
-It puts it in order. The instruments of the terrain turn out to be the instruments of two of the refuges. The maturity models set how high each one can be raised today, and their rules still hold inside: in MOTOR no levels are skipped, and putting autonomous agents on top of an organization without the governance of the lower levels generates risk and not value. What is not skipped is the governance of each level, not a season spent in it: with the workshop standing, one delegates from the first day. The portfolio says which is the first slice. And the itinerary answers the question in the room: where one starts, and where one goes next.
+It puts it in order. The instruments of the terrain turn out to be the instruments of two of the refuges. The maturity models set how high each one can be raised today, and their rules still hold inside: in MOTOR no levels are skipped, and putting autonomous agents on top of an organization without the governance of the lower levels generates risk and not value. This itinerary reads that rule as follows: what MOTOR asks for is the governance of each level, not a season spent in it; that is why its method recommends delegating from the first day, with the workshop standing. The portfolio says which is the first slice. And the itinerary answers the question in the room: where one starts, and where one goes next.
 
 The itinerary orders. It does not recommend products, investments or timelines: it says what consequences each order has. Choosing the trail is, like choosing the portfolio strategy, an explicit decision of whoever leads, and a revisable one. MOTOR leaves to consulting the order of what is implemented; the itinerary orders something else, the capabilities an organization needs to have standing, and leaves to consulting what is implemented in each.
 
@@ -297,7 +297,7 @@ The rule also holds within the process: when what is delegated is the work of pe
 
 ## The Method
 
-The trail says which way to climb. The method says how: three rules, two ways of delegating and five steps. The rules and the ways of delegating hold equally on the five trails. The steps are the same too, and each trail takes them in its own order.
+The trail says which way to climb. The method says how: three rules, two ways of delegating and five steps. It is the recommendation of the one who writes and comes from their experience, not from a measurement. The rules and the ways of delegating hold equally on the five trails. The steps are the same too, and each trail takes them in its own order.
 
 ### Why Not “Little by Little”?
 
@@ -305,7 +305,7 @@ The first thing almost anyone proposes is to go little by little: let the agent 
 
 The person can still do the work themselves, and they do. They never quite come to trust the agent, they end up always doing it themselves, and they abandon it.
 
-Going little by little assumes that one trusts first and delegates afterward. It happens in the opposite order: trust comes from having delegated.
+Going little by little assumes that one trusts first and delegates afterward. In that experience it happens in the opposite order: trust comes from having delegated.
 
 ### The Three Rules
 
@@ -393,7 +393,7 @@ Each step carries a letter and not a number, because the order is set by the tra
 
 **O · Operate.** One starts with two or three people in the same post. It is not going little by little: they are few, and each one enters whole, with all of their work. They are there to find what was overlooked: the way in that no one mentioned, the one that half works, the permission that is excessive or missing. The other people in the post join when a week goes by without any of them having had to go back to their screen for something their wingman could not do.
 
-**M · Measure.** One goes back to the numbers of the diagnosis and adds one, which warns before the others: **how much work is still done by hand**. It has to approach zero. If it rises for one person, they are abandoning their wingman, and that is attended to that same week. With the numbers in view it is decided which post comes next, or which process.
+**M · Measure.** One goes back to the numbers of the diagnosis and adds one, which warns before the others: **how much work is still done by hand**. The hypothesis of the one who writes is that, if it rises for one person, they are abandoning their wingman; it is worth attending to that same week. With the numbers in view it is decided which post comes next, or which process.
 
 ### How Are the Steps Taken on Each Trail?
 
@@ -437,7 +437,7 @@ The whole stretch rests on one rule: **authority is delegated, not transferred**
 
 The first consequence: since authority is delegated, **all of it can be delegated**. Nothing in the nature of an entia places a ceiling on what it can decide or operate. Entias are going to take decisions and operate entire organizations, and an itinerary that stopped short of that would describe a path half-traveled.
 
-The second: since it is not transferred, **whoever delegated it decides how far**. The autonomy of entias has the ceiling set for it by those who govern the organization: its owners and, through them, its board. Beneath that ceiling is the dial, which is how much each entia decides today. The ceiling is set by decision, and it can be set high from the first day. The dial is opened with the evidence of the shadow, decision by decision, never above the ceiling, and it can be closed whenever one wishes.
+The second: since it is not transferred, **whoever delegated it decides how far**. The autonomy of entias has the ceiling set for it by those who govern the organization: its owners and, through them, its board. Beneath that ceiling is the dial, which is how much each entia decides today. The ceiling is set by decision, and it can be set high from the first day. The dial is opened with evidence, never above the ceiling, and it can be closed whenever one wishes. The method recommends opening it decision by decision, with the evidence of the shadow.
 
 The tool with which that ceiling is set has a name that organizations already use with their people: **remit**. A post has a remit: what it may decide alone, up to what amount, in which cases it has to consult and whom. An entia's remit is set in the same way, and alongside it the organization's policies apply, just as they apply to anyone who works in it. A remit does not foresee every case. It gives the margin within which the judgment of whoever decides is trusted.
 
@@ -555,7 +555,7 @@ The summit is the same for all. The trail is each one's own.
 - **Ceiling** — how far the autonomy of entias can reach in an organization. It is set by those who govern it, by decision.
 - **Cognitive Resources** — the area that answers for the capabilities of everyone who works in the organization, people and entias: for where each step of the cycle lives, in each job, and for whoever receives it being able to exercise it. It has two sides, Human Resources and Entic Resources, and it is the body that evaluates in the shadow; as long as the area does not exist, Entic Resources evaluates. “Resources” names the function, and not those it attends to. *The Real-Time Organization* defines it.
 - **Delegated authority** — the last stretch: decisions are delegated to entias, one at a time, each one after its shadow, and whoever delegates goes on answering for what they delegated. All of it can be delegated, and whoever delegated it can limit or withdraw it.
-- **Dial** — how much an entia decides today. It is opened decision by decision and with evidence, below the ceiling set by those who govern the organization, and it can be closed whenever one wishes.
+- **Dial** — how much an entia decides today. It is opened with evidence, below the ceiling set by those who govern the organization, and it can be closed whenever one wishes. The method recommends opening it decision by decision, with the evidence of the shadow.
 - **Digital twin of the operation** — the model of the operation, synchronized in real time, that the agents consult as a source of truth. It is MOTOR's Descriptive Digital Twin; in this itinerary, the five refuges complete it and keep it alive. It names a model of the operation, never an agent.
 - **Enable** — to give an entia, in each system its work uses, its own way in, an identity with permissions that do not exceed those of its person and a record of what it does.
 - **Entia** (pl. *entias*) — short form of *AI entity*, a loan from Spanish (*entidad de IA*); it is pronounced EN-tee-uh and written in lowercase. An AI agent with an identity of its own and with a history: it has a name and a record of its life that can be checked, it remembers, it learns, and what it does has consequences for it. That is why it can be assigned a responsibility. An agent on its own, with no identity or memory, is a tool: whoever uses it answers for it. The word does not claim that it thinks, feels, or is a person. *Entic* is the adjective of *entia* (“the human and the entic”). It is not a clipping of *agentic* nor a synonym of *agentive*. *The Real-Time Organization* defines it.

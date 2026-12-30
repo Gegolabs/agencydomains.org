@@ -62,7 +62,7 @@ El modelo evalúa la madurez de automatización organizacional a través de **7 
 
 **Foco en automatización de procesos, no en adopción de tecnología.** Cada nivel se define por quién ejecuta el trabajo y con qué grado de autonomía — no por qué herramientas de IA se usan. La tecnología es habilitadora, no el objeto de medición.
 
-**Secuencialidad.** No se pueden saltar niveles. Cada nivel construye sobre los cimientos del anterior. Una organización que intenta operar en Nivel 4 sin haber resuelto la gobernanza del Nivel 2 generará riesgo, no valor. La secuencialidad gobierna el recorrido, no el techo: hasta dónde se permite llegar a los agentes lo fijan las atribuciones que les da quien gobierna la organización (ver «La Autoridad Delegada»), y ningún techo alto exime de los cimientos de los niveles que hay debajo. Lo que no se salta son los cimientos de cada nivel, no una temporada en él: una organización que pone la gobernanza del Nivel 2 puede delegar desde ese mismo día.
+**Secuencialidad.** No se pueden saltar niveles. Cada nivel construye sobre los cimientos del anterior. Una organización que intenta operar en Nivel 4 sin haber resuelto la gobernanza del Nivel 2 generará riesgo, no valor. La secuencialidad gobierna el recorrido, no el techo: hasta dónde se permite llegar a los agentes lo fijan las atribuciones que les da quien gobierna la organización (ver «La Autoridad Delegada»), y ningún techo alto exime de los cimientos de los niveles que hay debajo.
 
 **Coexistencia evolutiva.** Cada nivel subsume al anterior. Una organización en Nivel 4 no eliminó la colaboración humano-IA del Nivel 3 — la integró en un sistema más amplio donde los agentes operan autónomamente en los procesos que ya dominaban como colaboradores.
 
@@ -167,7 +167,7 @@ El salto cualitativo: los humanos dejan de usar IA como asistente y comienzan a 
 
 ### Wingworking
 
-Wingworking es la manera de trabajar de una persona y su **alero** — desarrollada por el autor en la práctica de ultraBASE —: la persona decide y el alero ejecuta, desde el primer día. El alero es una entidad de IA, una **entia**: tiene identidad propia y recuerda cómo decide su persona. Es sus ojos, sus oídos y sus manos: lee por ella lo que hay en los sistemas, recibe por ella lo que llega y ejecuta por ella lo que decide. El nombre evoca el vuelo en formación — quien lidera y su alero, el *wingman* de la aviación —: roles claros, comunicación estructurada y una confianza que sale de volar juntos. *La Montaña* lo desarrolla en su sección «El Método».
+Wingworking es la manera de trabajar de una persona y su **alero** — desarrollada por el autor en la práctica de ultraBASE —: la persona toma decisiones estratégicas, define objetivos y valida resultados, y su alero, un agente de IA, propone planes de ejecución, ejecuta tareas completas y reporta resultados. El nombre evoca el vuelo en formación — quien lidera y su alero, el *wingman* de la aviación —: confianza mutua, roles claros, comunicación estructurada. *La Montaña* recomienda una forma de practicarlo en su sección «El Método».
 
 ```
   Wingworking Pattern:
@@ -181,19 +181,19 @@ Wingworking es la manera de trabajar de una persona y su **alero** — desarroll
   Resultado (caso típico): ~15 minutos de supervisión vs ~3 días de ejecución manual
 ```
 
-Wingworking marca la transición de "usar IA" a "trabajar con IA". La diferencia es fundamental: en Nivel 2, el humano pide ayuda puntual ("resume este email"); en Nivel 3, la persona delega el resultado completo ("genera el reporte mensual de ventas, analiza desviaciones vs forecast, y envíalo al equipo"). Delega el trabajo, no la decisión: en cada caso decide ella.
+Wingworking marca la transición de "usar IA" a "trabajar con IA". La diferencia es fundamental: en Nivel 2, el humano pide ayuda puntual ("resume este email"); en Nivel 3, la persona delega el resultado completo ("genera el reporte mensual de ventas, analiza desviaciones vs forecast, y envíalo al equipo").
 
-Los agentes están integrados con sistemas empresariales (ERP, CRM, databases) mediante protocolos estandarizados. Pero operan con workflows pre-definidos: el proceso es determinístico y repetible. El agente no toma decisiones autónomas — ejecuta un plan aprobado. El flujo fijo describe el proceso, no la dupla: en cada caso decide la persona.
+Los agentes están integrados con sistemas empresariales (ERP, CRM, databases) mediante protocolos estandarizados. Pero operan con workflows pre-definidos: el proceso es determinístico y repetible. El agente no toma decisiones autónomas — ejecuta un plan aprobado.
 
 **Características observables:**
 
 - Delegación real de tareas completas (no solo asistencia puntual)
 - Agentes integrados con sistemas empresariales
 - Flujos colaborativos estructurados: humano define → agente propone → humano aprueba → agente ejecuta
-- Lo que no se puede deshacer se ejecuta con autorización expresa de la persona
+- El humano valida resultados antes de ejecución final
 - El agente sigue workflows pre-definidos, no decide autónomamente
 - Reducción significativa de tiempo en tareas delegadas (de días a horas)
-- Matrices de delegación: qué ejecuta el alero con la sola instrucción y qué exige autorización expresa, por irreversible
+- Matrices de delegación: qué puede delegarse según nivel de riesgo
 
 **Diferenciador crítico vs Nivel 2:**
 - Nivel 2: IA asiste *dentro* de la tarea del humano — el humano ejecuta, la IA ayuda puntualmente
@@ -559,11 +559,11 @@ Desde el Nivel 4 las entias de MOTOR deciden, y en los Niveles 6 y 7 asignan tra
 
 **Se puede delegar toda la autoridad.** Nada en la naturaleza de una entia le pone techo a lo que puede decidir u operar. Los Niveles 6 y 7 son autoridad delegada, y una organización puede llevar la delegación hasta su gestión completa.
 
-**Quien la delegó decide hasta dónde.** El techo de la autonomía de las entias lo fijan quienes gobiernan la organización, por decisión, y pueden fijarlo alto desde el primer día. Lo que se abre con evidencia es cuánto decide hoy cada entia por debajo de ese techo, y se puede cerrar cuando se quiera. La evidencia sale de la sombra — la entia decide en paralelo y sin efecto mientras la persona sigue decidiendo —; la junta y la presenta Recursos Cognitivos, y abre quien tiene la autoridad que se delega.
+**Quien la delegó decide hasta dónde.** El techo de la autonomía de las entias lo fijan quienes gobiernan la organización, por decisión, y pueden fijarlo alto desde el primer día. Lo que se abre con evidencia es cuánto decide hoy cada entia por debajo de ese techo, y se puede cerrar cuando se quiera. Cómo reunir esa evidencia lo propone *La Montaña* (la sombra).
 
 ### Las atribuciones
 
-La herramienta con que se fija ese techo es la misma que las organizaciones usan con sus cargos: las **atribuciones**. Las de una entia dicen qué puede decidir sola, hasta qué monto o alcance, en qué casos debe consultar y a quién eleva lo que las excede. Junto con ellas rigen las políticas de la organización, igual que para cualquiera que trabaja en ella. Las atribuciones no prevén cada caso: dan el margen dentro del cual se confía en el juicio de quien decide. Las matrices de delegación del Nivel 3 son su primera forma: dicen qué ejecuta el alero con la sola instrucción y qué exige autorización expresa; en los niveles altos lo que se delega son decisiones.
+La herramienta con que se fija ese techo es la misma que las organizaciones usan con sus cargos: las **atribuciones**. Las de una entia dicen qué puede decidir sola, hasta qué monto o alcance, en qué casos debe consultar y a quién eleva lo que las excede. Junto con ellas rigen las políticas de la organización, igual que para cualquiera que trabaja en ella. Las atribuciones no prevén cada caso: dan el margen dentro del cual se confía en el juicio de quien decide. Las matrices de delegación del Nivel 3 son su primera forma, y deciden qué tareas se delegan según el riesgo; en los niveles altos lo que se delega son decisiones.
 
 ### La delegación en cadena
 
@@ -689,7 +689,7 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 
 **Agentic Infrastructure.** Conjunto de protocolos y servicios que permiten a múltiples agentes de IA comunicarse, coordinarse y ejecutar tareas autónomamente. Señal diagnóstica de la transición 3→4.
 
-**Alero (o alera).** La entia de una persona: trabaja con ella y ejecuta desde el primer día lo que ella decide, con permisos y atribuciones que nunca exceden los suyos. Con los meses pasa de recibir instrucciones a traer la recomendación. En inglés, *wingman*; es el compañero de Wingworking. *La Organización en Tiempo Real* define el término. No se iguala a Botler, que es un runtime, ni a Asistente, que es un modo: los dos son términos de *AgencyDomains*.
+**Alero (o alera).** La entia de una persona: trabaja con ella y recibe las tareas completas que ella le delega. En inglés, *wingman*; es el compañero de Wingworking. *La Organización en Tiempo Real* define el término. No se iguala a Botler, que es un runtime, ni a Asistente, que es un modo: los dos son términos de *AgencyDomains*.
 
 **Atribuciones.** Lo que una entia puede decidir sola, hasta dónde y en qué casos debe elevar la decisión. Se fijan como las de un cargo, y con ellas quien gobierna la organización le pone techo a la autonomía de las entias. Las matrices de delegación del Nivel 3 son su primera forma.
 
@@ -733,7 +733,7 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 
 **Trust Infrastructure.** Conjunto de tecnologías (tokenización, anti-prompt injection, audit trails, compliance automático) que permiten usar IA de forma gobernada y auditable. Señal diagnóstica de la transición 1→2. Es la misma primitiva que *AgencyDomains* especifica formalmente en su canon; aquí se usa como umbral de madurez, no como spec.
 
-**Wingworking.** La manera de trabajar de una persona y su **alero** (*wingman*), una entia: la persona decide y el alero ejecuta, desde el primer día. Práctica original de ultraBASE. Señal diagnóstica de la transición 2→3 y característica definitoria del Nivel 3.
+**Wingworking.** La manera de trabajar de una persona y su **alero** (*wingman*): la persona tiene las decisiones estratégicas y la validación, y el alero, la ejecución táctica delegada. Práctica original de ultraBASE. Señal diagnóstica de la transición 2→3 y característica definitoria del Nivel 3.
 
 ---
 

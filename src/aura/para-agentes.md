@@ -97,7 +97,7 @@ Percibir → Interpretar → Decidir → Actuar → Aprender ─┐
 
 El cambio crítico: el paso de recomendación a acción ya no espera a un humano — un agente ejecuta, monitorea el resultado y ajusta, dentro de límites gobernados.
 
-El ciclo completo ocurre en dos lugares: en las personas y en las **entias**. Un agente suelto percibe, interpreta y actúa en cada corrida; no se le asigna una decisión y no aprende, porque cada corrida empieza de cero. El primer día, percibir y actuar pasan a la entia; con los meses, ella interpreta y recomienda; en el último tramo, decisiones concretas pasan a ella, una por una.
+El ciclo completo ocurre en dos lugares: en las personas y en las **entias**. Un agente suelto percibe, interpreta y actúa en cada corrida; no se le asigna una decisión y no aprende, porque cada corrida empieza de cero. En el método que propone *La Montaña*, el primer día percibir y actuar pasan a la entia; con los meses, ella interpreta y recomienda; en el último tramo, decisiones concretas pasan a ella, una por una.
 
 ### Tres ejes de cambio profundo
 
@@ -215,7 +215,7 @@ Datos & Arquitectura · Capacidades Analíticas · Personas & Cultura · Goberna
 - **Secuencialidad**: no se pueden saltar niveles. Operar en Nivel 4 sin la gobernanza del Nivel 2 genera riesgo, no valor. La secuencialidad gobierna el recorrido, no el techo.
 - **El nivel general lo fija la dimensión más baja** (mismas reglas de cuello de botella que IRIS; dimensiones: Infraestructura & Agentes · Autonomía Operacional · Personas & Cultura · Gobernanza · Digital Twins · Valor de Negocio).
 - **Sweet Spot**: el Nivel 4 (Analista) maximiza el balance retorno/riesgo/inversión y será el baseline competitivo hacia 2030. Las estimaciones de distribución de mercado del libro son referenciales.
-- **La autoridad se delega, no se transfiere** (MUST): la autoridad de los Niveles 6 y 7 es delegada, dentro de **atribuciones** que fija quien gobierna la organización (sus dueños y, por ellos, su directorio); se puede delegar toda; quien delega puede revisarla y retirarla, y sigue respondiendo por lo que delegó; una entia puede delegar en otra, y nadie delega más de lo que recibió. Cada eslabón **responde** ante quien le delegó, aunque reparta el trabajo. A una **entidad de IA**, una **entia** (un agente con identidad propia y con historia, que recuerda y aprende), se le puede asignar una responsabilidad; por un agente suelto, sin identidad ni memoria, responde quien lo usa. Ante la ley y ante terceros responde hoy la organización y, por ella, personas; qué actos de una entia la obligan lo fija cada país. El techo lo fija quien gobierna; el ritmo, la evidencia, que sale de la sombra (§9): la junta y la presenta Recursos Cognitivos, y abre quien tiene la autoridad que se delega.
+- **La autoridad se delega, no se transfiere** (MUST): la autoridad de los Niveles 6 y 7 es delegada, dentro de **atribuciones** que fija quien gobierna la organización (sus dueños y, por ellos, su directorio); se puede delegar toda; quien delega puede revisarla y retirarla, y sigue respondiendo por lo que delegó; una entia puede delegar en otra, y nadie delega más de lo que recibió. Cada eslabón **responde** ante quien le delegó, aunque reparta el trabajo. A una **entidad de IA**, una **entia** (un agente con identidad propia y con historia, que recuerda y aprende), se le puede asignar una responsabilidad; por un agente suelto, sin identidad ni memoria, responde quien lo usa. Ante la ley y ante terceros responde hoy la organización y, por ella, personas; qué actos de una entia la obligan lo fija cada país. El techo lo fija quien gobierna; el ritmo, la evidencia. *La Montaña* recomienda reunirla en la sombra (§9).
 
 ---
 
@@ -398,16 +398,19 @@ El sendero se elige **por contexto y no por ideología**; si la organización se
 - **Diagnosticar primero**: IRIS y MOTOR dicen dónde está la organización; el itinerario no los reemplaza.
 - **Subir por rebanadas**: un proceso de punta a punta por el sendero completo antes de abrir el siguiente, con un **modelo común de datos** desde la primera rebanada que toque el refugio Conocimiento.
 - **El equipo**: todo sendero sale con el **taller** (una fábrica básica con personas en la línea) y la **Trust Infrastructure**. Al taller y a la Fábrica los separa la evidencia, no las herramientas. Desde el primer proyecto la organización suma **Recursos Énticos** (§10).
-- **El método**: tres reglas. (1) La persona decide y la entia ejecuta, desde el primer día; no se va de a poco. (2) Nadie hace sin estar habilitado: entrada propia, identidad con permisos y registro en cada sistema. (3) Un proceso completo a la vez, y cada puesto entra completo. Hacer no es decidir: las decisiones de un cargo se delegan en el último tramo, una por una.
-- **Las dos maneras de delegar**: la **dupla**, para el trabajo de una persona, desde el primer día; la **sombra**, para el trabajo que pasa entero de personas a entias. En la sombra evalúa Recursos Cognitivos —mientras esa área no exista, Recursos Énticos— y decide quien tiene la autoridad que se delega; si esa autoridad es de quien hace el trabajo, decide quien se la dio.
-- **Los cinco pasos**: Diagnosticar (D), Formar (F), Habilitar (H), Operar (O) y Medir (M). H va siempre antes que O, y se cierra midiendo. Orden por sendero: personas, D → F y H a la vez → O → M; sistemas, D → H → F → O → M; datos, D → H → O → F → M; gobierno, F → D → H → O → M; procesos, H → O → D → F → M.
-- **El campamento alto**: los cinco refugios en pie para al menos un proceso sostienen el **gemelo digital de la operación** (el DT Descriptivo de MOTOR, más cómo viaja el trabajo y quién puede tocar qué); para ese proceso, umbral del Nivel 4. La evidencia con que se abre la perilla se reúne en la sombra y se mira en él.
+- **El campamento alto**: los cinco refugios en pie para al menos un proceso sostienen el **gemelo digital de la operación** (el DT Descriptivo de MOTOR, más cómo viaja el trabajo y quién puede tocar qué); para ese proceso, umbral del Nivel 4. De ahí sale la evidencia con que se abre la perilla.
 - **El último tramo es de autoridad delegada**: la autoridad se delega, no se transfiere (§4). Se abre decisión por decisión, con tres hitos — aprobar solo las excepciones, reordenar los cargos, las entias deciden dentro de sus atribuciones y las personas auditan —, y cada apertura pasa antes por la **sombra**. Avanza con evidencia, no con presupuesto.
 - **La cumbre** es la organización en tiempo real plena (IRIS etapa 10). La autonomía llega hasta donde la fijan quienes gobiernan la organización.
 
 ### Lo que no afirma
 
 Nadie ha recorrido ningún sendero hasta la cumbre: órdenes, escollos y caracteres son hipótesis de trabajo. El método sale de la misma experiencia, y no de una medición. Falsadores: llegar al campamento alto sin alguno de los cinco refugios; que el orden no importe; que el último tramo resulte corto para quien llega con sus refugios en pie. Las correspondencias con IRIS y MOTOR son lecturas del itinerario, no afirmaciones de esos modelos.
+
+**El método es recomendación de quien escribe (SHOULD), no regla del marco.** Tiene tres reglas, dos maneras de delegar y cinco pasos.
+
+- **Las tres reglas**: (1) La persona decide y la entia ejecuta, desde el primer día; no se va de a poco. (2) Nadie hace sin estar habilitado: entrada propia, identidad con permisos y registro en cada sistema. (3) Un proceso completo a la vez, y cada puesto entra completo. Hacer no es decidir: las decisiones de un cargo se delegan en el último tramo, una por una.
+- **Las dos maneras de delegar**: la **dupla**, para el trabajo de una persona, desde el primer día; la **sombra**, para el trabajo que pasa entero de personas a entias. En la sombra evalúa Recursos Cognitivos —mientras esa área no exista, Recursos Énticos— y decide quien tiene la autoridad que se delega; si esa autoridad es de quien hace el trabajo, decide quien se la dio. La evidencia con que se abre la perilla se reúne en la sombra y se mira en el gemelo digital de la operación.
+- **Los cinco pasos**: Diagnosticar (D), Formar (F), Habilitar (H), Operar (O) y Medir (M). H va siempre antes que O, y se cierra midiendo. Orden por sendero: personas, D → F y H a la vez → O → M; sistemas, D → H → F → O → M; datos, D → H → O → F → M; gobierno, F → D → H → O → M; procesos, H → O → D → F → M.
 
 ---
 
@@ -416,7 +419,7 @@ Nadie ha recorrido ningún sendero hasta la cumbre: órdenes, escollos y caracte
 - **Agéntico** — mundo de agentes complementarios; interfaces persisten. Evolución incremental. Es el único sentido de "agéntico" en el libro; el sentido tecnológico-positivo se dice siempre *agentivo* (Wingmap: levantamiento agentivo, era agentiva, pre-agentivo).
 - **Agentivo** — mundo donde los agentes reemplazan las interfaces; transformación fundamental. La tesis central del libro vive en este horizonte.
 - **Agentic Infrastructure** — protocolos y servicios que permiten a múltiples agentes comunicarse, coordinarse y ejecutar autónomamente. Señal de la transición MOTOR 3→4.
-- **Alero (o alera)** — la entia de una persona: trabaja con ella y ejecuta desde el primer día lo que ella decide, con permisos y atribuciones que nunca exceden los suyos. Con los meses pasa de recibir instrucciones a traer la recomendación. En inglés, *wingman*. No se iguala a Botler, que es un runtime, ni a Asistente, que es un modo, de *AgencyDomains*. Lo define *La Organización en Tiempo Real*.
+- **Alero (o alera)** — la entia de una persona: trabaja con ella y recibe las tareas que ella le delega. En inglés, *wingman*. No se iguala a Botler, que es un runtime, ni a Asistente, que es un modo, de *AgencyDomains*. Lo define *La Organización en Tiempo Real*.
 - **Atribuciones** — lo que una entia puede decidir sola, hasta dónde y en qué casos debe elevar la decisión. Se fijan como las de un cargo; con ellas quien gobierna la organización le pone techo a la autonomía. En *AgencyDomains*, primitiva de la arquitectura.
 - **AURA** — Arquitectura Unificada de Referencia Agentiva: dos ejes diagnósticos (IRIS · MOTOR) + instrumentos (Data Canon · Wingmap) + marco de decisión (Casos de Uso) + itinerario (La Montaña). Diagnostica y ordena; no recomienda productos, inversiones ni plazos.
 - **Autopilot** — operación autónoma 24/7 con intervención humana solo en excepciones. Característica definitoria del Nivel 4 de MOTOR.
@@ -457,7 +460,7 @@ Nadie ha recorrido ningún sendero hasta la cumbre: órdenes, escollos y caracte
 - **Organización en línea** — accede a información actualizada pero depende de humanos para interpretar y actuar.
 - **Organización en tiempo real** — detecta, interpreta, decide y actúa de forma continua y autónoma, con gobernanza humana: las personas fijan las atribuciones de sus entias. Cada entia responde ante quien le delegó, y ante terceros responde hoy la organización y, por ella, personas. Empieza en la etapa 5 de IRIS y es plena en la 10; la plena es la cumbre de La Montaña.
 - **Paso** — cada uno de los cinco del método de La Montaña: diagnosticar, formar, habilitar, operar y medir. Cada sendero los da en su orden.
-- **Perilla** — cuánto decide hoy una entia. Se abre decisión por decisión y con evidencia, por debajo del techo que fijan quienes gobiernan la organización, y se puede cerrar cuando se quiera.
+- **Perilla** — cuánto decide hoy una entia. Se abre con evidencia, por debajo del techo que fijan quienes gobiernan la organización, y se puede cerrar cuando se quiera. El método de La Montaña recomienda abrirla decisión por decisión, con la evidencia de la sombra.
 - **Pirámide del Valor (de los Datos)** — DATOS → INFORMACIÓN → CONOCIMIENTO → ACCIÓN.
 - **Problema de agencia** — (Jensen & Meckling, 1976) conflicto estructural: quien gestiona recursos ajenos tiende a presentar su gestión de la forma que más lo favorece. La crítica de gobierno a Data Mesh deriva de aquí.
 - **Quick Win** — caso de uso con alta visibilidad, baja complejidad y ROI rápido (típicamente <6 meses); genera momentum en transiciones tempranas.
@@ -476,7 +479,7 @@ Nadie ha recorrido ningún sendero hasta la cumbre: órdenes, escollos y caracte
 - **Techo** — hasta dónde puede llegar la autonomía de las entias en una organización. Lo fijan quienes la gobiernan, por decisión.
 - **Trust Infrastructure** — tecnologías de confianza (tokenización, anti-prompt injection, audit trails, compliance automático) que permiten usar IA gobernada y auditable. Señal de la transición MOTOR 1→2. (Término compartido con *AgencyDomains*, donde es el eje transversal de la arquitectura.)
 - **Wingmap** — técnica de levantamiento agentivo: dos mapas vivos y conectados (proceso + flujo de información) reconstruidos desde rastros digitales, sin entrevistas.
-- **Wingworking** — la manera de trabajar de una persona y su **alero** (*wingman*), una entia: la persona decide y el alero ejecuta, desde el primer día (César Obach). Señal de la transición MOTOR 2→3 y modo activo de Wingmap.
+- **Wingworking** — la manera de trabajar de una persona y su **alero** (*wingman*) (César Obach): la persona tiene las decisiones estratégicas y la validación, y el alero, la ejecución táctica delegada. Señal de la transición MOTOR 2→3 y modo activo de Wingmap.
 
 ---
 

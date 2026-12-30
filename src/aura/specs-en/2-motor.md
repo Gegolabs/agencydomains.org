@@ -62,7 +62,7 @@ The model assesses organizational automation maturity through **7 levels** that 
 
 **Focus on process automation, not technology adoption.** Each level is defined by who executes the work and with what degree of autonomy — not by which AI tools are used. Technology is the enabler, not the object of measurement.
 
-**Sequentiality.** Levels cannot be skipped. Each level builds on the foundations of the previous one. An organization that tries to operate at Level 4 without having resolved Level 2 governance will generate risk, not value. Sequentiality governs the route, not the ceiling: how far agents are allowed to go is set by the remit each receives from whoever governs the organization (see "Delegated Authority"), and no high ceiling exempts anyone from the foundations of the levels below it. What is not skipped is the foundations of each level, not a season spent in it: an organization that puts Level 2 governance in place can delegate from that very day.
+**Sequentiality.** Levels cannot be skipped. Each level builds on the foundations of the previous one. An organization that tries to operate at Level 4 without having resolved Level 2 governance will generate risk, not value. Sequentiality governs the route, not the ceiling: how far agents are allowed to go is set by the remit each receives from whoever governs the organization (see "Delegated Authority"), and no high ceiling exempts anyone from the foundations of the levels below it.
 
 **Evolutionary coexistence.** Each level subsumes the previous one. An organization at Level 4 did not eliminate the human-AI collaboration of Level 3 — it integrated it into a broader system where agents operate autonomously in the processes they already mastered as collaborators.
 
@@ -167,7 +167,7 @@ The qualitative leap: humans stop using AI as an assistant and begin delegating 
 
 ### Wingworking
 
-Wingworking is the way of working of a person and their **wingman** — developed by the author in ultraBASE's practice —: the person decides and the wingman executes, from the first day. The wingman is an AI entity, an **entia**: it has an identity of its own and remembers how its person decides. It is their eyes, their ears, and their hands: it reads for them what is in the systems, receives for them what arrives, and executes for them what they decide. The name evokes formation flying — whoever leads and their wingman, in aviation —: clear roles, structured communication, and a trust that comes from flying together. *The Mountain* develops it in its section "The Method".
+Wingworking is the way of working of a person and their **wingman** — developed by the author in ultraBASE's practice —: the person makes strategic decisions, defines objectives, and validates results, and their wingman, an AI agent, proposes execution plans, executes complete tasks, and reports results. The name evokes formation flying — whoever leads and their wingman, in aviation —: mutual trust, clear roles, structured communication. *The Mountain* recommends one way of practicing it in its section "The Method".
 
 ```
   Wingworking Pattern:
@@ -181,19 +181,19 @@ Wingworking is the way of working of a person and their **wingman** — develope
   Outcome (typical case): ~15 minutes of supervision vs ~3 days of manual execution
 ```
 
-Wingworking marks the transition from "using AI" to "working with AI." The difference is fundamental: at Level 2, the human asks for targeted help ("summarize this email"); at Level 3, the person delegates the complete result ("generate the monthly sales report, analyze deviations vs forecast, and send it to the team"). They delegate the work, not the decision: in each case the person decides.
+Wingworking marks the transition from "using AI" to "working with AI." The difference is fundamental: at Level 2, the human asks for targeted help ("summarize this email"); at Level 3, the person delegates the complete result ("generate the monthly sales report, analyze deviations vs forecast, and send it to the team").
 
-Agents are integrated with enterprise systems (ERP, CRM, databases) through standardized protocols. But they operate with pre-defined workflows: the process is deterministic and repeatable. The agent makes no autonomous decisions — it executes an approved plan. The fixed flow describes the process, not the pair: in each case the person decides.
+Agents are integrated with enterprise systems (ERP, CRM, databases) through standardized protocols. But they operate with pre-defined workflows: the process is deterministic and repeatable. The agent makes no autonomous decisions — it executes an approved plan.
 
 **Observable characteristics:**
 
 - Real delegation of complete tasks (not just targeted assistance)
 - Agents integrated with enterprise systems
 - Structured collaborative flows: human defines → agent proposes → human approves → agent executes
-- What cannot be undone is executed with the person's express authorization
+- The human validates results before final execution
 - The agent follows pre-defined workflows; it does not decide autonomously
 - Significant time reduction in delegated tasks (from days to hours)
-- Delegation matrices: what the wingman executes on instruction alone and what requires express authorization, because it is irreversible
+- Delegation matrices: what may be delegated according to risk level
 
 **Critical differentiator vs Level 2:**
 - Level 2: AI assists *within* the human's task — the human executes, the AI helps at specific points
@@ -559,11 +559,11 @@ From Level 4 on, MOTOR's entias decide, and at Levels 6 and 7 they assign work, 
 
 **All the authority can be delegated.** Nothing in an entia's nature puts a ceiling on what it can decide or operate. Levels 6 and 7 are delegated authority, and an organization can carry delegation all the way to its complete management.
 
-**Whoever delegated it decides how far.** The ceiling on the entias' autonomy is set by those who govern the organization, by decision, and they can set it high from the first day. What opens on evidence is how much each entia decides today below that ceiling, and it can be closed at any time. The evidence comes from the shadow — the entia decides in parallel and without effect while the person goes on deciding —; Cognitive Resources gathers it and presents it, and whoever holds the authority being delegated opens.
+**Whoever delegated it decides how far.** The ceiling on the entias' autonomy is set by those who govern the organization, by decision, and they can set it high from the first day. What opens on evidence is how much each entia decides today below that ceiling, and it can be closed at any time. How to gather that evidence is proposed by *The Mountain* (the shadow).
 
 ### Remit
 
-The tool with which that ceiling is set is the same one organizations use with their posts: **remit**. An entia's remit says what it may decide on its own, up to what amount or scope, in which cases it must consult, and to whom it raises what exceeds it. Alongside it, the organization's policies apply, as they do for anyone who works there. A remit does not foresee every case: it gives the margin within which the judgment of whoever decides is trusted. Level 3's delegation matrices are its first form: they say what the wingman executes on instruction alone and what requires express authorization; at the high levels, what is delegated are decisions.
+The tool with which that ceiling is set is the same one organizations use with their posts: **remit**. An entia's remit says what it may decide on its own, up to what amount or scope, in which cases it must consult, and to whom it raises what exceeds it. Alongside it, the organization's policies apply, as they do for anyone who works there. A remit does not foresee every case: it gives the margin within which the judgment of whoever decides is trusted. Level 3's delegation matrices are its first form, and they decide which tasks are delegated according to risk; at the high levels, what is delegated are decisions.
 
 ### Delegation in a Chain
 
@@ -731,9 +731,9 @@ These estimates are referential and based on observation of the market at the ti
 
 **Trust Infrastructure.** The set of technologies (tokenization, anti-prompt injection, audit trails, automated compliance) that make it possible to use AI in a governed, auditable way. Diagnostic signal of the 1→2 transition. It is the same primitive that *AgencyDomains* specifies formally in its canon; here it is used as a maturity threshold, not as a spec.
 
-**Wingman.** A person's entia: it works with them and executes from the first day what they decide, with permissions and a remit that never exceed theirs. Over the months it goes from receiving instructions to bringing the recommendation. It is the companion of Wingworking. *The Real-Time Organization* defines the term. It is not equated with the Botler, which is a runtime, nor with the Assistant, which is a mode: both are *AgencyDomains* terms.
+**Wingman.** A person's entia: it works with them and receives the complete tasks they delegate to it. It is the companion of Wingworking. *The Real-Time Organization* defines the term. It is not equated with the Botler, which is a runtime, nor with the Assistant, which is a mode: both are *AgencyDomains* terms.
 
-**Wingworking.** The way of working of a person and their **wingman**, an entia: the person decides and the wingman executes, from the first day. An original ultraBASE practice. Diagnostic signal of the 2→3 transition and defining characteristic of Level 3.
+**Wingworking.** The way of working of a person and their **wingman**: the person holds the strategic decisions and the validation, and the wingman, the delegated tactical execution. An original ultraBASE practice. Diagnostic signal of the 2→3 transition and defining characteristic of Level 3.
 
 ---
 

@@ -104,7 +104,7 @@ Percibir → Interpretar → Decidir → Actuar → Aprender ──┘
 
 **El cambio crítico:** el paso de "Prescriptive" a acción ya no es una recomendación que un humano evalúa. Es una decisión que un agente ejecuta, monitorea el resultado, y ajusta. La organización deja de "hacer analytics" para *ser* un sistema inteligente.
 
-El ciclo completo ocurre en dos lugares: en las personas y en las entidades de IA, las **entias**, que tienen identidad, memoria e historia. Un agente suelto percibe, interpreta y actúa en cada corrida; no se le asigna una decisión, y no aprende, porque cada corrida empieza de cero. A medida que la organización sube cambia en quién vive cada paso. El primer día, percibir y actuar pasan a la entia, e interpretar y decidir siguen en la persona. Con los meses, la entia interpreta y recomienda. En el último tramo, decisiones concretas pasan a la entia, una por una.
+El ciclo completo ocurre en dos lugares: en las personas y en las entidades de IA, las **entias**, que tienen identidad, memoria e historia. Un agente suelto percibe, interpreta y actúa en cada corrida; no se le asigna una decisión, y no aprende, porque cada corrida empieza de cero. A medida que la organización sube cambia en quién vive cada paso. En el método que propone *La Montaña*, el primer día percibir y actuar pasan a la entia, e interpretar y decidir siguen en la persona. Con los meses, la entia interpreta y recomienda. En el último tramo, decisiones concretas pasan a la entia, una por una.
 
 **Lo que dice la industria:**
 

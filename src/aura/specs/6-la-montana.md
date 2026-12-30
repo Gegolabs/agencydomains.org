@@ -149,7 +149,7 @@ La segunda: **un refugio no es un nivel de madurez.** IRIS y MOTOR miden a la or
 
 IRIS y MOTOR dicen dónde está la organización; Data Canon y Wingmap, sobre qué terreno pisa; el portafolio, qué caso atacar primero. El itinerario no repite ese trabajo.
 
-Los ordena. Los instrumentos del terreno resultan ser los instrumentos de dos de los refugios. Los modelos de madurez fijan hasta qué altura se puede levantar hoy cada uno, y sus reglas siguen valiendo adentro: en MOTOR no se saltan niveles, y poner agentes autónomos sobre una organización sin la gobernanza de los niveles bajos genera riesgo y no valor. Lo que no se salta es la gobernanza de cada nivel, no una temporada en él: con el taller en pie se delega desde el primer día. El portafolio dice cuál es la primera rebanada. Y el itinerario contesta la pregunta de la sala: por dónde se empieza, y por dónde se sigue.
+Los ordena. Los instrumentos del terreno resultan ser los instrumentos de dos de los refugios. Los modelos de madurez fijan hasta qué altura se puede levantar hoy cada uno, y sus reglas siguen valiendo adentro: en MOTOR no se saltan niveles, y poner agentes autónomos sobre una organización sin la gobernanza de los niveles bajos genera riesgo y no valor. Este itinerario lee esa regla así: lo que MOTOR pide es la gobernanza de cada nivel, no una temporada en él; por eso su método recomienda delegar desde el primer día, con el taller en pie. El portafolio dice cuál es la primera rebanada. Y el itinerario contesta la pregunta de la sala: por dónde se empieza, y por dónde se sigue.
 
 El itinerario ordena. No recomienda productos, inversiones ni plazos: dice qué consecuencias tiene cada orden. Elegir el sendero es, como elegir la estrategia del portafolio, una decisión explícita de quien dirige, y revisable. MOTOR deja a la consultoría el orden de lo que se implementa; el itinerario ordena otra cosa, las capacidades que una organización necesita tener en pie, y deja a la consultoría qué se implementa en cada una.
 
@@ -297,7 +297,7 @@ La regla vale también dentro del proceso: cuando lo que se delega es el trabajo
 
 ## El Método
 
-El sendero dice por dónde se sube. El método dice cómo: tres reglas, dos maneras de delegar y cinco pasos. Las reglas y las maneras de delegar valen igual en los cinco senderos. Los pasos también son los mismos, y cada sendero los da en su propio orden.
+El sendero dice por dónde se sube. El método dice cómo: tres reglas, dos maneras de delegar y cinco pasos. Es la recomendación de quien escribe y sale de su experiencia, no de una medición. Las reglas y las maneras de delegar valen igual en los cinco senderos. Los pasos también son los mismos, y cada sendero los da en su propio orden.
 
 ### ¿Por qué no «poco a poco»?
 
@@ -305,7 +305,7 @@ Lo primero que casi cualquiera propone es ir de a poco: que el agente al princip
 
 La persona sigue pudiendo hacer el trabajo ella misma, y lo hace. Nunca termina de confiar en el agente, acaba haciéndolo siempre ella, y lo abandona.
 
-Ir de a poco supone que primero se confía y después se delega. Ocurre en el orden contrario: la confianza sale de haber delegado.
+Ir de a poco supone que primero se confía y después se delega. En esa experiencia ocurre en el orden contrario: la confianza sale de haber delegado.
 
 ### Las tres reglas
 
@@ -393,7 +393,7 @@ Cada paso lleva una letra y no un número, porque el orden lo pone el sendero: *
 
 **O · Operar.** Se arranca con dos o tres personas del mismo puesto. No es ir de a poco: son pocas, y cada una entra entera, con todo su trabajo. Están ahí para encontrar lo que se pasó por alto: la entrada que nadie mencionó, la que funciona a medias, el permiso que sobra o que falta. Las demás personas del puesto se suman cuando pasa una semana sin que ninguna haya tenido que volver a su pantalla por algo que su alero no podía hacer.
 
-**M · Medir.** Se vuelve a los números del diagnóstico y se agrega uno, que avisa antes que los demás: **cuánto trabajo se sigue haciendo a mano**. Tiene que acercarse a cero. Si a una persona le sube, está abandonando a su alero, y eso se atiende esa semana. Con los números a la vista se decide qué puesto sigue, o qué proceso.
+**M · Medir.** Se vuelve a los números del diagnóstico y se agrega uno, que avisa antes que los demás: **cuánto trabajo se sigue haciendo a mano**. La hipótesis de quien escribe es que, si a una persona le sube, está abandonando a su alero; conviene atenderlo esa semana. Con los números a la vista se decide qué puesto sigue, o qué proceso.
 
 ### ¿Cómo se dan los pasos en cada sendero?
 
@@ -437,7 +437,7 @@ Todo el tramo descansa en una regla: **la autoridad se delega, no se transfiere*
 
 La primera consecuencia: como la autoridad se delega, **se puede delegar toda**. Nada en la naturaleza de una entia le pone techo a lo que puede decidir u operar. Las entias van a tomar decisiones y a operar organizaciones enteras, y un itinerario que se detuviera antes describiría un camino a medias.
 
-La segunda: como no se transfiere, **quien la delegó decide hasta dónde**. La autonomía de las entias tiene el techo que le fijan quienes gobiernan la organización: sus dueños y, por ellos, su directorio. Debajo de ese techo está la perilla, que es cuánto decide hoy cada entia. El techo se fija por decisión, y puede fijarse alto desde el primer día. La perilla se abre con la evidencia de la sombra, decisión por decisión, nunca por encima del techo, y se puede cerrar cuando se quiera.
+La segunda: como no se transfiere, **quien la delegó decide hasta dónde**. La autonomía de las entias tiene el techo que le fijan quienes gobiernan la organización: sus dueños y, por ellos, su directorio. Debajo de ese techo está la perilla, que es cuánto decide hoy cada entia. El techo se fija por decisión, y puede fijarse alto desde el primer día. La perilla se abre con evidencia, nunca por encima del techo, y se puede cerrar cuando se quiera. El método recomienda abrirla decisión por decisión, con la evidencia de la sombra.
 
 La herramienta con que se fija ese techo tiene un nombre que las organizaciones ya usan con su gente: **atribuciones**. Un cargo tiene atribuciones: qué puede decidir solo, hasta qué monto, en qué casos tiene que consultar y a quién. A una entia se le fijan de la misma manera, y junto con ellas rigen las políticas de la organización, igual que rigen para cualquiera que trabaja en ella. Las atribuciones no prevén cada caso. Dan el margen dentro del cual se confía en el juicio de quien decide.
 
@@ -566,7 +566,7 @@ La cumbre es la misma para todas. El sendero es el de cada una.
 - **Habilitar** — darle a una entia, en cada sistema que su trabajo usa, una entrada propia, una identidad con permisos que no exceden los de su persona y registro de lo que hace.
 - **Hito** — cada una de las tres marcas del último tramo.
 - **Paso** — cada uno de los cinco del método: diagnosticar, formar, habilitar, operar y medir. Cada sendero los da en su orden; habilitar va siempre antes que operar, y se cierra midiendo.
-- **Perilla** — cuánto decide hoy una entia. Se abre decisión por decisión y con evidencia, por debajo del techo que fijan quienes gobiernan la organización, y se puede cerrar cuando se quiera.
+- **Perilla** — cuánto decide hoy una entia. Se abre con evidencia, por debajo del techo que fijan quienes gobiernan la organización, y se puede cerrar cuando se quiera. El método recomienda abrirla decisión por decisión, con la evidencia de la sombra.
 - **Pilar** — una de las cinco cosas sobre las que se sostiene una organización: personas, sistemas, datos, gobierno y procesos. No son los cinco pilares de la *Trust Infrastructure* de *AgencyDomains*, que nombran lo que hace confiable a un agente.
 - **Rebanada** — un proceso llevado de punta a punta por el sendero completo.
 - **Recursos Cognitivos** — el área que responde por las capacidades de todos los que trabajan en la organización, personas y entias: de dónde vive cada paso del ciclo, en cada trabajo, y de que quien lo recibe pueda ejercerlo. Tiene dos lados, Recursos Humanos y Recursos Énticos, y es el órgano que evalúa en la sombra; mientras el área no existe, evalúa Recursos Énticos. «Recursos» nombra a la función, y no a quienes atiende. La define *La Organización en Tiempo Real*.

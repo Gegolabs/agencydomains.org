@@ -10,8 +10,7 @@
 > **Nota sobre la versión.** Esta es la segunda edición, coordinada con los otros tres
 > libros de la serie. Su Parte IV, **El Itinerario**, contiene la sexta especificación del
 > libro, **La Montaña**: el orden en que una organización levanta lo que necesita para
-> llegar a la organización en tiempo real, decidido por el dolor con que parte, y el
-> método con que sube. AURA
+> llegar a la organización en tiempo real, decidido por el dolor con que parte. AURA
 > responde cuatro preguntas — ¿dónde estoy?, ¿sobre qué terreno?, ¿qué hago primero? y
 > ¿por dónde subo? —; diagnostica y ordena, y no recomienda productos, inversiones ni plazos.
 

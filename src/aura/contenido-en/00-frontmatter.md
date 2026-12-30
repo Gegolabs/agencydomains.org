@@ -10,8 +10,7 @@
 > **Note on this version.** This is the second edition, coordinated with the other three
 > books of the series. Its Part IV, **The Itinerary**, contains the book's sixth
 > specification, **The Mountain**: the order in which an organization builds what it needs
-> to reach the real-time organization, decided by the pain it starts from, and the method
-> with which it climbs. AURA answers
+> to reach the real-time organization, decided by the pain it starts from. AURA answers
 > four questions — where am I?, on what ground?, what do I do first?, and which way do I
 > climb? —; it diagnoses and sequences, and does not recommend products, investments, or timelines.
 
