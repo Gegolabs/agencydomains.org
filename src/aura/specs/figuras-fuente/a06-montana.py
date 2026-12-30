@@ -21,7 +21,7 @@ SALIDA = {'es': os.path.join(AQUI, 'a06-montana.html'),
 
 T = {
  'es': dict(
-  cumbre='CUMBRE', cumbre_nom='Organización en tiempo real', cumbre_sub='la IA decide y opera; las personas fijan hasta dónde',
+  cumbre='CUMBRE', cumbre_nom='Organización en tiempo real', cumbre_sub='las personas fijan hasta dónde; los agentes deciden y operan',
   tramo='ÚLTIMO TRAMO', tramo_nom='Autoridad delegada',
   alto='CAMPAMENTO ALTO', alto_nom='Gemelo digital de la operación', alto_sub='aquí todo se ve en vivo',
   hito1=['Aprobar solo', 'las excepciones'], hito2=['Reordenar', 'los cargos'], hito3=['Los agentes deciden', 'dentro de sus atribuciones,', 'las personas auditan'],
@@ -59,7 +59,7 @@ T = {
   html_titulo='La Montaña — cinco refugios, cinco senderos y una cumbre',
  ),
  'en': dict(
-  cumbre='SUMMIT', cumbre_nom='Real-time organization', cumbre_sub='AI decides and operates; people set how far',
+  cumbre='SUMMIT', cumbre_nom='Real-time organization', cumbre_sub='people set how far; agents decide and operate',
   tramo='LAST STRETCH', tramo_nom='Delegated authority',
   alto='HIGH CAMP', alto_nom='Digital twin of the operation', alto_sub='here everything is seen live',
   hito1=['Approve only', 'the exceptions'], hito2=['Reorder', 'the posts'], hito3=['Agents decide', 'within their remit,', 'people audit'],
