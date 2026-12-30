@@ -17,7 +17,7 @@ Over nine chapters this book established a coherent set of formal constructs tha
 - **A canonical application** — real-time knowledge as the foundational case, replicable in any organization with a mature data warehouse.
 - **An operationalization** — Trust Infrastructure translated into policies, CRUDLEX, a chained append-only log, human approval, hallucination detection, tokenization: what separates the spec from the buildable guide.
 
-The book is **version 2.0**. Its claim is not to be exhaustive — it is to be **formal enough to be buildable**. Multiple areas remain open to evolution, and this epilogue names them explicitly.
+The book is **version 2.1**. Its claim is not to be exhaustive — it is to be **formal enough to be buildable**. Multiple areas remain open to evolution, and this epilogue names them explicitly.
 
 ## The four live frontiers
 
@@ -166,7 +166,7 @@ The second is **per-chapter revisions**. When a chapter needs a deep update — 
 
 The third is the **companion volumes**. Topics the book does not address — specific verticals, deep dives into particular links, implementation manuals — can be produced as sibling volumes. These volumes can arise both from ultraBASE and from the broader community that adopts the architecture.
 
-The version is **2.0**. Later ones will evolve as the category demands.
+The version is **2.1**. Later ones will evolve as the category demands.
 
 ## Closing
 

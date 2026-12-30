@@ -4,10 +4,10 @@
 
 **Autor:** César Obach-Renner
 **Editor:** Soveria Press
-**Edición:** Segunda edición · Diciembre 2026 · v2.0
+**Edición:** Segunda edición · Diciembre 2026 · v2.1
 **Licencia:** GNU Free Documentation License v1.3
 
-> **Nota sobre la versión.** Esta es la **segunda edición (v2.0)**, publicada junto con la de los otros tres libros de la serie. La regla *append-only* para la numeración de figuras rige desde la primera edición (v1.0): cada figura nueva toma el siguiente número disponible, sin re-enumerar las existentes. Comentarios y erratas son bienvenidos en el repositorio. El historial de versiones vive en `CHANGELOG.md`.
+> **Nota sobre la versión.** Esta es la **segunda edición (v2.1)**, publicada junto con la de los otros tres libros de la serie. La regla *append-only* para la numeración de figuras rige desde la primera edición (v1.0): cada figura nueva toma el siguiente número disponible, sin re-enumerar las existentes. Comentarios y erratas son bienvenidos en el repositorio. El historial de versiones vive en `CHANGELOG.md`.
 
 ## Sobre este libro
 
@@ -53,7 +53,7 @@ El libro es introductorio en el sentido de que no asume conocimiento previo de i
 
 ## Cómo citar
 
-> Obach-Renner, César. *AgencyDomains: Arquitectura Agentiva*. Segunda edición v2.0. Soveria Press, 2026.
+> Obach-Renner, César. *AgencyDomains: Arquitectura Agentiva*. Segunda edición v2.1. Soveria Press, 2026.
 
 ## La trilogía
 

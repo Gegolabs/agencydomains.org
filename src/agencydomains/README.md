@@ -4,7 +4,7 @@ Fuente en **Markdown** del libro *AgencyDomains · Arquitectura Agentiva*.
 Publicado en <https://agencydomains.org>. Licencia: **GNU FDL v1.3**.
 
 **Autor:** César Obach-Renner · **Editor:** Soveria Press
-**Edición:** Segunda edición · v2.0 · Diciembre 2026
+**Edición:** Segunda edición · v2.1 · Diciembre 2026
 
 ## Estructura
 

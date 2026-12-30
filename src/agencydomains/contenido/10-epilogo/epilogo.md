@@ -17,7 +17,7 @@ A lo largo de nueve capítulos este libro estableció un conjunto coherente de c
 - **Una aplicación canónica** — el conocimiento en tiempo real como caso fundacional, replicable en cualquier organización con data warehouse maduro.
 - **Una operacionalización** — Trust Infrastructure traducida a políticas, CRUDLEX, append-only log encadenado, aprobación humana, detección de alucinaciones, tokenización: lo que separa la spec de la guía construible.
 
-El libro es **versión 2.0**. Su pretensión no es ser exhaustivo — es ser **suficientemente formal para ser construible**. Múltiples áreas quedan abiertas a evolución, y este epílogo las nombra explícitamente.
+El libro es **versión 2.1**. Su pretensión no es ser exhaustivo — es ser **suficientemente formal para ser construible**. Múltiples áreas quedan abiertas a evolución, y este epílogo las nombra explícitamente.
 
 ## Las cuatro fronteras vivas
 
@@ -166,7 +166,7 @@ El segundo son las **revisiones por capítulo**. Cuando un capítulo necesita ac
 
 El tercero son los **volúmenes complementarios**. Temas que el libro no aborda — verticales específicos, deep-dives en eslabones particulares, manuales de implementación — pueden producirse como volúmenes hermanos. Estos volúmenes pueden surgir tanto de ultraBASE como de la comunidad más amplia que adopte la arquitectura.
 
-La versión es **2.0**. Las siguientes evolucionarán según lo demande la categoría.
+La versión es **2.1**. Las siguientes evolucionarán según lo demande la categoría.
 
 ## Cierre
 
