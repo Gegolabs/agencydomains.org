@@ -25,7 +25,7 @@ The book's terms, one line each. The development of each term lives in the chapt
 
 **Wingworking** — The practice of work between a person and an entia with which this book was written: the person sets the problem, decides and judges; the entia proposes, drafts and verifies, like a *wingman* flying alongside the leader. *AURA* describes it as the step from using artificial intelligence as an assistant to delegating work to it. *(Preface and colophon.)*
 
-**wingman** — A person's entia: it works with them and executes from the first day what they decide, with permissions and a remit that never exceed theirs. It is the wingman of Wingworking. The term is from *The Real-Time Organization*. *(Chapter 6; preface.)*
+**wingman** — A person's entia: it works with them and receives what they delegate to it, with permissions and a remit that never exceed theirs. It is the wingman of Wingworking. The term is from *The Real-Time Organization*. *(Chapter 6; preface.)*
 
 **wingcoding** — Wingworking applied to building software: the person specifies and decides as an architect, and the entia programs. It is where the practice was born. *(Chapter 1.)*
 
@@ -55,7 +55,7 @@ The book's terms, one line each. The development of each term lives in the chapt
 
 **identity and authority (layer)** — The second control layer: every entia with an identity of its own and a history that set it apart, explicit permissions and an explicit remit and someone who delegated to it, to whom it answers for what it received; and today, before third parties, every act with a person who answers for it. *(Chapter 6.)*
 
-**movement (layer)** — The third control layer: the agents and the platform they run on. The work is delegated whole from the first day; decisions pass to each entia one by one and on evidence, with a written remit and the supervision of whoever delegated it, up to the ceiling set by those who govern the organization. *(Chapter 6.)*
+**movement (layer)** — The third control layer: the agents and the platform they run on. It asks what they do and how far they decide on their own: a written remit, supervision by whoever delegated it and the ceiling set by those who govern the organization. *(Chapter 6.)*
 
 **remit** — What an entia may decide on its own, how far, and in which cases it must raise the decision, set as for a post. With it, those who govern the organization put a ceiling on the autonomy of each entia, and nobody delegates more than they received. It is not the permissions, which say what it may touch, nor the business rules, which always do the same thing. The term is from *AgencyDomains*. *(Chapter 6.)*
 
@@ -63,7 +63,7 @@ The book's terms, one line each. The development of each term lives in the chapt
 
 **AI entity** — The full form of **entia**. *(Chapter 6.)*
 
-**Cognitive Resources** — The area that answers for the capabilities of everyone who works in the organization, people and entias. It has two sides, Human Resources and Entic Resources. It gathers and presents the evidence on which decisions pass to an entia, and it does not decide what belongs to someone else. While the area does not exist, Entic Resources does the evaluating. The term is from *The Real-Time Organization*, which develops it in its chapter 9. *(Chapter 6.)*
+**Cognitive Resources** — The area that *The Real-Time Organization* proposes to answer for the capabilities of everyone who works in the organization, people and entias. In that proposal it has two sides, Human Resources and Entic Resources; it gathers and presents the evidence on which decisions pass to an entia, and it does not decide what belongs to someone else; while the area does not exist, Entic Resources does the evaluating. The term is from that book, which develops it in its chapter 9. *(Chapter 6.)*
 
 **measurement (layer)** — The fourth control layer: every agent is tested against known cases before operating and keeps being measured while it operates. Trust in an agent is not declared: it is measured. *(Chapter 6.)*
 

@@ -54,7 +54,7 @@ With that survey in view, the framework of chapter 6 can be filled in layer by l
 
 **Identity and authority.** Every entia that touches an order, a complaint or an adjustment has an identity and permissions of its own, and every act has an area that answers. 23% of the operators surveyed already had, in the last year, an incident of what the industry calls "excessive agency": an agent that did more than it should have.[^trust19]
 
-**Movement.** The agents work in customer care, in order exceptions and in reconciliation: they execute from the first day, and decisions pass to them one by one. Full autonomy is rare: in billing and revenue assurance, only 4% of respondents report fully autonomous operations.[^trust12]
+**Movement.** The agents work in customer care, in order exceptions and in reconciliation. Full autonomy is rare: in billing and revenue assurance, only 4% of respondents report fully autonomous operations.[^trust12]
 
 **Measurement.** Only one in four respondents says they verify their controls continuously and automatically.[^trust37]
 
