@@ -1,26 +1,26 @@
 ---
 title: AURA — Canonical manifesto for agents
-edition: Second edition · v2.0 · December 2026
-canonical_source: libro-aura-v2.0 (human book, Spanish)
+edition: Second edition · v2.1 · December 2026
+canonical_source: libro-aura-v2.1 (human book, Spanish)
 license: GFDL v1.3
-audience: agents that must diagnose organizational maturity and reason within the AURA framework
-status: v2.0 — second edition; stable references
+audience: agents that must diagnose organizational capability and reason within the AURA framework
+status: v2.1 — second edition; stable references
 ---
 
 # AURA — Canonical manifesto for agents
 
-> Structured extract of the **v2.0 (second edition)** edition of the book *AURA: Agentive Path*. This document condenses the canonical vocabulary, the two diagnostic models (IRIS and MOTOR), the two instruments (Data Canon and Wingmap), the decision framework (Use Cases), and the itinerary (The Mountain). The human edition of the book additionally contains motivation, industry data, the full arguments of the paper-chapters, extended examples, and the illustrative portfolio of one hundred cases — all of that stays out of here.
+> Structured extract of the **v2.1 (second edition)** edition of the book *AURA: Agentive Path*. This document condenses the canonical vocabulary, the two diagnostic models (IRIS and MOTOR), the two field specifications (Data Canon and Wingmap), the decision framework (Use Cases), and the itinerary (The Mountain). The human edition of the book additionally contains motivation, industry data, the full arguments of the paper-chapters, extended examples, and the illustrative portfolio of one hundred cases — all of that stays out of here.
 
-> AURA **diagnoses and sequences**. This manifesto makes it possible to *locate* an organization on its maturity trajectories, and to reason about its next step and about the order of those that follow; it does not recommend products, investments, or timelines — that belongs to the consulting these models inform.
+> AURA **diagnoses, sequences, and recommends a method**. It does not recommend products, investments, or timelines: that belongs to the consulting these models inform. This manifesto makes it possible to *locate* an organization on its two capability axes, and to reason about its next step and about the order of those that follow; the method, which is the author's recommendation, says how to climb.
 
 ## How to use this document
 
 - **This is canonical context**, not an executive summary. Every definition, stage, level, and diagnostic question matters for reasoning within the framework.
-- **Mirror of v2.0** — the current edition of the book. If this document contradicts the human book, the human book wins. The canonical human book is currently in Spanish (libro-aura-v2.0); this manifesto mirrors it in English.
+- **Mirror of v2.1** — the current edition of the book. If this document contradicts the human book, the human book wins. The canonical human book is currently in Spanish (libro-aura-v2.1); this manifesto mirrors it in English.
 - **The Diagnostic Instrument** (Annex A of the book) condenses the seventeen diagnostic questions of IRIS and MOTOR into applicable form, with the rule for placing yourself (your position is the last question answered "yes" with evidence) and the reading of the coordinate pair. It is published to be used, paid consulting work included, with attribution.
-- **Binding vocabulary**: terms in `code` and **bold** are canonical. Do not substitute synonyms. In particular: **agentive** ≠ **agentic** (see §2) — the distinction is one of thesis, not of style. The destination is called the **real-time organization**, and its counterpart the **online organization**; "real-time enterprise" and "online enterprise" are not used. An **entia** is an AI entity: an agent with an identity of its own and a history, to which a responsibility can be assigned. It is always written in lowercase; its plural is **entias** and its adjective, **entic**. The two kinds together are **people and entias**. The function that answers for the capabilities of all of them is **Cognitive Resources**, with two sides: **Human Resources** and **Entic Resources**. A person's entia is their **wingman**, not their "digital twin", their "copilot", or their "assistant". What an entia may decide is its **remit**. **Digital twin** names only models of things — an operation, an organization, a market —, never an agent.
-- **MUST/SHOULD conventions** in the RFC 2119 sense, used sparingly: AURA diagnoses and sequences; its few imperatives are structural (sequentiality of levels, blocking pre-conditions, ROI honesty, authority is delegated and not transferred).
-- **v2.0 status**: the book is published as a second edition at agencydomains.org. Terms, structures, and numbering are stable: any change is announced in the book's `CHANGELOG.md`.
+- **Binding vocabulary**: terms in `code` and **bold** are canonical. Do not substitute synonyms. In particular: **agentive** ≠ **agentic** (see §2) — the distinction is one of thesis, not of style. The destination is called the **real-time organization**, and its counterpart the **online organization**; "real-time enterprise" and "online enterprise" are not used. An **entia** is an AI entity: an agent with an identity of its own and a history, to which a responsibility can be assigned; in this book, the agent that is entrusted with something is an entia. It is always written in lowercase; its plural is **entias** and its adjective, **entic**. The two kinds together are **people and entias**. The function that answers for the capabilities of all of them is **Cognitive Resources**, with two sides: **Human Resources** and **Entic Resources**. A person's entia is their **wingman**, not their "digital twin" or their "copilot"; nor is it equated with assistant, which is a role. What an entia may decide is its **remit**. IRIS and MOTOR are **capability models**: their stages and levels are capability levels. **Digital twin** names only models of things — an operation, an organization, a market —, never an agent.
+- **MUST/SHOULD conventions** in the RFC 2119 sense, used sparingly: AURA diagnoses, sequences, and recommends a method; its few imperatives are structural (the accumulation by which the position is read, blocking pre-conditions, ROI honesty, authority is delegated and not transferred). The method and the author's judgments are labeled as recommendation or opinion, never as MUST.
+- **v2.1 status**: the book is published as a second edition at agencydomains.org. Terms, structures, and numbering are stable: any change is announced in the book's `CHANGELOG.md`.
 - **Series**: this is Book III of the Agentive World Trilogy, in five parts: four books and a reference implementation — I *The Death of Software as We Know It* (the starting point) · II *The Real-Time Organization* (the destination) · III **AURA** (the route) · IV *AgencyDomains* (the vehicle) · A *Vergis*, the reference implementation (the keys; code). Each book has its own manifest. Shared terms (the Nadella Line, agentive, real-time organization, wingman, remit, Trust Infrastructure) keep the definition of their owning book, per the ownership map of the unified manifest.
 
 ---
@@ -57,7 +57,7 @@ status: v2.0 — second edition; stable references
 - **Real-Time Organization** is the organizational outcome of both capabilities at maturity — the *what for*.
 - **Agentive AI** is the enabling mechanism — the *how*.
 
-**Vision statement:** the transition runs from the **online organization** — where people use tools to access and understand data — to the **real-time organization** — where people design and govern intelligent systems that autonomously detect, interpret, decide, and act on business information. AURA diagnoses that transition along two axes and sequences it in an itinerary (The Mountain); it does not recommend products, investments, or timelines.
+**Vision statement:** the transition runs from the **online organization** — where people use tools to access and understand data — to the **real-time organization** — where people design and govern intelligent systems that autonomously detect, interpret, decide, and act on business information. AURA diagnoses that transition along two axes and sequences it in an itinerary, The Mountain, that leads to the full real-time organization. AURA diagnoses, sequences, and recommends a method; it does not recommend products, investments, or timelines.
 
 ---
 
@@ -97,7 +97,7 @@ Perceive → Interpret → Decide → Act → Learn ─┐
 
 The critical change: the step from recommendation to action no longer waits for a human — an agent executes, monitors the outcome, and adjusts, within governed limits.
 
-The complete cycle happens in two places: in people and in **entias**. An agent on its own perceives, interprets, and acts on each run; it is not assigned a decision and it does not learn, because each run starts from zero. In the method that *The Mountain* proposes, on the first day perceiving and acting pass to the entia; over the months, it interprets and recommends; on the last stretch, specific decisions pass to it, one by one.
+The complete cycle happens in two places: in people and in **entias**, which have an identity of their own and a history that do not depend on the tool or on the model they run on. In this book, the agent that is entrusted with something is an entia. An agent on its own also perceives, interprets, acts, and learns, but what it learns stays in its tool and in its model; what it does cannot be attributed to it, and that is why it is not assigned a decision. In the method that *The Mountain* proposes, on the first day perceiving and acting pass to the entia; over the months, it interprets and recommends; on the last stretch, specific decisions pass to it, one by one.
 
 ### Three axes of deep change
 
@@ -113,7 +113,7 @@ AURA's fundamental principle: **each stage/level does not invalidate the previou
 
 ## 3 · IRIS — the KNOWING axis
 
-**IRIS (Organizational Intelligence Maturity Model)** measures an organization's trajectory from fragmented data to a self-managed intelligence ecosystem, in **10 stages** grouped into **5 levels**. It is a **diagnostic** model: it assesses which stage the organization is in and what that means; it does not prescribe what to implement.
+**IRIS (Organizational Intelligence Capability Model)** measures an organization's trajectory from fragmented data to a self-managed intelligence ecosystem, in **10 stages** grouped into **5 levels**. It is a **diagnostic** model: it assesses which stage the organization is in and what that means; it does not prescribe what to implement.
 
 ### The 10 stages
 
@@ -129,6 +129,8 @@ AURA's fundamental principle: **each stage/level does not invalidate the previou
 | 8 | **Bidirectional** | Governed autonomous action | *Are there agents executing operational actions autonomously with traceability, within rules that humans define and supervise?* |
 | 9 | **Coordinated** | Cross-domain coordination | *Do agents from different business areas communicate with each other to coordinate actions with consistent information?* |
 | 10 | **Orchestrated** | Self-managed ecosystem · full real-time organization | *Does the information ecosystem evolve autonomously — identifying gaps, improving models, and optimizing flows — with human supervision only at the strategic level?* |
+
+**Stage 8, who gives the authority.** The authority with which the agent acts was given to it by the organization. What a person's wingman decides because that person handed it over does not count for this stage.
 
 ### The 5 levels and the mapping to the Pyramid
 
@@ -149,22 +151,33 @@ Data & Architecture · Analytical Capabilities · People & Culture · Governance
 ### Rules of use (MUST)
 
 - **The overall stage is set by the lowest dimension** — it is the real bottleneck.
-- **Do not skip stages**: evolutionary coexistence requires building on the previous stage. Reaching Stage 7 without the semantic layer of Stage 4 produces unreliable agents.
+- **Accumulation**: each stage includes the foundations of the previous ones. The position is the last stage that is met without gaps; loose capabilities from higher up are recorded as exposure.
 - For executive communication use the 5 levels; for tactical diagnosis, the 10 stages. The first strategic diagnosis is: which side of the Quantum Leap is the organization on?
+
+**The author's recommendation, which is not part of the scale:** do not attempt a stage without the foundations of the previous ones. Attempting to reach Stage 7 without having resolved Stage 4 (semantic layer) will result in agents that produce unreliable results.
+
+### How is a "yes" checked? (notes from Annex A)
+
+**A "yes" demands evidence, not intention.** If it cannot be shown working today, it is a no.
+
+- **Stage 1.** The two numbers are requested with the same cutoff date. If they cannot be requested that way, that is noted and it does not count as a "yes". If they differ with the same date, the reason is noted, if anyone knows it.
+- **Stage 3.** The "yes" is shown with two dates from an official dashboard: that of the most recent data it carries, and that of the last time it was opened by someone from the business, not from the team that built it. The first is read against how often that dashboard says it is updated. That the load finished without error does not prove that new data arrived.
+- **Stage 4.** The evidence is three official metrics. For each one, show the written definition, the name of whoever answers for it, and a calculation that someone who did not define it made with the real data and that arrives at the same number that is published. An approved definition that nobody has yet been able to calculate does not count as evidence.
+- **Stage 5.** The "yes" also requires that **two managers asking the same question get the same answer**, and that the answer be correct: arriving fast and being the same for both does not prove it. The evidence that it is correct is a few real business questions whose answer was already known, reviewed by someone other than whoever built the system. Note how many came out right, halfway, wrong, or unanswered. Without those two conditions, what exists is a copilot over ungoverned data, not stage 5.
 
 ---
 
 ## 4 · MOTOR — the DOING axis
 
-**MOTOR (Organizational Automation Maturity Model)** measures the degree of process automation in **7 levels**. Its fundamental question: **who executes the work in your organization — humans, assisted humans, or autonomous agents?** It is diagnostic: it does not recommend products, investments, or timelines.
+**MOTOR (Organizational Automation Capability Model)** measures the degree of process automation in **7 levels**. Its fundamental question: **who executes the work in your organization — humans, assisted humans, or autonomous agents?** It is diagnostic: it does not recommend products, investments, or timelines.
 
 ### The 7 levels
 
-| # | Level | Who executes | Diagnostic question |
+| # | Level | Who executes? | Diagnostic question |
 |---|---|---|---|
 | 1 | **Invisible** (Shadow AI) | Humans (AI is hidden risk) | *Do you know how many AI tools are used in the organization, who uses them, and what data is shared with them?* |
 | 2 | **Trusted** | Humans with a governed copilot | *Do you have official AI tools with governance, audit trails, and sensitive-data protection in place?* |
-| 3 | **Collaborator** | Humans delegate complete tasks; agents execute under approval | *Do employees delegate complete tasks to AI agents — defining the goal and receiving the result — instead of just asking for point assistance?* |
+| 3 | **Collaborator** | Humans delegate and decide; agents execute | *Do employees delegate complete tasks to AI agents — defining the goal and receiving the result — instead of just asking for point assistance?* |
 | 4 | **Analyst** | Agents 24/7; human only on exceptions (>95% autonomy) | *Do you have agents operating 24/7, coordinated with each other, consulting a digital model of the system, with human intervention only on exceptions?* |
 | 5 | **Specialist** | Agents with proprietary prediction (moat) | *Do you have specialist agents able to predict events and simulate scenarios using proprietary data the competition cannot replicate?* |
 | 6 | **Manager** | Agents manage teams, budgets, and resources | *Do you have agents with authority to assign work, manage budgets, or make management decisions backed by a digital model of the whole organization?* |
@@ -194,7 +207,7 @@ Data & Architecture · Analytical Capabilities · People & Culture · Governance
 ### Critical differentiators between adjacent levels
 
 - **2 vs 3**: at Level 2 the AI assists *within* the human's task; at Level 3 it executes *the complete task* end-to-end (the human defines and validates).
-- **3 vs 4**: Level 3 is a pre-defined workflow with human approval of every plan, with no digital model; Level 4 is dynamic autonomous decision-making on a Descriptive DT, 24/7.
+- **3 vs 4**: the level is recognized by who decides, and not by the shape of the flow. Level 3: **a person decides**, case by case or with a flow they set, or their own wingman in what they handed it; no digital model. Level 4: **the agents decide**, with authority the organization gave them; they operate 24/7, coordinated and with a Descriptive Digital Twin.
 - **4 vs 5**: Level 4 *reacts* to the current state (rules + analysis, no simulation); Level 5 *predicts and prepares* before the event (scenario simulation). Build vs Rent signal: what matters is having the predictive capability operating, not how it was obtained.
 - **5 vs 6**: Level 5 is a technical-domain DT with proprietary capabilities; Level 6 is a DT of the WHOLE organization plus **organizational authority** (agents manage people and budgets).
 - **6 vs 7**: Level 6 optimizes the existing organization (intra-org, 6–24 month horizon); Level 7 proposes changing the game (inter-org, 5–10 year horizon, M&A, new markets).
@@ -204,7 +217,7 @@ Data & Architecture · Analytical Capabilities · People & Culture · Governance
 1. Complete inventory of AI tools? No → L1 · Yes with governance → L2+
 2. Formal AI-usage policies with enforcement? No → L1 · Yes → L2+
 3. Trust Infrastructure (tokenization, audit trails)? No → L1 · Yes → L2+
-4. Do they delegate complete tasks end-to-end? No → L2 · Yes with fixed workflow → L3 · Yes with autonomy → L4+
+4. Do they delegate complete end-to-end tasks to agents? If so, who decides? No delegation → L2 · A person decides, or their own wingman in what they handed it → L3 · The agents decide, with authority given by the organization → L4+
 5. Real-time Descriptive Digital Twin? No → L3 or lower · Yes → L4+
 6. 24/7 agents with multi-agent coordination? No → L3 or lower · Yes → L4+
 7. Specialist agents with prediction/simulation? No → L4 or lower · Yes with Predictive DT → L5+
@@ -212,10 +225,13 @@ Data & Architecture · Analytical Capabilities · People & Culture · Governance
 
 ### Rules of use (MUST)
 
-- **Sequentiality**: levels cannot be skipped. Operating at Level 4 without Level 2's governance generates risk, not value. Sequentiality governs the route, not the ceiling.
+- **Accumulation**: each level includes the foundations of the previous ones. The position is the last level that is met without gaps; loose capabilities from higher up are recorded as exposure. An organization that shows Level 4 capabilities without Level 2 governance is at Level 1. Accumulation says how the position is read, not what the ceiling is.
 - **The overall level is set by the lowest dimension** (same bottleneck rules as IRIS; dimensions: Infrastructure & Agents · Operational Autonomy · People & Culture · Governance · Digital Twins · Business Value).
-- **Sweet Spot**: Level 4 (Analyst) maximizes the return/risk/investment balance and will be the competitive baseline toward 2030. The book's market-distribution estimates are referential.
-- **Authority is delegated, not transferred** (MUST): the authority of Levels 6 and 7 is delegated, within a **remit** set by whoever governs the organization (its owners and, through them, its board); all of it can be delegated; whoever delegates it can review and withdraw it, and goes on answering for what they delegated; an entia can delegate to another, and nobody delegates more than they received. Each link **answers** to whoever delegated to it, even if it divides the work. An **AI entity**, an **entia** (an agent with an identity of its own and a history, which remembers and learns), can be assigned a responsibility; for an agent on its own, with no identity or memory, whoever uses it answers. Before the law and before third parties the organization answers today and, through it, people; which acts of an entia bind it is set by each country. The ceiling is set by whoever governs; the pace, by evidence. *The Mountain* recommends gathering it in the shadow (§9).
+- **Authority is delegated, not transferred** (MUST): the authority of Levels 6 and 7 is delegated, within a **remit** set by whoever governs the organization (its owners and, through them, its board); all of it can be delegated; whoever delegates it can review and withdraw it, and goes on answering for what they delegated; an entia can delegate to another, and nobody delegates more than they received. Each link **answers** to whoever delegated to it, even if it divides the work. An agent can be assigned a responsibility when it is an **AI entity**, an **entia**: it has an identity of its own and a history, written outside any tool and any model. An agent on its own has no identity or history of its own: it can remember and learn, but that lives in its tool and in its model, what it does cannot be attributed to it, and whoever uses it answers for it. Before the law and before third parties the organization answers today and, through it, people; which acts of an entia bind it is set by each country. The ceiling is set by whoever governs; the pace, by evidence. How much each entia decides today is always below that ceiling, and it can be closed at any time. *The Mountain* recommends opening it with evidence, and proposes how to gather it (the shadow, §9).
+
+**The author's recommendation, which is not part of the scale:** do not attempt a level without the foundations of the previous ones. An organization that tries to operate at Level 4 without having resolved Level 2 governance generates risk, not value.
+
+**Sweet Spot, the author's opinion.** In the author's judgment, Level 4 (Analyst) is the one with the best balance among return, risk, and investment, and will be the market's new baseline by 2030; MOTOR does not measure it. The book's market-distribution estimates are referential and are the author's opinion: MOTOR does not measure them.
 
 ---
 
@@ -230,9 +246,11 @@ IRIS and MOTOR are **orthogonal**: an organization can be high on one and low on
 
 **A complete AURA diagnosis has three components:** IRIS position + MOTOR position + Citizen/City/DUAL priority mix for the roadmap (§8). The pain that chooses the trail of The Mountain (§9) is not a component of the diagnosis: whoever leads names it, after the diagnosis.
 
+**A recommendation, apart from the result.** We recommend not putting agents to work before having governance: an identity of their own, permissions, and a record. The data does not need to be put in order first, unless the trail starts with it.
+
 ---
 
-## 6 · Data Canon — data governance (instrument of KNOWING)
+## 6 · Data Canon — data governance (field specification of KNOWING)
 
 **Thesis.** Data Mesh prescribed decentralizing data ownership by domain. Two forces erode that prescription, and a corporate-governance argument joins them: (1) the three failure modes Dehghani attributed to centralized architectures are **limits of human cognitive scale**, and the agentive era raises them by an order of magnitude; (2) **semantics is not invented: it is adopted** — mature industries externalized it into standards (SID/TM Forum, BIAN, ACORD, IFRS/IAS 41, GS1); where a standard exists, there is nothing local to distribute; (3) distributed ownership puts the definer of each figure in charge of how that figure is reported — an **agency risk** (Jensen & Meckling) that an internal-control framework (SOX/COSO spirit) would not tolerate. Over-determined conclusion: recentralization of the agency-critical core is *possible* (agentive era) and *required* (internal control).
 
@@ -279,7 +297,7 @@ Proprietary data turns out to be the bulk of the value, not the margin · gaps w
 
 ---
 
-## 7 · Wingmap — agentive discovery (instrument of DOING)
+## 7 · Wingmap — agentive discovery (field specification of DOING)
 
 **Definition.** A technique for agentive discovery of operational intelligence: an AI agent with **read** access to corporate digital channels (email, messaging, repositories, calendars, transactional systems) reconstructs, **with no interviews or workshops**, **two living, connected maps**: the process map (how the work is executed) and the information-flow graph (which data originates where, who transforms it, where it travels). It ordinarily operates first in passive mode (observation) and, under conditions, in active mode (**Wingworking**: the user operates via their wingman); a person can enter active mode directly through individual, voluntary delegation.
 
@@ -326,13 +344,13 @@ It answers the third question of the path: **what do we do first?** — with a s
 
 ### UC and VS
 
-- **Use Case (UC)**: atomic block — a specific, bounded, *reusable* capability. It is described by what it does, why AI does it better, and what maturity it requires.
+- **Use Case (UC)**: atomic block — a specific, bounded, *reusable* capability. It is described by what it does, why AI does it better, and what capability level it demands of the organization.
 - **Value Solution (VS)**: strategic configuration — a set of integrated UCs that solve a complete business problem before a decision-maker (problem, solution, metrics, return).
 - A **composition** relation: a UC can be sold alone (modular) or within a VS (integral). Both catalogs are living and linked (MUST: complete cross-references).
 
 ### The three classification dimensions
 
-1. **Required maturity level** — the MOTOR level (and, depending on the case, the IRIS stage) the case presupposes. It anchors the portfolio to the diagnosis: cases at the current level = *quick wins*; one level up = *sweet spot* (the reachable frontier); several levels up = declared vision, not commitment.
+1. **Required capability level** — the MOTOR level (and, depending on the case, the IRIS stage) the case presupposes. It anchors the portfolio to the diagnosis: cases at the current level = *quick wins*; one level up = *sweet spot* (the reachable frontier); several levels up = declared vision, not commitment.
 2. **Beneficiary of the impact** — Citizen / City / DUAL (below).
 3. **Business domain** — thematic segmentation to filter the offering in seconds against the decision-maker's focus.
 
@@ -346,7 +364,7 @@ It answers the third question of the path: **what do we do first?** — with a s
 
 It was born in local government but is generic (banking: customer/compliance; healthcare: patient/clinical teams; telco: subscriber/network operations). It is transversal to IRIS and MOTOR: it classifies by beneficiary, not by axis.
 
-**Two canonical strategies:** **Citizen-First** (visibility and legitimacy first; pool = CITIZEN + DUAL; risk: diffuse ROI) and **City-First** (efficiency and internal relief first; pool = CITY + DUAL; risk: the benefit is not perceived outside). **DUAL cases are the common core** — the most expensive currency in the portfolio: they are scarce and *are designed*. The strategy is chosen by context, not by ideology; the framework prioritizes *within* each maturity level, it does not replace the trajectory.
+**Two canonical strategies:** **Citizen-First** (visibility and legitimacy first; pool = CITIZEN + DUAL; risk: diffuse ROI) and **City-First** (efficiency and internal relief first; pool = CITY + DUAL; risk: the benefit is not perceived outside). **DUAL cases are the common core** — the most expensive currency in the portfolio: they are scarce and *are designed*. The strategy is chosen by context, not by ideology; the framework prioritizes *within* each level; it does not substitute for the capability trajectory.
 
 ### The ROI discipline (MUST)
 
@@ -367,7 +385,7 @@ It was born in local government but is generic (banking: customer/compliance; he
 
 ## 9 · The Mountain — the itinerary
 
-It answers the fourth question of the path: **which way do I climb?** Thesis: **what has to be built is the same for every organization; what changes is the order, and the order is decided by the pain.** The itinerary does not repeat the diagnosis: it sequences it. IRIS and MOTOR set how high each refuge can be built today, and their rules still hold inside it.
+It answers the fourth question of the path: **which way do I climb?** Thesis: **what has to be built is the same for every organization; what changes is the order, and the order is decided by the pain.** The itinerary does not repeat the diagnosis: it sequences it, and recommends a method for climbing. IRIS and MOTOR set how high each refuge can be built today, and their rules still hold inside it: in MOTOR each level includes the foundations of the previous ones.
 
 ### The five refuges (one per pillar)
 
@@ -379,7 +397,7 @@ It answers the fourth question of the path: **which way do I climb?** Thesis: **
 | Governance | **Coordination** | Who decides what, and the commitments | The General Staff of *The Real-Time Organization* |
 | Processes | **Lookout** | The real work, in view | Wingmap, passive mode |
 
-A refuge is a capability left standing, not a maturity level. At each refuge you stay as long as you need, and at the first one, in depth.
+A refuge is a capability left standing, not a capability level. At each refuge you stay as long as you need, and at the first one, in depth.
 
 ### The five trails (one per pain)
 
@@ -399,17 +417,24 @@ The trail is chosen **by context and not by ideology**; if the organization reco
 - **Climb in slices**: one process end to end along the complete trail before opening the next, with a **common data model** from the first slice that touches the Knowledge refuge.
 - **The gear**: every trail sets out with the **workshop** (a basic factory with people on the line) and the **Trust Infrastructure**. What separates the workshop from the Factory is evidence, not tools. From the first project the organization adds **Entic Resources** (§10).
 - **The high camp**: the five refuges standing for at least one process sustain the **digital twin of the operation** (MOTOR's Descriptive DT, plus how work travels and who may touch what); for that process, the threshold of Level 4. From there comes the evidence with which the dial is opened.
-- **The last stretch is one of delegated authority**: authority is delegated, not transferred (§4). It opens through three milestones — approving only the exceptions, reordering the posts, entias deciding within their remit while people audit —, and each opening goes through the **shadow** first. It advances with evidence, not with budget.
+- **The last stretch is one of delegated authority**: authority is delegated, not transferred (§4). Decisions are delegated to entias, one at a time: which ones a person hands to their own wingman is for that person to decide, and those the organization delegates go through the **shadow**, which is part of the method (the author's recommendation, below). It has three milestones: approving only the exceptions, reordering the posts, and entias deciding within their remit while people audit. It advances with evidence, not with budget.
 - **The summit** is the full real-time organization (IRIS Stage 10). Autonomy reaches as far as those who govern the organization set it.
 
 ### What it does not claim
 
 No one has traveled any trail to the summit: orders, hazards, and characters are working hypotheses. The method comes from the same experience, and not from a measurement. Falsifiers: reaching the high camp without one of the five refuges; that the order does not matter; that the last stretch turns out short for whoever arrives with their refuges standing. The correspondences with IRIS and MOTOR are readings of the itinerary, not claims of those models.
 
-**The method is a recommendation of the one who writes (SHOULD), not a rule of the framework.** It has three rules, two ways of delegating, and five steps.
+**The method is a recommendation of the one who writes (SHOULD), not a rule of the framework**, and comes from their experience, not from a measurement. It has three rules, two ways of delegating, and five steps.
 
-- **The three rules**: (1) The person decides and the entia executes, from the first day; one does not go little by little. (2) No one acts without being enabled: its own way in, an identity with permissions, and a record in each system. (3) One complete process at a time, and each post enters complete. Doing is not deciding: the decisions of a post are delegated on the last stretch, one by one.
-- **The two ways of delegating**: the **pair**, for the work of one person, from the first day; the **shadow**, for work that passes whole from people to entias. In the shadow, Cognitive Resources evaluates —as long as that area does not exist, Entic Resources— and whoever holds the authority being delegated decides; if that authority belongs to whoever does the work, whoever gave it to them decides. The evidence with which the dial is opened is gathered in the shadow and looked at in the digital twin of the operation.
+- **The three rules**: (1) The person decides and the entia executes, from the first day; one does not go little by little. (2) No one acts without being enabled: its own way in, an identity with permissions, and a record in each system. (3) One complete process at a time, and each post enters complete. The three rest on one distinction: doing is not deciding. The work is delegated from the first day. Decisions have another rule. Which ones a person hands to their own wingman is for that person to decide, except for what is non-delegable or non-transferable in the remit of their post. Those the organization delegates to entias pass on the last stretch, one by one and with evidence. And what cannot be undone, such as moving money or closing a contract, is executed by the entia when the person authorizes it, as long as that decision has not been delegated to it too.
+- **The two ways of delegating**: the **pair**, for the work of one person, from the first day; the **shadow**, for work that passes whole from people to entias: the coordination of an area, a system that replaces another, a decision the organization delegates to an entia. Where each way is used is given by the trail chosen by whoever applies the method, and not by a general rule: whoever climbs by Delegation starts with the pair; whoever climbs by Coordination starts with the shadow. The method sets only three things:
+  - What a person hands to their own wingman is for that person to decide, except for what is non-delegable or non-transferable in the remit of their post. There is no shadow there. What is non-delegable is not handed over by the person: if the organization wants an entia to exercise it, it goes through the shadow and whoever gave the authority decides.
+  - Where the shadow is used, someone other than whoever does the observed work evaluates, and whoever holds the authority decides.
+  - If a job is born done by entias, there is no one to compare with: how it operates is measured directly, and there too one evaluates and another decides.
+- **Who evaluates and who decides in the shadow?** Cognitive Resources evaluates —as long as that area does not exist, Entic Resources— and whoever holds the authority being delegated decides. When it is a non-delegable part of the remit of the same person who does the work, whoever gave it to them decides: in the shadow the one being observed never decides. The method does not set whether the people observed know that there is a shadow. Whoever applies it decides.
+- **By what yardstick is it compared?** It depends on what is handed over. In a system that replaces another, such as the one that calculates the invoice, the result has to be the same, and every difference is explained: either it is an error of the new one or it was an error of the old one. In a job or a decision, the result is compared, not the path. In both cases the shadow shows the comparison, and how much is enough is decided by whoever holds the authority.
+- **The evidence** is looked at in the digital twin of the operation, where there is one: the shadow gathers it, and the twin shows it. While there is no digital twin, the evidence is looked at in the record the shadow itself keeps. That record is the beginning of the twin.
+- **Why an entia?** The method asks for an entia and does not hold up with an agent on its own. What the wingman lived through with its person has to remain its own even if tomorrow it runs on another model, and the evidence of the shadow has to stand in the name of someone identifiable. Both things call for a history that does not depend on the tool. What an agent on its own does cannot be attributed to it, and there is no one to delegate a decision to.
 - **The five steps**: Diagnose (D), Train (T), Enable (E), Operate (O), and Measure (M). E always comes before O, and one closes by measuring. Order by trail: people, D → T and E at once → O → M; systems, D → E → T → O → M; data, D → E → O → T → M; governance, T → D → E → O → M; processes, E → O → D → T → M.
 
 ---
@@ -418,41 +443,45 @@ No one has traveled any trail to the summit: orders, hazards, and characters are
 
 - **Agency problem** — (Jensen & Meckling, 1976) structural conflict: whoever manages someone else's resources tends to present their management in the way that favors them most. The governance critique of Data Mesh derives from here.
 - **Agent Marketplace** — ecosystem where agent capabilities are acquired or traded between organizations. Signal of the MOTOR 4→5 transition.
+- **Agent on its own** — an agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is another agent. What it does cannot be attributed to it, and whoever uses it answers.
 - **Agentic** — world of complementary agents; interfaces persist. Incremental evolution. It is the only sense of "agentic" in the book; the positive technological sense is always said *agentive* (Wingmap: agentive discovery, the agentive era, pre-agentive).
 - **Agentic Infrastructure** — protocols and services that allow multiple agents to communicate, coordinate, and execute autonomously. Signal of the MOTOR 3→4 transition.
 - **Agentive** — world where agents replace the interfaces; fundamental transformation. The book's central thesis lives on this horizon.
 - **Agentive era** — state of the art in which AI systems autonomously execute schema mapping, entity resolution, transformation, and pipeline maintenance at a scale impracticable for human teams.
 - **AI entity** — the full form of *entia*.
-- **AURA** — Agentive Unified Reference Architecture: two diagnostic axes (IRIS · MOTOR) + instruments (Data Canon · Wingmap) + decision framework (Use Cases) + itinerary (The Mountain). It diagnoses and sequences; it does not recommend products, investments, or timelines.
+- **Assistant** — a role: that of the agent that helps a person or a team with what they ask of it, without speaking for them before others. It says nothing about how much autonomy it has.
+- **AURA** — Agentive Unified Reference Architecture: two diagnostic axes (IRIS · MOTOR) + field specifications (Data Canon · Wingmap) + decision framework (Use Cases) + itinerary (The Mountain). It diagnoses, sequences, and recommends a method. It does not recommend products, investments, or timelines.
 - **Autonomous Organization** — agents manage processes and people with objective metrics and simulation on the Organizational DT. Signal of the MOTOR 5→6 transition.
 - **Autopilot** — autonomous 24/7 operation with human intervention only on exceptions. Defining characteristic of MOTOR Level 4.
 - **BYOA (Bring Your Own Agent)** — MOTOR Level 1 pattern: each employee picks their own AI tool with no coordination.
 - **Canon (the)** — central, non-discretionary body to which everything conforms: adopted standards + survivorship rules + quality policy. No domain can redefine it.
 - **Canon authority (the)** — *thin* central body that safeguards the canon (reporting semantics, survivorship rules, quality policy, agentive calibration). It ratifies; it does not operate.
 - **Ceiling** — how far the entias' autonomy can reach in an organization. Those who govern it set it, by decision.
+- **Chatbot** — an AI program that answers when it is asked; if nobody asks, nothing happens. An agent also acts on its own, remembers, and learns.
 - **Citizen / City / DUAL** — classification by beneficiary of the impact: external audience / internal audience / both.
 - **Cognitive Resources** — the area that answers for the capabilities of everyone who works in the organization, people and entias: for where each step of the cycle lives, in each job, and for whoever receives it being able to exercise it. It has two sides, Human Resources and Entic Resources, and it is the body that evaluates in the shadow; as long as the area does not exist, Entic Resources evaluates. It is not an IT task: IT makes sure the entia runs, and does not say whether it knows how to do its work. The manager goes on answering for the result of their area. "Resources" names the function, and not those it attends to. *The Real-Time Organization* defines it.
+- **Copilot** — the agent that assists the manipulation a person performs in an application.
 - **Data Canon** — data-governance pattern: Data Fabric + Mesh governance principles anchored to a central canon; semantics adopted from standards; board-grade quality policy; conformance federation by domain.
 - **Data Fabric** — integration layer with active metadata, inferred transformation, and a semantic layer; the technical underpinning the agentive era amplifies.
 - **Data Mesh** — Dehghani's pattern (2019–2022): domain ownership, data as a product, self-serve platform, federated governance. Data Canon does not refute it: it dates it.
-- **Delegated authority** — the authority with which an entia decides: it is delegated, not transferred; whoever delegates it can review and withdraw it, and goes on answering for what they delegated; whoever receives it answers to whoever delegated it; before the law and before third parties the organization answers today and, through it, people. It is that of MOTOR Levels 6 and 7 and the last stretch of The Mountain.
-- **Dial** — how much an entia decides today. It opens on evidence, below the ceiling set by those who govern the organization, and can be closed at any time. The method of The Mountain recommends opening it decision by decision, with the evidence of the shadow.
-- **Digital Twin (DT)** — synchronized digital model of a system, organization, or ecosystem. Transversal indicator of MOTOR maturity: **Descriptive** (L4) → **Predictive/Prescriptive** (L5) → **Organizational** (L6) → **Ecosystem** (L7). It always names a model of something, never an agent. The Descriptive twin describes; the others simulate.
+- **Delegated authority** — the authority with which an entia decides: it is delegated, not transferred; whoever delegates it can review and withdraw it, and goes on answering for what they delegated; whoever receives it answers to whoever delegated it; before the law and before third parties the organization answers today and, through it, people. It is that of MOTOR Levels 6 and 7 and the last stretch of The Mountain: there decisions are delegated to entias, one at a time, and those the organization delegates, each one after its shadow.
+- **Dial** — how much an entia decides today, below the ceiling set by those who govern the organization. It can be closed whenever one wishes. This book recommends opening it with evidence: decision by decision, with what the shadow gathers.
+- **Digital Twin (DT)** — synchronized digital model of a system, organization, or ecosystem. Transversal capability indicator in MOTOR: **Descriptive** (L4) → **Predictive/Prescriptive** (L5) → **Organizational** (L6) → **Ecosystem** (L7). It always names a model of something, never an agent. The Descriptive twin describes; the others simulate.
 - **Digital twin of the operation** — the model of the operation, synchronized in real time, that agents consult as a source of truth: MOTOR's Descriptive DT plus how work travels and who may touch what. It names a model, never an agent.
 - **Enable** — to give an entia, in each system its work uses, its own way in, an identity with permissions that do not exceed those of its person, and a record of what it does.
-- **Entia** (pl. *entias*) — short form of *AI entity*, a loan from Spanish (*entidad de IA*); it is pronounced EN-tee-uh and written in lowercase. An AI agent with an identity of its own and with a history: it has a name and a record of its life that can be checked, it remembers, it learns, and what it does has consequences for it. That is why it can be assigned a responsibility. An agent on its own, with no identity or memory, is a tool: whoever uses it answers for it. The word does not claim that it thinks, feels, or is a person. *Entic* is the adjective of *entia* ("the human and the entic"). It is not a clipping of *agentic* nor a synonym of *agentive*. *The Real-Time Organization* defines it.
-- **Entic Resources** — the side of Cognitive Resources that attends to the entias: selection, post, training, evaluation, change, and retirement. It is born as a role in the first project, in time becomes permanent, and works in parallel with Human Resources.
+- **Entia** (pl. *entias*) — short form of *AI entity*, a loan from Spanish (*entidad de IA*); it is pronounced EN-tee-uh and written in lowercase. An AI agent with an identity of its own and with a history: it has a name and a record of its life that can be checked, written outside any tool and any model. That is why it remains the same if they change, why what it does can be attributed to it and has consequences for it, and why it can be assigned a responsibility. It may also hold assets in its own name, and insurance backing them, with which to repair the harm done by what it answers for. The word does not claim that it thinks, feels, or is a person. *Entic* is the adjective of *entia* ("the human and the entic"). It is not a clipping of *agentic* nor a synonym of *agentive*. *The Real-Time Organization* defines it.
+- **Entic Resources** — the side of Cognitive Resources that attends to the entias: selection, post, evaluation, change and retirement. It does not teach them the trade: it answers for the entia that reaches a post being able to exercise it. It is born as a role in the first project, in time becomes permanent, and works in parallel with Human Resources.
 - **Evolutionary coexistence** — each stage/level subsumes the previous one; prior infrastructure becomes foundation while the transition lasts, not a legacy thrown out at one stroke.
 - **Factory** — the systems refuge: the organization's agents forging, with no people on the line, the pieces they work with. Seen from the organization, a software factory of its own. Not the "agent factories" of the operating model.
 - **Federated conformance groups** — network of lightweight groups, one per domain/layer, tied to their standards forum: gap triage, upstream liaison, modeling of non-agency-critical proprietary data.
 - **Graph latency** — Wingmap maintenance metric: the temporal distance between the latest relevant observed event and the current version of the graph.
 - **High camp** — the point of The Mountain where the five trails meet: the five refuges standing sustain the digital twin of the operation. For that process, the threshold of MOTOR Level 4.
 - **Human Resources** — the side of people. Its own, and only its own, are pay, health, rest, labor law, and life outside work.
-- **IRIS** — Organizational Intelligence Maturity Model: 10 stages, 5 levels, the KNOWING axis.
+- **IRIS** — Organizational Intelligence Capability Model: 10 stages, 5 levels, the KNOWING axis.
 - **Medallion (Bronze/Silver/Gold)** — the three lakehouse zones: faithful raws · conformed to the canon · selective materialized products.
 - **Milestone** — each of the three marks of the last stretch of The Mountain: approving only the exceptions, reordering the posts, and entias deciding within their remit while people audit.
 - **Moat** — sustainable competitive advantage; in MOTOR it emerges at Level 5 with proprietary data feeding prediction.
-- **MOTOR** — Organizational Automation Maturity Model: 7 levels, the DOING axis.
+- **MOTOR** — Organizational Automation Capability Model: 7 levels, the DOING axis.
 - **Mountain (The)** — AURA's sixth specification: the itinerary of five refuges, five trails, and one summit. The order is decided by the pain.
 - **Nadella Line (the)** — dividing question between the agentic and agentive worlds: *do your employees still open applications to do their work?*
 - **Online organization** — accesses up-to-date information but depends on humans to interpret and act.
@@ -470,13 +499,13 @@ No one has traveled any trail to the summit: orders, hazards, and characters are
 - **Step** — each of the five of The Mountain's method: diagnose, train, enable, operate, and measure. Each trail takes them in its own order.
 - **Summit** — the full real-time organization (IRIS Stage 10).
 - **Survivorship rules** — pre-specified rules (part of the canon) that decide which value prevails in the golden record when multiple sources disagree.
-- **Sweet Spot** — the level where the return/risk/investment balance is maximized. In MOTOR: Level 4. In the portfolio: the current level + 1.
+- **Sweet Spot** — the capability level that maximizes the balance among return, risk, and investment. In the author's judgment, Level 4 (Analyst) is the one with the best balance; MOTOR does not measure it. In the portfolio: the current level + 1.
 - **Trail** — the order in which an organization travels the refuges; its pain decides it.
 - **Trust Infrastructure** — trust technologies (tokenization, anti-prompt-injection, audit trails, automatic compliance) that make governed, auditable AI use possible. Signal of the MOTOR 1→2 transition. (Term shared with *AgencyDomains*, where it is the transversal axis of the architecture.)
 - **Use Case (UC)** — atomic block of the portfolio: a specific, bounded, reusable capability.
 - **Value Pyramid (the (Data) Value Pyramid)** — DATA → INFORMATION → KNOWLEDGE → ACTION.
 - **Value Solution (VS)** — strategic configuration: integrated UCs that solve a complete business problem before a decision-maker.
-- **Wingman** — a person's entia: it works with them and receives the tasks they delegate to it, with permissions and a remit that never exceed theirs. Not equated with the Botler, which is a runtime, nor with the Assistant, which is a mode, of *AgencyDomains*. *The Real-Time Organization* defines it.
+- **Wingman** — a person's entia: it works with them and receives the tasks they delegate to it, with permissions and a remit that never exceed theirs. It is not equated with the Botler, which is an *AgencyDomains* runtime, nor with assistant, which is a role. *The Real-Time Organization* defines it.
 - **Wingmap** — agentive discovery technique: two living, connected maps (process + information flow) reconstructed from digital traces, with no interviews.
 - **Wingworking** — the way of working of a person and their **wingman** (César Obach): the person holds the strategic decisions and the validation, and the wingman, the delegated tactical execution. Signal of the MOTOR 2→3 transition and active mode of Wingmap.
 - **Workshop** — the gear any trail sets out with: a basic factory with people on the line, plus the Trust Infrastructure.
@@ -487,7 +516,7 @@ No one has traveled any trail to the summit: orders, hazards, and characters are
 
 - ***The Death of Software as We Know It* — the starting point** (Book I): why bought software stops being the answer, why software becomes the agent, and what makes it adoptable — the system of truth. It has its own manifesto.
 - ***The Real-Time Organization* — the destination** (Book II): what the world looks like once the transition is behind us, told in its four faces — The Quantum Leap · Postchat · The General Staff · The Watch. It owns "wingman", "entia", "dial", and "Cognitive Resources".
-- ***AURA* — the path** (this book): where the organization stands, what trajectory lies ahead, in what order to travel it, and with what instruments. It owns "pair", "shadow", "Wingworking", and the method.
+- ***AURA* — the path** (this book): where the organization stands, what trajectory lies ahead, in what order to travel it, and with what tools. It owns "pair", "shadow", "Wingworking", and the method.
 - ***AgencyDomains* — the architecture** (Book IV, published at agencydomains.org): the primitives, the layers, the Trust Infrastructure of the destination. It has its own canonical manifesto for agents; for architectural terms (AgencyDomain, Botlet, Capability, Facet, remit as a primitive), that manifesto governs.
 
-Cross-reading rule: AURA diagnoses and sequences; *The Real-Time Organization* describes the destination and *AgencyDomains* specifies its architecture. An organization that reaches the summit of The Mountain ends up operating the architecture *AgencyDomains* describes.
+Cross-reading rule: AURA diagnoses, sequences, and recommends a method; *The Real-Time Organization* describes the destination and *AgencyDomains* specifies its architecture. An organization that reaches the summit of The Mountain ends up operating the architecture *AgencyDomains* describes.

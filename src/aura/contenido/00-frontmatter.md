@@ -4,7 +4,7 @@
 
 **Autor:** César Obach-Renner
 **Editor:** Soveria Press
-**Edición:** Segunda edición · Diciembre 2026 · v2.0
+**Edición:** Segunda edición · Diciembre 2026 · v2.1
 **Licencia:** GNU Free Documentation License v1.3
 
 > **Nota sobre la versión.** Esta es la segunda edición, coordinada con los otros tres
@@ -16,7 +16,7 @@
 > inversiones ni plazos.
 
 **Cómo citar:**
-Obach-Renner, César. *AURA: Camino Agentivo*. Segunda edición v2.0. Soveria Press, 2026.
+Obach-Renner, César. *AURA: Camino Agentivo*. Segunda edición v2.1. Soveria Press, 2026.
 
 ## La trilogía
 

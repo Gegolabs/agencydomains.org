@@ -4,7 +4,7 @@
 
 **Author:** César Obach-Renner
 **Publisher:** Soveria Press
-**Edition:** Second edition · December 2026 · v2.0
+**Edition:** Second edition · December 2026 · v2.1
 **License:** GNU Free Documentation License v1.3
 
 > **Note on this version.** This is the second edition, coordinated with the other three
@@ -16,7 +16,7 @@
 > investments, or timelines.
 
 **How to cite:**
-Obach-Renner, César. *AURA: Agentive Path*. Second edition v2.0. Soveria Press, 2026.
+Obach-Renner, César. *AURA: Agentive Path*. Second edition v2.1. Soveria Press, 2026.
 
 ## The Trilogy
 
