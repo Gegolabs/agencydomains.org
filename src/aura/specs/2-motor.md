@@ -709,7 +709,7 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 
 **DT del Ecosistema.** Digital Twin que modela el ecosistema completo (competencia, reguladores, mercado, fuerzas externas). Señal diagnóstica del Nivel 7.
 
-**Entia** (f.; pl. *entias*). Forma breve de *entidad de IA*. Un agente de IA con identidad propia y con historia: tiene un nombre y un registro de su vida que se pueden comprobar, recuerda, aprende, y lo que hace tiene consecuencia para ella. Por eso se le puede asignar una responsabilidad. Un agente suelto, sin identidad ni memoria, es una herramienta: por él responde quien lo usa. *La Organización en Tiempo Real* define el término.
+**Entia** (f.; pl. *entias*). Forma breve de *entidad de IA*; se pronuncia EN-tia y se escribe en minúscula. Un agente de IA con identidad propia y con historia: tiene un nombre y un registro de su vida que se pueden comprobar, recuerda, aprende, y lo que hace tiene consecuencia para ella. Por eso se le puede asignar una responsabilidad. Un agente suelto, sin identidad ni memoria, es una herramienta: por él responde quien lo usa. Su adjetivo es *éntico*. La palabra no afirma que piense, sienta ni sea persona. *La Organización en Tiempo Real* define el término.
 
 **Entidad de IA.** La forma completa de *entia*.
 

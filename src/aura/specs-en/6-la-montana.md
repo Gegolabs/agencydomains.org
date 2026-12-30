@@ -208,7 +208,7 @@ Its first refuge is the **Factory**, and its first result is not a new system bu
 
 It has four hazards. *Deciding What Is Still Bought* is the first, because not everything is built at once, and it avoids the most expensive mistake: trying to build everything in one go. *Specifying instead of programming* changes the team's trade: it stops writing the system and comes to set which pieces are needed, with what standards and against what tests what the agents forge is judged. *Trusting what no one read* is the deepest: the factory produces software that no person reviewed line by line, and trust has to come from somewhere else — from tests, from measurements, from judgment by someone other than the author —. The fourth appears after the refuge: *Living with the old system*: the new runs alongside it, in shadow, until a third party verifies that it does the same, and only then is the old one withdrawn.
 
-It is **the ambitious one**: the longest to the high camp, because it begins by building the capability to build. It leaves the organization the owner of its system. Of the system of truth it buys the technology today, and operates it itself; when it replaces it is said by the shadow of each case.
+It is **the ambitious one**: the longest to the high camp, because it begins by building the capability to build. It leaves the organization the owner of its system. Of the system of truth it buys the technology today, and operates it itself; when it replaces it, the shadow of each case says.
 
 ### “We decide blind” · data first
 
@@ -379,7 +379,7 @@ Over the months, who speaks first changes. The wingman has already seen how Elen
 
 At first the person instructs. Later they choose, or accept what is recommended to them. **In both stages the person decides and their wingman executes**, and that is why this is not going little by little: what grows is how much the wingman contributes to the decision, and not how much it does.
 
-That is also why the method asks for an entia and does not hold up with a loose agent. The second stage exists because the wingman remembers how its person decides, and the shadow requires that the evidence accumulate on someone identifiable. An agent that starts from zero on every run does not reach the second stage, and there is no one to delegate a decision to.
+That is also why the method asks for an entia and does not hold up with an agent on its own. The second stage exists because the wingman remembers how its person decides, and the shadow requires that the evidence accumulate on someone identifiable. An agent that starts from zero on every run does not reach the second stage, and there is no one to delegate a decision to.
 
 ### The Five Steps
 
@@ -558,7 +558,7 @@ The summit is the same for all. The trail is each one's own.
 - **Dial** — how much an entia decides today. It is opened decision by decision and with evidence, below the ceiling set by those who govern the organization, and it can be closed whenever one wishes.
 - **Digital twin of the operation** — the model of the operation, synchronized in real time, that the agents consult as a source of truth. It is MOTOR's Descriptive Digital Twin; in this itinerary, the five refuges complete it and keep it alive. It names a model of the operation, never an agent.
 - **Enable** — to give an entia, in each system its work uses, its own way in, an identity with permissions that do not exceed those of its person and a record of what it does.
-- **Entia** (pl. *entias*; said *EN-tee-uh*) — short form of *AI entity*, borrowed from the Spanish. An AI agent with an identity of its own and a history: it has a name and a record of its life that can be verified, it remembers, it learns, and what it does has consequences for it. That is why it can be assigned a responsibility. A loose agent, with neither identity nor memory, is a tool: whoever uses it answers for it. *Entic* is the adjective of *entia* (“the human and the entic”). It is not a clipping of *agentic* nor a synonym of *agentive*. *The Real-Time Organization* defines it.
+- **Entia** (pl. *entias*) — short form of *AI entity*, a loan from Spanish (*entidad de IA*); it is pronounced EN-tee-uh and written in lowercase. An AI agent with an identity of its own and with a history: it has a name and a record of its life that can be checked, it remembers, it learns, and what it does has consequences for it. That is why it can be assigned a responsibility. An agent on its own, with no identity or memory, is a tool: whoever uses it answers for it. The word does not claim that it thinks, feels, or is a person. *Entic* is the adjective of *entia* (“the human and the entic”). It is not a clipping of *agentic* nor a synonym of *agentive*. *The Real-Time Organization* defines it.
 - **Entic Resources** — the side of Cognitive Resources that attends to the entias: selection, post, training, evaluation, change and retirement. It is born within the first project and works in parallel with Human Resources.
 - **Factory** — the organization's agents forging, with no people on the line, the pieces they work with. Seen from the organization, a software factory of its own.
 - **Firebreak** — the stretch from the Lookout to Delegation, shared by four trails: the step from looking at a process to delegating it.

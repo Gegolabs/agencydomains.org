@@ -104,7 +104,7 @@ Perceive → Interpret → Decide → Act → Learn ─────────�
 
 **The critical change:** the step from "Prescriptive" to action is no longer a recommendation a human evaluates. It is a decision an agent executes, whose outcome it monitors and adjusts. The organization stops "doing analytics" and starts *being* an intelligent system.
 
-The complete cycle happens in two places: in people and in AI entities, the **entias**, which have identity, memory, and history. A loose agent perceives, interprets, and acts on each run; it is not assigned a decision, and it does not learn, because each run starts from zero. As the organization climbs, who each step lives in changes. On the first day, perceiving and acting pass to the entia, and interpreting and deciding stay with the person. Over the months, the entia interprets and recommends. On the last stretch, specific decisions pass to the entia, one by one.
+The complete cycle happens in two places: in people and in AI entities, the **entias**, which have identity, memory, and history. An agent on its own perceives, interprets, and acts on each run; it is not assigned a decision, and it does not learn, because each run starts from zero. As the organization climbs, who each step lives in changes. On the first day, perceiving and acting pass to the entia, and interpreting and deciding stay with the person. Over the months, the entia interprets and recommends. On the last stretch, specific decisions pass to the entia, one by one.
 
 **What the industry is saying:**
 
