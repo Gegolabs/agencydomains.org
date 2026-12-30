@@ -14,16 +14,20 @@ La consecuencia gerencial de esta tesis es inmediata: la representación no se c
 
 ## El espectro de madurez
 
-Ningún agente nace representando. La capacidad progresa por un espectro de cuatro estadios, y lo que separa cada uno del siguiente no es tecnología — es contexto acumulado y confianza otorgada:
+Ningún agente nace representando. La capacidad progresa por un espectro de cuatro estadios, y lo que separa cada uno del siguiente no es tecnología — es contexto acumulado y confianza otorgada. El espectro mide la madurez de la relación entre una persona y su alero: la confianza de ella en él, que se apoya en lo que han vivido juntos. Decide ella.
 
-| Estadio | ¿Qué hace el agente? | ¿Quién actúa? |
+| Estadio | ¿Hasta dónde llega su palabra? | ¿De quién es la última palabra ante otros? |
 |---|---|---|
-| **Asistente** | Ayuda dentro de la tarea: redacta, resume, busca | La persona, en cada interacción |
-| **Mediador** | Asume la logística comunicacional y de coordinación completa (capítulos 2–5) | La persona decide; el agente transporta |
-| **Representante en consulta** | Responde por su usuario ante otros: informa posiciones, verifica condiciones, anticipa criterios | El agente informa; la palabra final es de la persona |
-| **Representante con delegación** | Decide y ejecuta dentro de sus atribuciones: aprueba lo menor, agenda lo rutinario, responde lo frecuente | El alero, dentro de sus atribuciones; la persona revisa y puede revertir |
+| **Asistente** | Habla solo con su persona | De la persona: habla ella |
+| **Mediador** | Lleva la comunicación de su persona: avisa a quien corresponde, lo dice como cada uno lo entiende, trae las respuestas y persigue el cierre. No fija posición por ella | De la persona; el alero transporta |
+| **Representante en consulta** | Responde por su persona ante otros: informa posiciones, verifica condiciones, anticipa criterios | De la persona; el alero informa |
+| **Representante con delegación** | Compromete la palabra de su persona dentro de sus atribuciones: aprueba lo menor, agenda lo rutinario, responde lo frecuente | Del alero, dentro de sus atribuciones; la persona revisa y puede revertir |
 
-Las tareas se le delegan al alero desde el primer día: para eso está. Lo que recorre el espectro es la palabra — hablar por su persona ante otros —, y ese orden es innegociable: nadie delega su firma en un alero que no ha demostrado, durante meses de mediación, que entiende cómo piensa su persona. El último estadio no tiene techo propio: llega hasta donde lleguen las atribuciones que su persona le fije, dentro de las que ella misma recibió.
+El espectro no mide cuánto trabajo hace el alero ni qué decisiones le pasó su persona: mide hasta dónde llega su palabra ante otros. Las tareas se le delegan al alero desde el primer día: para eso está. Lo que recorre el espectro es la palabra — hablar por su persona ante otros —, y ese orden es innegociable: nadie delega su firma en un alero que no ha demostrado, durante meses de mediación, que entiende cómo piensa su persona.
+
+La organización no decide esa confianza. Fija hasta dónde puede delegarse la autoridad de cada cargo. Que los otros le crean al alero no lo otorga su persona ni lo decreta la organización: se gana con ellos. El último estadio no tiene techo propio: llega hasta donde lleguen las atribuciones que su persona le fije, dentro de las que ella misma recibió.
+
+Los cuatro estadios son roles que el alero asume. Asistente es un rol: el del agente que ayuda a una persona o a un equipo en lo que le piden, sin hablar por ellos ante otros. No dice nada de cuánta autonomía tiene.
 
 <!-- FIG:f04-espectro-representacion -->
 ![El espectro de madurez de la representación](figuras/f04-espectro-representacion.png)
@@ -45,7 +49,7 @@ Con la guardia, el cuadro de las cuatro caras está completo. Falta lo que las v
 > **Lo esencial**
 >
 > - El asistente que te sirve y el doble que te representa no son dos sistemas: son dos interfaces de una misma entia que madura — tu **alero**.
-> - Las tareas se delegan desde el primer día; la palabra recorre un espectro de cuatro estadios — asistente, mediador, representante en consulta, representante con delegación — y ese orden no se salta.
+> - El espectro de cuatro estadios — asistente, mediador, representante en consulta, representante con delegación — mide la madurez de la relación entre una persona y su alero: la confianza de ella en él. Decide ella, y el orden no se salta. No mide cuánto trabajo hace el alero: mide hasta dónde llega su palabra ante otros.
 > - La representación se cultiva con meses de mediación; posponer la segunda liberación pospone la tercera.
 > - La delegación exige atribuciones: límites explícitos, trazabilidad, escalamiento ante la duda. Quien delega sigue respondiendo, y el alero responde ante quien le delegó.
 > - El perímetro de lo que tu alero sabe de ti lo decides tú, y se declara: lo "fuera de registro" no entra a tu modelo ni a tu representación.

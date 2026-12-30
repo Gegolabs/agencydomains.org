@@ -35,15 +35,15 @@ y qué lo vuelve adoptable a escala — el sistema de la verdad.
 ¿Hacia dónde vamos? — **el destino.** Para quien quiere ver el mundo al otro lado de la transición: cómo se trabaja, se decide y se compite cuando la organización opera en tiempo real — contado en sus cuatro caras.
 
 **III · AURA — Camino Agentivo**
-¿Por dónde? — **la ruta.** Para quien tiene que hacer el cruce: líderes y asesores de la transformación. Responde cuatro preguntas — ¿dónde estoy?, ¿sobre qué terreno?, ¿qué hago primero? y ¿por dónde subo? — con seis especificaciones que son instrumentos autónomos para la era agentiva: cada una se usa por separado, sin necesidad del resto del libro. AURA diagnostica y ordena. No recomienda productos, inversiones ni plazos.
+¿Por dónde? — **la ruta.** Para quien tiene que hacer el cruce: líderes y asesores de la transformación. Responde cuatro preguntas — ¿dónde estoy?, ¿sobre qué terreno?, ¿qué hago primero? y ¿por dónde subo? — con seis especificaciones autónomas para la era agentiva: cada una se usa por separado, sin necesidad del resto del libro. AURA diagnostica, ordena y recomienda un método. No recomienda productos, inversiones ni plazos.
 
 | Spec | ¿Qué es? | Usada sola, ¿qué te da? |
 |:---------|:----------------------------|:----------------------------|
-| **IRIS** | Un modelo de madurez de inteligencia organizacional | Mide dónde está tu organización en el camino de los datos a la acción |
-| **MOTOR** | Un modelo de madurez de automatización organizacional | Mide cuán avanzada está tu organización en automatización de procesos |
+| **IRIS** | Un modelo de capacidad de inteligencia organizacional | Mide dónde está tu organización en el camino de los datos a la acción |
+| **MOTOR** | Un modelo de capacidad de automatización organizacional | Mide cuán avanzada está tu organización en automatización de procesos |
 | **Data Canon** | La evolución del modelo de gestión descentralizada de datos (Data Mesh) | Define cómo se gobiernan los datos de la organización |
 | **Wingmap** | La evolución de la gestión de procesos (BPM / *process mining*) | Reconstruye procesos y flujos de información sin entrevistas |
-| **Casos de Uso** | Un marco de portafolio, ilustrado con 100 casos de uso y 30 soluciones de valor | Prioriza qué casos hacer primero, según tu madurez |
+| **Casos de Uso** | Un marco de portafolio, ilustrado con 100 casos de uso y 30 soluciones de valor | Prioriza qué casos hacer primero, según tu nivel de capacidad |
 | **La Montaña** | Un itinerario: cinco refugios que levantar y cinco senderos que los recorren | Ordena el recorrido según el dolor con que llega tu organización |
 
 **IV · AgencyDomains — Arquitectura Agentiva**

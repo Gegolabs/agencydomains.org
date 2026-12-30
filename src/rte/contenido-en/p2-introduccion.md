@@ -24,7 +24,7 @@ The real-time organization is not lived as an abstraction: it is lived in four f
 
 | Face | Dissolves the person as… | Its question | Its measure |
 |---|---|---|---|
-| **The Quantum Leap** — knowledge in real time | wire between the data and the decision | how long does a business question take to become an answer? | from weeks to seconds |
+| **The Quantum Leap** — knowledge in real time | wire between the data and the decision | how long does a business question take to become an answer? | the time between the question and the answer (from weeks to seconds) |
 | **Postchat** — communication without interruptions | wire for messages | what do we need people writing in channels for? | hours of uninterrupted work protected per person per day |
 | **The General Staff** — coordination without human relays | wire for management: chasing, consolidating, scheduling | what fraction of management time is information transport? | that fraction, returned to judgment |
 | **The Watch** — availability without ubiquity | perpetual guard: the always-on endpoint | what time does your workday truly end? | the end of the day, returned |

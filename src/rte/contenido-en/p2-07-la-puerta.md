@@ -28,10 +28,10 @@ The last row deserves executive emphasis: the mode is also the **honest test**. 
 
 ## The four steps
 
-Adoption progresses by steps, and none of them can be skipped — each one builds the trust the next one consumes:
+This book recommends adopting in four steps, in this order, because each one shows the organization that the next one works:
 
-1. **The full platform, with an assistant.** All the familiar tools; the agent helps whoever asks for help. Nobody changes how they work.
-2. **Agentive mode, available.** Those who turn it on, turn it on; those who don't, stay in their channels. Both coexist without friction: the migrated user's agent delivers into the channels of the one who didn't migrate.
+1. **The full platform, with help for whoever asks for it.** The usual tools are there, and an agent that helps whoever asks it. Nobody has entered agentive mode yet, so nobody changes how they work.
+2. **Agentive mode, available.** Those who turn it on, turn it on; those who don't, stay in their channels. Both coexist without friction: the migrated user's agent delivers into the channels of the one who didn't migrate. Whoever turns it on comes in whole: from that day their wingman is enabled for all their work.
 3. **Agentive mode as the default** for the teams that already live in it, with classic mode one click away.
 4. **The full mode.** The day — years later, without ceremony — when someone notices the operational channels have been empty for months.
 
@@ -52,4 +52,4 @@ The book's last question remains: what happens to hierarchy — the oldest inven
 > - Don't sell by taking away: chat is not eliminated — its reasons for use are taken away.
 > - The door is an optional, reversible mode — agentive mode; the unit of adoption is one user, not the organization.
 > - The mode is also the honest test: if nobody turns it on twice, the idea dies cheap.
-> - Four steps, none skippable; the risks are managed with radical transparency, and the usual screens remain for reviewing and for an emergency.
+> - Four recommended steps, in order; the risks are managed with radical transparency, and the usual screens remain for reviewing and for an emergency.

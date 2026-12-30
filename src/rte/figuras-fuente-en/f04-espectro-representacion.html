@@ -5,24 +5,26 @@
 <title>F4 · The representation spectrum</title>
 <link rel="stylesheet" href="_base.css">
 <style>
-  .escalera { display: flex; align-items: flex-end; gap: 0; width: 100%; height: 560px; }
+  .escalera { display: flex; align-items: flex-end; gap: 0; width: 100%; height: 540px; }
   .peldano { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; }
   .caja {
     border: 1.5px solid var(--capa-1); background: var(--capa-1-bg);
-    border-radius: 8px 8px 0 0; padding: 20px 22px; margin: 0 10px;
-    display: flex; flex-direction: column; gap: 8px;
+    border-radius: 8px 8px 0 0; padding: 22px 24px; margin: 0 10px;
+    display: flex; flex-direction: column; gap: 10px;
   }
-  .p1 .caja { height: 220px; } .p2 .caja { height: 320px; } .p3 .caja { height: 420px; } .p4 .caja { height: 520px; }
+  .p1 .caja { height: 240px; } .p2 .caja { height: 340px; } .p3 .caja { height: 440px; } .p4 .caja { height: 540px; }
   .caja .num { font-size: 11px; text-transform: uppercase; letter-spacing: .14em; color: var(--capa-1); font-weight: 600; }
-  .caja h3 { font-family: var(--serif); font-size: 21px; margin: 0; }
-  .caja .que { font-size: 13px; line-height: 1.45; color: var(--ink-soft); }
-  .caja .quien { margin-top: auto; font-size: 12.5px; border-top: 1px solid var(--rule); padding-top: 10px; }
+  .caja h3 { font-family: var(--serif); font-size: 24px; line-height: 1.25; margin: 0; }
+  .caja .que { font-size: 16px; line-height: 1.45; color: var(--ink-soft); text-wrap: balance; }
+  .caja .quien { margin-top: auto; font-size: 15px; border-top: 1px solid var(--rule); padding-top: 12px; }
+  .caja .quien .rot { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .14em; font-weight: 600; margin-bottom: 4px; }
   .caja .quien b { color: var(--ink); }
   .p4 .caja { background: var(--capa-1); }
-  .p4 .caja .num, .p4 .caja h3, .p4 .caja .que, .p4 .caja .quien { color: var(--paper); }
+  .p4 .caja .num, .p4 .caja h3 { color: var(--paper); }
+  .p4 .caja .que, .p4 .caja .quien { color: var(--ink); }
   .p4 .caja .quien { border-top-color: rgba(255,255,255,.35); }
-  .base { border-top: 3px solid var(--ink); margin-top: 0; padding-top: 14px; display: flex; justify-content: space-between; font-size: 14px; }
-  .base .lema { font-family: var(--serif); font-style: italic; font-size: 17px; }
+  .base { border-top: 3px solid var(--ink); width: 100%; margin-top: 0; padding: 16px 10px 0; display: flex; justify-content: space-between; align-items: baseline; gap: 32px; font-size: 16px; }
+  .base .lema { font-family: var(--serif); font-style: italic; font-size: 20px; }
 </style>
 </head>
 <body>
@@ -35,32 +37,32 @@
     <div class="figure-eyebrow">Figure F4</div>
   </header>
 
-  <div class="figure-body" style="flex-direction: column; justify-content: flex-end;">
+  <div class="figure-body" style="flex-direction: column; justify-content: center;">
     <div class="escalera">
       <div class="peldano p1"><div class="caja">
         <div class="num">Stage 1</div><h3>Assistant</h3>
-        <div class="que">Helps within the task: drafts, summarizes, searches.</div>
-        <div class="quien">Acts: <b>the person</b>, on every interaction</div>
+        <div class="que">Speaks only with its person.</div>
+        <div class="quien"><span class="rot">The last word before others</span><b>The person's</b>: she does the speaking</div>
       </div></div>
       <div class="peldano p2"><div class="caja">
         <div class="num">Stage 2</div><h3>Mediator</h3>
-        <div class="que">Takes on the full communicational logistics (chs. 2–5).</div>
-        <div class="quien"><b>The person</b> decides; the agent transports</div>
+        <div class="que">Carries its person's communication. It takes no position for her.</div>
+        <div class="quien"><span class="rot">The last word before others</span><b>The person's</b>; the wingman transports</div>
       </div></div>
       <div class="peldano p3"><div class="caja">
         <div class="num">Stage 3</div><h3>Representative in consultation</h3>
-        <div class="que">Answers for its user: positions, conditions, criteria — and flags what can't be delegated.</div>
-        <div class="quien">The agent informs; <b>the final word is the person's</b></div>
+        <div class="que">Answers for its person before others: positions, conditions, criteria.</div>
+        <div class="quien"><span class="rot">The last word before others</span><b>The person's</b>; the wingman informs</div>
       </div></div>
       <div class="peldano p4"><div class="caja">
         <div class="num">Stage 4</div><h3>Representative with delegation</h3>
-        <div class="que">Decides and executes within its remit: approves the minor, schedules the routine.</div>
-        <div class="quien">The wingman, within its remit; <b>the person reviews and can revert</b></div>
+        <div class="que">Commits its person's word within its remit: approves the minor, schedules the routine.</div>
+        <div class="quien"><span class="rot">The last word before others</span>The wingman's, within its remit;<br><b>the person reviews and can reverse</b></div>
       </div></div>
     </div>
     <div class="base">
-      <span>accumulated context + trust granted → </span>
-      <span class="lema">Tasks, from day one; the word, through months of mediation. The order can't be skipped.</span>
+      <span>the person's trust in her wingman →</span>
+      <span class="lema">It measures how far the wingman's word reaches before others, not how much work it does. The order cannot be skipped.</span>
     </div>
   </div>
 

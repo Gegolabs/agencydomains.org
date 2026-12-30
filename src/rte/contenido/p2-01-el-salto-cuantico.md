@@ -51,7 +51,7 @@ Una precisión que baja la ansiedad de cualquier comité: esta cara **no exige b
 
 ## Lo que este libro no repite
 
-La mecánica completa de esta cara — la capa semántica que evita que el agente invente, la certificación de los datos, la arquitectura que lo hace operable y auditable — es la aplicación canónica de *AgencyDomains*, y la madurez que exige (datos gobernados, modelos confiables) se mide con los instrumentos de *AURA*. No las duplicaremos. Para el argumento que sigue basta retener dos cosas: que la generación de artefactos y respuestas bajo demanda es el comportamiento normal del mundo que describimos, y que la misma capacidad que responde una pregunta puede hacer algo más consecuente — llevar el mensaje correcto, a la persona correcta, en el formato de esa persona. Esa extensión, del conocimiento a la comunicación, es la segunda cara y el corazón histórico de este libro.
+La mecánica completa de esta cara — la capa semántica que evita que el agente invente, la certificación de los datos, la arquitectura que lo hace operable y auditable — es la aplicación canónica de *AgencyDomains*, y la capacidad que exige (datos gobernados, modelos confiables) se mide con los instrumentos de *AURA*. No las duplicaremos. Para el argumento que sigue basta retener dos cosas: que la generación de artefactos y respuestas bajo demanda es el comportamiento normal del mundo que describimos, y que la misma capacidad que responde una pregunta puede hacer algo más consecuente — llevar el mensaje correcto, a la persona correcta, en el formato de esa persona. Esa extensión, del conocimiento a la comunicación, es la segunda cara y el corazón histórico de este libro.
 
 > **Lo esencial**
 >
@@ -59,4 +59,4 @@ La mecánica completa de esta cara — la capa semántica que evita que el agent
 > - En el mundo agentivo no se operan aplicaciones: se expresan intenciones y el agente produce el artefacto. La interfaz no desaparece — deja de estar compilada.
 > - **El salto cuántico**: la pregunta de negocio pasa de semanas a segundos — tres órdenes de magnitud — porque el humano-cable sale del medio. La conversación reemplaza al proyecto.
 > - Lo cualitativo supera a lo cuantitativo: cuando preguntar es gratis, se hacen las preguntas que antes no se hacían — y ahí estaban los insights.
-> - Nada se bota de un día para otro: el almacén sigue hasta que también se reemplaza, y los analistas suben de nivel. La formalización vive en *AgencyDomains*; la madurez se mide con *AURA*.
+> - Nada se bota de un día para otro: el almacén sigue hasta que también se reemplaza, y los analistas suben de nivel. La formalización vive en *AgencyDomains*; la capacidad se mide con *AURA*.

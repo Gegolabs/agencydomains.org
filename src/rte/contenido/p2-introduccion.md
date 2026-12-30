@@ -24,7 +24,7 @@ La organización en tiempo real no se vive como una abstracción: se vive en cua
 
 | Cara | Disuelve a la persona como… | Su pregunta | Su medida |
 |---|---|---|---|
-| **El salto cuántico** — el conocimiento en tiempo real | cable entre los datos y la decisión | ¿cuánto tarda una pregunta de negocio en volverse respuesta? | de semanas a segundos |
+| **El salto cuántico** — el conocimiento en tiempo real | cable entre los datos y la decisión | ¿cuánto tarda una pregunta de negocio en volverse respuesta? | el tiempo entre la pregunta y la respuesta (de semanas a segundos) |
 | **Postchat** — la comunicación sin interrupciones | cable de mensajes | ¿para qué necesitamos que las personas escriban en canales? | horas de trabajo ininterrumpido protegidas por persona por día |
 | **El Estado Mayor** — la coordinación sin humanos-relé | cable de la gestión: perseguir, consolidar, agendar | ¿qué fracción del tiempo directivo es transporte de información? | esa fracción, devuelta al juicio |
 | **La guardia** — la disponibilidad sin ubicuidad | guardia perpetua: el extremo siempre encendido | ¿a qué hora termina de verdad tu jornada? | el final del día, de vuelta |

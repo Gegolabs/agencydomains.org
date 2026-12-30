@@ -14,16 +14,20 @@ The managerial consequence of this thesis is immediate: representation isn't bou
 
 ## The maturity spectrum
 
-No agent is born representing. The capability progresses along a spectrum of four stages, and what separates each one from the next is not technology — it is accumulated context and granted trust:
+No agent is born representing. The capability progresses along a spectrum of four stages, and what separates each one from the next is not technology — it is accumulated context and granted trust. The spectrum measures the maturity of the relationship between a person and her wingman: her trust in it, which rests on what they have lived through together. She decides.
 
-| Stage | What does the agent do? | Who acts? |
+| Stage | How far does its word reach? | Whose is the last word before others? |
 |---|---|---|
-| **Assistant** | Helps inside the task: drafts, summarizes, searches | The person, in every interaction |
-| **Mediator** | Takes on the full communications and coordination logistics (chapters 2–5) | The person decides; the agent transports |
-| **Representative in consultation** | Answers for its user before others: reports positions, verifies conditions, anticipates criteria | The agent informs; the final word belongs to the person |
-| **Representative with delegation** | Decides and executes within its remit: approves the minor, schedules the routine, answers the frequent | The wingman, within its remit; the person reviews and can reverse |
+| **Assistant** | Speaks only with its person | The person's: she does the speaking |
+| **Mediator** | Carries its person's communication: notifies whoever needs to know, says it the way each one understands it, brings back the answers, and chases the close. It takes no position for her | The person's; the wingman transports |
+| **Representative in consultation** | Answers for its person before others: reports positions, verifies conditions, anticipates criteria | The person's; the wingman informs |
+| **Representative with delegation** | Commits its person's word within its remit: approves the minor, schedules the routine, answers the frequent | The wingman's, within its remit; the person reviews and can reverse |
 
-Tasks are delegated to the wingman from day one: that is what it is for. What travels the spectrum is the word — speaking for its person before others —, and that order is non-negotiable: nobody delegates their signature to a wingman that hasn't demonstrated, over months of mediation, that it understands how its person thinks. The last stage has no ceiling of its own: it reaches as far as the remit its person sets, within the one she herself received.
+The spectrum does not measure how much work the wingman does, nor which decisions its person handed to it: it measures how far its word reaches before others. Tasks are delegated to the wingman from day one: that is what it is for. What travels the spectrum is the word — speaking for its person before others —, and that order is non-negotiable: nobody delegates their signature to a wingman that hasn't demonstrated, over months of mediation, that it understands how its person thinks.
+
+The organization does not decide that trust. It sets how far the authority of each post can be delegated. That others believe the wingman is not granted by its person nor decreed by the organization: it is earned with them. The last stage has no ceiling of its own: it reaches as far as the remit its person sets, within the one she herself received.
+
+The four stages are roles the wingman takes on. Assistant is a role: that of the agent that helps a person or a team with what they ask of it, without speaking for them before others. It says nothing about how much autonomy it has.
 
 <!-- FIG:f04-espectro-representacion -->
 ![The maturity spectrum of representation](figuras/f04-espectro-representacion.png)
@@ -45,7 +49,7 @@ With the Watch, the picture of the four faces is complete. What remains is what 
 > **The essentials**
 >
 > - The assistant that serves you and the double that represents you are not two systems: they are two interfaces of one entia that matures — your **wingman**.
-> - Tasks are delegated from day one; the word travels a spectrum of four stages — assistant, mediator, representative in consultation, representative with delegation — and that order is not skipped.
+> - The spectrum of four stages — assistant, mediator, representative in consultation, representative with delegation — measures the maturity of the relationship between a person and her wingman: her trust in it. She decides, and the order cannot be skipped. It does not measure how much work the wingman does: it measures how far its word reaches before others.
 > - Representation is cultivated through months of mediation; postponing the second liberation postpones the third.
 > - Delegation demands a remit: explicit limits, traceability, escalation when in doubt. Whoever delegates goes on answering, and the wingman answers to whoever delegated to it.
 > - The perimeter of what your wingman knows about you is yours to decide, and it is declared: what's "off the record" enters neither your model nor your representation.
