@@ -1244,7 +1244,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 - **DLP — Data Loss Prevention** — detección de PII no autorizada.
 - **Domain** — sinónimo comercial de AgencyDomain.
 - **Dominion** — Domain conseguido por agente en AgencyDomain público con modelo de AgentNation.
-- **Dupla** — una persona y su alero. Cuánto decide él lo fijan las atribuciones que ella le delega. *Recomendación de AURA:* empezar con ella decidiendo y él ejecutando, y abrir con la evidencia. La define *AURA*.
+- **Dupla** — una persona y su alero. Cuánto decide él lo fijan las atribuciones que ella le delega. *Recomendación de AURA:* desde el primer día ella decide y él ejecuta; con los meses él trae la recomendación y ella elige. La define *AURA*.
 
 ### E
 

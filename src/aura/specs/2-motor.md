@@ -689,7 +689,7 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 
 **Agentic Infrastructure.** Conjunto de protocolos y servicios que permiten a múltiples agentes de IA comunicarse, coordinarse y ejecutar tareas autónomamente. Señal diagnóstica de la transición 3→4.
 
-**Alero (o alera).** La entia de una persona: trabaja con ella y recibe las tareas completas que ella le delega. En inglés, *wingman*; es el compañero de Wingworking. *La Organización en Tiempo Real* define el término. No se iguala a Botler, que es un runtime, ni a Asistente, que es un modo: los dos son términos de *AgencyDomains*.
+**Alero (o alera).** La entia de una persona: trabaja con ella y recibe las tareas completas que ella le delega, con permisos y atribuciones que nunca exceden los suyos. En inglés, *wingman*; es el compañero de Wingworking. *La Organización en Tiempo Real* define el término. No se iguala a Botler, que es un runtime, ni a Asistente, que es un modo: los dos son términos de *AgencyDomains*.
 
 **Atribuciones.** Lo que una entia puede decidir sola, hasta dónde y en qué casos debe elevar la decisión. Se fijan como las de un cargo, y con ellas quien gobierna la organización le pone techo a la autonomía de las entias. Las matrices de delegación del Nivel 3 son su primera forma.
 

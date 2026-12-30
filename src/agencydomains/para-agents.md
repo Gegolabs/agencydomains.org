@@ -1322,7 +1322,7 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 
 ### P
 
-- **Pair** — a person and her wingman. How much it decides is set by the remit she delegates to it. *Recommendation of AURA:* start with her deciding and it executing, and open on evidence. In Spanish, *dupla*. Defined by *AURA*.
+- **Pair** — a person and her wingman. How much it decides is set by the remit she delegates to it. *Recommendation of AURA:* from the first day she decides and it executes; over the months it brings the recommendation and she chooses. In Spanish, *dupla*. Defined by *AURA*.
 - **Parallel topology** — canonical model of the four layers. Layers 2 and 3 are **parallel paths** between Layer 1 and Layer 4, not stages in series.
 - **Pattern Recognition** — detection of repetitive patterns. Activates emergent Botlet generation.
 - **Preparation** — one of the **agent's three times**. *Mise en place* — the agent refines the catalog, improves capabilities, outside the service window. Batch / off-peak regime.

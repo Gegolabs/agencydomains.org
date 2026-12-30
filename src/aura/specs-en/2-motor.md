@@ -731,7 +731,7 @@ These estimates are referential and based on observation of the market at the ti
 
 **Trust Infrastructure.** The set of technologies (tokenization, anti-prompt injection, audit trails, automated compliance) that make it possible to use AI in a governed, auditable way. Diagnostic signal of the 1→2 transition. It is the same primitive that *AgencyDomains* specifies formally in its canon; here it is used as a maturity threshold, not as a spec.
 
-**Wingman.** A person's entia: it works with them and receives the complete tasks they delegate to it. It is the companion of Wingworking. *The Real-Time Organization* defines the term. It is not equated with the Botler, which is a runtime, nor with the Assistant, which is a mode: both are *AgencyDomains* terms.
+**Wingman.** A person's entia: it works with them and receives the complete tasks they delegate to it, with permissions and a remit that never exceed theirs. It is the companion of Wingworking. *The Real-Time Organization* defines the term. It is not equated with the Botler, which is a runtime, nor with the Assistant, which is a mode: both are *AgencyDomains* terms.
 
 **Wingworking.** The way of working of a person and their **wingman**: the person holds the strategic decisions and the validation, and the wingman, the delegated tactical execution. An original ultraBASE practice. Diagnostic signal of the 2→3 transition and defining characteristic of Level 3.
 

@@ -411,7 +411,7 @@ Concepto institucional emergente: Domain conseguido por un agente en un AgencyDo
 
 ### Dupla
 
-Una persona y su alero. Cuánto decide él lo fijan las atribuciones que ella le delega. La juzga ella, porque trabaja con él. *Recomendación de AURA («La Montaña»):* empezar con ella decidiendo y él ejecutando, y abrir con la evidencia. El término lo define *AURA* («La Montaña»).
+Una persona y su alero. Cuánto decide él lo fijan las atribuciones que ella le delega. La juzga ella, porque trabaja con él. *Recomendación de AURA («La Montaña»):* desde el primer día ella decide y él ejecuta; con los meses él trae la recomendación y ella elige. El término lo define *AURA* («La Montaña»).
 
 *Ver: entradas **Alero**, **Sombra**, **Wingworking**.*
 

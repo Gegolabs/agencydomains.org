@@ -411,7 +411,7 @@ Emergent institutional concept: a Domain obtained by an agent in a public Agency
 
 ### Pair
 
-A person and her wingman. How much it decides is set by the remit she delegates to it. She is the one who judges it, because she works with it. *Recommendation of AURA ("The Mountain"):* start with her deciding and it executing, and open on evidence. In Spanish, *dupla*. The term is defined by *AURA* ("The Mountain").
+A person and her wingman. How much it decides is set by the remit she delegates to it. She is the one who judges it, because she works with it. *Recommendation of AURA ("The Mountain"):* from the first day she decides and it executes; over the months it brings the recommendation and she chooses. In Spanish, *dupla*. The term is defined by *AURA* ("The Mountain").
 
 *See: entries **Wingman**, **Shadow**, **Wingworking**.*
 

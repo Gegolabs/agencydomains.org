@@ -399,7 +399,7 @@ The trail is chosen **by context and not by ideology**; if the organization reco
 - **Climb in slices**: one process end to end along the complete trail before opening the next, with a **common data model** from the first slice that touches the Knowledge refuge.
 - **The gear**: every trail sets out with the **workshop** (a basic factory with people on the line) and the **Trust Infrastructure**. What separates the workshop from the Factory is evidence, not tools. From the first project the organization adds **Entic Resources** (§10).
 - **The high camp**: the five refuges standing for at least one process sustain the **digital twin of the operation** (MOTOR's Descriptive DT, plus how work travels and who may touch what); for that process, the threshold of Level 4. From there comes the evidence with which the dial is opened.
-- **The last stretch is one of delegated authority**: authority is delegated, not transferred (§4). It opens decision by decision, through three milestones — approving only the exceptions, reordering the posts, entias deciding within their remit while people audit —, and each opening goes through the **shadow** first. It advances with evidence, not with budget.
+- **The last stretch is one of delegated authority**: authority is delegated, not transferred (§4). It opens through three milestones — approving only the exceptions, reordering the posts, entias deciding within their remit while people audit —, and each opening goes through the **shadow** first. It advances with evidence, not with budget.
 - **The summit** is the full real-time organization (IRIS Stage 10). Autonomy reaches as far as those who govern the organization set it.
 
 ### What it does not claim
@@ -476,7 +476,7 @@ No one has traveled any trail to the summit: orders, hazards, and characters are
 - **Use Case (UC)** — atomic block of the portfolio: a specific, bounded, reusable capability.
 - **Value Pyramid (the (Data) Value Pyramid)** — DATA → INFORMATION → KNOWLEDGE → ACTION.
 - **Value Solution (VS)** — strategic configuration: integrated UCs that solve a complete business problem before a decision-maker.
-- **Wingman** — a person's entia: it works with them and receives the tasks they delegate to it. Not equated with the Botler, which is a runtime, nor with the Assistant, which is a mode, of *AgencyDomains*. *The Real-Time Organization* defines it.
+- **Wingman** — a person's entia: it works with them and receives the tasks they delegate to it, with permissions and a remit that never exceed theirs. Not equated with the Botler, which is a runtime, nor with the Assistant, which is a mode, of *AgencyDomains*. *The Real-Time Organization* defines it.
 - **Wingmap** — agentive discovery technique: two living, connected maps (process + information flow) reconstructed from digital traces, with no interviews.
 - **Wingworking** — the way of working of a person and their **wingman** (César Obach): the person holds the strategic decisions and the validation, and the wingman, the delegated tactical execution. Signal of the MOTOR 2→3 transition and active mode of Wingmap.
 - **Workshop** — the gear any trail sets out with: a basic factory with people on the line, plus the Trust Infrastructure.
