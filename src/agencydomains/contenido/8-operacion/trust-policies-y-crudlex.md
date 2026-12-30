@@ -161,7 +161,7 @@ Para evitar configuraciones ad hoc para cada caso, la especificación canónica 
 | **NO-SEND** | C R U L (no E) | Edición sin disparar acciones externas |
 | **NO-DELETE** | C R U L E (no D) | Operación normal sin destrucción |
 
-Los niveles FULL y READONLY son extremos que casi nunca se usan en producción — FULL es demasiado permisivo, READONLY es demasiado restrictivo. Los niveles intermedios — READ-WRITE, SAFE, NO-SEND, NO-DELETE — cubren los casos típicos. Un agente de soporte al cliente típicamente opera en SAFE: puede consultar, listar, ejecutar acciones reversibles (como reasignar un ticket), pero no puede crear ni borrar irreversiblemente. Un agente de back-office operativo típicamente opera en NO-DELETE: puede crear, leer, actualizar, listar, ejecutar — pero no puede borrar registros, porque la auditoría exige preservación.
+Los niveles FULL y READONLY son los extremos: FULL rara vez conviene en producción, por demasiado permisivo; READONLY sirve a la consulta pura y queda corto para agentes que actúan. Los niveles intermedios — READ-WRITE, SAFE, NO-SEND, NO-DELETE — cubren los casos típicos. Un agente de soporte al cliente típicamente opera en SAFE: puede consultar, listar, ejecutar acciones reversibles (como pausar un flujo de trabajo, que se puede reanudar), pero no puede crear ni borrar irreversiblemente. Un agente de back-office operativo típicamente opera en NO-DELETE: puede crear, leer, actualizar, listar, ejecutar — pero no puede borrar registros, porque la auditoría exige preservación.
 
 ## Formato del append-only log
 

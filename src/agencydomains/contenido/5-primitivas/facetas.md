@@ -1,6 +1,6 @@
 ## Facetas
 
-Las primitivas que las cinco secciones anteriores describieron — AgencyDomain, Botlet, Capability, Trust Infrastructure, Asistente vs Agente Autónomo — viven principalmente en las Capas 2, 3 y 4 de la Arquitectura Agentiva. La Capa 1 (Interacción) había quedado sin una primitiva propia: solo descrita como **regímenes de generación** (Capítulo 4 §1) y como **composición de Botlets de presentación** (shell, vista, operación). Faltaba nombrar la pieza atómica con que esas superficies se construyen.
+Las primitivas que las cinco secciones anteriores describieron — AgencyDomain, Botlet, Capability, Trust Infrastructure, Chatbot, agente y entia — viven principalmente en las Capas 2, 3 y 4 de la Arquitectura Agentiva. La Capa 1 (Interacción) había quedado sin una primitiva propia: solo descrita como **regímenes de generación** (Capítulo 4 §1) y como **composición de Botlets de presentación** (shell, vista, operación). Faltaba nombrar la pieza atómica con que esas superficies se construyen.
 
 Esta sección formaliza la **Faceta** como **sexta primitiva canónica** — la unidad mínima de la Capa 1, instrumento que el agente invoca durante conversación o ensambla en Botlets de presentación.
 

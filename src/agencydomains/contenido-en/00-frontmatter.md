@@ -26,7 +26,7 @@ The book is **product-agnostic**. The formal constructs described here admit mul
 | **2 · The Agentive World** | The consequences of the crossing · organizational transformation · the new economics of information · field data |
 | **3 · Bounded Concerns Architecture** | The pre-agentive state · three layers and seven separations · the seventh Procedural/Agentic separation · mapping to the Agentive World |
 | **4 · Agentive Architecture** | The four layers in parallel topology · **the agent's three times** (Preparation · Attention · Engineering) · Layer 2 ↔ Layer 3 interface via `MCP` · cross-cutting Trust Infrastructure · the Agent First principle · GUI generated on-the-fly · **composition of Layer 1** (shell · view · operation · **multi-view PI and drill-through**) · **Facet vs Botlet** |
-| **5 · Primitives** | AgencyDomains (with distributed Layer 3 + portability) · Botlets (with maturity + seed/emergent + **proto-Botlet · manifestation · temporality** + generic Botler) · Capabilities (**strict to Layer 2** + locality + regulatory certification + **portability · feature · Connector · Template**) · Trust Infrastructure (with operational continuity + **declarative quality contract**) · Assistant vs Autonomous Agent · **Facets (sixth primitive — Layer 1) · declared bounded interaction** · **Agentlets (eighth primitive — packaged routine judgment)** · **Remit (ninth primitive — delegation in a chain)** |
+| **5 · Primitives** | AgencyDomains (with distributed Layer 3 + portability) · Botlets (with maturity + seed/emergent + **proto-Botlet · manifestation · temporality** + generic Botler) · Capabilities (**strict to Layer 2** + locality + regulatory certification + **portability · feature · Connector · Template**) · Trust Infrastructure (with operational continuity + **declarative quality contract**) · Chatbot, agent, and entia · **Facets (sixth primitive — Layer 1) · declared bounded interaction** · **Agentlets (eighth primitive — packaged routine judgment)** · **Remit (ninth primitive — delegation in a chain)** |
 | **6 · Market** | The AI value chain · depths and archetypes · per-link deep-dives · the Carbon World |
 | **7 · Canonical applications** | Real-time knowledge · Varnished Kimball · conversational BI |
 | **8 · Operation** | Trust Infrastructure operationalized · CRUDLEX · policies · operational business continuity |
@@ -73,15 +73,15 @@ makes it adoptable at scale — the system of truth.
 Where are we going? — **the destination.** For those who want to see the world on the other side of the transition: how people work, decide, and compete when the organization operates in real time — told in its four faces.
 
 **III · AURA — Agentive Path**
-Which way? — **the route.** For those who have to make the crossing: leaders and advisors of the transformation. It answers four questions — where am I?, on what ground?, what do I do first?, and which way do I climb? — with six specifications that are standalone instruments for the agentive era: each one can be used separately, without the rest of the book. AURA diagnoses and sequences. It does not recommend products, investments, or timelines.
+Which way? — **the route.** For those who have to make the crossing: leaders and advisors of the transformation. It answers four questions — where am I?, on what ground?, what do I do first?, and which way do I climb? — with six standalone specifications for the agentive era: each one can be used separately, without the rest of the book. AURA diagnoses, sequences, and recommends a method. It does not recommend products, investments, or timelines.
 
 | Spec | What is it? | Used alone, what does it give you? |
 |:---------|:----------------------------|:----------------------------|
-| **IRIS** | A maturity model of organizational intelligence | Locates your organization on the road from data to action |
-| **MOTOR** | A maturity model of organizational automation | Measures how advanced your organization is at process automation |
+| **IRIS** | A capability model of organizational intelligence | Locates your organization on the road from data to action |
+| **MOTOR** | A capability model of organizational automation | Measures how advanced your organization is at process automation |
 | **Data Canon** | The evolution of the decentralized data-management model (Data Mesh) | Defines how the organization's data is governed |
 | **Wingmap** | The evolution of business process management (BPM / process mining) | Reconstructs processes and information flows without interviews |
-| **Use Cases** | A portfolio framework, illustrated with 100 use cases and 30 value solutions | Prioritizes which cases to do first, according to your maturity |
+| **Use Cases** | A portfolio framework, illustrated with 100 use cases and 30 value solutions | Prioritizes which cases to do first, according to your capability level |
 | **The Mountain** | An itinerary: five refuges to build and five trails that cover them | Sequences the route according to the pain your organization arrives with |
 
 **IV · AgencyDomains — Agentive Architecture** *(this book)*

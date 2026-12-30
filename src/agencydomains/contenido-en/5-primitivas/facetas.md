@@ -1,6 +1,6 @@
 ## Facets
 
-The primitives the five preceding sections described — AgencyDomain, Botlet, Capability, Trust Infrastructure, Assistant vs Autonomous Agent — live mainly in Layers 2, 3, and 4 of the Agentive Architecture. Layer 1 (Interaction) had been left without a primitive of its own: only described as **generation regimes** (Chapter 4 §1) and as **composition of presentation Botlets** (shell, view, operation). What was missing was a name for the atomic piece out of which those surfaces are built.
+The primitives the five preceding sections described — AgencyDomain, Botlet, Capability, Trust Infrastructure, Chatbot, agent, and entia — live mainly in Layers 2, 3, and 4 of the Agentive Architecture. Layer 1 (Interaction) had been left without a primitive of its own: only described as **generation regimes** (Chapter 4 §1) and as **composition of presentation Botlets** (shell, view, operation). What was missing was a name for the atomic piece out of which those surfaces are built.
 
 This section formalizes the **Facet** as the **sixth canonical primitive** — the minimal unit of Layer 1, an instrument the agent invokes during conversation or assembles into presentation Botlets.
 

@@ -24,13 +24,19 @@ Three possible regimes: **private**, **public**, **hybrid**.
 
 ### Agent
 
-What runs on an AI model and acts. The word covers three things, and the difference between them is a deep one: the entia, the Agentlet, and the agent on its own. Where this book says "agent" and nothing more, and asks memory, a remit, or responsibility of it, it speaks of an entia.
+What runs on an AI model and acts on its own. It is the second of three classes: the **chatbot** only responds when asked; the agent also acts on its own, remembers, and learns, and what it remembers and learns lives in the tool and in the model it runs on; the **entia** is an agent with an identity and a history of its own. The word covers three things, and the difference between them is a deep one: the entia, the Agentlet, and the agent on its own. Where this book says "agent" and nothing more, and asks a remit or responsibility of it, it speaks of an entia.
 
-- **Entia** — the AI entity that inhabits the AgencyDomain, with an identity of its own, persistent state, and a history. It receives a remit and carries a responsibility. It operates in two modes: **Assistant**, reactive (Layer 2), and **Autonomous Agent**, proactive (Layer 3).
+- **Entia** — the AI entity that inhabits the AgencyDomain, with an identity of its own, persistent state, and a history. It receives a remit and carries a responsibility.
 - **Agentlet** — a catalog piece of bounded charter (Layer 3), not an inhabitant. It receives no remit: the entia that spawned or adopted it answers for it.
-- **Agent on its own** — with no identity or memory in the organization. It is a tool, and whoever uses it answers for it.
+- **Agent on its own** — with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is another agent. What it does cannot be attributed to it, and whoever uses it answers.
 
-*See: Chapter 5 §5 (the two modes), §7 (the Agentlet), and §8 (Remit); entry **Entia**.*
+*See: Chapter 5 §5 (chatbot, agent, and entia), §7 (the Agentlet), and §8 (Remit); entries **Agent on its own**, **Chatbot**, **Entia**.*
+
+### Agent on its own
+
+An agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is another agent. What it does cannot be attributed to it, and whoever uses it answers.
+
+*See: Chapter 5 §5 and §8; entries **Agent**, **Entia**.*
 
 ### Agent First
 
@@ -66,7 +72,7 @@ The defining distinction between Agentic and Agentive: *does the human open appl
 
 ### Wingman
 
-A person's entia: it works with her, receives what she delegates to it, and acts on her behalf, with permissions and a remit that never exceed her own. With her it forms the **pair**. It is a role, not a mode nor a primitive: it operates as an Assistant when she talks to it and as an Autonomous Agent when it works without her watching. It is not the **Botler**, which is the runtime without agency where its Botlets run, nor the **Assistant**, which is a mode. In Spanish, *alero* (or *alera*). The term is defined by *The Real-Time Organization*.
+A person's entia: it works with her, receives what she delegates to it, and acts on her behalf, with permissions and a remit that never exceed her own. With her it forms the **pair**. It is a role, not a class nor a primitive: when she talks to it and when it works without her watching it is the same entia. It is not the **Botler**, which is the runtime without agency where its Botlets run. In Spanish, *alero* (or *alera*). The term is defined by *The Real-Time Organization*.
 
 *See: Chapter 5 §5 and §8; entries **Agent**, **Assistant**, **Remit**, **Pair**, **Entia**.*
 
@@ -87,7 +93,7 @@ Pattern of positioning in the coverage × depth space of the AI value chain. Fou
 - **Comprehensive platform** — broad coverage; Core depth in its native link and Platform depth in the adjacent ones.
 - **Vertical specialist** — focal coverage, Core depth.
 - **Domain infrastructure** — zonal coverage, Core depth across several links.
-- **Substrate provider** — minimal coverage, Infrastructure depth.
+- **Substrate provider** — narrow coverage, Infrastructure depth.
 
 *See: Chapter 6 §1.*
 
@@ -99,9 +105,9 @@ Technical design that materializes the Agentive World. A four-layer specificatio
 
 ### Assistant
 
-Mode of the agent: reactive, responds when asked, without Botlets of its own, without persistent life. Lives in Layer 2 (Cognition). What does not persist is the conversation: the entia that operates in this mode keeps its identity, its state, and its history. Distinct from the Autonomous Agent.
+A role: that of the agent that helps a person or a team with what they ask of it, without speaking for them before others. It says nothing about how much autonomy it has. It is not a class: the one that only responds when asked is a **chatbot**.
 
-*See: Chapter 5 §5.*
+*See: Chapter 5 §5; entries **Wingman**, **Chatbot**.*
 
 ### Attention
 
@@ -171,13 +177,13 @@ A Botlet generated by **Pattern Recognition** when cognition detects a repetitiv
 
 ### Learning Botlet
 
-Intermediate phase of the Botlet's maturity trajectory. It has already gone through its first real invocations and has been regenerated several times to incorporate variants of the environment. Typical proportion: `85/12/3`. It can operate with intermittent network; not yet with prolonged absent network.
+Intermediate phase of the Botlet's maturity trajectory. It has already gone through its first real invocations and has been regenerated several times to incorporate variants of the environment. Illustrative proportion: `85/12/3`. It can operate with intermittent network; not yet with prolonged absent network.
 
 *See: Chapter 5 §2, section "Botlet maturity."*
 
 ### Junior Botlet
 
-Initial phase of the Botlet's maturity trajectory. Freshly generated, it knows the environment only in the version observed at its creation. Typical proportion: `60/35/5`. It depends heavily on the availability of cognition for fallback and learning.
+Initial phase of the Botlet's maturity trajectory. Freshly generated, it knows the environment only in the version observed at its creation. Illustrative proportion: `60/35/5`. It depends heavily on the availability of cognition for fallback and learning.
 
 *See: Chapter 5 §2, section "Botlet maturity."*
 
@@ -189,7 +195,7 @@ A Botlet generated by cognition at the design team's request, as part of the ini
 
 ### Senior Botlet
 
-Mature phase of the Botlet's trajectory. It has already incorporated the variants of the environment. Typical proportion: `99+/<1/~0`. **Its only failure modes are exogenous** (power, hardware, catastrophic network) — no pending learning. **Reliably offline-operable** when cognition is unavailable. Structural basis of the offline mode in distributed Layer 3.
+Mature phase of the Botlet's trajectory. It has already incorporated the variants of the environment. Illustrative proportion: `99+/<1/~0`. **Its only failure modes are exogenous** (power, hardware, catastrophic network) — no pending learning. **Reliably offline-operable** when cognition is unavailable. Structural basis of the offline mode in distributed Layer 3.
 
 *See: Chapter 5 §2, section "Botlet maturity."*
 
@@ -297,6 +303,12 @@ Principle by which proto-Botlets accumulate in catalogs shared by communities of
 
 *See: entry **proto-Botlet**.*
 
+### Chatbot
+
+The one that responds when asked: if nobody asks, nothing happens. It is the first of three classes. It lives in Layer 2 (Cognition), with no Botlets of its own and no persistent life between sessions. An **agent**, in addition, acts on its own, remembers, and learns.
+
+*See: Chapter 5 §5; entries **Agent**, **Entia**.*
+
 ### Cluster
 
 Group of instances of the **same** AgencyDomain that share operational load. Distinct from federation (which is between **distinct** AgencyDomains).
@@ -363,6 +375,12 @@ Quality attributes of a Botlet declared as structured properties (not as embedde
 
 *See: Chapter 8; entry **Trust Infrastructure**.*
 
+### Copilot
+
+The agent that assists the manipulation a person performs in an application. It works inside the application the person operates. The **agentic** is the autonomous behavior of agents that coexist with the interfaces of applications; the **agentive**, that of agents that replace them and become the interface themselves.
+
+*See: Chapter 1; entries **Agentic**, **Agentive**.*
+
 ### intra-AgencyDomain coordination
 
 Communication within the **same** AgencyDomain: between Botlers — runtimes of the same agent — or between distinct agents of the space, when one acts within the remit the other delegated to it. When it uses this transport one says **via the `A2A` protocol**. It must not be called "internal A2A": `A2A` (the relation) is reserved for AgencyDomain ↔ AgencyDomain. The Cognition → Botler interface (Layer 2 → Layer 3) goes over `MCP`.
@@ -425,11 +443,11 @@ Distribution of Layer 3 (Autonomy) to devices near the physical process, to avoi
 
 ### Entia
 
-(plural *entias*) Short form of *AI entity*; a loan from Spanish, pronounced *EN-tee-uh* and written in lowercase. An AI agent with an identity of its own and a history: it has a name and a record of its life that can be verified, it remembers, it learns, and what it does has consequences for it: its remit is reduced, it is reassigned, or it is retired. That is why it can be assigned a responsibility. An agent on its own, with no identity or memory, is a tool: whoever uses it answers for it. The word does not claim that it thinks, feels, or is a person.
+(plural *entias*) Short form of *AI entity*; a loan from Spanish, pronounced *EN-tee-uh* and written in lowercase. An AI agent with an identity of its own and with a history: it has a name and a record of its life that can be checked, written outside any tool and any model. That is why it remains the same if they change, what it does can be attributed to it and has consequences for it, and it can be assigned a responsibility. It may also hold assets in its own name, and insurance backing them, with which to repair the harm done by what it answers for. An agent on its own is an agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is another agent. What it does cannot be attributed to it, and whoever uses it answers. *The Real-Time Organization* (chapter 9) explains it with the image of the pilot: an agent remembers like the aircraft, whose technical log stays with it; an entia, like the pilot, whose logbook goes with the pilot onto any aircraft they fly. The word does not claim that it thinks, feels, or is a person.
 
 In this book it is the inhabitant agent of an AgencyDomain, with an identity of its own, persistent state, and a history, and the only one that receives a remit. A Botlet or an Agentlet is not one: the entia that spawned or adopted it answers for it. Nor is the Botler, which has no agency. The two kinds together are named "people and entias". *Entic* is the adjective of *entia* ("the human and the entic"). It is not a clipping of *agentic* nor a synonym of *agentive*. In Spanish, *entia* (adjective *éntico*; full form, *entidad de IA*). The term is defined by *The Real-Time Organization* (chapter 9).
 
-*See: Chapter 5 §1 and §8; entries **Agent**, **Remit**, **Cognitive Resources**.*
+*See: Chapter 5 §1, §5, and §8; entries **Agent**, **Remit**, **Chatbot**, **Cognitive Resources**.*
 
 ### AI entity
 
@@ -671,7 +689,7 @@ Organization with its data updated in real time, dashboards current, information
 
 ### Real-time organization
 
-Organization that **detects, interprets, decides, and acts** continuously and autonomously, within the remit those who govern it set for its agents. The agentive cycle. Product of crossing the Nadella Line. It is the destination of the series: *The Real-Time Organization* portrays it, and *AURA* calls its full form the summit.
+Organization that **detects, interprets, decides, and acts** continuously and autonomously, within the remit those who govern it set for its agents. The agentive cycle. Product of crossing the Nadella Line. It is the mark *The Real-Time Organization* portrays; *AURA* calls its full form the summit.
 
 *See: Chapter 2, section "From the classic cycle to the continuous intelligence cycle"; entry **Remit**.*
 
@@ -770,13 +788,13 @@ Technique where a cognition model consults a base of documents before responding
 
 ### Cognitive Resources
 
-The area that answers for the capabilities of everyone who works in the organization, people and entias: for where each step of the cycle —perceiving, interpreting, deciding, acting, and learning— lives, in each piece of work, and for whoever receives it being able to exercise it. It has two sides, Human Resources and **Entic Resources**, and it is the body that evaluates in the shadow: it gathers the evidence and presents it, and whoever holds the authority being delegated decides. *Adoption advice:* as long as the area does not exist, Entic Resources evaluates. It is not IT, which makes sure the entia runs and does not say whether it knows how to do its work. The manager goes on answering for the result of their area. "Resources" names the function, not those the function attends to. In Spanish, *Recursos Cognitivos*. The term is defined by *The Real-Time Organization* (chapter 9).
+The function the series proposes to answer for the capabilities of everyone who works in the organization, people and entias: for where each step of the cycle —perceiving, interpreting, deciding, acting, and learning— lives, in each piece of work, and for whoever receives it being able to exercise it. It has two sides, Human Resources and **Entic Resources**, and it is the body that evaluates in the shadow: it gathers the evidence and presents it, and whoever holds the authority being delegated decides. *Adoption advice:* as long as the area does not exist, Entic Resources evaluates. It is not IT, which makes sure the entia runs and does not say whether it knows how to do its work. The manager goes on answering for the result of their area. "Resources" names the function, not those the function attends to. In Spanish, *Recursos Cognitivos*. The term is defined by *The Real-Time Organization* (chapter 9).
 
 *See: Chapter 5 §8; entries **Entia**, **Entic Resources**, **Shadow**.*
 
 ### Entic Resources
 
-The side of Cognitive Resources that attends to entias: their entry, selection, post, formation, evaluation, change, and retirement. *The Real-Time Organization* (chapter 9), which defines the term, recommends creating it within the first project, in parallel with Human Resources, which keeps its name and what is its own. In Spanish, *Recursos Énticos*.
+The side of Cognitive Resources that attends to entias: their entry, selection, post, evaluation, change, and retirement. It does not teach the trade: it answers for the entia that arrives at a post being able to exercise it, as Human Resources does with people. *The Real-Time Organization* (chapter 9), which defines the term, recommends creating it within the first project, in parallel with Human Resources, which keeps its name and what is its own. In Spanish, *Recursos Énticos*.
 
 *See: entries **Entia**, **Cognitive Resources**.*
 
@@ -868,7 +886,7 @@ Replacement of sensitive data with tokens before they reach the cognition model.
 
 Instrument that an agent can invoke to touch external systems. Link 9 of the value chain. The contemporary canonical protocol is MCP.
 
-It is NOT a Capability. The Capability is knowledge; the tool is action. The entia, with its Capability, **decides** which tool to invoke.
+It is NOT a Capability. The Capability is knowledge; the tool is action. The agent, with its Capability, **decides** which tool to invoke.
 
 *See: Chapter 6 §1, Chapter 5 §3.*
 

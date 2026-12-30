@@ -64,7 +64,9 @@ Vergis empaqueta un conjunto inicial de componentes. Cada uno materializa una pr
 
 ## ¿Por qué es production grade?
 
-La implementación de referencia no es código didáctico ni prototipo. Es el **mismo runtime** que opera los productos comerciales del Grupo Ultra —**Agentia**, **Soveria**, **ultraPRO**— en operación productiva.
+La implementación de referencia no es código didáctico ni prototipo. Es el **mismo runtime** que opera los productos comerciales del Grupo Ultra —**Agentia** y **ultraPRO**— en operación productiva.
+
+**Soveria** es un proyecto que construye un estado de responsabilidad para entias (*La Organización en Tiempo Real*, capítulo 9). Es la demostración de que es posible, y ya provee servicios a quienes lo requieren. Lo dirige el autor de este libro, y el lector debe leer esta nota con esa reserva. Al escribir estas páginas funcionan el registro civil, el diario de cada ciudadano y su buzón.
 
 La diferencia entre Vergis público y esos productos **no es la calidad del código**, sino el **catálogo**. Los productos consumen la implementación de referencia pública **más un códice propietario** —en el caso del Grupo Ultra, **ucodex**— que cura proto-Botlets, Capabilities y patrones refinados por casos reales. El runtime es el mismo; lo que cambia es el repertorio pre-forjado que cada uno trae y el método con que lo forja y mantiene.
 

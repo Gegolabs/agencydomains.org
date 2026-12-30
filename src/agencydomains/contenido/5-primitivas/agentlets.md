@@ -44,11 +44,11 @@ Lo que la tabla **no** contiene es tan importante como lo que contiene: proto-/i
 
 ### Agentlet vs Agente — agenda vs charter
 
-El nombre de la primitiva reclama membresía en la familia del **Agente**, y la spec se la concede: el término paraguas *Agente* cubre, desde esta versión del canon, **tres miembros** — el **Asistente** (Capa 2, reactivo) y el **Agente Autónomo** (Capa 3, proactivo), los dos modos del agente habitante, y el **Agentlet** (Capa 3, empaquetado). La concesión es honesta — la criatura razona de verdad, con un modelo de verdad — pero exige trazar la frontera con el Agente Autónomo con el mismo rigor con que el canon trazó Faceta vs Botlet, porque los dos viven en la misma capa y los dos usan inferencia.
+El nombre de la primitiva reclama membresía en la familia del **Agente**, y la spec se la concede: el término paraguas *Agente* cubre, desde esta versión del canon, además del agente que actúa por su cuenta (Capa 3, proactivo), al **Agentlet** (Capa 3, empaquetado). La concesión es honesta — la criatura razona de verdad, con un modelo de verdad — pero exige trazar la frontera con el agente con el mismo rigor con que el canon trazó Faceta vs Botlet, porque los dos viven en la misma capa y los dos usan inferencia.
 
-La frontera cabe en una línea: **el Agente tiene agenda; el Agentlet tiene charter.** El Agente Autónomo persigue objetivos — decide qué hacer, cuándo, con qué medios, y engendra las unidades que necesita. El Agentlet ejecuta la tarea que su spec declara — su juicio opera dentro del charter, jamás sobre el charter.
+La frontera cabe en una línea: **el Agente tiene agenda; el Agentlet tiene charter.** El agente persigue objetivos — decide qué hacer, cuándo, con qué medios, y engendra las unidades que necesita. El Agentlet ejecuta la tarea que su spec declara — su juicio opera dentro del charter, jamás sobre el charter.
 
-| Eje | **Agente Autónomo** | **Agentlet** |
+| Eje | **Agente** | **Agentlet** |
 |---|---|---|
 | **Naturaleza** | **Habitante** del AgencyDomain | **Pieza de catálogo** — instancia de un proto |
 | **Nace por** | Provisioning (ciclo de vida de seis fases, identidad de primer orden) | `specialize` sobre un proto-Agentlet |
@@ -64,7 +64,7 @@ El **test de frontera** protege la categoría de desangrarse hacia arriba. Tres 
 2. ¿Puede alterar su propio proceso o engendrar otros Lets?
 3. ¿Su identidad es de habitante (provisioning) o de instancia (`specialize`)?
 
-Un Agentlet con charter gordo, un loop interno y criterio propio sobre qué perseguir no es un Agentlet avanzado: es un Agente Autónomo disfrazado, operando sin la gobernanza que su naturaleza exige — la versión agentiva del anti-patrón C del §5.
+Un Agentlet con charter gordo, un loop interno y criterio propio sobre qué perseguir no es un Agentlet avanzado: es un agente disfrazado, operando sin la gobernanza que su naturaleza exige — la versión agentiva del anti-patrón C del §5.
 
 ### El Botler como tutor — mismo runtime, un punto de control más
 
@@ -149,7 +149,7 @@ Una implementación de Agentlet conforme a esta especificación debe satisfacer:
 | Trazable en la cadena casos-de-uso → Lets → protos; proto-Agentlet de origen registrado | **MUST** |
 | Declaración de localidad de la cognición acotada (cloud / edge / híbrida) y comportamiento offline | **MUST** |
 | Validación del Pilar 3 aplicada en el punto de control de cognición | **MUST** |
-| Distinción explícita Agentlet vs Agente Autónomo en API y documentación (el test de frontera) | **MUST** |
+| Distinción explícita Agentlet vs agente en API y documentación (el test de frontera) | **MUST** |
 | Métricas de madurez propias: estabilización del spec y tasa de escalamiento | **SHOULD** |
 | Cristalización: detección de núcleos deterministas y extracción hacia Botlets | **SHOULD** |
 | Pool de ejecución segregado por perfil de recursos (rol de despliegue) | **MAY** |

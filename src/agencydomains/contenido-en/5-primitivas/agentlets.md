@@ -44,11 +44,11 @@ What the table does **not** contain matters as much as what it does: proto-/inst
 
 ### Agentlet vs Agent — agenda vs charter
 
-The primitive's name claims membership in the **Agent** family, and the spec grants it: the umbrella term *Agent* covers, from this version of the canon onward, **three members** — the **Assistant** (Layer 2, reactive) and the **Autonomous Agent** (Layer 3, proactive), the two modes of the inhabitant agent, and the **Agentlet** (Layer 3, packaged). The concession is honest — the creature genuinely reasons, with a genuine model — but it demands drawing the border with the Autonomous Agent with the same rigor with which the canon drew Facet vs Botlet, because the two live in the same layer and both use inference.
+The primitive's name claims membership in the **Agent** family, and the spec grants it: the umbrella term *Agent* covers, from this version of the canon onward, besides the agent that acts on its own (Layer 3, proactive), the **Agentlet** (Layer 3, packaged). The concession is honest — the creature genuinely reasons, with a genuine model — but it demands drawing the border with the agent with the same rigor with which the canon drew Facet vs Botlet, because the two live in the same layer and both use inference.
 
-The border fits in one line: **the Agent has an agenda; the Agentlet has a charter.** The Autonomous Agent pursues goals — it decides what to do, when, with what means, and engenders the units it needs. The Agentlet executes the task its spec declares — its judgment operates within the charter, never over the charter.
+The border fits in one line: **the Agent has an agenda; the Agentlet has a charter.** The agent pursues goals — it decides what to do, when, with what means, and engenders the units it needs. The Agentlet executes the task its spec declares — its judgment operates within the charter, never over the charter.
 
-| Axis | **Autonomous Agent** | **Agentlet** |
+| Axis | **Agent** | **Agentlet** |
 |---|---|---|
 | **Nature** | **Inhabitant** of the AgencyDomain | **Catalog piece** — instance of a proto |
 | **Born through** | Provisioning (six-phase lifecycle, first-order identity) | `specialize` over a proto-Agentlet |
@@ -64,7 +64,7 @@ The **border test** protects the category from bleeding upward. Three questions;
 2. Can it alter its own process or engender other Lets?
 3. Is its identity that of an inhabitant (provisioning) or of an instance (`specialize`)?
 
-An Agentlet with a fat charter, an internal loop and its own criteria about what to pursue is not an advanced Agentlet: it is an Autonomous Agent in disguise, operating without the governance its nature demands — the agentive version of anti-pattern C in §5.
+An Agentlet with a fat charter, an internal loop and its own criteria about what to pursue is not an advanced Agentlet: it is an agent in disguise, operating without the governance its nature demands — the agentive version of anti-pattern C in §5.
 
 ### The Botler as guardian — same runtime, one more control point
 
@@ -149,7 +149,7 @@ An Agentlet implementation conformant with this specification must satisfy:
 | Traceable in the use-cases → Lets → protos chain; proto-Agentlet of origin recorded | **MUST** |
 | Declared locality of the bounded cognition (cloud / edge / hybrid) and offline behavior | **MUST** |
 | Pillar 3 Validation applied at the cognition control point | **MUST** |
-| Explicit Agentlet vs Autonomous Agent distinction in API and documentation (the border test) | **MUST** |
+| Explicit Agentlet vs agent distinction in API and documentation (the border test) | **MUST** |
 | Maturity metrics of its own: spec stabilization and escalation rate | **SHOULD** |
 | Crystallization: detection of deterministic cores and extraction into Botlets | **SHOULD** |
 | Execution pool segregated by resource profile (deployment role) | **MAY** |

@@ -39,7 +39,7 @@ Desplegamos cada eslabón con su descripción funcional. La secuencia no es line
 
 **Eslabón 3 · Acceso** (Access Layer). APIs y capas de acceso a modelos. Control de cuotas, autenticación y monetización del consumo. Es donde la inferencia se vende como servicio: APIs de OpenAI, Anthropic, Bedrock de AWS, Vertex AI de Google. También es donde operan productos como gateways de modelo (Portkey) que ofrecen abstracción sobre múltiples modelos.
 
-**Eslabón 4 · Agentes** (AI Agents). Interfaces conversacionales y asistentes. Desde agentes reactivos — chat — hasta agentes autónomos capaces de ejecutar tareas complejas. Es donde aparecen los productos más visibles: ChatGPT, Claude, GPT-4 con plugins, sistemas de agentes orquestados.
+**Eslabón 4 · Agentes** (AI Agents). Interfaces conversacionales y asistentes. Desde chatbots hasta agentes capaces de ejecutar tareas complejas. Es donde aparecen los productos más visibles: ChatGPT, Claude, GPT-4 con plugins, sistemas de agentes orquestados.
 
 **Eslabón 5 · Especializaciones** (Domain Experts). Agentes autónomos especializados por dominio vertical: coding, legal, marketing, soporte, productividad, memoria del trabajo profesional. Es donde aparecen los especialistas verticales: Cursor para coding, Harvey para legal, Jasper para marketing, Fin para customer support, umeeta para memoria del engagement de consultoría. La diferencia con el eslabón 4 es de profundidad de saber-hacer en un dominio específico.
 
@@ -55,7 +55,7 @@ Desplegamos cada eslabón con su descripción funcional. La secuencia no es line
 
 **Eslabón 11 · Entorno** (Environment). Lo externo a la cadena: sistemas empresariales (ERPs, CRMs, bases de datos), mundo físico (IoT, procesos industriales) y sistemas biológicos. Es el eslabón menos desarrollado, y desarrollamos sus implicaciones con detalle en la sección de mundo de carbono.
 
-Los eslabones no son arbitrarios. Cada uno corresponde a una **decisión de diseño operativo** en cualquier sistema de IA productivo. Saltarse un eslabón no es elegancia: es deuda arquitectónica que se paga en producción.
+Los eslabones no son arbitrarios. Cada uno corresponde a una **decisión de diseño operativo** en cualquier sistema de IA productivo. A juicio de quien escribe, un sistema que ignora un eslabón suele pagarlo en producción.
 
 ### Las cuatro profundidades
 
@@ -117,7 +117,7 @@ El foso competitivo de la Infraestructura de dominio es la integración profunda
 
 #### Proveedor de sustrato
 
-El arquetipo de **Proveedor de sustrato** combina cobertura mínima (un eslabón) con profundidad **Infraestructura**. Es el arquetipo de los actores que sustentan la industria desde la capa más profunda.
+El arquetipo de **Proveedor de sustrato** combina cobertura estrecha (uno o pocos eslabones) con profundidad **Infraestructura**. Es el arquetipo de los actores que sustentan la industria desde la capa más profunda.
 
 NVIDIA ejemplifica el arquetipo en Modelo: las GPUs que NVIDIA fabrica son el sustrato computacional sobre el cual operan los modelos. AWS, GCP y Azure son Proveedores de sustrato en múltiples eslabones — Datos, Modelo, Cómputo en general. Cisco lo es en redes para IA distribuida.
 
@@ -236,7 +236,7 @@ El mapa de la cadena de valor tiene tres lecturas operativas para quien construy
 
 La primera: **no competir en eslabón equivocado**. Si una empresa pequeña intenta ser Core en eslabón Modelo, compite contra OpenAI, Anthropic, Google, Meta — laboratorios con respaldos de billones. La derrota es estructural. Si la misma empresa busca Infraestructura de dominio en eslabones 6-10, compite en categoría poco disputada con foso construible. La asimetría es real y favorable. Elegir bien el eslabón es probablemente la decisión estratégica más importante para una empresa que entra al campo.
 
-La segunda: **la profundidad Core requiere disciplina**. Llegar a profundidad Core en cualquier eslabón exige construir capacidad técnica profunda — no integración de terceros. La diferencia entre Wrapper, Plataforma y Core no es opinable: se mide por dependencias estructurales del producto. Un Wrapper deja de operar si el proveedor lo apaga; un Core opera independiente. Si tu producto deja de funcionar cuando OpenAI cambia su pricing, eres Wrapper. Si tu producto sigue funcionando, eres Core.
+La segunda: **la profundidad Core requiere disciplina**. Llegar a profundidad Core en cualquier eslabón exige construir capacidad técnica profunda — no integración de terceros. La diferencia entre Wrapper, Plataforma y Core no es opinable: se mide por dependencias estructurales del producto. Un Wrapper deja de operar si el proveedor lo apaga; un Core opera independiente. Si el proveedor se va y tu producto deja de existir, eres Wrapper. Si operas y garantizas algo que otro construyó, eres Plataforma. Si lo construiste tú, eres Core. Si los demás construyen encima de tu cómputo, eres Infraestructura.
 
 La tercera: **la cobertura amplia exige integración**. Una empresa que pretende cubrir múltiples eslabones a profundidad Core (infraestructura de dominio) debe resolver el problema de integración interna entre esos eslabones. Operar Runtime + Firewall + Observabilidad + Herramientas + Integraciones como cinco productos separados produce una empresa con cinco productos. Operarlos como una arquitectura coherente produce un gateway. La diferencia es lo que el cliente percibe como valor.
 

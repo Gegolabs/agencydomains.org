@@ -28,7 +28,7 @@ The book advances from the paradigm to the implementation, in a sequence where e
 
 - **The paradigm** — The Nadella Line (the question) · The Agentive World (the consequences).
 - **The Agentive Architecture** — four distinct layers · cross-cutting Trust Infrastructure · Agent First (the governing principle).
-- **The primitives (seven)** — AgencyDomain · Botlet · proto-Botlet (+ manifestation + temporality) · Capability (cognitive, Layer 2) · Trust Infrastructure · Assistant vs Autonomous Agent (axis primitive) · Facet (Layer 1).
+- **The primitives (seven)** — AgencyDomain · Botlet · proto-Botlet (+ manifestation + temporality) · Capability (cognitive, Layer 2) · Trust Infrastructure · Chatbot, agent, and entia (axis primitive) · Facet (Layer 1).
 - **The market positioning** — The AI value chain (11 × 4) · Observability · the Carbon World.
 - **The applications** — Real-time knowledge (the canonical case: Varnished Kimball · conversational BI).
 - **The operation** — Trust Infrastructure operationalized (policies · CRUDLEX · log).

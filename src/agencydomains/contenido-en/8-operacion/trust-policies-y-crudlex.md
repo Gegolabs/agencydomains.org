@@ -161,7 +161,7 @@ To avoid ad hoc configurations for every case, the canonical specification defin
 | **NO-SEND** | C R U L (no E) | Editing without triggering external actions |
 | **NO-DELETE** | C R U L E (no D) | Normal operation without destruction |
 
-The FULL and READONLY levels are extremes that are almost never used in production — FULL is too permissive, READONLY too restrictive. The intermediate levels — READ-WRITE, SAFE, NO-SEND, NO-DELETE — cover the typical cases. A customer-support agent typically operates in SAFE: it can query, list, execute reversible actions (such as reassigning a ticket), but cannot create or delete irreversibly. An operational back-office agent typically operates in NO-DELETE: it can create, read, update, list, execute — but cannot delete records, because auditing demands preservation.
+The FULL and READONLY levels are the extremes: FULL is rarely advisable in production, being too permissive; READONLY serves pure query and falls short for agents that act. The intermediate levels — READ-WRITE, SAFE, NO-SEND, NO-DELETE — cover the typical cases. A customer-support agent typically operates in SAFE: it can query, list, execute reversible actions (such as pausing a workflow, which can be resumed), but cannot create or delete irreversibly. An operational back-office agent typically operates in NO-DELETE: it can create, read, update, list, execute — but cannot delete records, because auditing demands preservation.
 
 ## Append-only log format
 

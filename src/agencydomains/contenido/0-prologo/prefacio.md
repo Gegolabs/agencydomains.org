@@ -28,7 +28,7 @@ El libro avanza del paradigma a la implementación, en una secuencia donde cada 
 
 - **El paradigma** — La Línea Nadella (la pregunta) · El Mundo Agentivo (las consecuencias).
 - **La Arquitectura Agentiva** — cuatro capas distintas · Trust Infrastructure transversal · Agent First (principio rector).
-- **Las primitivas (siete)** — AgencyDomain · Botlet · proto-Botlet (+ manifestación + temporalidad) · Capability (cognitiva, Capa 2) · Trust Infrastructure · Asistente vs Agente Autónomo (primitiva-eje) · Faceta (Capa 1).
+- **Las primitivas (siete)** — AgencyDomain · Botlet · proto-Botlet (+ manifestación + temporalidad) · Capability (cognitiva, Capa 2) · Trust Infrastructure · Chatbot, agente y entia (primitiva-eje) · Faceta (Capa 1).
 - **El posicionamiento de mercado** — Cadena de valor de IA (11 × 4) · Observabilidad · Mundo de carbono.
 - **Las aplicaciones** — Conocimiento en tiempo real (caso canónico: Kimball Barnizada · BI conversacional).
 - **La operación** — Trust Infrastructure operacionalizada (políticas · CRUDLEX · log).

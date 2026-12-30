@@ -42,15 +42,15 @@ The exact proportion varies by case. A Botlet operating against a very stable ex
 
 The `95/4/1` cycle is a useful didactic presentation, but it is **static**: it describes the steady state of an already-formed Botlet, not the trajectory by which the Botlet reaches that state. Operational reality demands an additional distinction: a freshly generated Botlet **does not operate at the `95/4/1` proportion**. It operates at a worse proportion. Only after incorporating the environment's variants does it reach the maturity the canonical cycle describes. This section formalizes the trajectory.
 
-The spec recognizes **three canonical phases** in a Botlet's maturity: junior, learning, senior. The phases are not administrative labels; they are states with distinct properties that the system tracks in order to decide how much to delegate to the Botlet and when to escalate it.
+The spec recognizes **three canonical phases** in a Botlet's maturity: junior, learning, senior. The phase is decided by what it still has to incorporate; the proportions are illustrative. The phases are not administrative labels; they are states with distinct properties that the system tracks in order to decide how much to delegate to the Botlet and when to escalate it.
 
 #### Junior phase
 
 A **junior** Botlet is a freshly generated Botlet. It has just come out of cognition. It knows the environment only in the version cognition observed when it created it. The environment's variants — dates in a different format, error messages with new wording, optional fields that appear only sometimes, edge cases — have not yet passed through it, so its code does not account for them.
 
-The typical proportion of a junior Botlet is something like `60 / 35 / 5`: only 60% of invocations are successful normal execution; 35% are failures due to environment variants the Botlet does not anticipate; 5% are regenerations when cognition decides the observed variant is structural and must be incorporated. The proportion is unfavorable, but it is not a problem — it is the normal phase of any freshly generated Botlet, and cognition is there precisely to rescue it.
+The illustrative proportion of a junior Botlet is something like `60 / 35 / 5`: only 60% of invocations are successful normal execution; 35% are failures due to environment variants the Botlet does not anticipate; 5% are regenerations when cognition decides the observed variant is structural and must be incorporated. The proportion is unfavorable, but it is not a problem — it is the normal phase of any freshly generated Botlet, and cognition is there precisely to rescue it.
 
-Operationally, a junior Botlet depends heavily on the availability of cognition (Layer 2). It cannot operate offline because too many of its invocations require rescue. Nor can it take on critical tasks without an explicit safety net.
+Operationally, a junior Botlet depends heavily on the availability of cognition (Layer 2). It cannot operate offline because too many of its invocations require rescue. Advice of this specification: do not entrust it with critical tasks without an explicit safety net.
 
 #### Learning phase
 
@@ -58,7 +58,7 @@ A **learning** Botlet is a Botlet that has already passed through its first real
 
 The learning phase is the longest phase of the Botlet's useful life — it can last weeks or months depending on invocation frequency and the environment's volatility. Each regeneration consolidates operational know-how: each variant incorporated is one less variant that can surprise the Botlet in the future.
 
-Operationally, a learning Botlet can operate with an intermittent safety net — failures are still frequent enough to need cognition available regularly, but not at every invocation. It can take on operational tasks under close human observation.
+Operationally, a learning Botlet can operate with an intermittent network — failures are still frequent enough to need cognition available regularly, but not at every invocation. Advice of this specification: entrust it with operational tasks under close human observation.
 
 #### Senior phase
 
@@ -144,7 +144,7 @@ The architecture is the same across all three generations; what changes is the *
 | **Authoring capacity** | How much the agent can forge: configure (`G1`) → co-write (`G2`) → generate whole (`G3`) | Toward `G3`, as the state of the art of cognition advances |
 | **Operational maturity** | For a recurring operation, how much is reused pre-forged vs regenerated each time (the `95/4/1` cycle) | Toward reuse (`G1`), as the Botlet matures junior → senior |
 
-They are not the same arrow. An agent with `G3` capacity that regenerates every artifact from scratch on every execution is not advanced: it has the muscle and chooses to re-learn the move every time. The reconciliation is direct: `G3` capacity is best spent **producing `G1` reuse**. The generations describe what the agent *can* author; the `95/4/1` cycle describes what a mature agent *reuses*. The destiny of `G3` capacity is a richer `G1` catalog, not the live regeneration of everything.
+They are not the same arrow. An agent with `G3` capacity that regenerates every artifact from scratch on every execution is not advanced: it has the muscle and chooses to re-learn the move every time. The reconciliation is direct: `G3` capacity is best spent **producing `G1` reuse**. The generations describe what the agent *can* author; the `95/4/1` cycle describes what a mature agent *reuses*. The capacity to generate is best spent on enriching the `G1` catalog, not on regenerating everything live.
 
 There is a corollary for **platform** proto-Botlets. For one of them, `G1` is **terminal by design**, not a way station: its identity is generic code plus configuration. A platform proto-Botlet "in `G3`" — where the agent regenerates the engine for each piece — is not a more advanced version; it dissolves the proto-Botlet and collapses back into the agentic mode the architecture exists to transcend.
 
@@ -344,7 +344,7 @@ A critical operational property of the Botlet, which we already introduced in Ch
 
 In these plans, the marginal cost of invoking cognition is **zero up to the plan's limit**. The user pays a fixed monthly fee and can invoke the model as many times as they want, until the plan exhausts its quota. This economic structure is very different from pay-per-token models, where each invocation costs and the economy is calculated by real usage.
 
-The problem is that the limit exists. An Autonomous Agent operating continuously in the background, without Botlets, would invoke cognition thousands of times a day — each decision, each validation, each action would consult the model. Under a fixed Subscription plan, the agent would exhaust the user's quota in hours. Continuous autonomy would be economically impossible.
+The problem is that the limit exists. An agent operating continuously in the background, without Botlets, would invoke cognition thousands of times a day — each decision, each validation, each action would consult the model. Under a fixed Subscription plan, the agent would exhaust the user's quota in hours. Continuous autonomy would be economically impossible.
 
 **Botlets are the architectural mechanism for extending autonomy without saturating the plan**. An agent that executes its everyday work via Botlets — and only invokes cognition when the environment changes — can operate in continuous background without exhausting the user's quota. Cognition remains available for real reasoning, not for repetitive tasks that traditional code executes better.
 
