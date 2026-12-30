@@ -11,7 +11,7 @@
 
 ## Resumen Ejecutivo
 
-La base del libro es sólida: la curación de las specs resultó **verbatim e íntegra** (verificada por diff en IRIS, MOTOR e Introducción), los conteos estructurales cuadran en todas partes (10 etapas, 7 niveles, 100 CU, totales del anexo exactos contra fuente) y el marco Citizen/City/DUAL es fiel a su original. Los hallazgos se concentran en cuatro frentes: **(a) residuos mecánicos de la des-numeración §** en Data Canon y Wingmap (construcciones agramaticales "del «La…»", una referencia corrupta, dos con destino equivocado); **(b) costuras spec→libro** — referencias a documentos que ahora son capítulos del propio libro, aparato de spec sobreviviente (pies, notas de versión, fuentes con anclas "Link"), la numeración de capítulos fantasma del prefacio, y la duplicación de la tesis de IRIS contra la Introducción; **(c) anonimización**: Wingmap expone a Grupo Hijuelas y al proyecto A.R.B.O.L. con un dato negativo — bloqueante absoluto para publicación; **(d) un error factual propio** en Casos de Uso (composición de la SV #1). Recomendación: **revisión puntual extensa** (una sesión de correcciones quirúrgicas) — ningún hallazgo exige re-redacción mayor. Bloqueantes para publicar: H-C03/C04 (anonimización), H-C05 (figura rota), H-C07 (prólogo vacío).
+La base del libro es sólida: la curación de las specs resultó **verbatim e íntegra** (verificada por diff en IRIS, MOTOR e Introducción), los conteos estructurales cuadran en todas partes (10 etapas, 7 niveles, 100 CU, totales del anexo exactos contra fuente) y el marco Citizen/City/DUAL es fiel a su original. Los hallazgos se concentran en cuatro frentes: **(a) residuos mecánicos de la des-numeración §** en Data Canon y Wingmap (construcciones agramaticales "del «La…»", una referencia corrupta, dos con destino equivocado); **(b) costuras spec→libro** — referencias a documentos que ahora son capítulos del propio libro, aparato de spec sobreviviente (pies, notas de versión, fuentes con anclas "Link"), la numeración de capítulos fantasma del prefacio, y la duplicación de la tesis de IRIS contra la Introducción; **(c) anonimización**: Wingmap identifica a un holding agroindustrial multinacional con un dato negativo — bloqueante absoluto para publicación; **(d) un error factual propio** en Casos de Uso (composición de la SV #1). Recomendación: **revisión puntual extensa** (una sesión de correcciones quirúrgicas) — ningún hallazgo exige re-redacción mayor. Bloqueantes para publicar: H-C03/C04 (anonimización), H-C05 (figura rota), H-C07 (prólogo vacío).
 
 ## Estadísticas
 
@@ -70,7 +70,7 @@ Dimensiones dominantes: ARTIFACTS (costuras y residuos de transformación), CROS
 | Dimensión | ARTIFACTS |
 | Ubicación | L27, 49, 63, 80, 116, 142, 192, 238, 357 + sección L326-342 |
 | Texto | "→ ver \`15-comparativa-pit.md\` §3.6 para…" |
-| Problema | Referencias a archivos locales de trabajo, rotas para el lector del libro. La sección "Documentos del cluster" lista 15 archivos internos con metadata de sprint **y nombra al cliente A.R.B.O.L.** |
+| Problema | Referencias a archivos locales de trabajo, rotas para el lector del libro. La sección "Documentos del cluster" lista 15 archivos internos con metadata de sprint **y nombra al cliente** |
 | Corrección | Eliminar las flechas "→ ver…" (las frases sobreviven sin ellas); reemplazar la sección por nota única ("este capítulo deriva de un cluster de investigación interno"); conservar solo Literatura externa y Referencias de mercado. |
 
 ### H-C04 · Wingmap — exposición de cliente (anonimización)
@@ -79,9 +79,9 @@ Dimensiones dominantes: ARTIFACTS (costuras y residuos de transformación), CROS
 |-------|-------|
 | Dimensión | FACTUAL / FRAMING |
 | Ubicación | L57, L300, L332 |
-| Texto | "el proyecto A.R.B.O.L. de Grupo Hijuelas — once iniciativas Quick Win… produjeron información del negocio en sólo dos o tres casos"; "holding agroindustrial chileno con 50 empresas, 7 países y aproximadamente 133 personas" |
-| Problema | Nombra al cliente con (a) un dato negativo del engagement y (b) datos internos de estructura. El libro AgencyDomains anonimizó exactamente estos nombres (lista de anonimización del proyecto). "Aproximadamente 133" es además falsa precisión. |
-| Corrección | Anonimizar ("un holding agroindustrial multinacional"); fijar el conteo exacto de Quick Wins o declararlo como orden de magnitud; "~130 personas". **Bloqueante para publicación.** |
+| Texto | "el proyecto de un holding agroindustrial multinacional — once iniciativas Quick Win… produjeron información del negocio en sólo dos o tres casos"; "holding agroindustrial multinacional con decenas de empresas en varios países" |
+| Problema | Nombra al cliente con (a) un dato negativo del engagement y (b) datos internos de estructura. El libro AgencyDomains anonimizó exactamente estos nombres (lista de anonimización del proyecto). La cifra de personas es además falsa precisión. |
+| Corrección | Anonimizar ("un holding agroindustrial multinacional"); fijar el conteo exacto de Quick Wins o declararlo como orden de magnitud, igual que las personas. **Bloqueante para publicación.** |
 
 ### H-C05 · MOTOR — figura rota en el build del libro
 

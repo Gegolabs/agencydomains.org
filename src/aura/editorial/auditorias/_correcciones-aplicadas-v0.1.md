@@ -16,7 +16,7 @@ AOMM, referencia a la Visión). Una sola fuente, dos lecturas correctas.
 - **CRITICOS**: H-C01 (7 construcciones "del «…»" reescritas) · H-C02 (referencia
   corrupta eliminada) · H-C03 (9 refs a archivos del cluster eliminadas; sección
   "Documentos del cluster" reemplazada por nota única sin nombres) · H-C04
-  (**anonimización**: Hijuelas/A.R.B.O.L. → "holding agroindustrial multinacional";
+  (**anonimización**: el caso citado → "holding agroindustrial multinacional";
   cifras internas generalizadas) · H-C05 (figura a `specs/figuras/` + `build-pdf.sh`
   con `--resource-path`; embebida verificada) · H-C06 (composición de la SV #1
   corregida contra inventario, también en el ejemplo introductorio).
