@@ -15,6 +15,8 @@ Una versión menor, en español y en inglés: precisa el vocabulario de la serie
 
 No cambian cifras, fuentes ni figuras.
 
+Además, «Cómo citar» con el DOI de esta versión, 10.5281/zenodo.25797775, y el de todas las versiones, 10.5281/zenodo.23674805.
+
 ## v2.0 — Del software al agente
 
 La segunda edición, coordinada con los otros tres libros de la serie, que salen el mismo día en su versión 2.0. Cambia la tesis: el libro sostiene que **el software ahora es el agente**, y el sistema de la verdad pasa a ser lo que vuelve adoptable esa tesis a escala. El subtítulo pasa a «Del software al agente» (en inglés, *From Software to Agent*); el anterior era «Lo que sobrevive cuando cada empresa construye su propio sistema».

@@ -8,7 +8,7 @@
 **Licencia:** GNU Free Documentation License v1.3. Las figuras 1 y 2 son del TM Forum y quedan fuera de esta licencia: se reproducen con su permiso, en las condiciones de «TM Forum ODA Diagrams», más abajo.
 
 **Cómo citar:**
-Obach-Renner, César. *La muerte del software como lo conocemos*. Segunda edición v2.1. Soveria Press, 2026. DOI: [10.5281/zenodo.25523020](https://doi.org/10.5281/zenodo.25523020).\
+Obach-Renner, César. *La muerte del software como lo conocemos*. Segunda edición v2.1. Soveria Press, 2026. DOI: [10.5281/zenodo.25797775](https://doi.org/10.5281/zenodo.25797775).\
 Todas las versiones: DOI [10.5281/zenodo.23674805](https://doi.org/10.5281/zenodo.23674805).
 
 **TM Forum ODA Diagrams**

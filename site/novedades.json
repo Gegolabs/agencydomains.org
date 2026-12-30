@@ -1,5 +1,19 @@
 [
   {
+    "id": "edicion-v2.1",
+    "fecha": "2026-12-30",
+    "es": {
+      "titulo": "Edición 2.1 de la serie",
+      "texto": "Los cuatro libros salen juntos en su versión 2.1, una versión menor que precisa el vocabulario y no cambia las tesis. La entidad de IA se llama, en breve, «entia». La serie distingue tres clases: chatbot, agente y entia. El capítulo 9 del Libro II pasa a titularse «Recursos Cognitivos: la entia y su responsabilidad», y presenta el estado de responsabilidad y el principio de equivalencia. En AURA, IRIS y MOTOR son modelos de capacidad, y La Montaña suma el método: tres reglas, dos maneras de delegar y cinco pasos.",
+      "url": "/es/"
+    },
+    "en": {
+      "titulo": "Edition 2.1 of the series",
+      "texto": "The four books are released together in version 2.1, a minor version that sharpens the vocabulary and leaves the theses unchanged. The AI entity is called, in short, an “entia”. The series distinguishes three classes: chatbot, agent, and entia. Chapter 9 of Book II is now titled “Cognitive Resources: The Entia and Its Responsibility”, and introduces the rule of responsibility and the principle of equivalence. In AURA, IRIS and MOTOR are capability models, and The Mountain gains the method: three rules, two ways of delegating, and five steps.",
+      "url": "/"
+    }
+  },
+  {
     "id": "segunda-edicion-v2.0",
     "fecha": "2026-12-22",
     "es": {
