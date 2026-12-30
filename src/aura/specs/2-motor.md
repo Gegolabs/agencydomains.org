@@ -1,9 +1,9 @@
-# MOTOR — Modelo de Madurez de Automatización Organizacional
+# MOTOR — Modelo de Capacidad de Automatización Organizacional
 
 *En la era de la IA agentiva*
 
 <!-- standalone -->
-> **Nota de versión.** v3 incorpora elementos rescatados del linaje histórico AOMM (*Autonomous Organization Maturity Model*, ultraBASE · Diciembre 2025) que no habían migrado a MOTOR v2: la imagen visual del modelo de madurez (sección "Estructura del Modelo", hoy rediseñada con la nomenclatura MOTOR) y dos términos del glosario (*Quick Win*, *Sweet Spot*). El cuerpo del modelo y su naturaleza diagnóstica permanecen intactos respecto a v2. AOMM v2 se conserva archivado como referencia de linaje.
+> **Nota de versión.** v3 incorpora elementos rescatados del linaje histórico AOMM (*Autonomous Organization Maturity Model*, ultraBASE · Diciembre 2025) que no habían migrado a MOTOR v2: la imagen visual del modelo (sección "Estructura del Modelo", hoy rediseñada con la nomenclatura MOTOR) y dos términos del glosario (*Quick Win*, *Sweet Spot*). El cuerpo del modelo y su naturaleza diagnóstica permanecen intactos respecto a v2. AOMM v2 se conserva archivado como referencia de linaje.
 <!-- /standalone -->
 <!-- libro
 Con el eje del SABER medido, el camino pide su simétrico: ¿quién ejecuta el trabajo? Este capítulo modela esa segunda trayectoria — la automatización organizacional — en siete niveles.
@@ -17,21 +17,21 @@ Las organizaciones están automatizando sus procesos mediante inteligencia artif
 
 MOTOR mide esa trayectoria. Su pregunta fundamental es: **¿quién ejecuta el trabajo en tu organización — humanos, humanos asistidos, o agentes autónomos?**
 
-El modelo describe 7 niveles de madurez que van desde el uso no gestionado de IA (Shadow AI) hasta organizaciones donde agentes tienen autoridad estratégica y operacional. El eje que mide es el **HACER** — el grado de automatización de los procesos organizacionales mediante IA.
+El modelo describe 7 niveles de capacidad que van desde el uso no gestionado de IA (Shadow AI) hasta organizaciones donde agentes tienen autoridad estratégica y operacional. El eje que mide es el **HACER** — el grado de automatización de los procesos organizacionales mediante IA.
 
 ### MOTOR e IRIS: el par diagnóstico de AURA
 
 <!-- standalone -->
-MOTOR es uno de dos modelos complementarios dentro de **AURA** (Arquitectura Unificada de Referencia Agentiva). Junto con **IRIS** (Modelo de Madurez de Inteligencia Organizacional), conforman el diagnóstico completo de la transformación organizacional:
+MOTOR es uno de dos modelos complementarios dentro de **AURA** (Arquitectura Unificada de Referencia Agentiva). Junto con **IRIS** (Modelo de Capacidad de Inteligencia Organizacional), conforman el diagnóstico completo de la transformación organizacional:
 
 ![El par diagnóstico de AURA — IRIS mide el SABER; MOTOR mide el HACER](figuras/a03-ejes-saber-hacer.png)
 
 **IRIS** mide qué tan bien fluye la información — desde datos fragmentados hasta un ecosistema de inteligencia auto-gestionado. **MOTOR** mide qué tan automatizados están los procesos — desde uso ad-hoc de IA hasta ejecución autónoma orquestada.
 
-Son ortogonales: una organización puede estar alta en uno y baja en el otro. La madurez organizacional plena requiere avanzar en ambos ejes.
+Son ortogonales: una organización puede estar alta en uno y baja en el otro. La capacidad organizacional plena requiere avanzar en ambos ejes.
 <!-- /standalone -->
 <!-- libro
-El par diagnóstico quedó presentado al abrir la Parte I: IRIS mide el SABER, MOTOR mide el HACER, son ortogonales, y la madurez plena exige avanzar en ambos. Aquí opera el segundo eje.
+El par diagnóstico quedó presentado al abrir la Parte I: IRIS mide el SABER, MOTOR mide el HACER, son ortogonales, y la capacidad plena exige avanzar en ambos. Aquí opera el segundo eje.
 /libro -->
 
 ### Naturaleza diagnóstica
@@ -39,7 +39,7 @@ El par diagnóstico quedó presentado al abrir la Parte I: IRIS mide el SABER, M
 MOTOR es un modelo **diagnóstico**. Su propósito es evaluar en qué nivel se encuentra una organización y qué significa ese nivel. No recomienda productos, inversiones ni plazos — eso ya no es diagnóstico: es la consultoría que se apoya en él.
 
 <!-- standalone -->
-Esta decisión de diseño es intencional: el estado del arte en IA evoluciona a velocidad sin precedente. Un modelo que prescriba tecnologías específicas queda obsoleto en meses. Un modelo que diagnostique estados de madurez permanece válido porque mide capacidades organizacionales, no herramientas.
+Esta decisión de diseño es intencional: el estado del arte en IA evoluciona a velocidad sin precedente. Un modelo que prescriba tecnologías específicas queda obsoleto en meses. Un modelo que diagnostique estados de capacidad permanece válido porque mide capacidades organizacionales, no herramientas.
 <!-- /standalone -->
 <!-- libro
 La razón de diseño es la misma que sostiene a IRIS: se diagnostican capacidades organizacionales, no herramientas — y por eso el modelo no envejece con el estado del arte.
@@ -54,7 +54,7 @@ La prescripción específica — enablers de implementación, inversiones, timel
 <!-- pagebreak -->
 ## Estructura del Modelo
 
-El modelo evalúa la madurez de automatización organizacional a través de **7 niveles** que representan estadios progresivos en el grado de autonomía de los procesos.
+El modelo evalúa la automatización organizacional a través de **7 niveles** que representan estadios progresivos en el grado de autonomía de los procesos.
 
 ![El mapa MOTOR — los 7 niveles del eje HACER, sus transiciones y la evolución de Digital Twins](figuras/a05-motor-niveles.png)
 
@@ -62,7 +62,7 @@ El modelo evalúa la madurez de automatización organizacional a través de **7 
 
 **Foco en automatización de procesos, no en adopción de tecnología.** Cada nivel se define por quién ejecuta el trabajo y con qué grado de autonomía — no por qué herramientas de IA se usan. La tecnología es habilitadora, no el objeto de medición.
 
-**Secuencialidad.** No se pueden saltar niveles. Cada nivel construye sobre los cimientos del anterior. Una organización que intenta operar en Nivel 4 sin haber resuelto la gobernanza del Nivel 2 generará riesgo, no valor. La secuencialidad gobierna el recorrido, no el techo: hasta dónde se permite llegar a los agentes lo fijan las atribuciones que les da quien gobierna la organización (ver «La Autoridad Delegada»), y ningún techo alto exime de los cimientos de los niveles que hay debajo.
+**Acumulación.** Cada nivel incluye los cimientos de los anteriores. La posición es el último nivel que se cumple sin huecos; las capacidades sueltas de más arriba se registran como exposición. Una organización que muestra capacidades del Nivel 4 sin la gobernanza del Nivel 2 está en el Nivel 1. La acumulación dice cómo se lee la posición, no cuál es el techo: hasta dónde se permite llegar a los agentes lo fijan las atribuciones que les da quien gobierna la organización (ver «La Autoridad Delegada»), y ningún techo alto exime de los cimientos de los niveles que hay debajo.
 
 **Coexistencia evolutiva.** Cada nivel subsume al anterior. Una organización en Nivel 4 no eliminó la colaboración humano-IA del Nivel 3 — la integró en un sistema más amplio donde los agentes operan autónomamente en los procesos que ya dominaban como colaboradores.
 
@@ -163,11 +163,11 @@ Los procesos siguen siendo ejecutados por humanos, pero ahora con asistencia gob
 ## Nivel 3 · Colaborador / Collaborator
 ### Los humanos delegan tareas completas a agentes de IA
 
-El salto cualitativo: los humanos dejan de usar IA como asistente y comienzan a delegarle tareas completas end-to-end. El patrón que define este nivel es **Wingworking**.
+El salto cualitativo: los humanos dejan de usar la IA como un chatbot y comienzan a delegarle tareas completas end-to-end a un agente. El patrón que define este nivel es **Wingworking**.
 
 ### Wingworking
 
-Wingworking es la metodología de colaboración humano-IA — desarrollada por el autor en la práctica de ultraBASE — donde el humano actúa como "piloto" — toma decisiones estratégicas, define objetivos y valida resultados — y el agente de IA opera como su **alero** — propone planes de ejecución, ejecuta tareas completas y reporta resultados. El nombre evoca la dinámica de un piloto y su alero, el *wingman* de la aviación: confianza mutua, roles claros, comunicación estructurada.
+Wingworking es la manera de trabajar de una persona y su **alero** — desarrollada por el autor en la práctica de ultraBASE —: la persona toma decisiones estratégicas, define objetivos y valida resultados, y su alero, un agente de IA, propone planes de ejecución, ejecuta tareas completas y reporta resultados. El nombre evoca el vuelo en formación — quien lidera y su alero, el *wingman* de la aviación —: confianza mutua, roles claros, comunicación estructurada. *La Montaña* recomienda una forma de practicarlo en su sección «El Método».
 
 ```
   Wingworking Pattern:
@@ -181,9 +181,9 @@ Wingworking es la metodología de colaboración humano-IA — desarrollada por e
   Resultado (caso típico): ~15 minutos de supervisión vs ~3 días de ejecución manual
 ```
 
-Wingworking marca la transición de "usar IA" a "trabajar con IA". La diferencia es fundamental: en Nivel 2, el humano pide ayuda puntual ("resume este email"); en Nivel 3, el humano delega el resultado completo ("genera el reporte mensual de ventas, analiza desviaciones vs forecast, y envíalo al equipo").
+Wingworking marca la transición de "usar IA" a "trabajar con IA". La diferencia es fundamental: en Nivel 2, el humano pide ayuda puntual ("resume este email"); en Nivel 3, la persona delega el resultado completo ("genera el reporte mensual de ventas, analiza desviaciones vs forecast, y envíalo al equipo").
 
-Los agentes están integrados con sistemas empresariales (ERP, CRM, databases) mediante protocolos estandarizados. Pero operan con workflows pre-definidos: el proceso es determinístico y repetible. El agente no toma decisiones autónomas — ejecuta un plan aprobado.
+Los agentes están integrados con sistemas empresariales (ERP, CRM, databases) mediante protocolos estandarizados. El nivel se reconoce por quién decide, y no por la forma del flujo: el agente ejecuta tareas completas y decide una persona, caso a caso o con un flujo que ella fijó. También es Nivel 3 si la persona le pasó a su propio alero alguna decisión suya.
 
 **Características observables:**
 
@@ -191,7 +191,7 @@ Los agentes están integrados con sistemas empresariales (ERP, CRM, databases) m
 - Agentes integrados con sistemas empresariales
 - Flujos colaborativos estructurados: humano define → agente propone → humano aprueba → agente ejecuta
 - El humano valida resultados antes de ejecución final
-- El agente sigue workflows pre-definidos, no decide autónomamente
+- Decide una persona, caso a caso o con un flujo que ella fijó, o su propio alero en lo que ella le pasó
 - Reducción significativa de tiempo en tareas delegadas (de días a horas)
 - Matrices de delegación: qué puede delegarse según nivel de riesgo
 
@@ -200,8 +200,8 @@ Los agentes están integrados con sistemas empresariales (ERP, CRM, databases) m
 - Nivel 3: IA ejecuta *la tarea completa* — el humano define y valida, la IA produce el resultado end-to-end
 
 **Diferenciador crítico vs Nivel 4:**
-- Nivel 3: Workflow **pre-definido**, proceso repetible, sin modelo digital, humano aprueba cada plan
-- Nivel 4: **Autonomía agentiva** con Digital Twin Descriptivo, decisiones dinámicas sin aprobación humana
+- Nivel 3: **decide una persona**, caso a caso o con un flujo que ella fijó, o su propio alero en lo que ella le pasó; sin modelo digital
+- Nivel 4: **deciden los agentes**, con autoridad que les dio la organización; operan 24/7, coordinados y con Digital Twin Descriptivo
 
 **Ejemplos típicos:**
 
@@ -220,7 +220,7 @@ Los agentes están integrados con sistemas empresariales (ERP, CRM, databases) m
 
 Múltiples agentes auto-coordinados operan continuamente sin intervención humana. El humano interviene solo en excepciones — más del 95% de las decisiones operativas las toman los agentes dentro de reglas definidas. La organización tiene un **Digital Twin Descriptivo**: un modelo digital sincronizado en tiempo real que los agentes consultan como fuente de verdad.
 
-La diferencia con el nivel anterior es fundamental: en Nivel 3, el humano aprueba cada plan; en Nivel 4, los agentes deciden y ejecutan autónomamente basándose en reglas inteligentes y análisis de datos del Digital Twin. No predicen ni simulan — reaccionan inteligentemente al estado actual.
+La diferencia con el nivel anterior es fundamental: en Nivel 3 decide una persona, o su propio alero en lo que ella le pasó; en Nivel 4, los agentes deciden la operación con autoridad que les dio la organización, y ejecutan autónomamente basándose en reglas inteligentes y análisis de datos del Digital Twin. No predicen ni simulan — reaccionan inteligentemente al estado actual.
 
 **Características observables:**
 
@@ -234,8 +234,8 @@ La diferencia con el nivel anterior es fundamental: en Nivel 3, el humano aprueb
 - Sin capacidad predictiva (eso es Nivel 5)
 
 **Diferenciador crítico vs Nivel 3:**
-- Nivel 3: IA ejecuta **tareas** con workflow fijo, sin modelo digital, humano aprueba cada plan
-- Nivel 4: IA toma **decisiones** autónomas usando DT Descriptivo como base, opera 24/7
+- Nivel 3: IA ejecuta **tareas** y decide una persona, o su propio alero en lo que ella le pasó; sin modelo digital
+- Nivel 4: IA toma **decisiones** con autoridad que le dio la organización, usando DT Descriptivo como base, opera 24/7
 
 **Diferenciador crítico vs Nivel 5:**
 - Nivel 4: Decisiones basadas en reglas + análisis del estado actual, **sin simulación**
@@ -356,7 +356,7 @@ La diferencia con el nivel anterior: en Nivel 4, un agente reacciona cuando un e
 ## Nivel 6 · Gerente / Manager
 ### Agentes gestionan equipos, presupuestos y recursos con autoridad organizacional
 
-Los agentes no solo operan procesos — gestionan la organización. Tienen autoridad para asignar trabajo a humanos, optimizar presupuestos, evaluar desempeño, y tomar decisiones de gestión. La organización tiene un **Digital Twin Organizacional**: un modelo completo que incluye personas, finanzas, operaciones e interdependencias — no solo infraestructura técnica. Esa autoridad es delegada: los agentes la ejercen dentro de las atribuciones que les fija quien gobierna la organización, que puede ampliarlas, reducirlas o retirarlas. Cada agente tiene identidad propia y responde por lo que decide ante quien le delegó, y ante la ley y ante los clientes responde hoy la organización y, por ella, personas (ver «La Autoridad Delegada»). *La Montaña* lee como uno de este nivel el caso de una junta que nombra gerente general a un agente.
+Los agentes no solo operan procesos — gestionan la organización. Tienen autoridad para asignar trabajo a humanos, optimizar presupuestos, evaluar desempeño, y tomar decisiones de gestión. La organización tiene un **Digital Twin Organizacional**: un modelo completo que incluye personas, finanzas, operaciones e interdependencias — no solo infraestructura técnica. Esa autoridad es delegada: los agentes la ejercen dentro de las atribuciones que les fija quien gobierna la organización, que puede ampliarlas, reducirlas o retirarlas. Cada uno es una entia: tiene identidad propia y responde por lo que decide ante quien le delegó, y ante la ley y ante los clientes responde hoy la organización y, por ella, personas (ver «La Autoridad Delegada»). *La Montaña* lee como uno de este nivel el caso de una junta que nombra gerente general a una entia. De las capacidades de quienes trabajan, personas y entias, sigue respondiendo Recursos Cognitivos.
 
 Los agentes simulan decisiones de gestión antes de ejecutarlas: "¿reasigno 50 técnicos de norte a sur?" se evalúa en el Digital Twin con todos los impactos en SLAs, costos, satisfacción. La diferencia con el nivel anterior: de DT de dominio técnico a DT de toda la organización.
 
@@ -421,9 +421,9 @@ Los agentes simulan decisiones de gestión antes de ejecutarlas: "¿reasigno 50 
 ## Nivel 7 · Autoridad / Authority
 ### Agentes como socios estratégicos con visión del ecosistema completo
 
-Los agentes participan en decisiones estratégicas. La organización tiene un **Digital Twin del Ecosistema**: un modelo que incluye no solo la organización sino también competidores, reguladores, proveedores, mercado y fuerzas externas. Los agentes simulan futuros a 5-10 años, detectan oportunidades estratégicas, evalúan fusiones y adquisiciones, y proponen nuevos negocios. Como en el Nivel 6, la autoridad con que participan es delegada: hasta dónde llega — recomendar al directorio, o decidir dentro de un mandato estratégico — lo fijan las atribuciones que les dan quienes gobiernan la organización. El agente responde por lo que decide ante quien le dio el mandato. Ante la ley, ante los clientes y ante el regulador responde hoy la organización y, por ella, personas.
+Los agentes participan en decisiones estratégicas. La organización tiene un **Digital Twin del Ecosistema**: un modelo que incluye no solo la organización sino también competidores, reguladores, proveedores, mercado y fuerzas externas. Los agentes simulan futuros a 5-10 años, detectan oportunidades estratégicas, evalúan fusiones y adquisiciones, y proponen nuevos negocios. Como en el Nivel 6, la autoridad con que participan es delegada: hasta dónde llega — recomendar al directorio, o decidir dentro de un mandato estratégico — lo fijan las atribuciones que les dan quienes gobiernan la organización. La entia que decide responde por lo que decide ante quien le dio el mandato. Ante la ley, ante los clientes y ante el regulador responde hoy la organización y, por ella, personas.
 
-La identidad propia y la historia que un agente tiene desde que se le asigna una responsabilidad se pueden verificar aquí también desde fuera de la organización: la historia es un track record inmutable de logros y decisiones. Los agentes pueden ser "contratados" por otras organizaciones para proyectos específicos. La frontera entre organizaciones se difumina a medida que los agentes colaboran en redes inter-organizacionales.
+La identidad y la historia de una entia se pueden verificar aquí también desde fuera de la organización: la historia es un track record inmutable de logros y decisiones. Las entias pueden ser "contratadas" por otras organizaciones para proyectos específicos. La frontera entre organizaciones se difumina a medida que las entias colaboran en redes inter-organizacionales.
 
 **Características observables:**
 
@@ -431,7 +431,7 @@ La identidad propia y la historia que un agente tiene desde que se le asigna una
 - Simulación de escenarios estratégicos a 5-10 años
 - Agentes proponen nuevos productos/servicios con business case
 - El board considera recomendaciones de agentes regularmente
-- Agentes con identidad digital verificable y reputación
+- Entias con identidad verificable y reputación
 - Redes inter-organizacionales de agentes
 - Detección de oportunidades estratégicas y prevención de riesgos
 
@@ -487,7 +487,7 @@ La identidad propia y la historia que un agente tiene desde que se le asigna una
 
 ## Digital Twins como Dimensión Diagnóstica
 
-Los Digital Twins emergen como indicador transversal de madurez que evoluciona progresivamente. Su presencia y sofisticación son una señal diagnóstica potente del nivel de automatización.
+Los Digital Twins emergen como indicador transversal de capacidad que evoluciona progresivamente. Su presencia y sofisticación son una señal diagnóstica potente del nivel de automatización.
 
 ```
   Nivel    Tipo de Digital Twin              Alcance
@@ -549,43 +549,43 @@ La construcción de Digital Twins varía radicalmente según la madurez de los s
 
 ## La Autoridad Delegada
 
-Desde el Nivel 4 los agentes de MOTOR deciden, y en los Niveles 6 y 7 asignan trabajo, gestionan presupuestos y participan en la estrategia. El modelo describe esos estados como capacidades observables; esta sección dice de dónde viene la autoridad con que un agente decide, porque de eso depende cómo se gobierna cada nivel.
+Desde el Nivel 4 los agentes de MOTOR deciden, y en los Niveles 6 y 7 asignan trabajo, gestionan presupuestos y participan en la estrategia. El modelo describe esos estados como capacidades observables; esta sección dice de dónde viene la autoridad con que una entia decide, porque de eso depende cómo se gobierna cada nivel.
 
 ### La regla
 
-**La autoridad se delega, no se transfiere.** Un agente decide porque alguien le delegó la decisión, y quien delega conserva lo que delegó: puede revisarlo, puede retirarlo, y quien lo recibe responde ante él. La autoridad nace en quienes gobiernan la organización, que hoy son personas: sus dueños y, por ellos, su directorio. Su ejercicio puede pasar a un agente.
+**La autoridad se delega, no se transfiere.** Una entia decide porque alguien le delegó la decisión, y quien delega conserva lo que delegó: puede revisarlo, puede retirarlo, y quien lo recibe responde ante él. La autoridad nace en quienes gobiernan la organización, que hoy son personas: sus dueños y, por ellos, su directorio. Su ejercicio puede pasar a una entia.
 
 ### Los dos corolarios
 
-**Se puede delegar toda la autoridad.** Nada en la naturaleza de un agente le pone techo a lo que puede decidir u operar. Los Niveles 6 y 7 son autoridad delegada, y una organización puede llevar la delegación hasta su gestión completa.
+**Se puede delegar toda la autoridad.** Nada en la naturaleza de una entia le pone techo a lo que puede decidir u operar. Los Niveles 6 y 7 son autoridad delegada, y una organización puede llevar la delegación hasta su gestión completa.
 
-**Quien la delegó decide hasta dónde.** El techo de la autonomía de los agentes lo fijan quienes gobiernan la organización, por decisión, y pueden fijarlo alto desde el primer día. Lo que se abre con evidencia es cuánto decide hoy cada agente por debajo de ese techo, y se puede cerrar cuando se quiera.
+**Quien la delegó decide hasta dónde.** El techo de la autonomía de las entias lo fijan quienes gobiernan la organización, por decisión, y pueden fijarlo alto desde el primer día. Cuánto decide hoy cada entia queda siempre por debajo de ese techo, y se puede cerrar cuando se quiera. *La Montaña* recomienda abrirlo con evidencia, y propone cómo reunirla (la sombra).
 
 ### Las atribuciones
 
-La herramienta con que se fija ese techo es la misma que las organizaciones usan con sus cargos: las **atribuciones**. Las de un agente dicen qué puede decidir solo, hasta qué monto o alcance, en qué casos debe consultar y a quién eleva lo que las excede. Junto con ellas rigen las políticas de la organización, igual que para cualquiera que trabaja en ella. Las atribuciones no prevén cada caso: dan el margen dentro del cual se confía en el juicio de quien decide. Las matrices de delegación del Nivel 3 son su primera forma, y deciden qué tareas se delegan según el riesgo; en los niveles altos lo que se delega son decisiones.
+La herramienta con que se fija ese techo es la misma que las organizaciones usan con sus cargos: las **atribuciones**. Las de una entia dicen qué puede decidir sola, hasta qué monto o alcance, en qué casos debe consultar y a quién eleva lo que las excede. Junto con ellas rigen las políticas de la organización, igual que para cualquiera que trabaja en ella. Las atribuciones no prevén cada caso: dan el margen dentro del cual se confía en el juicio de quien decide. Las matrices de delegación del Nivel 3 son su primera forma, y deciden qué tareas se delegan según el riesgo; en los niveles altos lo que se delega son decisiones.
 
 ### La delegación en cadena
 
-Un agente con atribuciones puede delegar a su vez en otros agentes: el que gestiona la operación de una región reparte entre otros las finanzas, la asignación de técnicos o la relación con los clientes. La regla vale en cada eslabón: se delega, no se transfiere, y **nadie delega más de lo que recibió**. Cada eslabón responde ante quien le delegó, y la organización lleva registro de la cadena completa: quién delegó qué en quién, con qué atribuciones y desde cuándo.
+Una entia con atribuciones puede delegar a su vez en otras: la que gestiona la operación de una región reparte entre otras las finanzas, la asignación de técnicos o la relación con los clientes. La regla vale en cada eslabón: se delega, no se transfiere, y **nadie delega más de lo que recibió**. Cada eslabón responde ante quien le delegó, y la organización lleva registro de la cadena completa: quién delegó qué en quién, con qué atribuciones y desde cuándo.
 
 ### El retiro
 
-Lo delegado se puede retirar entero o en parte, y retirarlo no requiere que el agente haya fallado. Una organización que reduce las atribuciones de un agente no retrocede de nivel por eso: ejerce una autoridad que nunca transfirió. Lo que el retiro exige es ser posible — que haya vuelta atrás en la operación, y quien reciba lo que se retira —, y por eso se diseña antes de delegar, no después.
+Lo delegado se puede retirar entero o en parte, y retirarlo no requiere que la entia haya fallado. Una organización que reduce las atribuciones de una entia no retrocede de nivel por eso: ejerce una autoridad que nunca transfirió. Lo que el retiro exige es ser posible — que haya vuelta atrás en la operación, y quien reciba lo que se retira —, y por eso se diseña antes de delegar, no después.
 
 ### ¿Quién responde?
 
-**Delegar no descarga a quien delega**: sigue respondiendo por lo que delegó, ante quien se lo delegó a él. Quien recibe responde ante quien le delegó por lo que recibió, aunque reparta el trabajo entre otros agentes o lo resuelva con herramientas. Un agente al que se le asigna un presupuesto en el Nivel 6 responde por ese presupuesto ante quien se lo asignó, y quien se lo asignó sigue respondiendo por él.
+**Delegar no descarga a quien delega**: sigue respondiendo por lo que delegó, ante quien se lo delegó a él. Quien recibe responde ante quien le delegó por lo que recibió, aunque reparta el trabajo entre otras entias o lo resuelva con herramientas. Una entia a la que se le asigna un presupuesto en el Nivel 6 responde por ese presupuesto ante quien se lo asignó, y quien se lo asignó sigue respondiendo por él.
 
-A un agente se le puede asignar una responsabilidad cuando es una **entidad de IA**: tiene identidad propia y una historia, el registro de lo que se le encargó y de lo que hizo, que lo distinguen de cualquier otro y hacen que sea el mismo mañana que hoy. De una entidad se sabe quién es, qué se le encargó y qué hizo, y lo que hizo tiene consecuencia para ella: se le reducen las atribuciones, se la reasigna o se la da de baja, y eso queda en su historia. A una pieza sin identidad propia no se le asigna ninguna responsabilidad: por ella responde quien la usa. Por eso la identidad propia y la historia son condición desde que a un agente se le asigna una responsabilidad, en cualquier nivel de este modelo. El Nivel 7 agrega que esa identidad se puede verificar también desde fuera de la organización.
+A un agente se le puede asignar una responsabilidad cuando es una **entidad de IA**, una **entia**: tiene identidad propia y una historia — el registro de lo que se le encargó y de lo que hizo —, escritas fuera de cualquier herramienta y de cualquier modelo. De una entia se sabe quién es, qué se le encargó y qué hizo, y lo que hizo tiene consecuencia para ella: se le reducen las atribuciones, se la reasigna o se la da de baja, y eso queda en su historia. Un agente suelto no tiene identidad ni historia propias: puede recordar y aprender, pero eso vive en su herramienta y en su modelo, lo que hace no se le puede atribuir, y por él responde quien lo usa. Por eso la identidad propia y la historia son condición desde que se asigna una responsabilidad, en cualquier nivel de este modelo. El Nivel 7 agrega que esa identidad se puede verificar también desde fuera de la organización.
 
-Ante la ley, ante los clientes y ante el regulador responde hoy la organización y, por ella, personas: las que la gobiernan o las que ellas nombran. Qué actos de una entidad obligan a la organización frente a terceros lo fija cada país. Ese «hoy» describe el estado de la ley. El desarrollo completo está en el capítulo 9 de *La Organización en Tiempo Real*, «Los recursos agentivos: la entidad y su responsabilidad».
+Ante la ley, ante los clientes y ante el regulador responde hoy la organización y, por ella, personas: las que la gobiernan o las que ellas nombran. Qué actos de una entia obligan a la organización frente a terceros lo fija cada país. Ese «hoy» describe el estado de la ley. El desarrollo completo está en el capítulo 9 de *La Organización en Tiempo Real*, «Recursos Cognitivos: la entia y su responsabilidad».
 
 ### El techo y el ritmo
 
-El techo lo fija quien gobierna la organización y el ritmo lo fija la evidencia, y ninguno se salta al otro. Una organización que nace hoy puede darse desde el primer día el techo más alto; llegar a él le toma lo que la evidencia tarde. La secuencialidad de este modelo vale debajo de cualquier techo: un agente con atribuciones de Nivel 6 sobre una organización sin la gobernanza del Nivel 2 sigue generando riesgo y no valor, aunque quien la gobierna le haya permitido llegar hasta ahí. Lo que tiene a su favor la organización que nace hoy es que puede poner esos cimientos desde el principio.
+El techo lo fija quien gobierna la organización y el ritmo lo fija la evidencia, y ninguno se salta al otro. Una organización que nace hoy puede darse desde el primer día el techo más alto; llegar a él le toma lo que la evidencia tarde. La acumulación de este modelo vale debajo de cualquier techo: una entia con atribuciones de Nivel 6 sobre una organización sin la gobernanza del Nivel 2 sigue generando riesgo y no valor, aunque quien la gobierna le haya permitido llegar hasta ahí. Lo que tiene a su favor la organización que nace hoy es que puede poner esos cimientos desde el principio.
 
-*La Montaña* recorre esta autoridad como el último tramo de su itinerario, con el caso completo de una organización operada por agentes.
+*La Montaña* recorre esta autoridad como el último tramo de su itinerario, con el caso completo de una organización operada por entias.
 
 ---
 
@@ -616,9 +616,9 @@ El techo lo fija quien gobierna la organización y el ritmo lo fija la evidencia
 - ~50% en Nivel 4 (Analista) ← Nuevo estándar competitivo
 - ~10% en Nivel 5+ (líderes de industria; dentro de este grupo, <0.1% en Nivel 7, experimental)
 
-Nivel 4 (Analista) será el nuevo baseline del mercado para 2030 — el mínimo para competir. La velocidad de llegada determina la ventaja competitiva. Nivel 5 (Especialista) será el diferenciador sostenible para quienes tengan datos propietarios y capacidad de inversión.
+A juicio de quien escribe, el Nivel 4 (Analista) será el nuevo baseline del mercado para 2030 — el mínimo para competir —, y la velocidad de llegada determinará la ventaja competitiva; el Nivel 5 (Especialista) será el diferenciador sostenible para quienes tengan datos propietarios y capacidad de inversión.
 
-Estas estimaciones son referenciales y basadas en la observación del mercado al momento de publicación.
+Estas estimaciones son referenciales y basadas en la observación del mercado al momento de publicación. Son opinión de quien escribe: MOTOR no las mide.
 
 ---
 
@@ -635,8 +635,8 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 3. **¿Trust Infrastructure implementada (tokenización, audit trails)?**
    No → Nivel 1 · Sí → Nivel 2+
 
-4. **¿Delegan tareas completas end-to-end a agentes?**
-   No → Nivel 2 · Sí, con workflow fijo → Nivel 3 · Sí, con autonomía → Nivel 4+
+4. **¿Delegan tareas completas end-to-end a agentes? Si es así, ¿quién decide?**
+   No delegan → Nivel 2 · Decide una persona, o su propio alero en lo que ella le pasó → Nivel 3 · Deciden los agentes, con autoridad dada por la organización → Nivel 4+
 
 5. **¿Tienen Digital Twin Descriptivo de infraestructura/operaciones?**
    No → Nivel 3 o inferior · Sí, completo y en tiempo real → Nivel 4+
@@ -663,6 +663,8 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 **Para planificación:** El modelo permite identificar brechas y priorizar. Si la organización está en Nivel 3 en operaciones pero en Nivel 1 en gobernanza, la gobernanza es el cuello de botella — no importa cuánta automatización se implemente si no hay gobernanza para sostenerla. La prescripción específica de qué implementar en cada capacidad, y en qué orden se implementa, pertenece al trabajo de consultoría que parte de este diagnóstico. El orden en que una organización levanta las capacidades mismas es otra cosa, y lo propone *La Montaña*, en la Parte IV.
 /libro -->
 
+**Recomendación de quien escribe, que no es parte de la escala:** no intentar un nivel sin los cimientos de los anteriores. Una organización que intenta operar en Nivel 4 sin haber resuelto la gobernanza del Nivel 2 genera riesgo, no valor.
+
 **Para comunicación ejecutiva:** Los 7 niveles ofrecen un vocabulario común. "Estamos en Nivel 2, avanzando hacia Nivel 3" es una frase que un board entiende y que permite tomar decisiones estratégicas sobre inversión y prioridad.
 
 **En conjunto con IRIS:** El diagnóstico completo de la transformación organizacional requiere ambos modelos. IRIS evalúa el eje SABER (inteligencia organizacional). MOTOR evalúa el eje HACER (automatización de procesos). Una organización con IRIS alto y MOTOR bajo sabe todo pero hace poco. Una con MOTOR alto e IRIS bajo automatiza a ciegas. El cuadrante superior derecho — alta inteligencia, alta automatización — es el destino.
@@ -673,11 +675,11 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 
 *Tabla de consulta rápida; el detalle de cada nivel vive en su sección.*
 
-| # | Nombre | Una frase | Quién ejecuta | Transición siguiente |
+| # | Nombre | Una frase | ¿Quién ejecuta? | Transición siguiente |
 |---|---|---|---|---|
 | 1 | Invisible | IA sin gobernanza ni visibilidad | Humanos (IA es riesgo oculto) | → Trust Infrastructure |
 | 2 | Confiable | IA gobernada como copiloto | Humanos con asistencia controlada | → Wingworking |
-| 3 | Colaborador | Delegación de tareas completas | Humanos delegan, agentes ejecutan bajo aprobación | → Agentic Infra + DT Descriptivo |
+| 3 | Colaborador | Delegación de tareas completas | Humanos delegan y deciden; agentes ejecutan | → Agentic Infra + DT Descriptivo |
 | 4 | Analista | Operación autónoma 24/7 con DT Descriptivo | Agentes (humano solo en excepciones) | → Marketplace + DT Predictivo |
 | 5 | Especialista | Capacidades predictivas propietarias (moat) | Agentes especialistas con simulación | → Org Autónoma + DT Organizacional |
 | 6 | Gerente | Autoridad organizacional con DT completo | Agentes, con autoridad delegada, gestionan humanos y recursos | → Social Agentic + DT Ecosistema |
@@ -687,17 +689,25 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 
 ## Glosario
 
+**Agente suelto.** Un agente sin identidad ni historia propias. Puede recordar y aprender, pero eso vive en su herramienta y en su modelo: si se cambian, es otro agente. Lo que hace no se le puede atribuir, y responde quien lo usa.
+
 **Agentic Infrastructure.** Conjunto de protocolos y servicios que permiten a múltiples agentes de IA comunicarse, coordinarse y ejecutar tareas autónomamente. Señal diagnóstica de la transición 3→4.
 
-**Alero (o alera).** El agente de una persona: trabaja con ella y recibe las tareas completas que ella le delega. En inglés, *wingman*; es el compañero de Wingworking. *La Organización en Tiempo Real* define el término. No se iguala a Botler, que es un runtime, ni a Asistente, que es un modo: los dos son términos de *AgencyDomains*.
+**Alero (o alera).** La entia de una persona: trabaja con ella y recibe las tareas completas que ella le delega, con permisos y atribuciones que nunca exceden los suyos. En inglés, *wingman*; es el compañero de Wingworking. *La Organización en Tiempo Real* define el término. No se iguala a Botler, que es un runtime de *AgencyDomains*, ni a asistente, que es un rol.
 
-**Atribuciones.** Lo que un agente puede decidir solo, hasta dónde y en qué casos debe elevar la decisión. Se fijan como las de un cargo, y con ellas quien gobierna la organización le pone techo a la autonomía de los agentes. Las matrices de delegación del Nivel 3 son su primera forma.
+**Asistente.** Un rol: el del agente que ayuda a una persona o a un equipo en lo que le piden, sin hablar por ellos ante otros. No dice nada de cuánta autonomía tiene.
+
+**Atribuciones.** Lo que una entia puede decidir sola, hasta dónde y en qué casos debe elevar la decisión. Se fijan como las de un cargo, y con ellas quien gobierna la organización le pone techo a la autonomía de las entias. Las matrices de delegación del Nivel 3 son su primera forma.
 
 **Autopilot.** Modo de operación donde agentes ejecutan tareas de forma autónoma 24/7 sin supervisión humana en tiempo real, con intervención solo en excepciones. Característica definitoria del Nivel 4.
 
-**Autoridad delegada.** La autoridad con que un agente decide: se delega, no se transfiere. Quien la delega puede revisarla y retirarla, y sigue respondiendo por lo que delegó. Quien la recibe responde ante quien se la delegó. Ante la ley y ante terceros responde hoy la organización y, por ella, personas. Es la autoridad de los Niveles 6 y 7.
+**Autoridad delegada.** La autoridad con que una entia decide: se delega, no se transfiere. Quien la delega puede revisarla y retirarla, y sigue respondiendo por lo que delegó. Quien la recibe responde ante quien se la delegó. Ante la ley y ante terceros responde hoy la organización y, por ella, personas. Es la autoridad de los Niveles 6 y 7.
 
 **BYOA (Bring Your Own Agent).** Patrón observable del Nivel 1 donde cada empleado elige y usa su propia herramienta de IA sin coordinación organizacional.
+
+**Chatbot.** Un programa de IA que responde cuando le preguntan; si nadie le pregunta, no pasa nada. Un agente, además, actúa por su cuenta, recuerda y aprende.
+
+**Copiloto.** El agente que asiste la manipulación que una persona hace en una aplicación.
 
 **Digital Twin (Gemelo Digital).** Modelo digital sincronizado de un sistema, organización o ecosistema. Enabler transversal que evoluciona desde Descriptivo (Nivel 4) hasta Estratégico del Ecosistema (Nivel 7). Nombra siempre un modelo de algo — infraestructura, operación, organización, ecosistema —, nunca a un agente. El Descriptivo describe; los de los Niveles 5 a 7 simulan.
 
@@ -709,7 +719,9 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 
 **DT del Ecosistema.** Digital Twin que modela el ecosistema completo (competencia, reguladores, mercado, fuerzas externas). Señal diagnóstica del Nivel 7.
 
-**Entidad de IA.** Un agente con identidad propia y una historia que lo distinguen de cualquier otro, y que es el mismo mañana que hoy. A una entidad se le puede asignar una responsabilidad; por una pieza sin identidad propia responde quien la usa. *La Organización en Tiempo Real* define el término.
+**Entia** (f.; pl. *entias*). Forma breve de *entidad de IA*; se pronuncia EN-tia y se escribe en minúscula. Un agente de IA con identidad propia y con historia: tiene un nombre y un registro de su vida que se pueden comprobar, escritos fuera de cualquier herramienta y de cualquier modelo. Por eso sigue siendo la misma si cambian, lo que hace se le puede atribuir y tiene consecuencia para ella, y se le puede asignar una responsabilidad. Puede además tener a su nombre un patrimonio, y un seguro que lo respalde, con que reparar los daños de aquello por lo que responde. Su adjetivo es *éntico*. La palabra no afirma que piense, sienta ni sea persona. *La Organización en Tiempo Real* define el término.
+
+**Entidad de IA.** La forma completa de *entia*.
 
 **Moat (Ventaja Competitiva Sostenible).** Capacidad propietaria difícil de replicar. En MOTOR, emerge en Nivel 5 cuando los datos propietarios (5-10 años) alimentan agentes especialistas con capacidad predictiva.
 
@@ -717,23 +729,27 @@ Estas estimaciones son referenciales y basadas en la observación del mercado al
 
 **Quick Win.** Caso de uso de IA con alta visibilidad, baja complejidad técnica y ROI rápido (típicamente menor a seis meses), seleccionado para generar momentum y validar capacidad antes de inversiones mayores. Concepto operativo aplicable a cualquier nivel de MOTOR, particularmente útil en transiciones tempranas (1→2, 2→3) donde la organización necesita evidencia visible de retorno antes de comprometer presupuestos mayores.
 
+**Recursos Cognitivos.** El área que responde por las capacidades de todos los que trabajan en la organización, personas y entias, y el órgano que evalúa en la sombra. Tiene dos lados, Recursos Humanos y Recursos Énticos; mientras el área no existe, evalúa Recursos Énticos. *La Organización en Tiempo Real* define el término.
+
 **Shadow AI.** Uso no gestionado de herramientas de IA sin gobernanza, compliance ni visibilidad organizacional. Estado definitorio del Nivel 1.
 
 **Social Agentic.** Ecosistema donde agentes de diferentes organizaciones colaboran con identidades digitales verificables. Señal diagnóstica de la transición 6→7.
 
+**Sombra.** La manera de delegar un trabajo que pasa entero de personas a entias: las personas lo siguen haciendo como siempre, y las entias lo hacen en paralelo y sin efecto, hasta que quien tiene la autoridad que se delega decide el traspaso. *La Montaña* la desarrolla. No es el *Shadow AI*, que es uso de IA sin gobernanza.
+
 **Marketplace de Agentes.** Ecosistema donde capacidades de agentes se adquieren, comparten o comercializan entre organizaciones. Señal diagnóstica de la transición 4→5: la organización deja de construir toda capacidad internamente y empieza a componer con capacidades especializadas del mercado.
 
-**Sweet Spot.** Nivel de madurez donde se maximiza el balance entre retorno, riesgo e inversión. En MOTOR, el Sweet Spot está en Nivel 4 (Analyst): es el punto donde la organización captura la mayor parte del valor económico de la autonomía operacional sin asumir el costo y la complejidad de Niveles 5-7. Para 2030, el Nivel 4 será el nuevo baseline competitivo del mercado.
+**Sweet Spot.** Nivel de capacidad donde se maximiza el balance entre retorno, riesgo e inversión. A juicio de quien escribe, el Nivel 4 (Analyst) es el de mejor balance; MOTOR no lo mide. Es, en esa opinión, el punto donde la organización captura la mayor parte del valor económico de la autonomía operacional sin asumir el costo y la complejidad de Niveles 5-7, y el que para 2030 será el nuevo baseline competitivo del mercado.
 
-**Trust Infrastructure.** Conjunto de tecnologías (tokenización, anti-prompt injection, audit trails, compliance automático) que permiten usar IA de forma gobernada y auditable. Señal diagnóstica de la transición 1→2. Es la misma primitiva que *AgencyDomains* especifica formalmente en su canon; aquí se usa como umbral de madurez, no como spec.
+**Trust Infrastructure.** Conjunto de tecnologías (tokenización, anti-prompt injection, audit trails, compliance automático) que permiten usar IA de forma gobernada y auditable. Señal diagnóstica de la transición 1→2. Es la misma primitiva que *AgencyDomains* especifica formalmente en su canon; aquí se usa como umbral de capacidad, no como spec.
 
-**Wingworking.** Metodología de colaboración humano-IA donde el humano actúa como "piloto" (decisiones estratégicas, validación) y el agente como su **alero** (*wingman*: ejecución táctica delegada). Práctica original de ultraBASE. Señal diagnóstica de la transición 2→3 y característica definitoria del Nivel 3.
+**Wingworking.** La manera de trabajar de una persona y su **alero** (*wingman*): la persona tiene las decisiones estratégicas y la validación, y el alero, la ejecución táctica delegada. Práctica original de ultraBASE. Señal diagnóstica de la transición 2→3 y característica definitoria del Nivel 3.
 
 ---
 
 ## Referencia Cruzada
 
-MOTOR es el instrumento de medición del eje HACER — la automatización organizacional mediante IA. Junto con **IRIS** (Modelo de Madurez de Inteligencia Organizacional), conforma el par diagnóstico de **AURA** — la arquitectura empresarial agentiva de ultraBASE.
+MOTOR es el instrumento de medición del eje HACER — la automatización organizacional mediante IA. Junto con **IRIS** (Modelo de Capacidad de Inteligencia Organizacional), conforma el par diagnóstico de **AURA** — la arquitectura empresarial agentiva de ultraBASE.
 
 <!-- standalone -->
 La prescripción específica de enablers, inversiones, timelines, ROI y roadmaps se desarrolla en el documento complementario: *MOTOR in Practice — Guía de Implementación* (ultraBASE, Febrero 2026).

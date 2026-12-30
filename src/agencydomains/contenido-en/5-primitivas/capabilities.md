@@ -26,7 +26,7 @@ A **prompt** is a specific linguistic formulation injected into the model on a p
 
 A **system prompt** establishes the model's general tone and behavior. It is configuration of the mode of operation, not modular know-how. Capabilities **are not system prompts** — they can coexist with one, but they capture something else: domain knowledge applicable according to the task, not the agent's global configuration.
 
-A **tool** lives in Layer 4 (Access). It is an executable action on the external world: invoking an API, reading a file, sending an email. The Capability **decides which tool to invoke and how to interpret its result**, but it is not the tool itself. The Capability is knowledge; the tool is action. A finance agent with the *Treasury* Capability knows when and how to invoke the tool that queries bank balances — but the tool itself is a separate component that lives in another layer.
+A **tool** lives in Layer 4 (Access). It is an executable action on the external world: invoking an API, reading a file, sending an email. The agent, with its Capability, **decides which tool to invoke and how to interpret its result**; the Capability is not the tool itself. The Capability is knowledge; the tool is action. A finance agent with the *Treasury* Capability knows when and how to invoke the tool that queries bank balances — but the tool itself is a separate component that lives in another layer.
 
 A **skill**, in the field's popular terminology, is a term the industry uses so carelessly that it has practically lost meaning. Various vendors call "skills" plugins, prompts, tools, configurations — without precise distinction. The Capability is not a skill in the generic sense, but the partial overlap of popular usage may confuse the reader. To avoid the confusion, this book reserves the term Capability with a precise definition and avoids using "skill" except when quoting sources that use it.
 
@@ -249,7 +249,7 @@ It is worth not confusing two portabilities that operate at different levels:
 
 #### What is the Capability ↔ AgencyDomain relation?
 
-The relation is asymmetric and explicit: an **AgencyDomain hosts and runs** Capabilities; a **Capability runs on** a host AgencyDomain. The Capability is a first-order inhabitant of the AgencyDomain's Layer 2 — the know-how that gives cognition to its agents —, not a support resource. This is the reason the canonical definition of AgencyDomain names Capabilities among what the AgencyDomain hosts and runs, on a par with autonomous agents and Botlets.
+The relation is asymmetric and explicit: an **AgencyDomain hosts and runs** Capabilities; a **Capability runs on** a host AgencyDomain. The Capability is a first-order piece of the AgencyDomain's Layer 2 — the know-how that gives cognition to its agents —, not a support resource. This is the reason the canonical definition of AgencyDomain names Capabilities among what the AgencyDomain hosts and runs, on a par with entias, Botlets, and Agentlets.
 
 ### Regulatory certification resides in the certified component, not in the Botlet
 

@@ -37,6 +37,14 @@ La pregunta es importante porque no admite término medio honesto. Un humano que
 
 ## Lo que separa la línea — Agéntico y Agentivo en detalle
 
+Tres términos se definen por dónde trabaja el agente: dentro de la aplicación que maneja la persona, junto a las aplicaciones, o en lugar de ellas.
+
+| Término | ¿Qué es? |
+|---|---|
+| **Copiloto** | El agente que asiste la manipulación que una persona hace en una aplicación |
+| **Agéntico** | El comportamiento autónomo de agentes que coexisten con las interfaces de las aplicaciones |
+| **Agentivo** | El comportamiento autónomo de agentes que sustituyen a las aplicaciones y pasan a ser ellos la interfaz |
+
 El paradigma **Agéntico** describe el horizonte donde los agentes de IA son herramientas complementarias dentro de un universo de aplicaciones que sobrevive. La interfaz tradicional persiste. El empleado sigue siendo el operador del software — abre las aplicaciones, navega sus menús, pulsa sus botones —, solo que ahora cada aplicación tiene **copilotos** que aceleran lo que el humano hacía a mano. Microsoft 365 Copilot dentro de Word, Gemini for Workspace dentro de Google Docs, Salesforce Einstein dentro de Salesforce, GitHub Copilot dentro del IDE.
 
 El paradigma agéntico es **evolución incremental**. La forma de trabajar no cambia: cambia la velocidad. El analista financiero sigue construyendo su modelo en Excel — solo que ahora le pide al copiloto que sugiera la fórmula correcta en lugar de buscarla en la documentación. El consultor sigue redactando su propuesta en Word — solo que ahora el copiloto le ayuda a estructurar el primer borrador. El ejecutivo sigue revisando dashboards en Power BI — solo que ahora puede preguntarle al copiloto que le explique una anomalía. La habilidad requerida es una extensión natural de la habilidad actual: el empleado que sabía operar Excel ahora aprende a *operar Excel con copiloto*. Misma aplicación, misma estructura mental del trabajo, mejor velocidad.
@@ -96,11 +104,11 @@ Esta asimetría es lo que hace impostergable la pregunta. Una empresa puede equi
 
 ## ¿Cómo se cruza la línea? — la transición no es un evento
 
-Hay un riesgo de leer la Línea Nadella como si fuera un acontecimiento puntual: el día que las aplicaciones desaparecen, el momento de la transición. Esa lectura es errada. **El cruce de la línea es una transición progresiva que se acumula** capa por capa, función por función, equipo por equipo. Una organización no se vuelve agentiva un lunes. Se vuelve **progresivamente** agentiva: primero un proceso, después un equipo, después una función, después la mayor parte de su operación cotidiana.
+Hay un riesgo de leer la Línea Nadella como si fuera un acontecimiento puntual: el día que las aplicaciones desaparecen, el momento de la transición. Esa lectura es errada. **El cruce de la línea es una transición progresiva que se acumula** capa por capa, función por función, equipo por equipo. Una organización no se vuelve agentiva un lunes. Se vuelve **progresivamente** agentiva: primero un proceso, después un equipo, después una función, después la mayor parte de su operación cotidiana. Lo progresivo es el orden en que entran los procesos. Cómo se delega dentro de cada uno es asunto de método, y lo trata *AURA*.
 
 La transición tiene tres dinámicas características — **coexistencia evolutiva** (el paradigma actual y el emergente conviven durante años), **asimetría entre funciones** (no todas cruzan al mismo ritmo) y **asimetría temporal** (el ritmo del cruce tampoco es uniforme en el tiempo) — y una consecuencia de fondo: la **reorganización del trabajo humano**, que se desplaza de ejecutar tareas a gobernar agentes que las ejecutan. El **Capítulo 2 lo desarrolla** en detalle, con los datos de campo que lo sustentan.
 
-Las tres dinámicas tomadas juntas explican por qué la transición no es traumática para la organización que la planifica. Una organización que reconoce la coexistencia evolutiva no se ve obligada a un big bang; una que acepta la asimetría entre funciones no fuerza ritmos uniformes; una que rediseña los roles humanos hacia gobernanza no descarta su capital humano sino que lo recoloca. La transición es progresiva, asimétrica y reorganizativa — y eso es lo que la hace operable. El cruce admite además un indicador operativo — el **porcentaje agentivo**: qué fracción de sus tareas puede un empleado delegar por completo sin abrir una aplicación. *AURA*, el volumen III, lo desarrolla como instrumento de diagnóstico junto a sus modelos de madurez.
+Las tres dinámicas tomadas juntas explican por qué la transición no es traumática para la organización que la planifica. Una organización que reconoce la coexistencia evolutiva no se ve obligada a un big bang; una que acepta la asimetría entre funciones no fuerza ritmos uniformes; una que rediseña los roles humanos hacia gobernanza no descarta su capital humano sino que lo recoloca. La transición es progresiva, asimétrica y reorganizativa — y eso es lo que la hace operable. El cruce admite además un indicador operativo — el **porcentaje agentivo**: qué fracción de sus tareas puede un empleado delegar por completo sin abrir una aplicación. *AURA*, el volumen III, lo desarrolla como instrumento de diagnóstico junto a sus modelos de capacidad.
 
 ## ¿Por qué la línea podría no cruzarse — y qué cambia si no se cruza?
 

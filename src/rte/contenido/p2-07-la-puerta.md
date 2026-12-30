@@ -28,10 +28,10 @@ El último renglón merece énfasis ejecutivo: el modo es también el **test hon
 
 ## Los cuatro escalones
 
-La adopción progresa por escalones, y ninguno es saltable — cada uno construye la confianza que el siguiente consume:
+Este libro recomienda adoptar en cuatro escalones, en este orden, porque cada uno le muestra a la organización que el siguiente funciona:
 
-1. **La plataforma completa, con asistente.** Todas las herramientas familiares; el agente ayuda a quien le pide ayuda. Nadie cambia su forma de trabajar.
-2. **El modo agentivo, disponible.** Quien lo activa, lo activa; quien no, sigue en sus canales. Ambos conviven sin fricción: el agente del migrado entrega a los canales del que no migró.
+1. **La plataforma completa, con ayuda para quien la pida.** Están las herramientas de siempre y un agente que ayuda a quien se lo pide. Nadie ha entrado todavía al modo agentivo, así que nadie cambia su forma de trabajar.
+2. **El modo agentivo, disponible.** Quien lo activa, lo activa; quien no, sigue en sus canales. Ambos conviven sin fricción: el agente del migrado entrega a los canales del que no migró. Quien lo activa entra entero: desde ese día su alero queda habilitado para todo su trabajo.
 3. **El modo agentivo como default** para los equipos que ya viven en él, con el modo clásico a un clic de distancia.
 4. **El modo pleno.** El día — años después, sin ceremonia — en que alguien nota que los canales operativos llevan meses vacíos.
 
@@ -39,7 +39,7 @@ Los primeros adoptantes son predecibles y conviene cultivarlos: los desesperados
 
 ## Los riesgos, con sus mitigaciones
 
-Un capítulo de adopción honesto nombra también lo que puede salir mal — y cómo se gestiona. La primera objeción es de **confianza**: *¿y si el agente me oculta algo importante?* La respuesta es transparencia radical — el briefing declara cuántos ítems procesó y cuántos clasificó como ruido, "muéstrame todo" está siempre disponible, y cada entrega es auditable. La segunda es el **error de priorización** — que algo crítico espere por mal clasificado —: el umbral de urgencia se calibra conservador al inicio, porque el costo de un falso-urgente (una interrupción) es menor que el de un falso-rutina, y el sistema aprende de cada corrección. La tercera es la **dependencia** — si el agente cae, ¿cae la comunicación? —: el modo clásico sigue instalado mientras alguien lo necesite, como redundancia y no como respaldo de emergencia. La cuarta es la **percepción de vigilancia**, y su mitigación es de gobernanza, no técnica: el ágora no se escucha, los ámbitos no se cruzan sin autorización, y el «fuera de registro» existe. Y la quinta es la **brecha generacional**: el escalón 1 no exige cambio alguno, y la analogía de entrada — un asistente humano que lee todo y cada mañana te dice qué necesita tu decisión — es inteligible para cualquier generación.
+Un capítulo de adopción honesto nombra también lo que puede salir mal — y cómo se gestiona. La primera objeción es de **confianza**: *¿y si el agente me oculta algo importante?* La respuesta es transparencia radical — el briefing declara cuántos ítems procesó y cuántos clasificó como ruido, "muéstrame todo" está siempre disponible, y cada entrega es auditable. La segunda es el **error de priorización** — que algo crítico espere por mal clasificado —: el umbral de urgencia se calibra conservador al inicio, porque el costo de un falso-urgente (una interrupción) es menor que el de un falso-rutina, y tu alero aprende de cada corrección. La tercera es la **dependencia** — si el agente cae, ¿cae la comunicación? —: las pantallas de siempre siguen instaladas, para revisar y para una emergencia, y lo que se mide es cuánto se vuelve a ellas. La cuarta es la **percepción de vigilancia**, y su mitigación es de gobernanza, no técnica: el ágora no se escucha, los ámbitos no se cruzan sin autorización, y el «fuera de registro» existe. Y la quinta es la **brecha generacional**: el escalón 1 no exige cambio alguno, y la analogía de entrada — un asistente humano que lee todo y cada mañana te dice qué necesita tu decisión — es inteligible para cualquier generación.
 
 ## La migración de especie
 
@@ -52,4 +52,4 @@ Queda la última pregunta del libro: qué le ocurre a la jerarquía — el inven
 > - No vendas quitando: no se elimina el chat — se le quitan las razones de uso.
 > - La puerta es un modo opcional y reversible — el modo agentivo; la unidad de adopción es un usuario, no la organización.
 > - El modo es también el test honesto: si nadie lo activa dos veces, la idea muere barata.
-> - Cuatro escalones no saltables; los riesgos se gestionan con transparencia radical y redundancia permanente.
+> - Cuatro escalones recomendados, en orden; los riesgos se gestionan con transparencia radical, y las pantallas de siempre quedan para revisar y para una emergencia.

@@ -39,7 +39,7 @@ We lay out each link with its functional description. The sequence is not linear
 
 **Link 3 · Access** (Access Layer). APIs and model access layers. Quota control, authentication, and monetization of consumption. It is where inference is sold as a service: OpenAI's, Anthropic's APIs, AWS Bedrock, Google's Vertex AI. It is also where products such as model gateways (Portkey) operate, offering abstraction over multiple models.
 
-**Link 4 · Agents** (AI Agents). Conversational interfaces and assistants. From reactive agents — chat — to autonomous agents capable of executing complex tasks. It is where the most visible products appear: ChatGPT, Claude, GPT-4 with plugins, orchestrated agent systems.
+**Link 4 · Agents** (AI Agents). Conversational interfaces and assistants. From chatbots to agents capable of executing complex tasks. It is where the most visible products appear: ChatGPT, Claude, GPT-4 with plugins, orchestrated agent systems.
 
 **Link 5 · Specializations** (Domain Experts). Autonomous agents specialized by vertical domain: coding, legal, marketing, support, productivity, professional-work memory. It is where the vertical specialists appear: Cursor for coding, Harvey for legal, Jasper for marketing, Fin for customer support, umeeta for the memory of consulting engagements. The difference from link 4 is one of know-how depth in a specific domain.
 
@@ -55,7 +55,7 @@ We lay out each link with its functional description. The sequence is not linear
 
 **Link 11 · Environment** (Environment). What is external to the chain: enterprise systems (ERPs, CRMs, databases), the physical world (IoT, industrial processes), and biological systems. It is the least developed link, and we develop its implications in detail in the Carbon World section.
 
-The links are not arbitrary. Each one corresponds to an **operational design decision** in any productive AI system. Skipping a link is not elegance: it is architectural debt that is paid in production.
+The links are not arbitrary. Each one corresponds to an **operational design decision** in any productive AI system. In the judgment of the writer, a system that ignores a link usually pays for it in production.
 
 ### The four depths
 
@@ -117,7 +117,7 @@ The competitive moat of Domain infrastructure is the deep integration between li
 
 #### Substrate provider
 
-The **Substrate provider** archetype combines minimal coverage (one link) with **Infrastructure** depth. It is the archetype of the actors that sustain the industry from the deepest layer.
+The **Substrate provider** archetype combines narrow coverage (one or a few links) with **Infrastructure** depth. It is the archetype of the actors that sustain the industry from the deepest layer.
 
 NVIDIA exemplifies the archetype in Model: the GPUs NVIDIA manufactures are the computational substrate on which the models operate. AWS, GCP, and Azure are Substrate providers across multiple links — Data, Model, Compute in general. Cisco is one in networking for distributed AI.
 
@@ -236,7 +236,7 @@ The value chain map has three operational readings for whoever builds in the AI 
 
 The first: **do not compete in the wrong link**. If a small company tries to be Core in the Model link, it competes against OpenAI, Anthropic, Google, Meta — labs with trillion-dollar backing. The defeat is structural. If the same company seeks Domain infrastructure in links 6-10, it competes in a sparsely contested category with a buildable moat. The asymmetry is real and favorable. Choosing the link well is probably the most important strategic decision for a company entering the field.
 
-The second: **Core depth requires discipline**. Reaching Core depth in any link demands building deep technical capability — not third-party integration. The difference between Wrapper, Platform, and Core is not a matter of opinion: it is measured by the product's structural dependencies. A Wrapper stops operating if the provider turns it off; a Core operates independently. If your product stops working when OpenAI changes its pricing, you are a Wrapper. If your product keeps working, you are a Core.
+The second: **Core depth requires discipline**. Reaching Core depth in any link demands building deep technical capability — not third-party integration. The difference between Wrapper, Platform, and Core is not a matter of opinion: it is measured by the product's structural dependencies. A Wrapper stops operating if the provider turns it off; a Core operates independently. If the provider leaves and your product ceases to exist, you are a Wrapper. If you operate and guarantee something another built, you are a Platform. If you built it yourself, you are a Core. If the others build on top of your compute, you are Infrastructure.
 
 The third: **broad coverage demands integration**. A company that aims to cover multiple links at Core depth (domain infrastructure) must solve the problem of internal integration between those links. Operating Runtime + Firewall + Observability + Tools + Integrations as five separate products produces a company with five products. Operating them as a coherent architecture produces a gateway. The difference is what the customer perceives as value.
 

@@ -161,7 +161,7 @@ To avoid ad hoc configurations for every case, the canonical specification defin
 | **NO-SEND** | C R U L (no E) | Editing without triggering external actions |
 | **NO-DELETE** | C R U L E (no D) | Normal operation without destruction |
 
-The FULL and READONLY levels are extremes that are almost never used in production — FULL is too permissive, READONLY too restrictive. The intermediate levels — READ-WRITE, SAFE, NO-SEND, NO-DELETE — cover the typical cases. A customer-support agent typically operates in SAFE: it can query, list, execute reversible actions (such as reassigning a ticket), but cannot create or delete irreversibly. An operational back-office agent typically operates in NO-DELETE: it can create, read, update, list, execute — but cannot delete records, because auditing demands preservation.
+The FULL and READONLY levels are the extremes: FULL is rarely advisable in production, being too permissive; READONLY serves pure query and falls short for agents that act. The intermediate levels — READ-WRITE, SAFE, NO-SEND, NO-DELETE — cover the typical cases. A customer-support agent typically operates in SAFE: it can query, list, execute reversible actions (such as pausing a workflow, which can be resumed), but cannot create or delete irreversibly. An operational back-office agent typically operates in NO-DELETE: it can create, read, update, list, execute — but cannot delete records, because auditing demands preservation.
 
 ## Append-only log format
 
@@ -242,7 +242,7 @@ Three typical triggers activate the human-approval flow. The first is **by expli
 
 ### Canonical flow
 
-When a trigger activates the need for approval, the canonical flow is as follows. The agent decides to execute an action. The policy evaluates whether it requires approval. If it does not, the agent executes and records. If it does, the system creates an approval request, notifies the configured approver or approvers, and waits for a response with a timeout. If the response is approval, it executes. If the response is rejection or the timeout expires, it aborts. In every case, it records the whole chain in the append-only log. The agent's remit sets who approves: whoever delegated it or whomever that person designates. If the approver is an agent, it approves within its own remit or raises in turn, through the same protocol and under its own identity; an approval the policy declares human is always given by a person.
+When a trigger activates the need for approval, the canonical flow is as follows. The agent is about to execute an action. The policy evaluates whether it requires approval. If it does not, the agent executes and records. If it does, the system creates an approval request, notifies the configured approver or approvers, and waits for a response with a timeout. If the response is approval, it executes. If the response is rejection or the timeout expires, it aborts. In every case, it records the whole chain in the append-only log. The agent's remit sets who approves: whoever delegated it or whomever the delegator designates. If the approver is an agent, it approves within its own remit or raises in turn, through the same protocol and under its own identity; an approval the policy declares human is always given by a person.
 
 ### Approval rules
 

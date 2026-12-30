@@ -3,7 +3,7 @@
 ### Libro II de la trilogía del Mundo Agentivo
 
 **Autor:** César Obach-Renner · **Editor:** Soveria Press
-**Edición:** Segunda edición · v2.0 · Diciembre 2026
+**Edición:** Segunda edición · v2.1 · Diciembre 2026
 *(Slug técnico del libro: `rte`, de su primer título. Se conserva en la carpeta, en las etiquetas `rte-vX.Y` y en las anclas del vocabulario.)*
 
 ## Composición
@@ -26,8 +26,8 @@ PARTE 2 · EL COMENTARIO
   Cap 6 · La guardia          cara 4 — la disponibilidad (representación)
   Cap 7 · La puerta           el modo agentivo (transversal)
   Cap 8 · La convergencia     la organización inteligente · la autoridad delegada
-  Cap 9 · Los recursos        la entidad de IA y su responsabilidad · la función
-          agentivos           que responde por las entidades
+  Cap 9 · Recursos            la entia y su responsabilidad · la función
+          Cognitivos          que responde por las entias: Recursos Énticos
   Conclusión                  el marco de cuatro caras + la agenda ejecutiva
 Glosario · Referencias
 ```

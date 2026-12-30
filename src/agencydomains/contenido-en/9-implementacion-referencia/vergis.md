@@ -64,7 +64,9 @@ Vergis packages an initial set of components. Each one materializes a canonical 
 
 ## Why is it production grade?
 
-The reference implementation is neither didactic code nor a prototype. It is the **same runtime** that operates Grupo Ultra's commercial products — **Agentia**, **Soveria**, **ultraPRO** — in productive operation.
+The reference implementation is neither didactic code nor a prototype. It is the **same runtime** that operates Grupo Ultra's commercial products — **Agentia** and **ultraPRO** — in productive operation.
+
+**Soveria** is a project that is building a rule of responsibility for entias (*The Real-Time Organization*, chapter 9). It is the demonstration that it can be done, and it already provides services to those who require them. The author of this book leads it, and the reader should read this note with that reservation. As these pages are written, the civil registry, each citizen's journal, and its mailbox are working.
 
 The difference between public Vergis and those products **is not the quality of the code**, but the **catalog**. The products consume the public reference implementation **plus a proprietary codex** — in Grupo Ultra's case, **ucodex** — that curates proto-Botlets, Capabilities, and patterns refined by real cases. The runtime is the same; what changes is the pre-forged repertoire each one brings and the method with which it forges and maintains it.
 

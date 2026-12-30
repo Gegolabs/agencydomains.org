@@ -19,13 +19,13 @@ The industry's most disruptive voices are betting on the agentive world. Satya N
 
 **The crossing indicator: the agentive percentage.** The Nadella Line admits an operational indicator, and it is worth installing from the start because it turns the paradigm into a measurement any board understands: *what percentage of the times an employee needs to get something done can they delegate it entirely to an agent, without opening an application?* Between 0 and 20 percent, the organization lives in the agentic world — agents are complementary tools. Between 20 and 50, it is approaching the line. Between 50 and 80, it is crossing it. Above 80, it inhabits the agentive world. The indicator complements this book's two models without replacing them: IRIS and MOTOR measure the internal **capabilities** (knowing and doing); the agentive percentage measures the organization's **position** with respect to the transition. And it does not move uniformly: structured-knowledge functions — finance, operations, customer service — push it up fast; regulated industries — health, banking, government — push it up slowly, by legal mandate before technical limit. Measuring it per function, not as a single average, is what makes it actionable.
 
-**The transformation this book traverses is set on the agentive horizon.** To navigate that transformation, ultraBASE has developed **AURA** — an agentive enterprise architecture that organizes the transformation along two complementary maturity axes:
+**The transformation this book traverses is set on the agentive horizon.** To navigate that transformation, ultraBASE has developed **AURA** — an agentive enterprise architecture that organizes the transformation along two complementary capability axes:
 
-**IRIS** (Organizational Intelligence Maturity Model) measures the **KNOWING** axis — an organization's trajectory from fragmented data to a self-managing intelligence ecosystem. From the online organization — which accesses up-to-date information but depends on humans to act — to the real-time organization — where intelligent systems detect, interpret, decide, and act autonomously.
+**IRIS** (Organizational Intelligence Capability Model) measures the **KNOWING** axis — an organization's trajectory from fragmented data to a self-managing intelligence ecosystem. From the online organization — which accesses up-to-date information but depends on humans to act — to the real-time organization — where intelligent systems detect, interpret, decide, and act autonomously.
 
-**MOTOR** (Organizational Automation Maturity Model) measures the **DOING** axis — the trajectory from processes executed by humans to autonomous execution orchestrated through AI agents.
+**MOTOR** (Organizational Automation Capability Model) measures the **DOING** axis — the trajectory from processes executed by humans to autonomous execution orchestrated through AI agents.
 
-Both models are **diagnostic**: they assess what level an organization is at and what that level means. They do not recommend products, investments, or timelines — that is the province of specialized consulting. They are orthogonal: an organization can be high on one and low on the other. Full organizational maturity requires advancing along both axes. AURA integrates both axes into a reference architecture that makes it possible to diagnose the complete state of the transformation, and completes it with an itinerary that sequences it.
+Both models are **diagnostic**: they assess what level an organization is at and what that level means. They do not recommend products, investments, or timelines — that is the province of specialized consulting. They are orthogonal: an organization can be high on one and low on the other. Full organizational capability requires advancing along both axes. AURA integrates both axes into a reference architecture that makes it possible to diagnose the complete state of the transformation, and completes it with an itinerary that sequences it.
 
 > The world on the other side of this transition is portrayed in *The Real-Time Organization*, and its formal architecture specified in *AgencyDomains* — volumes II and IV of this trilogy.
 
@@ -71,7 +71,7 @@ Agentive AI inverts that flow: **"intelligence goes to the people — and acts o
 
 [Tableau](https://www.tableau.com/agentic-analytics) articulates this as the move from traditional BI to "agentic analytics," where AI doesn't just visualize data but activates it. [Cube](https://cube.dev/blog/why-agentic-analytics-is-the-new-modern-analytics) declares it openly: *"The modern data stack is beginning to show its age."* [BCG](https://www.bcg.com/publications/2025/agentic-ai-industrial-goods-driving-change) takes it to the operational plane, describing how agentive AI orchestrates actions across the entire value chain, "closing the loop between insight and execution."
 
-> Agentive AI is not an incremental improvement to the analytics stack — it is a change of operating model. Measuring maturity in this context requires assessing not only the technology, but the organization's capacity to operate in a fundamentally different paradigm.
+> Agentive AI is not an incremental improvement to the analytics stack — it is a change of operating model. Measuring progress in this context requires assessing not only the technology, but the organization's capacity to operate in a fundamentally different paradigm.
 
 ### Paradigm shifts
 | Before | After |
@@ -103,6 +103,8 @@ Perceive → Interpret → Decide → Act → Learn ─────────�
 ```
 
 **The critical change:** the step from "Prescriptive" to action is no longer a recommendation a human evaluates. It is a decision an agent executes, whose outcome it monitors and adjusts. The organization stops "doing analytics" and starts *being* an intelligent system.
+
+The complete cycle happens in two places: in people and in AI entities, the **entias**, which have an identity of their own and a history that do not depend on the tool or on the model they run on. In this book, the agent that is entrusted with something is an entia. An unattached agent also perceives, interprets, acts, and learns, but what it learns stays in its tool and in its model; what it does cannot be attributed to it, and that is why it is not assigned a decision. As the organization climbs, who each step lives in changes. In the method that *The Mountain* proposes, on the first day perceiving and acting pass to the entia, and interpreting and deciding stay with the person. Over the months, the entia interprets and recommends. On the last stretch, specific decisions pass to the entia, one by one.
 
 **What the industry is saying:**
 
@@ -235,10 +237,10 @@ Four concepts converge in AURA:
 
 AURA is the architecture that unifies these four concepts into an actionable reference framework.
 
-![AURA, the map of the path — two maturity axes, two field instruments, one decision framework, and one itinerary](figuras/a01-camino-aura.png)
+![AURA, the map of the path — two capability axes, two field specifications, one decision framework, and one itinerary](figuras/a01-camino-aura.png)
 
 ### Vision statement
-> **The transition runs from the online organization — where people use tools to access and understand data — to the real-time organization — where people design and govern intelligent systems that autonomously detect, interpret, decide, and act on business information. AURA diagnoses that transition along two axes — IRIS measures the KNOWING trajectory (organizational intelligence); MOTOR, the DOING trajectory (organizational automation) — and sequences it in an itinerary, The Mountain, that leads to the full real-time organization. AURA diagnoses and sequences; it does not recommend products, investments, or timelines.**
+> **The transition runs from the online organization — where people use tools to access and understand data — to the real-time organization — where people design and govern intelligent systems that autonomously detect, interpret, decide, and act on business information. AURA diagnoses that transition along two axes — IRIS measures the KNOWING trajectory (organizational intelligence); MOTOR, the DOING trajectory (organizational automation) — and sequences it in an itinerary, The Mountain, that leads to the full real-time organization. AURA diagnoses, sequences, and recommends a method; it does not recommend products, investments, or timelines.**
 
 AURA integrates into a unified architecture what multiple industry players are proposing separately: Tableau and Cube on agentive analytics, Salesforce and AtScale on semantic architecture for agents, McKinsey and BCG on the transformation of human roles, Gartner and WEF on autonomy governance, and Deloitte and Informatica on data readiness for agents.
 

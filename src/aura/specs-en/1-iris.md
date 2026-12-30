@@ -1,4 +1,4 @@
-# IRIS — Organizational Intelligence Maturity Model
+# IRIS — Organizational Intelligence Capability Model
 
 *In the era of agentive AI*
 
@@ -79,29 +79,29 @@ The convergence of the four concepts — organizational intelligence, organizati
 
 ### IRIS and MOTOR: AURA's diagnostic pair
 
-IRIS is one of two complementary models within **AURA**. Together with **MOTOR** (the Organizational Automation Maturity Model), they form the complete diagnostic of organizational transformation:
+IRIS is one of two complementary models within **AURA**. Together with **MOTOR** (the Organizational Automation Capability Model), they form the complete diagnostic of organizational transformation:
 
 ![AURA's diagnostic pair — IRIS measures KNOWING; MOTOR measures DOING](figuras/a03-ejes-saber-hacer.png)
 
 **IRIS** measures how well information flows — from fragmented data to a self-managing intelligence ecosystem. **MOTOR** measures how automated the processes are — from ad-hoc use of AI to orchestrated autonomous execution.
 
 <!-- standalone -->
-They are orthogonal: an organization can be high on one and low on the other. Full organizational maturity requires advancing along both axes.
+They are orthogonal: an organization can be high on one and low on the other. Full organizational capability requires advancing along both axes.
 <!-- /standalone -->
 <!-- libro
-The orthogonality of the pair was established in the Introduction: an organization can know much and do little, and vice versa. Here it is enough to recall that full maturity demands progress along both axes.
+The orthogonality of the pair was established in the Introduction: an organization can know much and do little, and vice versa. Here it is enough to recall that full capability demands progress along both axes.
 /libro -->
 
 ### Diagnostic nature
 
 IRIS is a **diagnostic** model. Its purpose is to assess which stage an organization is in and what that stage means. It does not recommend products, investments, or timelines: that is the province of the consulting practice that rests on that diagnosis.
 
-This design decision is intentional: the state of the art in AI evolves at unprecedented speed. A model that prescribes specific technologies becomes obsolete in months. A model that diagnoses maturity states remains valid because it measures organizational capabilities, not tools.
+This design decision is intentional: the state of the art in AI evolves at unprecedented speed. A model that prescribes specific technologies becomes obsolete in months. A model that diagnoses capability states remains valid because it measures organizational capabilities, not tools.
 
 <!-- pagebreak -->
 ## Structure of the Model
 
-The model assesses organizational intelligence maturity through **10 stages** that represent progressive states in the organization's capacity to transform data into action.
+The model assesses organizational intelligence through **10 stages** that represent progressive states in the organization's capacity to transform data into action.
 
 Stages 1–4 build **the foundations** (online organization); stages 5–10 build the **real-time organization**. The 10 stages are grouped into **5 levels** that offer a simplified view for executive communication.
 
@@ -294,7 +294,7 @@ Value concentrates in the **ACTION** layer of the Value Pyramid — information 
 
 **Information flow:** Information does not only reach people — it also flows between systems and triggers autonomous actions within defined limits.
 
-The flow of information becomes bidirectional and operational. Agents do not just alert — they execute predefined actions when the conditions are met. An agent can adjust an operating parameter, reclassify a case, or trigger a process, all within explicitly governed rules. The human defines the thresholds, the rules, and the escalation protocols; the agent operates within those limits.
+The flow of information becomes bidirectional and operational. Agents do not just alert — they execute predefined actions when the conditions are met. An agent can adjust an operating parameter, reclassify a case, or trigger a process, all within explicitly governed rules. The human defines the thresholds, the rules, and the escalation protocols; the agent operates within those limits. The authority with which it acts was given to it by the organization. What a person's wingman decides because that person handed it over does not count for this stage.
 
 The difference from the previous stage is that the Perceive→Interpret→Decide→Act→Learn cycle is completed without human intervention in the cases that fall within the governed parameters. The human supervises patterns, exceptions, and results — not every transaction.
 
@@ -400,7 +400,9 @@ For executive communication and high-level diagnosis, the 10 stages are grouped 
 
 **For diagnosis:** Identify the stage (1–10) that best describes the organization's current state along each dimension. An organization can be at different stages depending on the dimension — for example, at Stage 5 in Data & Architecture but at Stage 2 in Governance. The overall stage is determined by the lowest dimension, since it represents the real bottleneck.
 
-**For planning:** The model allows you to chart advancement routes stage by stage. Organizations should resist the temptation to skip stages — evolutionary coexistence means that each stage builds on the foundations of the previous one. Attempting to reach Stage 7 without having resolved Stage 4 (semantic layer) will result in agents that produce unreliable results.
+**For planning:** The model allows you to chart advancement routes stage by stage. Each stage includes the foundations of the previous ones. The position is the last stage that is met without gaps; loose capabilities from higher up are recorded as exposure.
+
+**The author's recommendation, which is not part of the scale:** do not attempt a stage without the foundations of the previous ones. Attempting to reach Stage 7 without having resolved Stage 4 (semantic layer) will result in agents that produce unreliable results.
 
 **For executive communication:** Use the 5 levels for strategic conversations ("we are at the Structured level, advancing toward Dynamic"). Use the 10 stages for tactical diagnosis and progress tracking ("we are at Stage 4; the next step is democratizing access").
 
@@ -425,7 +427,7 @@ For executive communication and high-level diagnosis, the 10 stages are grouped 
 
 ## Cross-Reference
 
-IRIS is the measurement instrument of the **KNOWING** axis — organizational intelligence. Together with **MOTOR** (the Organizational Automation Maturity Model), it forms the complete diagnostic pair of organizational transformation in the era of agentive AI. IRIS measures how information flows; MOTOR measures who executes the work.
+IRIS is the measurement instrument of the **KNOWING** axis — organizational intelligence. Together with **MOTOR** (the Organizational Automation Capability Model), it forms the complete diagnostic pair of organizational transformation in the era of agentive AI. IRIS measures how information flows; MOTOR measures who executes the work.
 
 <!-- standalone -->
 The transformation described in *Visión de AURA — Arquitectura Unificada de Referencia Agentiva* (ultraBASE, February 2026) provides the conceptual framework that both models operationalize.

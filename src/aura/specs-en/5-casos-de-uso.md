@@ -6,9 +6,9 @@
 
 ## Introduction · The Thesis
 
-Diagnostic models answer *where* the organization stands; survey instruments answer *what* its real terrain looks like. A third question remains — the one that turns diagnosis into motion: **what do we do first?**
+Diagnostic models answer *where* the organization stands; the field specifications answer *what* its real terrain looks like. A third question remains — the one that turns diagnosis into motion: **what do we do first?**
 
-That question has a bad traditional answer — the list of initiatives assembled by intuition, where the manager's pet project, the demo that dazzled at a trade show, and IT's perennial backlog item all live side by side. And it has a disciplined answer: a **use case portfolio** — a structured catalog where every case is classified by required maturity level, by impact beneficiary, and by business domain, so that prioritization becomes an explicit strategic decision rather than an accumulation of whims.
+That question has a bad traditional answer — the list of initiatives assembled by intuition, where the manager's pet project, the demo that dazzled at a trade show, and IT's perennial backlog item all live side by side. And it has a disciplined answer: a **use case portfolio** — a structured catalog where every case is classified by required capability level, by impact beneficiary, and by business domain, so that prioritization becomes an explicit strategic decision rather than an accumulation of whims.
 
 This chapter defines the pieces of that portfolio: the distinction between **use cases** and **value solutions**, the **three classification dimensions**, the **Citizen / City / DUAL** prioritization framework with its two canonical strategies, and the discipline of honesty about ROI. It closes with a real portfolio — one hundred cases for local government — that shows the whole system in operation.
 
@@ -18,7 +18,7 @@ This chapter defines the pieces of that portfolio: the distinction between **use
 
 The portfolio's first distinction is one of granularity, and separating the two pieces avoids a mistake that ruins entire catalogs: confusing the brick with the building.
 
-A **Use Case (UC)** is the atomic block: a specific, bounded, *reusable* capability. "Anomaly detection in expenditures," "24/7 customer-service chatbot," "automatic claim classification." A UC is described by what it does, why AI does it better than the traditional alternative, and what maturity it demands of the organization. Its value lies in reuse: the same UC can take part in several different solutions.
+A **Use Case (UC)** is the atomic block: a specific, bounded, *reusable* capability. "Anomaly detection in expenditures," "24/7 customer-service chatbot," "automatic claim classification." A UC is described by what it does, why AI does it better than the traditional alternative, and what capability level it demands of the organization. Its value lies in reuse: the same UC can take part in several different solutions.
 
 A **Value Solution (VS)** is the strategic configuration: a set of integrated UCs that, together, solve a complete business problem and present themselves to a decision-maker as a unit with its own value proposition — problem, solution, metrics, return. "Autonomous financial management" is not a UC: it is a VS that integrates end-to-end budget management, financial analysis, continuous forecasting, and the automatic reallocation of budget lines.
 
@@ -28,13 +28,13 @@ The relationship is one of composition, not exclusive hierarchy: a UC can be sol
 
 ## The Three Classification Dimensions
 
-Every case in the portfolio is classified along three orthogonal dimensions. Together, the three turn a flat list into an instrument of decision.
+Every case in the portfolio is classified along three orthogonal dimensions. Together, the three turn a flat list into a decision tool.
 
-### Dimension 1 · Required maturity level
+### Dimension 1 · Required capability level
 
-Every UC demands a minimum level of organizational maturity to operate — the MOTOR level of the organization able to execute it (and, depending on the case, the IRIS stage its information component presupposes). A chatbot running on masked data is executable at the early levels; an agent managing a budget with organizational authority demands the high levels; an inter-organizational network of agents, the highest level of all.
+Every UC demands a minimum level of organizational capability to operate — the MOTOR level of the organization able to execute it (and, depending on the case, the IRIS stage its information component presupposes). A chatbot running on masked data is executable at the early levels; an AI entity — an **entia** — managing a budget with organizational authority demands the high levels; an inter-organizational network of agents, the highest level of all.
 
-This dimension is what anchors the portfolio to the diagnosis: **the case's level is crossed against the organization's level.** Cases at the current level are executable today — that is where the *quick wins* live. Cases one level above are the reachable frontier — the *sweet spot* where ambition pulls maturity forward without breaking it. (This *sweet spot* is local to the portfolio — your current level plus one — distinct from the market Sweet Spot that MOTOR places at Level 4.) Cases several levels above are long-range vision: valuable for showing the destination, dangerous as an immediate commitment.
+This dimension is what anchors the portfolio to the diagnosis: **the case's level is crossed against the organization's level.** Cases at the current level are executable today — that is where the *quick wins* live. Cases one level above are the reachable frontier — the *sweet spot* where ambition pulls the organization forward without breaking it. (This *sweet spot* is local to the portfolio — your current level plus one — distinct from the market Sweet Spot that, in the author's judgment, is at Level 4 of MOTOR.) Cases several levels above are long-range vision: valuable for showing the destination, dangerous as an immediate commitment.
 
 ### Dimension 2 · Impact beneficiary (Citizen / City / DUAL)
 
@@ -72,7 +72,7 @@ When the roadmap is assembled, the framework translates into two archetypal stra
 
 **The common core — the DUAL cases.** They appear in both strategies and are the optimal intersection: the external audience perceives them, the organization quantifies them, and against any critic they are defensible. Building the roadmap with maximum priority on DUAL cases is the lowest-friction play — and designing cases so that they *are* DUAL from conception is discipline, not luck.
 
-Three usage notes close the framework. First: **do not force a strategy** — a large organization with budget can combine both; one in fiscal crisis probably needs pure City-First for the first year; the strategy is chosen by context, not by ideology. Second: DUAL cases are the portfolio's most expensive currency — they are scarce, and they are designed. Third: **the framework does not replace the diagnosis** — applying Citizen-First without having solved AI governance (the step from MOTOR Level 1 to 2) is building visibility on sand; the framework prioritizes what to attack first *within* each level; it does not substitute for the maturity trajectory.
+Three usage notes close the framework. First: **do not force a strategy** — a large organization with budget can combine both; one in fiscal crisis probably needs pure City-First for the first year; the strategy is chosen by context, not by ideology. Second: DUAL cases are the portfolio's most expensive currency — they are scarce, and they are designed. Third: **the framework does not replace the diagnosis** — applying Citizen-First without having solved AI governance (the step from MOTOR Level 1 to 2) is building visibility on sand; the framework prioritizes what to attack first *within* each level; it does not substitute for the capability trajectory.
 
 ---
 
@@ -92,18 +92,18 @@ The complete system — UC/VS, three dimensions, prioritization framework — is
 
 **The scale:** 100 atomic use cases and 30 value solutions, with an estimated (referential) aggregate return on the order of USD 118M/year for the whole, distributed across four business domains: citizen services and communication (17%), internal management — legal, HR, finance, procurement, and budget — (37%), infrastructure, roads, security, and emergencies (24%), and services — health, education, culture, sports, and environment — (22%).
 
-**The distribution by maturity** tells the story of the complete transformation:
+**The distribution by capability level** tells the story of the complete transformation:
 
-| Maturity level | UC | Character of the cases |
+| Capability level | UC | Character of the cases |
 |---|---|---|
 | 1–2 (governed, assistive AI) | 34 | Document analysis, chatbots on protected data, automatic auditing — the *quick wins* |
 | 3 (task delegation) | 21 | End-to-end public procedures, multi-project planning, complex multi-system cases |
 | 4 (autonomous 24/7 operation) | 19 | Real-time fraud detection, predictive patrolling, automatic emergency response |
 | 5 (in-house predictive capabilities) | 9 | Pavement deterioration, post-earthquake seismic assessment, traffic optimization |
-| 6 (agents with management authority) | 6 | Agents that manage teams of 25 staff, coordinate 45 simultaneous projects, administer a USD 45M budget |
+| 6 (agents with management authority) | 6 | Entias that manage teams of 25 staff, coordinate 45 simultaneous projects, administer a USD 45M budget |
 | 7 (inter-organizational ecosystem) | 11 | Regional security and waste networks, a marketplace of public agents, agents that propose policy |
 
-The pyramid speaks for itself: a third of the portfolio is executable at the early maturity levels — that is where momentum is built — while the tip describes a horizon where agents from different organizations cooperate in a network. And the distribution by beneficiary came out reasonably balanced — 31 CITIZEN, 38 CITY, 31 DUAL — which allows both canonical strategies to be served from the same catalog.
+The pyramid speaks for itself: a third of the portfolio is executable at the early capability levels — that is where momentum is built — while the tip describes a horizon where agents from different organizations cooperate in a network. And the distribution by beneficiary came out reasonably balanced — 31 CITIZEN, 38 CITY, 31 DUAL — which allows both canonical strategies to be served from the same catalog.
 
 **The flagship solutions** display the composition pattern. The portfolio's top-ranked VS, *Autonomous Municipal Financial Management* — a level-6 solution — integrates four UCs, among them the agent that manages the entire budget (level 6) and the one that reallocates budget lines automatically (level 6), supported by financial analysis and forecasting capabilities from earlier levels. The second, *Paperless Municipality* — a level-3 solution — integrates five UCs for the full digitalization of the procedures the citizen actually perceives. That #1 is level 6 and #2 is level 3 is no contradiction: it is the portfolio doing its job — showing at once the ambition of the destination and the executable step of tomorrow.
 
@@ -120,4 +120,4 @@ The pyramid speaks for itself: a third of the portfolio is executable at the ear
 5. **Attack the current level + 1.** Quick wins at the present level for momentum; the sweet spot one level up for traction; the rest of the portfolio as a declared horizon.
 6. **Declare ROI honestly.** Referential until the baseline is validated; social value on its own terms.
 
-The portfolio is the instrument that takes the first step of the AURA path: the vision defines the destination, IRIS and MOTOR locate the organization, Data Canon and Wingmap prepare the terrain, and the portfolio decides, with discipline, the next step. The order of all the steps that come after it is drawn by *The Mountain*.
+The portfolio is the piece that takes the first step of the AURA path: the vision defines the destination, IRIS and MOTOR locate the organization, Data Canon and Wingmap prepare the terrain, and the portfolio decides, with discipline, the next step. The order of all the steps that come after it is drawn by *The Mountain*.

@@ -7,7 +7,7 @@
 
 ### Seventeen questions to place an organization on the two axes
 
-This book diagnoses and sequences, and does not recommend products, investments, or timelines: it says where an organization stands, what standing there means, and in what order it pays to cover what is missing, and leaves prescription to the consulting work that builds on that diagnosis. This annex is the practical consequence of the first half of that decision — **the instrument with which the diagnosis is taken**.
+This book diagnoses, sequences, and recommends a method, and does not recommend products, investments, or timelines: it says where an organization stands, what standing there means, in what order it pays to cover what is missing, and with what method to climb, and leaves what to buy, which project to execute, and with whom to the consulting work that builds on that diagnosis. This annex is the practical consequence of the first part of that decision — **the instrument with which the diagnosis is taken**.
 
 It condenses into applicable form what the *IRIS* and *MOTOR* chapters develop with their full rationale: the diagnostic questions of every stage and every level, the rule for placing yourself, and the reading of the pair. It does not replace those chapters — the *why* of each stage lives there — but it allows them to be used without having been read end to end.
 
@@ -19,11 +19,11 @@ It condenses into applicable form what the *IRIS* and *MOTOR* chapters develop w
 
 **The two axes are answered separately.** They are orthogonal: an organization can know a lot and do little, or the reverse. Measuring them together, or averaging them, erases precisely the finding the pair exists to produce.
 
-**Each axis is walked in order, from its first question.** Levels cannot be skipped: each one rests on the foundations of the previous. An organization operating at a level without having settled the ones before it is not ahead — it is exposed. And when answers differ by area — or by the dimension being looked at: architecture, governance, culture — **the lowest one rules**: the chapters develop this, and the reason is that the lagging dimension is the real bottleneck.
+**Each axis is walked in order, from its first question.** Each level includes the foundations of the previous ones: an organization operating at a level without having settled the ones before it is not ahead — it is exposed. And when answers differ by area — or by the dimension being looked at: architecture, governance, culture — **the lowest one rules**: the chapters develop this, and the reason is that the lagging dimension is the real bottleneck.
 
 **Your position is the last question answered "yes" without hesitation — and the first question of each axis is read the other way around.** Stage 1 of knowing and level 1 of doing do not describe an installed capability but a state one leaves: that is why their questions probe the exit, and a firm "no" to question 1 *is* the diagnosis — the walk of that axis ends there. From question 2 on, every "yes" with evidence advances the position; the first *"more or less"*, *"in some areas"* or *"we're working on it"* marks the border, and that is where the diagnosis lies. Any yes that comes after that border is an **island, not a stage**: a capability without the foundations that hold it up. Islands are recorded — because they name exposure, not position — and they are the first thing the reading of the pair has to explain.
 
-**A "yes" demands evidence, not intention.** If it cannot be shown working today, it is a no. Maturity models are not ruined by severity but by optimism, and optimism has a recognizable signature: answering for what the organization can do *on its best day*, or for what one area does and the others do not.
+**A "yes" demands evidence, not intention.** If it cannot be shown working today, it is a no. Capability models are not ruined by severity but by optimism, and optimism has a recognizable signature: answering for what the organization can do *on its best day*, or for what one area does and the others do not.
 
 ## The KNOWING axis — how does information flow?
 
@@ -51,9 +51,10 @@ Here the **foundations** end. An organization at stage 4 has its data house in o
 
 **Notes for answering this axis.** They head off the frequent errors; each one names what counts as evidence.
 
-- **Stage 1.** Answer it thinking of the **official** business indicators. A full "yes" — any indicator, any pair of areas — anticipates stage 4; to leave stage 1 it is enough that the official ones agree. If not even those agree, the organization is at stage 1.
-- **Stage 3.** If "data warehouse" means nothing to whoever is answering: *is there a central place where the data of every area is consolidated, with dashboards that business people actually consult?* The word does not matter — lakehouse, cloud semantic layer, or classic warehouse all count.
-- **Stage 5.** This is the question that decides which side of the Quantum Leap the organization lands on, and so it carries its own guardrail: the "yes" also requires that **two managers asking the same question get the same answer**. Without that, what exists is a copilot over ungoverned data, not stage 5.
+- **Stage 1.** Answer it thinking of the **official** business indicators. A full "yes" — any indicator, any pair of areas — anticipates stage 4; to leave stage 1 it is enough that the official ones agree. If not even those agree, the organization is at stage 1. The two numbers are requested with the same cutoff date. If they cannot be requested that way, that is noted and it does not count as a "yes". If they differ with the same date, the reason is noted, if anyone knows it.
+- **Stage 3.** If "data warehouse" means nothing to whoever is answering: *is there a central place where the data of every area is consolidated, with dashboards that business people actually consult?* The word does not matter — lakehouse, cloud semantic layer, or classic warehouse all count. The "yes" is shown with two dates from an official dashboard: that of the most recent data it carries, and that of the last time it was opened by someone from the business, not from the team that built it. The first is read against how often that dashboard says it is updated. That the load finished without error does not prove that new data arrived.
+- **Stage 4.** The evidence is three official metrics. For each one, show the written definition, the name of whoever answers for it, and a calculation that someone who did not define it made with the real data and that arrives at the same number that is published. An approved definition that nobody has yet been able to calculate does not count as evidence.
+- **Stage 5.** This is the question that decides which side of the Quantum Leap the organization lands on, and so it carries its own guardrail: the "yes" also requires that **two managers asking the same question get the same answer**, and that the answer be correct: arriving fast and being the same for both does not prove it. The evidence that it is correct is a few real business questions whose answer was already known, reviewed by someone other than whoever built the system. Note how many came out right, halfway, wrong, or unanswered. Without those two conditions, what exists is a copilot over ungoverned data, not stage 5.
 - **Stage 6.** The evidence is **two concrete cases** of answers that brought context nobody asked for — not the vendor's declared capability.
 - **Stage 7.** The evidence is a real alert **with its why** — "X went down *because* Y, and that affects Z" — not the automatic email a dashboard sends when a threshold is crossed.
 
@@ -97,9 +98,9 @@ The diagnosis is not a stage or a level: **it is the pair**. That is where the f
 
 | The pair | What does it mean? | Where is the bottleneck? |
 |---|---|---|
-| **High knowing · low doing** | Impeccable dashboards and bottled-up decisions. The organization *sees* and does not *act*: the information arrives, and someone still has to look, interpret, and order. | On the doing axis — governance before delegation. Data has stopped being the excuse. |
+| **High knowing · low doing** | Impeccable dashboards and bottled-up decisions. The organization *sees* and does not *act*: the information arrives, and someone still has to look, interpret, and order. | On the doing axis. Data has stopped being the excuse. |
 | **High doing · low knowing** | Blind automation: fast processes over data nobody governs. It is the pair that produces damage fastest, because it scales errors efficiently. | On knowing: without stage 4 — single, governed definitions — every autonomous process scales errors instead of results. |
-| **Both low** | The honest starting point of most. It is not bad news: it is the only position from which one can plan without self-deception. | In the foundations, in parallel — stages 1 to 4 of knowing, and on doing, the step from level 1 to 2: governance. No agent pilot before that. |
+| **Both low** | The honest starting point of most. It is not bad news: it is the only position from which one can plan without self-deception. | In the foundations of both axes — stages 1 to 4 of knowing, and on doing, the step from level 1 to 2: governance. |
 | **Both high** | A real-time organization in operation. The advantage is no longer technological: it is one of coordination and governance. | In architecture and trust — the terrain of *AgencyDomains*. |
 
 And one reading worth saying out loud before the committee: **a large gap between the two axes almost always names an organizational problem, not a technical one** — an area that bought autonomy without governance, or an impeccable data team nobody bought the action from.
@@ -119,11 +120,13 @@ The pair places you; these four measures quantify what is at stake. They come fr
 
 ## What follows the diagnosis?
 
-The result opens different paths depending on where the bottleneck landed, and each has its instrument in this same book:
+The result opens different paths depending on where the bottleneck landed, and each has its chapter in this same book:
 
 - **If the problem is data governance** — who rules over the data when the consumers are agents and not people —: the *Data Canon* chapter.
 - **If it is not known how the organization really operates**, because the real processes live in people's heads and not in the documentation: *Wingmap*, which reconstructs them from the digital traces the operation already produces, without interviews.
 - **If the diagnosis must become a plan**: the *Use Cases* chapter — from diagnosis to prioritized portfolio, with the beneficiary framework and the two canonical starting strategies, illustrated with the inventory in Annex B.
 - **If what remains is to decide in what order to build everything else**: *The Mountain* — the trail that matches the pain the organization starts from, the five refuges in that order, and the last stretch, that of delegated authority.
+
+**A recommendation, apart from the result.** We recommend not putting agents to work before having governance: an identity of their own, permissions, and a record. The data does not need to be put in order first, unless the trail starts with it.
 
 What none of them delivers is the will to cross. That is built in the leadership conversation, and that is what *The Real-Time Organization*, the second book of the series, is for.

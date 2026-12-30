@@ -14,7 +14,9 @@ Esa fracción es tu tamaño de premio.
 
 El nombre de la cara viene de la historia militar — del cuerpo prusiano de oficiales que, tras la catástrofe de 1806, procesaba los partes del campo, mantenía los mapas al día y preparaba las opciones *para que el comandante decidiera*. La historia completa de ese invento — y de cómo se convirtió en el middle management que habitas — la cuenta el capítulo 8. Aquí basta la definición funcional: el **Estado Mayor** de este mundo es el agente ejerciendo, para cada persona y para la organización entera, el oficio de procesar, coordinar, recordar y perseguir — dejando el juicio y la firma en el mando, que es donde estaban.
 
-Tres mecanismos lo componen.
+El paso de este oficio a las entias no lo puede dar una persona sola, porque cambia cómo se coordinan todos: empieza por mandato. Pasa por la sombra: las entias coordinan en paralelo, sin mandar, hasta que quien dio ese mandato decide el traspaso; lo cuenta el capítulo 9.
+
+Tres mecanismos componen el Estado Mayor.
 
 ## Decisión orquestada
 
@@ -30,7 +32,7 @@ En un canal, un mensaje puede quedar sin respuesta para siempre; el seguimiento 
 
 ## Lo que el Estado Mayor no toca
 
-La definición del mecanismo es también la de su frontera. El Estado Mayor prepara la decisión — no la toma. Recuerda los compromisos — no los contrae. Persigue el cierre — no firma. Todo lo que requiere juicio, autoridad o palabra empeñada queda en quien tiene el mando: la persona a cargo, o el agente al que la organización le dio atribuciones para decidir. Es la frontera de un rol, no la de una especie, y el capítulo 8 mostrará por qué importa: separar a quien prepara de quien decide es lo que permite delegar decisiones sin perder de vista quién las tomó. Queda una pregunta en el aire — ¿y si el Estado Mayor de una persona, además de procesarle el mundo, pudiera *responder por ella* cuando no está? Esa es la cuarta cara, y tiene el capítulo siguiente.
+La definición del mecanismo es también la de su frontera. El Estado Mayor prepara la decisión — no la toma. Recuerda los compromisos — no los contrae. Persigue el cierre — no firma. Todo lo que requiere juicio, autoridad o palabra empeñada queda en quien tiene el mando: la persona a cargo, o la entia a la que la organización le dio atribuciones para decidir. Es la frontera de un rol, no la de una especie, y el capítulo 8 mostrará por qué importa: separar a quien prepara de quien decide es lo que permite delegar decisiones sin perder de vista quién las tomó. Queda una pregunta en el aire — ¿y si el Estado Mayor de una persona, además de procesarle el mundo, pudiera *responder por ella* cuando no está? Esa es la cuarta cara, y tiene el capítulo siguiente.
 
 > **Lo esencial**
 >

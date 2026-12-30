@@ -37,6 +37,14 @@ The question matters because it admits no honest middle ground. A human who open
 
 ## What the line separates — Agentic and Agentive in detail
 
+Three terms are defined by where the agent works: inside the application the person operates, alongside the applications, or in place of them.
+
+| Term | What is it? |
+|---|---|
+| **Copilot** | The agent that assists the manipulation a person performs in an application |
+| **Agentic** | The autonomous behavior of agents that coexist with the interfaces of applications |
+| **Agentive** | The autonomous behavior of agents that replace the applications and become the interface themselves |
+
 The **Agentic** paradigm describes the horizon where AI agents are complementary tools within a universe of applications that survives. The traditional interface persists. The employee remains the operator of the software — opens the applications, navigates their menus, presses their buttons — only now each application has **copilots** that accelerate what the human did by hand. Microsoft 365 Copilot inside Word, Gemini for Workspace inside Google Docs, Salesforce Einstein inside Salesforce, GitHub Copilot inside the IDE.
 
 The agentic paradigm is **incremental evolution**. The way of working does not change: the speed does. The financial analyst still builds their model in Excel — only now they ask the copilot to suggest the right formula instead of looking it up in the documentation. The consultant still drafts their proposal in Word — only now the copilot helps them structure the first draft. The executive still reviews dashboards in Power BI — only now they can ask the copilot to explain an anomaly. The required skill is a natural extension of the current skill: the employee who knew how to operate Excel now learns to *operate Excel with a copilot*. Same application, same mental structure of the work, better speed.
@@ -96,11 +104,11 @@ This asymmetry is what makes the question undeferrable. A company can be wrong b
 
 ## How is the line crossed? — the transition is not an event
 
-There is a risk of reading the Nadella Line as if it were a single point-in-time event: the day applications disappear, the moment of transition. That reading is mistaken. **The crossing of the line is a progressive transition that accumulates** layer by layer, function by function, team by team. An organization does not become agentive on a Monday. It becomes **progressively** agentive: first a process, then a team, then a function, then most of its day-to-day operation.
+There is a risk of reading the Nadella Line as if it were a single point-in-time event: the day applications disappear, the moment of transition. That reading is mistaken. **The crossing of the line is a progressive transition that accumulates** layer by layer, function by function, team by team. An organization does not become agentive on a Monday. It becomes **progressively** agentive: first a process, then a team, then a function, then most of its day-to-day operation. What is progressive is the order in which processes come in. How work is delegated within each one is a matter of method, and *AURA* covers it.
 
 The transition has three characteristic dynamics — **evolutionary coexistence** (the current paradigm and the emerging one coexist for years), **asymmetry across functions** (not all cross at the same pace), and **temporal asymmetry** (the pace of the crossing is not uniform in time either) — and one underlying consequence: the **reorganization of human work**, which shifts from executing tasks to governing the agents that execute them. **Chapter 2 develops it** in detail, with the field data that underpins it.
 
-The three dynamics taken together explain why the transition is not traumatic for the organization that plans it. An organization that recognizes evolutionary coexistence is not forced into a big bang; one that accepts asymmetry across functions does not force uniform paces; one that redesigns human roles toward governance does not discard its human capital but relocates it. The transition is progressive, asymmetric, and reorganizing — and that is what makes it operable. The crossing also admits an operational indicator — the **agentive percentage**: what fraction of their tasks an employee can delegate entirely without opening an application. *AURA*, volume III, develops it as a diagnostic instrument alongside its maturity models.
+The three dynamics taken together explain why the transition is not traumatic for the organization that plans it. An organization that recognizes evolutionary coexistence is not forced into a big bang; one that accepts asymmetry across functions does not force uniform paces; one that redesigns human roles toward governance does not discard its human capital but relocates it. The transition is progressive, asymmetric, and reorganizing — and that is what makes it operable. The crossing also admits an operational indicator — the **agentive percentage**: what fraction of their tasks an employee can delegate entirely without opening an application. *AURA*, volume III, develops it as a diagnostic instrument alongside its capability models.
 
 ## Why the line might not be crossed — and what changes if it is not
 

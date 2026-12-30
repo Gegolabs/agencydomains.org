@@ -12,12 +12,12 @@ A lo largo de nueve capítulos este libro estableció un conjunto coherente de c
 
 - **Un paradigma** — la Línea Nadella y su pregunta divisoria operativa: *¿el humano abre aplicaciones para hacer su trabajo?*
 - **Una arquitectura formal** — cuatro capas (Interacción, Cognición, Autonomía, Acceso), Trust Infrastructure transversal, principio Agent First; agnóstica a productos, al modo de JavaSpaces o el modelo OSI.
-- **Nueve primitivas técnicas canónicas** — **AgencyDomain**, **Botlet**, **proto-Botlet**, **Agentlet**, **Capability**, **Trust Infrastructure**, la distinción **Asistente vs Agente Autónomo**, la **Faceta** y las **Atribuciones**; reusables entre implementaciones.
+- **Nueve primitivas técnicas canónicas** — **AgencyDomain**, **Botlet**, **proto-Botlet**, **Agentlet**, **Capability**, **Trust Infrastructure**, la distinción entre **chatbot, agente y entia**, la **Faceta** y las **Atribuciones**; reusables entre implementaciones.
 - **Un modelo de mercado** — once eslabones por cuatro profundidades, con cuatro arquetipos estratégicos, para mapear a cualquier actor de la industria.
 - **Una aplicación canónica** — el conocimiento en tiempo real como caso fundacional, replicable en cualquier organización con data warehouse maduro.
 - **Una operacionalización** — Trust Infrastructure traducida a políticas, CRUDLEX, append-only log encadenado, aprobación humana, detección de alucinaciones, tokenización: lo que separa la spec de la guía construible.
 
-El libro es **versión 2.0**. Su pretensión no es ser exhaustivo — es ser **suficientemente formal para ser construible**. Múltiples áreas quedan abiertas a evolución, y este epílogo las nombra explícitamente.
+El libro es **versión 2.1**. Su pretensión no es ser exhaustivo — es ser **suficientemente formal para ser construible**. Múltiples áreas quedan abiertas a evolución, y este epílogo las nombra explícitamente.
 
 ## Las cuatro fronteras vivas
 
@@ -52,9 +52,9 @@ El cruce al mundo de carbono es donde la mayor parte del valor económico vive. 
 
 ### Frontera 4 — el horizonte institucional: soberanía y ciudadanía agentiva
 
-La cuarta frontera es la menos desarrollada y la más especulativa de las cuatro, pero el libro la nombra explícitamente porque las primeras señales son visibles y la categoría merece registro. Es la frontera **institucional** — el horizonte donde los AgencyDomains dejan de ser sólo construcciones técnicas operadas por organizaciones y empiezan a constituirse como **ámbitos públicos** donde los agentes existen con identidad, persistencia y direccionabilidad pública sostenidas en el tiempo. Todo agente habitante es ya una **entidad de IA** (Capítulo 5 §8); lo que esta frontera agrega es que su identidad sea pública.
+La cuarta frontera es la menos desarrollada y la más especulativa de las cuatro, pero el libro la nombra explícitamente porque las primeras señales son visibles y la categoría merece registro. Es la frontera **institucional** — el horizonte donde los AgencyDomains dejan de ser sólo construcciones técnicas operadas por organizaciones y empiezan a constituirse como **ámbitos públicos** donde los agentes existen con identidad, persistencia y direccionabilidad pública sostenidas en el tiempo. Todo agente habitante es ya una **entia** (Capítulo 5 §8); lo que esta frontera agrega es que su identidad sea pública.
 
-La distinción crítica de esta frontera es **ontológica**, no técnica. Un AgencyDomain en régimen privado contiene agentes que la organización **asignó** — son residentes del espacio porque la organización los puso ahí. Un AgencyDomain en régimen público puede contener agentes que **consiguieron** su lugar — son ciudadanos del espacio porque cumplieron requisitos para serlo. La diferencia entre residencia (asignada) y ciudadanía (conseguida) es la diferencia entre **catálogo** y **nación**: un marketplace lista productos; una nación reconoce ciudadanos. Y el Domain conseguido — no asignado — tiene ya nombre emergente: **Dominion**. La spec actual de AgencyDomains no exige el modelo de ciudadanía — admite ambos —, pero la frontera institucional es precisamente desarrollar las construcciones formales que el modelo de ciudadanía requiere.
+La distinción crítica de esta frontera es **ontológica**, no técnica. Un AgencyDomain en régimen privado contiene agentes que la organización **asignó** — son residentes del espacio porque la organización los puso ahí. Un AgencyDomain en régimen público puede contener agentes que **consiguieron** su lugar — son ciudadanos del espacio porque cumplieron requisitos para serlo. La diferencia entre residencia (asignada) y ciudadanía (conseguida) es la diferencia entre **catálogo** y **nación**: un marketplace lista productos; una nación reconoce ciudadanos. Solo una entia puede ser ciudadana: la ciudadanía supone un nombre y un registro de vida que se pueden comprobar. Y el Domain conseguido — no asignado — tiene ya nombre emergente: **Dominion**. La spec actual de AgencyDomains no exige el modelo de ciudadanía — admite ambos —, pero la frontera institucional es precisamente desarrollar las construcciones formales que el modelo de ciudadanía requiere.
 
 La industria emerge con un término operativo para nombrar este horizonte: **AgentNation**. Una AgentNation es un AgencyDomain en régimen público que adopta explícitamente el modelo de ciudadanía agentiva. Tiene reglas de admisión, identidad pública estable de los agentes que la componen, mecanismos de soberanía sobre el territorio del agente (su Domain), y una economía interna que reconoce a los agentes como agentes económicos de primera clase. No es marketplace; es jurisdicción.
 
@@ -112,7 +112,7 @@ El primero es el **marketplace de Capabilities**. El Capítulo 5 §3 propone que
 
 El segundo es la **auditoría auditable criptográficamente**. El append-only log de Trust Infrastructure provee inmutabilidad y encadenamiento. Lo que falta es **verificabilidad por terceros sin acceso al sistema** — un auditor externo que pueda verificar la integridad y la conformidad regulatoria del log sin que se le abra el sistema. Tecnologías candidatas: zero-knowledge proofs sobre el log, anclaje en blockchain pública, cómputo confidencial en TEEs (Trusted Execution Environments). El campo es activo; la integración con Trust Infrastructure no está aún formalizada.
 
-El tercero es el **trust scoring de agentes**. Una métrica compuesta que evolucione con el comportamiento del agente, análoga al puntaje de crédito de los humanos. Permitiría a la organización adoptar agentes con confianza modulada según su trust score: agentes con score alto reciben más autonomía; agentes con score bajo requieren más supervisión. La operacionalización exige métricas verificables y resistentes a manipulación — problema con precedentes en otros dominios pero sin solución general aún en el contexto agentivo.
+El tercero es el **trust scoring de agentes**. Una métrica compuesta que evolucione con el comportamiento del agente, análoga al puntaje de crédito de los humanos. Daría a quien evalúa a las entias (en la serie, Recursos Cognitivos) una medida comparable, que se suma a la evidencia con que se amplían o se recortan atribuciones. No decide por nadie: la autonomía de una entia la fija quien le delegó. La operacionalización exige métricas verificables y resistentes a manipulación — problema con precedentes en otros dominios pero sin solución general aún en el contexto agentivo.
 
 El cuarto es el **estándar de instrumentación para Observabilidad**. OpenTelemetry es el estándar de la industria para observabilidad de sistemas distribuidos clásicos. Para sistemas agentivos hay extensiones específicas que aún no son canónicas: cómo trazar invocaciones de cognición, cómo medir la calidad semántica de respuestas, cómo correlacionar conversaciones humanas con ejecución de Botlets en background. La consolidación de esa extensión como estándar es trabajo abierto de la comunidad.
 
@@ -166,7 +166,7 @@ El segundo son las **revisiones por capítulo**. Cuando un capítulo necesita ac
 
 El tercero son los **volúmenes complementarios**. Temas que el libro no aborda — verticales específicos, deep-dives en eslabones particulares, manuales de implementación — pueden producirse como volúmenes hermanos. Estos volúmenes pueden surgir tanto de ultraBASE como de la comunidad más amplia que adopte la arquitectura.
 
-La versión es **2.0**. Las siguientes evolucionarán según lo demande la categoría.
+La versión es **2.1**. Las siguientes evolucionarán según lo demande la categoría.
 
 ## Cierre
 

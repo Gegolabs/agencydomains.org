@@ -161,7 +161,7 @@ Para evitar configuraciones ad hoc para cada caso, la especificación canónica 
 | **NO-SEND** | C R U L (no E) | Edición sin disparar acciones externas |
 | **NO-DELETE** | C R U L E (no D) | Operación normal sin destrucción |
 
-Los niveles FULL y READONLY son extremos que casi nunca se usan en producción — FULL es demasiado permisivo, READONLY es demasiado restrictivo. Los niveles intermedios — READ-WRITE, SAFE, NO-SEND, NO-DELETE — cubren los casos típicos. Un agente de soporte al cliente típicamente opera en SAFE: puede consultar, listar, ejecutar acciones reversibles (como reasignar un ticket), pero no puede crear ni borrar irreversiblemente. Un agente de back-office operativo típicamente opera en NO-DELETE: puede crear, leer, actualizar, listar, ejecutar — pero no puede borrar registros, porque la auditoría exige preservación.
+Los niveles FULL y READONLY son los extremos: FULL rara vez conviene en producción, por demasiado permisivo; READONLY sirve a la consulta pura y queda corto para agentes que actúan. Los niveles intermedios — READ-WRITE, SAFE, NO-SEND, NO-DELETE — cubren los casos típicos. Un agente de soporte al cliente típicamente opera en SAFE: puede consultar, listar, ejecutar acciones reversibles (como pausar un flujo de trabajo, que se puede reanudar), pero no puede crear ni borrar irreversiblemente. Un agente de back-office operativo típicamente opera en NO-DELETE: puede crear, leer, actualizar, listar, ejecutar — pero no puede borrar registros, porque la auditoría exige preservación.
 
 ## Formato del append-only log
 
@@ -242,7 +242,7 @@ Tres disparadores típicos activan el flujo de aprobación humana. El primero es
 
 ### Flujo canónico
 
-Cuando un disparador activa la necesidad de aprobación, el flujo canónico es el siguiente. El agente decide ejecutar acción. La política evalúa si requiere aprobación. Si no requiere, el agente ejecuta y registra. Si requiere, el sistema crea solicitud de aprobación, notifica al aprobador o aprobadores configurados, espera respuesta con timeout. Si la respuesta es aprobación, ejecuta. Si la respuesta es rechazo o vence el timeout, aborta. En cualquier caso, registra en el append-only log toda la cadena. Las atribuciones del agente fijan quién aprueba: quien se las delegó o quien esa persona designe. Si el aprobador es un agente, aprueba dentro de sus propias atribuciones o eleva a su vez, por el mismo protocolo y con su identidad; la aprobación que la política declara humana la da siempre una persona.
+Cuando un disparador activa la necesidad de aprobación, el flujo canónico es el siguiente. El agente se dispone a ejecutar una acción. La política evalúa si requiere aprobación. Si no requiere, el agente ejecuta y registra. Si requiere, el sistema crea solicitud de aprobación, notifica al aprobador o aprobadores configurados, espera respuesta con timeout. Si la respuesta es aprobación, ejecuta. Si la respuesta es rechazo o vence el timeout, aborta. En cualquier caso, registra en el append-only log toda la cadena. Las atribuciones del agente fijan quién aprueba: quien se las delegó o quien este designe. Si el aprobador es un agente, aprueba dentro de sus propias atribuciones o eleva a su vez, por el mismo protocolo y con su identidad; la aprobación que la política declara humana la da siempre una persona.
 
 ### Reglas de la aprobación
 

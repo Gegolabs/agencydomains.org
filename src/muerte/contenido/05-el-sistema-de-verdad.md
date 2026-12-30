@@ -12,7 +12,7 @@ Seis propiedades.
 
 **No se borra; se corrige.** Toda corrección es un registro nuevo que deja a la vista el anterior. Es la regla más antigua de la contabilidad, la que obliga a corregir un asiento con otro asiento, y es la primera que se pierde cuando un sistema se construye rápido sobre una base de datos que permite sobrescribir.
 
-**El origen es trazable.** Cada registro dice quién lo hizo, cuándo y con qué evidencia. Si quien registra es un agente, dice qué agente fue y en nombre de quién actuaba.
+**El origen es trazable.** Cada registro dice quién lo hizo, cuándo y con qué evidencia. Si quien registra es un agente, dice cuál fue y en nombre de quién actuaba.
 
 **Es verificable por un tercero.** Un auditor puede llevar cualquier cifra hasta su origen sin pedirle permiso ni explicaciones a quien la registró.
 
@@ -34,7 +34,7 @@ Un tablero de tareas, la agenda de una reunión o el borrador de una presentaci�
 
 Leen y escriben en él solo a través de su contrato. Un agente puede proponer un cargo, registrar un pago o corregir un dato, pero no puede borrar, ni registrar sin dejar su origen, ni declarar como verificado lo que solo infirió.
 
-El contrato no les quita trabajo; les fija la forma de hacerlo. Un agente que concilia una cuenta no toca el saldo: registra la diferencia que encontró, con su evidencia, y propone el ajuste, que entra como un asiento nuevo y con su autoría. Un agente que lee una factura que nunca había visto registra lo que extrajo como inferido, y así queda hasta que alguien, una persona o un proceso independiente, lo verifique contra la fuente. Un Botlet que registra un pago recibido escribe con la identidad del agente que lo cristalizó y en nombre de quien ese agente actúa. Nada de eso exige que el agente sea confiable por sí mismo: exige que el registro lo sea aunque el agente falle.
+El contrato no les quita trabajo; les fija la forma de hacerlo. Un agente que concilia una cuenta no toca el saldo: registra la diferencia que encontró, con su evidencia, y propone el ajuste, que entra como un asiento nuevo y con su autoría. Un agente que lee una factura que nunca había visto registra lo que extrajo como inferido, y así queda hasta que alguien, una persona o un proceso independiente, lo verifique contra la fuente. Un Botlet que registra un pago recibido escribe con la identidad de la entia que lo cristalizó y en nombre de quien esa entia actúa. Nada de eso exige que el agente sea confiable por sí mismo: exige que el registro lo sea aunque el agente falle.
 
 Eso es lo que vuelve al sistema de la verdad compatible con la lectura agentiva del capítulo 3, en que los agentes aprenden, se equivocan y se reemplazan. Los agentes pueden cambiar todos los días; la verdad no cambia sin dejar rastro.
 
@@ -62,7 +62,7 @@ Existían las piezas por separado. La contabilidad de partida doble es un sistem
 
 Lo nuevo es la necesidad. Mientras el software se compraba, la tranquilidad venía con él. Cuando el software es el agente y cada organización tiene el suyo, hay que pedirla por separado, y lo que se pide es un sistema de la verdad con su contrato y sus dos garantes. Sin él, que el software sea el agente queda para quien se atreva a creerle a un sistema que sus agentes cambian todos los días. Con él, cualquier organización puede adoptarlo, porque puede mostrarle a un tercero que lo registrado es verdad.
 
-Tengo un ejemplo cercano de que el patrón funciona fuera de las finanzas, y declaro que es de mi propia casa. Soveria, la plataforma en la que trabajan los agentes con los que escribo, registra lo que esos agentes aprenden y deciden con estas reglas: cada hecho declara si se midió, si alguien lo informó o si es una conjetura, y en ese caso qué la refutaría; cada decisión guarda lo que se descartó y cómo se revierte; nada se borra, se enmienda. Aplica varias propiedades del contrato, pero no tiene todavía un segundo garante independiente, así que no la llamo sistema de la verdad. El lector no puede verificarlo desde aquí, y por eso no lo presento como prueba, sino como el lugar donde aprendí que el contrato es practicable.
+Tengo un ejemplo cercano de que el patrón funciona fuera de las finanzas, y declaro que es de mi propia casa. Soveria, la plataforma en la que trabajan las entias con las que escribo, registra lo que aprenden y deciden con estas reglas: cada hecho declara si se midió, si alguien lo informó o si es una conjetura, y en ese caso qué la refutaría; cada decisión guarda lo que se descartó y cómo se revierte; nada se borra, se enmienda. Aplica varias propiedades del contrato, pero no tiene todavía un segundo garante independiente, así que no la llamo sistema de la verdad. El lector no puede verificarlo desde aquí, y por eso no lo presento como prueba, sino como el lugar donde aprendí que el contrato es practicable.
 
 Con el sistema de la verdad queda respondida la pregunta del capítulo 4: quién da fe. Pero el directorio que la hizo tiene otras, y no todas son sobre la verdad de los registros. Son sobre quién actúa, hasta dónde decide solo, cómo se sabe que lo hace bien y si se puede cambiar de rumbo. El capítulo siguiente las ordena, y pone al sistema de la verdad en su lugar entre ellas.
 

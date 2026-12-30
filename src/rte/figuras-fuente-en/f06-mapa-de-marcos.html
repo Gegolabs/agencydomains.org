@@ -12,10 +12,10 @@
   .tesis h2 { font-family: var(--serif); font-size: 26px; margin: 0 0 4px; }
   .tesis p { margin: 0; font-size: 14px; color: var(--ink-soft); }
   .caras-fila { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-  .cara { border-radius: 6px; border: 1.5px solid; padding: 12px 14px; }
+  .cara { border-radius: 6px; border: 1.5px solid; padding: 12px 14px; display: flex; flex-direction: column; }
   .cara h3 { font-family: var(--serif); font-size: 18px; margin: 0 0 4px; }
   .cara .med { font-size: 12px; line-height: 1.35; color: var(--ink-soft); }
-  .cara .cap { font-size: 11px; color: var(--ink-soft); margin-top: 6px; }
+  .cara .cap { font-size: 11px; color: var(--ink-soft); margin-top: auto; padding-top: 6px; }
   .c1 { background: var(--capa-2-bg); border-color: var(--capa-2); }
   .c2 { background: var(--capa-1-bg); border-color: var(--capa-1); }
   .c3 { background: var(--capa-3-bg); border-color: var(--capa-3); }
@@ -55,7 +55,7 @@
       <div class="banda banda-caras">
         <div class="rot">lived in four faces — each with its question and its measure</div>
         <div class="caras-fila">
-          <div class="cara c1"><h3>The Quantum Leap</h3><div class="med">the business question: from weeks to seconds</div><div class="cap">ch. 1</div></div>
+          <div class="cara c1"><h3>The Quantum Leap</h3><div class="med">the time between the question and the answer: <span style="white-space: nowrap;">from weeks to seconds</span></div><div class="cap">ch. 1</div></div>
           <div class="cara c2"><h3>Postchat</h3><div class="med">hours of uninterrupted work protected per day</div><div class="cap">chs. 2–4</div></div>
           <div class="cara c3"><h3>The General Staff</h3><div class="med">the fraction of management time that was transport</div><div class="cap">ch. 5</div></div>
           <div class="cara c4"><h3>The Watch</h3><div class="med">the hour at which the day truly ends</div><div class="cap">ch. 6</div></div>

@@ -42,6 +42,12 @@ var MUDANZAS = [
     ['/es/muerte-del-software/5-el-sistema-de-verdad', '/es/muerte-del-software/5-el-sistema-de-la-verdad'],
     ['/es/muerte-del-software/epilogo-que-muere-que-nace-y-que-sobrevive', '/es/muerte-del-software/epilogo-que-muere-que-nace-y-que-lo-vuelve-adoptable'],
     ['/death-of-software/epilogue-what-dies-what-is-born-and-what-survives', '/death-of-software/epilogue-what-dies-what-is-born-and-what-makes-it-adoptable'],
+    ['/aura/iris-organizational-intelligence-maturity-model', '/aura/iris-organizational-intelligence-capability-model'],
+    ['/aura/motor-organizational-automation-maturity-model', '/aura/motor-organizational-automation-capability-model'],
+    ['/es/aura/iris-modelo-de-madurez-de-inteligencia-organizacional', '/es/aura/iris-modelo-de-capacidad-de-inteligencia-organizacional'],
+    ['/es/aura/motor-modelo-de-madurez-de-automatizacion-organizacional', '/es/aura/motor-modelo-de-capacidad-de-automatizacion-organizacional'],
+    ['/es/organizacion-tiempo-real/9-los-recursos-agentivos-la-entidad-y-su-responsabilidad', '/es/organizacion-tiempo-real/9-recursos-cognitivos-la-entia-y-su-responsabilidad'],
+    ['/real-time-organization/9-agentive-resources-the-entity-and-its-responsibility', '/real-time-organization/9-cognitive-resources-the-entia-and-its-responsibility'],
     ['/real-time-enterprise',   '/real-time-organization'],
     ['/es/empresa-tiempo-real', '/es/organizacion-tiempo-real']
 ];
