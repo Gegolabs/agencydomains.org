@@ -142,6 +142,8 @@ Crossing the Nadella Line changes **six dimensions** of operation simultaneously
 
 The three are interdependent: advancing in one alone without the others produces **successful pilots but no real transformation**. The crossing is systemic or it is not.
 
+*Recommendations of the series on roles (AURA, "The Mountain"):* that the person decide each case at the outset, stop executing, and rise above the loop as she delegates decisions; and that the handover of a **coordination** not be gradual: that the entias coordinate in parallel and without commanding, that a body distinct from those who coordinate compare, and that the day on which it passes whole be decided by whoever gave the mandate, not by those who coordinate (§7 · Remit). The function the series names to answer for whether each entia knows how to do its work is **Entic Resources**, which together with Human Resources forms **Cognitive Resources** (§12).
+
 ### Evolutionary coexistence
 
 The proportion between the work that runs on request (that of the **chatbot**, which responds when asked) and the work that runs on initiative (that of the **agent**, which acts on its own) shifts as the organization matures. By way of illustration:
@@ -244,7 +246,7 @@ The **seventh separation** is the initial crack through which the Agentive World
                     ▼                   ▼
                 ┌──────────────────────────┐
                 │  Layer 4 · Access        │
-                │  (Capabilities)          │
+                │  (tools · Connectors)    │
                 └──────────────────────────┘
 
          Trust Infrastructure (cross-cutting to all four)
@@ -260,7 +262,7 @@ The **seventh separation** is the initial crack through which the Agentive World
 **Regime of each path**:
 
 - **Cognition Path** — slow, costly, decisive. For conversation, new decisions, unanticipated cases.
-- **Autonomy Path** — fast, cheap, repetitive. For Botlet execution over stable patterns.
+- **Autonomy Path** — fast, cheap, repetitive. For Let execution: Botlets over stable patterns and Agentlets over routine judgment.
 
 **Five structural consequences** of the parallel topology:
 
@@ -431,7 +433,7 @@ Where the agent lives. Persistent life, continuous execution, action on its own 
 - **Botler** — generic runtime that executes the Lets of both species. Invisible. **1 Process = 1 Botler + N Lets**.
 - **Intra-AgencyDomain coordination (via the `A2A` protocol)** — communication between runtimes of the same agent and delegation between agents of the same space. It is NOT `A2A` between AgencyDomains.
 
-**Non-negotiable property — Fallback guarantee (MUST)**: if a Botlet fails catastrophically, the cognition executes the task manually. **The process never stops.**
+**Non-negotiable property — Fallback guarantee (MUST)**: if a Botlet fails catastrophically, the cognition executes the task manually; if an Agentlet cannot resolve within its charter, it escalates to full Cognition; if the cognition fails, the operation is raised to whoever delegated the remit under which it ran. **The process never stops.**
 
 **Three required properties (MUST)**:
 1. **Persistence between sessions**.
@@ -482,6 +484,8 @@ What the specification requires is the five pillars. *Recommendation of the book
 | **Resilience** | Fallback guarantee · error handling · sandboxing · circuit breakers · rate limiting | Layer 3 (primary), cross-cutting |
 | **Transparency** | Full observability · metrics · end-to-end traces · proactive alerts · governance dashboards | Cross-cutting to all four |
 
+**Conformance**: the five pillars exercised in some layer (MUST) · immutable append-only log of every action (MUST) · granular CRUDLEX permissions per user, agent, and context (MUST) · fallback guarantee (MUST) · human-consultable traceability (MUST) · configurable human approval for critical operations (MUST) · a declared remit for every inhabitant agent, with its chain recorded and the person who answers before third parties (MUST) · explicit distinction between agentic fallback and operational continuity (MUST) · documented continuity protocol for systems with a physical presence (MUST) · hallucination detection (SHOULD) · prompt injection prevention (SHOULD) · DLP and tokenization of sensitive data (SHOULD) · conformity with at least one recognized regulatory framework (SHOULD). The minimum viable catalog of chapter 8 hardens some of those SHOULDs for enterprise operation, hallucination detection among them.
+
 ### Pillar × layer matrix
 
 ```
@@ -490,14 +494,14 @@ What the specification requires is the five pillars. *Recommendation of the book
 
 Governance                                                       ████████ (primary)
 Audit                                                            ████████ (primary)
-Validation                         ████ (partial)                ████████ (primary)
+Validation                         ████ (partial) ████ (Agentlets) ████████ (primary)
 Resilience                                        ████████ (primary)
 Transparency        ────────────────────── cross-cutting ──────────────────
 ```
 
 ### Tripartite deployment pattern — Cloud + Client + Local
 
-Three components coordinated in physically distinct places: **Cloud** (the provider's control plane), **Client** (governance plane in the client's internal network), **Local** (execution plane on the user's device).
+Three components coordinated in physically distinct places: **Cloud** (the provider's control plane), **Client** (governance plane in the client's internal network), **Local** (execution plane on the user's device). The spec demands that the three planes be clearly separated.
 
 ### Declarative quality contract
 
@@ -623,6 +627,12 @@ A conformant AgencyDomain **MUST** be migratable to another **conformant hosting
 
 It guarantees that the AgencyDomain is **real property of the client**, not of the hosting.
 
+#### AgencyDomain conformance
+
+Own identity (MUST) · materialization of the four layers (MUST) · state persistence (MUST) · isolation between spaces (MUST) · URL addressability (MUST) · canonical data model (MUST) · support for the three regimes (SHOULD: at least one; ideally all three, with migration) · support for the Tokens and Subscription modes (MUST, both) · complete agent life cycle (MUST) · intra-AgencyDomain communication: Layer 2 → Layer 3 interface via `MCP`, and coordination between runtimes and delegation between agents of the space via the `A2A` protocol (MUST) · `A2A` between AgencyDomains (SHOULD) · federation (MAY, when the normative spec is available) · cross-cutting Trust Infrastructure (MUST) · Agent First principle (MUST) · distributed Layer 3 (SHOULD, when there is multiple physical presence) · portability across conformant platforms (MUST).
+
+One that meets all the MUSTs is a **conformant AgencyDomain**; one that also meets the SHOULDs is a **reference AgencyDomain**.
+
 #### Account vs AgencyDomain · Domain vs AgencyDomain · Dominion · Cluster vs Federation
 
 - **Account** — a commercial concept; it may own multiple AgencyDomains.
@@ -648,6 +658,8 @@ It guarantees that the AgencyDomain is **real property of the client**, not of t
 - **Intra-AgencyDomain coordination (via the `A2A` protocol)** — the transport between Botlers of the same AgencyDomain uses **the `A2A` protocol** (the protocol's proper name). One says "via the `A2A` protocol", **never "internal A2A"** — those Botlers are runtimes of the same agent, not two agents.
 - **Delegation between agents of the same AgencyDomain** — two distinct inhabitants, one within the remit the other delegated to it (§7 · Remit); they share the space's identity, Trust Layer, and log; transport, if used, via the `A2A` protocol. **It is NOT `A2A`** nor federation.
 - **`A2A` between AgencyDomains** — between agents that live in distinct AgencyDomains; it requires discovery, cross-authentication, and semantic resolution. Open spec in this version.
+
+**Three properties required of all intra-AgencyDomain communication**: uniform addressability (canonical URI) · message typing (a declarative schema the receiver verifies before processing) · traceability (every invocation in the log, with sender and receiver). **When two AgencyDomains apply contradictory policies, priority always belongs to the receiving one**: the sender may request; the receiver decides.
 
 ### Botlet
 
@@ -744,6 +756,10 @@ Required structural property: every conformant Botlet **MUST** be traceable alon
 
 **The three Botlet tests** (identity, not convenience; an artifact is a Botlet only if it passes all three): **minion** — does it execute, or is it applied? what is applied is what a minion handles; the cases of a minion's life are its executions over time, not different assignments · **specialty** (`RISC` versus `CISC`) — one specialty per unit: N Botlets over a shared engine (platform proto-Botlet), not one Botlet that handles N things · **life** — does it have a life cycle to manage (active · down · degraded · retired; `status`/`activate`/`deactivate`/`retire`; maturity) or only a version? Having a life cycle does not make the Botlet an entia: it does not decide, it receives no remit, and it does not answer; the entia that made it answers. A `PI` passes all three → Botlet; Mira is the proto-Botlet (the engine); an assessment instrument passes none → catalog. The assessor of that case is **Daftar**, Vergis's second proto-Botlet, of the **capture** family.
 
+**Required properties of the Botlet**: code generated by cognition, not written by humans (MUST) · execution without invoking cognition in normal operation (MUST) · fallback guarantee to manual cognition (MUST) · every invocation in the append-only log (MUST) · isolation appropriate to the environment (MUST) · language-agnostic (MUST) · maturity trajectory traceable in the log (MUST) · traceable in the use cases → Botlet → proto-Botlet chain, with the origin proto-Botlet recorded (MUST) · generic Botler, with no subtypes by domain, that enforces spec validation without executing it with domain knowledge (MUST) · support for both temporalities and a persistent runtime for the continuous one (MUST) · automatic regeneration on environment change (SHOULD) · Pattern Recognition as the trigger (SHOULD) · recognition of the three maturity phases (SHOULD) · distinction between seed and emergent origin (SHOULD).
+
+**In production the Botlet is read-only for humans**: whoever wants to improve its logic improves the cognition or the Capabilities, not the Botlet, because regeneration eliminates improvements made by hand.
+
 ### Agentlet · eighth canonical primitive
 
 **Packaged unit of Layer 3, sibling of the Botlet, whose execution body invokes bounded inference** — a model sized to the task, within a charter declared in the spec. The canonical home of the task **recurrent in form but interpretive in every instance** (classify, triage, summarize, extract, judge): stable pattern, fresh judgment on every execution, with no possible convergence to determinism. An instance of a **proto-Agentlet** (same tempered · platform classes); hosted by the Botler; engendered and maintained by the agent.
@@ -794,7 +810,7 @@ Required structural property: every conformant Botlet **MUST** be traceable alon
 
 **Canonical anatomy — nine components**: (1) **identity** (name + position in the tree) · (2) **vocabulary** · (3) **procedural knowledge** · (4) **declarative knowledge** · (5) **heuristics** · (6) **associated tools** (Layer 4) · (7) **parent Capabilities** (inheritance) · (8) **maturity state** (`Draft` / `Current` / `Deprecated`) · (9) **version**. Components 2–5 (vocabulary · procedural · declarative · heuristics) are the body of know-how that distinguishes a Capability from an elaborate prompt.
 
-**Conformance (MUST/SHOULD/MAY)**: hierarchical tree structure (MUST) · any node is a valid Capability (MUST) · composability (MUST) · anatomy with vocabulary + procedural + declarative + heuristics (MUST) · explicit versioning (MUST) · **declared maturity state `Draft`/`Current`/`Deprecated` (MUST)** · selection by the cognition, not direct execution (MUST) · declaration of locality and offline availability (MUST) · portability across conformant AgencyDomains (MUST) · **verticals as a dedicated root (SHOULD)** · open marketplace (MAY).
+**Conformance (MUST/SHOULD/MAY)**: hierarchical tree structure (MUST) · any node is a valid Capability (MUST) · composability (MUST) · anatomy with vocabulary + procedural + declarative + heuristics (MUST) · explicit versioning (MUST) · **declared maturity state `Draft`/`Current`/`Deprecated` (MUST)** · selection by the cognition, not direct execution (MUST) · declaration of locality and offline availability (MUST) · portability across conformant AgencyDomains (MUST) · **verticals as a dedicated root (SHOULD)** · open marketplace (MAY, when the normative spec exists).
 
 #### Locality and availability — operational classification of Connectors
 
@@ -893,6 +909,9 @@ The **Agent** umbrella also covers the **Agentlet** (packaged agent of bounded c
 | The agent exercises the five pillars of Trust Infrastructure | **MUST** |
 | Composability: a chatbot can query an agent's status | **SHOULD** |
 | Distinction of billing model between chatbot and agent | **SHOULD** |
+| Prevention of the three anti-patterns | **MUST** |
+
+**The three anti-patterns**: (A) **selling a chatbot as an agent** — if the system stops doing work when the human disconnects, it is a chatbot; (B) **building an agent with chatbot architecture** — invoking cognition on every action: it works in pilot and fails in production on cost and on speed; (C) **governing an agent with chatbot policies** — assuming that basic permissions suffice, when the agent needs the five pillars of Trust Infrastructure.
 
 ### Facet · sixth canonical primitive
 
@@ -1067,7 +1086,7 @@ A complete implementation of Observability for agentive systems covers six disti
 
 ### Carbon World · MEO
 
-- **Carbon World** — link 11 extended to the physical world (IoT, industrial processes). Patterns: edge computing, digital twin of the physical world (it simulates; distinct from *AURA*'s digital twin of the operation, which describes).
+- **Carbon World** — link 11 extended to the physical world (IoT, industrial processes). Four patterns: edge computing as distributed Layer 3 · digital twin of the physical world (it simulates; distinct from *AURA*'s digital twin of the operation, which describes) · multiple approval levels, which the Trust Infrastructure must model (the agent prepares and proposes, a local operator authorizes, a remote supervisor verifies) · sensors as Layer 4 tools, with validation of measurement quality.
 - **Four sub-categories of the Environment** (decreasing maturity, increasing regulation):
   1. **Traditional enterprise systems** — legacy ERPs/CRMs/DBMS; digital but institutional; the most mature (the enterprise integration industry — Zapier · Make · n8n · Workato · MuleSoft — is Core in Integrations, link 10, which is the door to this territory, but operates mostly in an agentic model, not an autonomous one).
   2. **Industrial physical world** — manufacturing and energy (SCADA · MES · PLCs · sensors); higher capturable value and more conservative (plant-safety regulation).
@@ -1142,17 +1161,19 @@ A well-designed agentive system has active policies in **all five**:
 4. **Identity policies** — which identities operate on behalf of the agent and how they authenticate (federated identity).
 5. **Validation policies** — which validations apply before executing (they connect with Pillar 3).
 
-**Hierarchical composition with downward monotonicity** (MUST): the agent's policy inherits the restrictions of the higher ones and may only **add** restrictions, never remove them. It prevents accidental privilege escalations.
+**Hierarchical composition with downward monotonicity**: the agent's policy inherits the restrictions of the higher ones and may only **add** restrictions, never remove them. It prevents accidental privilege escalations.
 
 ### Append-only log
 
 An immutable, cryptographically chained record of every action. A central component of Audit.
 
-**Minimum content of each trace**: the agent's identity, invoked capability, executed tool, **hash of parameters and result** (not the raw content — sensitive data lives in a separate store with its own retention policy), timestamp, context, and `previous_log_hash` that chains with the prior record. Non-negotiable property: the log keeps **hashes, not content**.
+**Minimum content of each trace**: the agent's identity, invoked Capability, executed tool, **hash of parameters and result** (not the raw content — sensitive data lives in a separate store with its own retention policy), timestamp, context, and `previous_log_hash` that chains with the prior record. **Five non-negotiable properties**: immutability · cryptographic chaining · **hashes, not content** · minimum retention configurable per domain · queryable format.
 
 ### Human approval
 
 Halts an operation and requests authorization before executing. Triggered by: **explicit policy**, **threshold**, **agent uncertainty**. The approver is set by the remit: whoever delegated or whomever the delegator designates; an approval declared human is given by a person.
+
+**Four required rules**: (1) **authenticated approver** — the approval is tied to their verified identity; (2) **configurable timeout** — if it expires without approval, the operation is aborted; escalation to a secondary approver only if policy permits it, and it is recorded; (3) **immutable record** of the decision in the append-only log; (4) **batch approval** — it may be configured for repetitive, low-risk operations, and the pre-approval itself is recorded with its approver, scope, and duration.
 
 ### Canonical validation (Pillar 3)
 
@@ -1238,7 +1259,7 @@ An evolutionary model of how the Botlet's code is born as the state of the art o
 
 ### AgentNation
 
-A public-regime AgencyDomain that adopts the model of agentive citizenship. The agents are **citizens**, not products. Ontological distinction: a marketplace lists products; AgentNation recognizes citizens. Only an entia can be a citizen: citizenship presupposes a name and a record of life that can be verified. Every inhabitant agent is already an entia; what this frontier adds is that its identity is public. Open architectural work.
+A public-regime AgencyDomain that adopts the model of agentive citizenship. The agents are **citizens**, not products. Ontological distinction: a marketplace lists products; AgentNation recognizes citizens. Only an entia can be a citizen: citizenship presupposes a name and a record of life that can be verified. Every inhabitant agent is already an entia; what this frontier adds is that its identity is public. The current spec does not require the citizenship model: it admits both. Open architectural work.
 
 ---
 
@@ -1256,7 +1277,7 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 - **Agentlet** — **eighth canonical primitive**. Packaged unit of Layer 3, sibling of the Botlet, whose body invokes **bounded inference** within a charter declared in the spec. The home of the task recurrent in form but interpretive in every instance. **The Agent has an agenda; the Agentlet has a charter.** An instance of a proto-Agentlet; hosted by the Botler (`cognition_call`); fallback to full Cognition. The intermediate economic rung between Botlet and Cognition.
 - **Agent First** — governing principle: the agent's experience takes precedence over the human's.
 - **Agentic** — the world of complementary agents. Incremental evolution.
-- **Agentic fallback guarantee** — the cognition executes when the Botlet fails. **The process never stops.** **What produces the Botlet's maturity.**
+- **Agentic fallback guarantee** — the cognition executes when the Botlet fails; if an Agentlet cannot resolve within its charter, it escalates to full Cognition. **The process never stops.** **What produces the Botlet's maturity.**
 - **Agentive (Agentive World)** — agents as the sole interface. Fundamental transformation.
 - **Agentive Architecture** — technical design that materializes the Agentive World. Four layers (Interaction, Cognition, Autonomy, Access), governed by cross-cutting Trust Infrastructure and ordered by the Agent First principle.
 - **AgentNation** — public AgencyDomain with a model of agentive citizenship.
@@ -1266,7 +1287,7 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 - **Assistant** — a role: that of the agent that helps a person or a team with what they ask of it, without speaking for them before others. It says nothing about how much autonomy it has. It is not a class: the one that only responds when asked is a **chatbot**.
 - **Attention** — one of the **agent's three times**. The time in which the agent interacts with users or events in real time. Layer 1 active, critical path, priority.
 - **Audit** — Pillar 2 of Trust Infrastructure. Reconstructing after the fact **what the agent did, when, why, and over what data**. Central mechanism: the append-only log; completed by trace, lineage, and identity tagging.
-- **Autonomy Path** — one of the two paths of the parallel topology. Fast, cheap, repetitive. For Botlets over stable patterns.
+- **Autonomy Path** — one of the two paths of the parallel topology. Fast, cheap, repetitive. For Lets: Botlets over stable patterns and Agentlets over routine judgment.
 
 ### B
 
@@ -1321,7 +1342,7 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 - **Digital twin of the physical world** — a synchronized model of a physical system on which the agent simulates before acting. Pattern of the Carbon World. It is not *AURA*'s digital twin of the operation (MOTOR, level 4), which describes. Neither names an agent.
 - **DLP — Data Loss Prevention** — detection of unauthorized PII.
 - **Domain** — commercial synonym for AgencyDomain.
-- **Dominion** — a Domain obtained by an agent in a public AgencyDomain under the AgentNation model.
+- **Dominion** — a Domain obtained by an agent in a public AgencyDomain under the AgentNation model. An assigned Domain = residence; an obtained Domain = citizenship. Not mandatory vocabulary for implementations that do not adopt that model.
 
 ### E
 
@@ -1334,7 +1355,7 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 ### F
 
 - **Facet** — **sixth canonical primitive**. Atomic reusable component of Layer 1: drawing board, catalog-picker, calendar, map, slider, drag-and-drop. An instrument the cognition invokes during conversation or that presentation Botlets assemble. **It is NOT a Botlet** (Layer 1 vs Layer 3 · ephemeral vs persistent · without agentic fallback vs with).
-- **Factory** — an organization's agents forging the pieces they work with; the forgers feed the organization's proprietary codex. Defined in *AURA* ("The Mountain"). It is not the *interruption factory* of *The Real-Time Organization*.
+- **Factory** — an organization's agents forging, with no people on the line, the pieces they work with: each its own, and the forging agents also for the proprietary codex. It does not produce agents or applications: it produces proto-Botlets and proto-Agentlets. Defined in *AURA* ("The Mountain"). It is not the *interruption factory* of *The Real-Time Organization*, nor the "agent factories" of the operating model, which name teams that produce agents.
 - **Manifestation families** — the four specializations of the genus **manifestation** by **direction of the effect**: information (from the Let to the human: it represents) · capture (from the world to the Let: it records) · action (from the Let to a system: it changes, and the Let closes the loop) · decision (it resolves, under the remit of the entia that spawned the Let). Primitives of direction, not of domain: an interactive Let composes information and capture ("communication" was evaluated and discarded). There are no Botler subtypes by family.
 - **feature** — an internal operation a Capability exposes (the equivalent of *feature/operation/skill/method*). Capability vs feature test: operational independence + cognitive identity + reusability; if one fails → it is a feature of the containing Capability.
 - **Federation** — communication between distinct AgencyDomains.
@@ -1394,7 +1415,7 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 ### O
 
 - **Observability** — link 8 of the value chain: the layer that **observes, measures, and feeds back** on the AI system in production. Its question: *how does it work?* Without it, agents are black boxes.
-- **Online organization** — data current to the day, depends on people to interpret.
+- **Online organization** — data updated in real time, dashboards current; depends on people to look, interpret, and decide.
 - **Operational business continuity** — manual protocols for a senior Botlet down by exogenous cause with cognition unavailable. Distinct from and complementary to agentic fallback.
 
 ### P
@@ -1421,11 +1442,12 @@ A public-regime AgencyDomain that adopts the model of agentive citizenship. The 
 - **Regime** — deployment mode of an AgencyDomain by access boundary. **Technically equivalent structure; the regime changes, not the capability.**
 - **Remit** — **ninth canonical primitive**. What an entia may decide by delegation. Origin · chain up to whoever governs the organization · monotonicity (nobody delegates more than they received) · revocable · it names the person who answers before third parties. Only an **entia** receives one. Each link answers to whoever delegated to it; delegating does not discharge whoever delegates. The Agent has an agenda and a remit; the Agentlet has a charter.
 - **Resilience** — Pillar 4 of Trust Infrastructure.
+- **RLS — Row-Level Security** — the policy that decides which rows of a source each identity may see.
 - **Runtime** — link 6. The agent's operating environment. Corresponds to Layer 3.
 
 ### S
 
-- **Sandbox** — execution isolation of Botlets. Four strategies: processes+seccomp, containers, WASM, MicroVMs.
+- **Sandbox** — execution isolation of the Lets (Botlets and Agentlets) and of dynamically generated code. Four strategies: processes+seccomp, containers, WASM, MicroVMs.
 - **Semantic layer** — encodes the meaning of dimensions, facts, hierarchies. Essential for Varnished Kimball.
 - **Shadow** — the way the series recommends for delegating work that passes whole from people to entias: people go on doing it as always; the entias do it in parallel and without effect. Cognitive Resources compares the two results and presents the evidence; whoever holds the authority being delegated decides the handover, and that day the work passes whole. *AURA* ("The Mountain"), which defines the term, proposes it as the gate before retiring human work or replacing a system. It is not a conformance requirement of this specification. In Spanish, *sombra*.
 - **Signage** — passive dashboards without requiring interaction.
@@ -1492,6 +1514,10 @@ The architecture is **product-agnostic**. It admits multiple cooperating impleme
 **What it includes**: the abstract contract of the **Botler** (generic, with control points `capability_call`/`log` and validation by delegation) · **Mira** (a platform proto-Botlet for information, operating in `G1`) · **Daftar** (the second platform proto-Botlet, of **capture**: an assessor that applies instruments, records every attempt, and grades; Vergis 0.27.0) · a starter set of **Capabilities** and **Connectors** · Trust Infrastructure templates (policies, append-only log, declarative quality contract) · executable examples that walk the chain `use case → Botlets → proto-Botlets`.
 
 **Production grade**: it is the **same runtime** that operates Grupo Ultra's commercial products — **Agentia** and **ultraPRO** — in productive operation. The difference from those products **is not the quality of the code but the catalog**: the products consume the public reference **plus a proprietary codex** (ucodex is one exemplar) that curates proto-Botlets, Capabilities, and patterns refined by real cases.
+
+**Conformance of a reference implementation** (in addition to the spec's MUSTs): publicly available, downloadable, and executable (MUST) · code under a free license with network copyleft, `AGPL` (MUST) · documentation under `GFDL` (MUST) · generic Botler (MUST) · at least one platform proto-Botlet operating in `G1` (MUST) · traceable derivation chain in its examples (MUST) · declarative quality contract in the example Botlets (SHOULD) · public, governed contribution (SHOULD) · starter set of Capabilities and Connectors (SHOULD) · open public catalog with network effects (MAY).
+
+*Reservation:* the specification does not state which requirements of **Remit** (§7) Vergis meets today; that conformance is stated once it is verified in its code.
 
 **Soveria** is a project that is building a rule of responsibility for entias (*The Real-Time Organization*, chapter 9). It is the demonstration that it can be done, and it already provides services to those who require them. The author of this book leads it, and the reader should read this note with that reservation. As these pages are written, the civil registry, each citizen's journal, and its mailbox are working.
 
