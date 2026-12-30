@@ -3,7 +3,7 @@
 ### Libro I de la trilogía del Mundo Agentivo
 
 **Autor:** César Obach-Renner · **Editor:** Soveria Press
-**Edición:** Segunda edición · v2.0 · Diciembre 2026
+**Edición:** Segunda edición · v2.1 · Diciembre 2026
 **DOI:** [10.5281/zenodo.25523020](https://doi.org/10.5281/zenodo.25523020) (v2.0) · [10.5281/zenodo.23674805](https://doi.org/10.5281/zenodo.23674805) (concepto: apunta siempre a la última versión)
 *(Slug técnico del libro: `muerte`.)*
 
