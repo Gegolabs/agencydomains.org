@@ -66,7 +66,7 @@ The defining distinction between Agentic and Agentive: *does the human open appl
 
 ### Wingman
 
-A person's entia: it works with her and executes from the first day what she decides, with permissions and a remit that never exceed her own. With her it forms the **pair**. It is a role, not a mode nor a primitive: it operates as an Assistant when she talks to it and as an Autonomous Agent when it works without her watching. It is not the **Botler**, which is the runtime without agency where its Botlets run, nor the **Assistant**, which is a mode. In Spanish, *alero* (or *alera*). The term is defined by *The Real-Time Organization*.
+A person's entia: it works with her, receives what she delegates to it, and acts on her behalf, with permissions and a remit that never exceed her own. With her it forms the **pair**. It is a role, not a mode nor a primitive: it operates as an Assistant when she talks to it and as an Autonomous Agent when it works without her watching. It is not the **Botler**, which is the runtime without agency where its Botlets run, nor the **Assistant**, which is a mode. In Spanish, *alero* (or *alera*). The term is defined by *The Real-Time Organization*.
 
 *See: Chapter 5 §5 and §8; entries **Agent**, **Assistant**, **Remit**, **Pair**, **Entia**.*
 
@@ -411,7 +411,7 @@ Emergent institutional concept: a Domain obtained by an agent in a public Agency
 
 ### Pair
 
-A person and her wingman. From the first day she decides and it executes; over the months it brings the recommendation and she chooses. She is the one who judges it, because she works with it. In Spanish, *dupla*. The term is defined by *AURA* ("The Mountain").
+A person and her wingman. How much it decides is set by the remit she delegates to it. She is the one who judges it, because she works with it. *Recommendation of AURA ("The Mountain"):* start with her deciding and it executing, and open on evidence. In Spanish, *dupla*. The term is defined by *AURA* ("The Mountain").
 
 *See: entries **Wingman**, **Shadow**, **Wingworking**.*
 
@@ -770,13 +770,13 @@ Technique where a cognition model consults a base of documents before responding
 
 ### Cognitive Resources
 
-The area that answers for the capabilities of everyone who works in the organization, people and entias: for where each step of the cycle —perceiving, interpreting, deciding, acting, and learning— lives, in each piece of work, and for whoever receives it being able to exercise it. It has two sides, Human Resources and **Entic Resources**, and it is the body that evaluates in the shadow: it gathers the evidence and presents it, and whoever holds the authority being delegated decides. As long as the area does not exist, Entic Resources evaluates. It is not IT, which makes sure the entia runs and does not say whether it knows how to do its work. The manager goes on answering for the result of their area. "Resources" names the function, not those the function attends to. In Spanish, *Recursos Cognitivos*. The term is defined by *The Real-Time Organization* (chapter 9).
+The area that answers for the capabilities of everyone who works in the organization, people and entias: for where each step of the cycle —perceiving, interpreting, deciding, acting, and learning— lives, in each piece of work, and for whoever receives it being able to exercise it. It has two sides, Human Resources and **Entic Resources**, and it is the body that evaluates in the shadow: it gathers the evidence and presents it, and whoever holds the authority being delegated decides. *Adoption advice:* as long as the area does not exist, Entic Resources evaluates. It is not IT, which makes sure the entia runs and does not say whether it knows how to do its work. The manager goes on answering for the result of their area. "Resources" names the function, not those the function attends to. In Spanish, *Recursos Cognitivos*. The term is defined by *The Real-Time Organization* (chapter 9).
 
 *See: Chapter 5 §8; entries **Entia**, **Entic Resources**, **Shadow**.*
 
 ### Entic Resources
 
-The side of Cognitive Resources that attends to entias: their entry, selection, post, formation, evaluation, change, and retirement. It is born within the first project and works in parallel with Human Resources, which keeps its name and what is its own. In Spanish, *Recursos Énticos*. The term is defined by *The Real-Time Organization* (chapter 9).
+The side of Cognitive Resources that attends to entias: their entry, selection, post, formation, evaluation, change, and retirement. *The Real-Time Organization* (chapter 9), which defines the term, recommends creating it within the first project, in parallel with Human Resources, which keeps its name and what is its own. In Spanish, *Recursos Énticos*.
 
 *See: entries **Entia**, **Cognitive Resources**.*
 
@@ -810,7 +810,7 @@ Link 6 of the value chain: the operating environment where agents live and opera
 
 ### Quantum Leap
 
-Threshold enabled by the collapse of the cost of the analytical question: when asking the data stops being expensive, slow, or mediated by a human, the organization can cross from an **online organization** (data current to the day but dependent on humans to look, interpret, and decide) to a **real-time organization** (it detects, interprets, decides, and acts continuously and autonomously): the Leap enables it. Its entias deciding comes later, decision by decision. It is not an incremental improvement of BI but a change of operating regime — the online-organization → real-time-organization frontier.
+Threshold enabled by the collapse of the cost of the analytical question: when asking the data stops being expensive, slow, or mediated by a human, the organization can cross from an **online organization** (data current to the day but dependent on humans to look, interpret, and decide) to a **real-time organization** (it detects, interprets, decides, and acts continuously and autonomously): the Leap enables it; it does not produce it. It is not an incremental improvement of BI but a change of operating regime — the online-organization → real-time-organization frontier.
 
 *See: Chapter 2, section "From the classic cycle to the continuous intelligence cycle"; entries **Online organization**, **Real-time organization**.*
 
@@ -840,7 +840,7 @@ The human expert whose knowledge is transferred to the agent in the Capability c
 
 ### Shadow
 
-The way of delegating work that passes whole from people to entias. People go on doing it as always; the entias do it in parallel and without effect. Cognitive Resources compares the two results and presents the evidence; whoever holds the authority being delegated decides the handover, and that day the work passes whole. It is the gate before retiring human work or replacing a system. In Spanish, *sombra*. The term is defined by *AURA* ("The Mountain").
+The way the series recommends for delegating work that passes whole from people to entias. People go on doing it as always; the entias do it in parallel and without effect. Cognitive Resources compares the two results and presents the evidence; whoever holds the authority being delegated decides the handover, and that day the work passes whole. *AURA* ("The Mountain"), which defines the term, proposes it as the gate before retiring human work or replacing a system. It is not a conformance requirement of this specification. In Spanish, *sombra*.
 
 *See: Chapter 5 §8; entries **Remit**, **Pair**, **Cognitive Resources**.*
 
@@ -950,7 +950,7 @@ Canonical development scheme of a Capability in five steps: **workshop with the 
 
 ### Wingworking
 
-The way of working of a person and her **wingman**, an entia: the person decides and the wingman executes, from the first day. The name comes from formation flying. It is also the practice with which this book was written (Colophon). It is defined by *AURA*.
+The way of working of a person and her **wingman**, an entia, with an explicit division of roles. The name comes from formation flying. It is method, not canon: *AURA* develops it. It is also the practice with which this book was written (Colophon).
 
 *See: entries **Wingman**, **Pair**.*
 

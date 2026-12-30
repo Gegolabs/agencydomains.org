@@ -66,7 +66,7 @@ La distinción definitoria entre Agéntico y Agentivo: *¿el humano abre aplicac
 
 ### Alero (o alera)
 
-La entia de una persona: trabaja con ella y ejecuta desde el primer día lo que ella decide, con permisos y atribuciones que nunca exceden los suyos. Con ella forma la **dupla**. Es un rol, no un modo ni una primitiva: opera como Asistente cuando ella le habla y como Agente Autónomo cuando trabaja sin que lo mire. No es el **Botler**, que es el runtime sin agencia donde corren sus Botlets, ni el **Asistente**, que es un modo. En inglés, *wingman*. El término lo define *La Organización en Tiempo Real*.
+La entia de una persona: trabaja con ella, recibe lo que ella le delega y actúa en su nombre, con permisos y atribuciones que nunca exceden los suyos. Con ella forma la **dupla**. Es un rol, no un modo ni una primitiva: opera como Asistente cuando ella le habla y como Agente Autónomo cuando trabaja sin que lo mire. No es el **Botler**, que es el runtime sin agencia donde corren sus Botlets, ni el **Asistente**, que es un modo. En inglés, *wingman*. El término lo define *La Organización en Tiempo Real*.
 
 *Ver: Capítulo 5 §5 y §8; entradas **Agente**, **Asistente**, **Atribuciones**, **Dupla**, **Entia**.*
 
@@ -411,7 +411,7 @@ Concepto institucional emergente: Domain conseguido por un agente en un AgencyDo
 
 ### Dupla
 
-Una persona y su alero. Desde el primer día ella decide y él ejecuta; con los meses él trae la recomendación y ella elige. La juzga ella, porque trabaja con él. El término lo define *AURA* («La Montaña»).
+Una persona y su alero. Cuánto decide él lo fijan las atribuciones que ella le delega. La juzga ella, porque trabaja con él. *Recomendación de AURA («La Montaña»):* empezar con ella decidiendo y él ejecutando, y abrir con la evidencia. El término lo define *AURA* («La Montaña»).
 
 *Ver: entradas **Alero**, **Sombra**, **Wingworking**.*
 
@@ -770,13 +770,13 @@ Técnica donde un modelo de cognición consulta una base de documentos antes de 
 
 ### Recursos Cognitivos
 
-El área que responde por las capacidades de todos los que trabajan en la organización, personas y entias: de dónde vive cada paso del ciclo —percibir, interpretar, decidir, actuar y aprender—, en cada trabajo, y de que quien lo recibe pueda ejercerlo. Tiene dos lados, Recursos Humanos y **Recursos Énticos**, y es el órgano que evalúa en la sombra: junta la evidencia y la presenta, y decide quien tiene la autoridad que se delega. Mientras el área no existe, evalúa Recursos Énticos. No es informática, que asegura que la entia corra y no dice si sabe hacer su trabajo. El gerente sigue respondiendo por el resultado de su área. «Recursos» nombra a la función, no a quienes la función atiende. En inglés, *Cognitive Resources*. El término lo define *La Organización en Tiempo Real* (capítulo 9).
+El área que responde por las capacidades de todos los que trabajan en la organización, personas y entias: de dónde vive cada paso del ciclo —percibir, interpretar, decidir, actuar y aprender—, en cada trabajo, y de que quien lo recibe pueda ejercerlo. Tiene dos lados, Recursos Humanos y **Recursos Énticos**, y es el órgano que evalúa en la sombra: junta la evidencia y la presenta, y decide quien tiene la autoridad que se delega. *Consejo de adopción:* mientras el área no exista, evalúa Recursos Énticos. No es informática, que asegura que la entia corra y no dice si sabe hacer su trabajo. El gerente sigue respondiendo por el resultado de su área. «Recursos» nombra a la función, no a quienes la función atiende. En inglés, *Cognitive Resources*. El término lo define *La Organización en Tiempo Real* (capítulo 9).
 
 *Ver: Capítulo 5 §8; entradas **Entia**, **Recursos Énticos**, **Sombra**.*
 
 ### Recursos Énticos
 
-El lado de Recursos Cognitivos que atiende a las entias: su alta, su selección, su cargo, su formación, su evaluación, su cambio y su baja. Nace dentro del primer proyecto y trabaja en paralelo con Recursos Humanos, que conserva su nombre y lo suyo. En inglés, *Entic Resources*. El término lo define *La Organización en Tiempo Real* (capítulo 9).
+El lado de Recursos Cognitivos que atiende a las entias: su alta, su selección, su cargo, su formación, su evaluación, su cambio y su baja. *La Organización en Tiempo Real* (capítulo 9), que define el término, recomienda crearlo dentro del primer proyecto, en paralelo con Recursos Humanos, que conserva su nombre y lo suyo. En inglés, *Entic Resources*.
 
 *Ver: entradas **Entia**, **Recursos Cognitivos**.*
 
@@ -810,7 +810,7 @@ Eslabón 6 de la cadena de valor: ambiente operativo donde los agentes viven y o
 
 ### Salto Cuántico
 
-Umbral habilitado por el colapso del costo de la pregunta analítica: cuando preguntarle a los datos deja de ser caro, lento o mediado por un humano, la organización puede cruzar de **organización en línea** (datos al día pero dependiente de humanos para mirar, interpretar y decidir) a **organización en tiempo real** (detecta, interpreta, decide y actúa de forma continua y autónoma): el Salto lo habilita. Que sus entias decidan llega después, decisión por decisión. No es una mejora incremental de BI sino un cambio de régimen operativo — la frontera organización-en-línea → organización-en-tiempo-real.
+Umbral habilitado por el colapso del costo de la pregunta analítica: cuando preguntarle a los datos deja de ser caro, lento o mediado por un humano, la organización puede cruzar de **organización en línea** (datos al día pero dependiente de humanos para mirar, interpretar y decidir) a **organización en tiempo real** (detecta, interpreta, decide y actúa de forma continua y autónoma): el Salto lo habilita, no lo produce. No es una mejora incremental de BI sino un cambio de régimen operativo — la frontera organización-en-línea → organización-en-tiempo-real.
 
 *Ver: Capítulo 2, sección "Del ciclo clásico al ciclo de inteligencia continua"; entradas **Organización en línea**, **Organización en tiempo real**.*
 
@@ -840,7 +840,7 @@ Experto humano cuyo saber se transfiere al agente en el esquema de construcción
 
 ### Sombra
 
-La manera de delegar un trabajo que pasa entero de personas a entias. Las personas lo siguen haciendo como siempre; las entias lo hacen en paralelo y sin efecto. Recursos Cognitivos compara los dos resultados y presenta la evidencia; decide el traspaso quien tiene la autoridad que se delega, y ese día pasa entero. Es la compuerta antes de retirar un trabajo humano o de reemplazar un sistema. El término lo define *AURA* («La Montaña»).
+La manera que la serie recomienda para delegar un trabajo que pasa entero de personas a entias. Las personas lo siguen haciendo como siempre; las entias lo hacen en paralelo y sin efecto. Recursos Cognitivos compara los dos resultados y presenta la evidencia; decide el traspaso quien tiene la autoridad que se delega, y ese día pasa entero. *AURA* («La Montaña»), que define el término, la propone como compuerta antes de retirar un trabajo humano o de reemplazar un sistema. No es requisito de conformidad de esta especificación.
 
 *Ver: Capítulo 5 §8; entradas **Atribuciones**, **Dupla**, **Recursos Cognitivos**.*
 
@@ -950,7 +950,7 @@ Esquema canónico de desarrollo de una Capability en cinco pasos: **workshop con
 
 ### Wingworking
 
-La manera de trabajar de una persona y su **alero** (*wingman*), una entia: la persona decide y el alero ejecuta, desde el primer día. El nombre viene del vuelo en formación. Es además la práctica con que se escribió este libro (Colofón). La define *AURA*.
+La manera de trabajar de una persona y su **alero** (*wingman*), una entia, con división explícita de roles. El nombre viene del vuelo en formación. Es método, no canon: lo desarrolla *AURA*. Es además la práctica con que se escribió este libro (Colofón).
 
 *Ver: entradas **Alero**, **Dupla**.*
 
