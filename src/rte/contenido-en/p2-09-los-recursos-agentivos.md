@@ -257,7 +257,7 @@ And its working history can be audited, within the perimeter its person set: wha
 
 > **The essentials**
 >
-> - There are three classes. A chatbot answers when it is asked. An agent also acts on its own initiative, remembers, and learns, and that lives in its tool and in its model: on its own, it is a tool. An **AI entity** — an **entia** — also has an identity of its own and a history that do not depend on the tool or on the model: they set it apart from any other, and it is the same tomorrow as today.
+> - There are three classes. A chatbot answers when it is asked. An agent also acts on its own initiative, remembers, and learns, and that lives in its tool and in its model: unattached, it is a tool. An **AI entity** — an **entia** — also has an identity of its own and a history that do not depend on the tool or on the model: they set it apart from any other, and it is the same tomorrow as today.
 > - An entia can be assigned a responsibility because it is known who it is, what it was entrusted with, and what it did, and because what it did has consequences for it. A tool cannot: whoever uses it answers for it.
 > - Answering does not require suffering. A company does not feel, and it answers. An entia answers with its history, its remit, its continuity, and its explanation, and with its assets and its insurance.
 > - A **rule of responsibility** is the regime in which everyone who acts, person or entia, has a name, a history, and something to answer with. For an entia it asks for a civil registry, assets, insurance, and a jurisdiction. Entias do not have it yet, and someone has to build it.
