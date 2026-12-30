@@ -269,7 +269,7 @@ Donde el humano tiene un **Space** —corporeidad heredada del escritorio físic
 
 ### El AgencyDomain como construcción formal
 
-La arquitectura se materializa en una construcción formal: el **AgencyDomain** — ámbito computacional donde habitan agentes autónomos. Define cómo deben construirse los entornos agentivos — capas, ciclos, primitivas, interfaces — sin prescribir una implementación específica; su paralelo histórico (JavaSpaces, la spec JSR-000148 de 1999) y la derivación completa de la premisa Space ≠ Domain viven en el Capítulo 5 §1.
+La arquitectura se materializa en una construcción formal: el **AgencyDomain** — ámbito computacional donde habitan entias y donde corren sus Botlets y Agentlets. Define cómo deben construirse los entornos agentivos — capas, ciclos, primitivas, interfaces — sin prescribir una implementación específica; su paralelo histórico (JavaSpaces, la spec JSR-000148 de 1999) y la derivación completa de la premisa Space ≠ Domain viven en el Capítulo 5 §1.
 
 La especificación formal de AgencyDomains vive en su documento dedicado, que es la primera sección del Capítulo 5. En este capítulo basta retener que la Arquitectura Agentiva, vista como construcción técnica concreta, se instancia en AgencyDomains. Cuando hablamos de "el sistema agentivo", nos referimos a una instancia de AgencyDomain que materializa las cuatro capas, ejerce Trust Infrastructure y respeta el principio Agent First.
 

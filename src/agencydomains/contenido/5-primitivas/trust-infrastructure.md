@@ -163,6 +163,6 @@ Tres áreas activas de evolución de Trust Infrastructure merecen mención al ci
 
 La **auditoría auditable** es la primera. Protocolos verificables criptográficamente que permitan a un auditor externo verificar el log sin acceso al sistema. Está en intersección con tecnologías de cómputo confidencial y zero-knowledge proofs. Cuando madure, permitirá auditoría externa sin exponer datos operativos al auditor.
 
-El **trust scoring de agentes** es la segunda. Métricas compuestas de confiabilidad que evolucionan con el comportamiento del agente, similar al puntaje de crédito. Daría a Recursos Cognitivos una medida comparable para la evidencia con que quien delega amplía o recorta atribuciones. No decide por nadie: la autonomía de una entia la fija quien le delegó.
+El **trust scoring de agentes** es la segunda. Métricas compuestas de confiabilidad que evolucionan con el comportamiento del agente, similar al puntaje de crédito. Daría a Recursos Cognitivos una medida comparable, que se suma a la evidencia con que se amplían o se recortan atribuciones. No decide por nadie: la autonomía de una entia la fija quien le delegó.
 
 La **federación de Trust Infrastructure** es la tercera. Cuando dos AgencyDomains colaboran (federación, ver sección 1 de este capítulo), cómo sus respectivas Trust Infrastructures se reconocen y se componen. ¿La política del AgencyDomain A se aplica también a las invocaciones del AgencyDomain B? ¿Cómo se reconcilian políticas contradictorias? Es problema sin solución general en esta versión de la spec.

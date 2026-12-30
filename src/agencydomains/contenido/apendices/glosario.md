@@ -840,7 +840,7 @@ Experto humano cuyo saber se transfiere al agente en el esquema de construcción
 
 ### Sombra
 
-La manera de delegar un trabajo que pasa entero de personas a entias. Las personas lo siguen haciendo como siempre; las entias lo hacen en paralelo y sin efecto. Recursos Cognitivos compara los dos resultados y presenta la evidencia; decide el traspaso quien tiene la autoridad que se delega, y ese día pasa entero. El término lo define *AURA* («La Montaña»).
+La manera de delegar un trabajo que pasa entero de personas a entias. Las personas lo siguen haciendo como siempre; las entias lo hacen en paralelo y sin efecto. Recursos Cognitivos compara los dos resultados y presenta la evidencia; decide el traspaso quien tiene la autoridad que se delega, y ese día pasa entero. Es la compuerta antes de retirar un trabajo humano o de reemplazar un sistema. El término lo define *AURA* («La Montaña»).
 
 *Ver: Capítulo 5 §8; entradas **Atribuciones**, **Dupla**, **Recursos Cognitivos**.*
 

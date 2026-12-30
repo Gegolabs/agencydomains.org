@@ -1180,7 +1180,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 - **Agentivo (Mundo Agentivo)** — agentes como interfaz única. Transformación fundamental.
 - **AgentNation** — AgencyDomain público con modelo de ciudadanía agentiva.
 - **Agent First** — principio rector: experiencia del agente prima sobre la del humano.
-- **Alero (o alera)** — la entia de una persona: trabaja con ella y ejecuta desde el primer día lo que ella decide, con permisos y atribuciones que nunca exceden los suyos. Rol, no modo ni primitiva; opera en los dos modos. No es el Botler ni el Asistente. EN *wingman*. Lo define *La Organización en Tiempo Real*.
+- **Alero (o alera)** — la entia de una persona: trabaja con ella y ejecuta desde el primer día lo que ella decide, con permisos y atribuciones que nunca exceden los suyos. Con ella forma la **dupla**. Rol, no modo ni primitiva; opera en los dos modos. No es el Botler ni el Asistente. EN *wingman*. Lo define *La Organización en Tiempo Real*.
 - **Append-only log** — registro inmutable, encadenado criptográficamente.
 - **Aprobación humana** — autorización antes de ejecutar operación crítica; el aprobador lo fijan las atribuciones.
 - **Arquetipo estratégico** — patrón de posicionamiento en el espacio cobertura × profundidad de la cadena de valor. Cuatro canónicos: Plataforma integral (cobertura amplia; Core en su eslabón nativo y Plataforma en los adyacentes) · Especialista vertical (cobertura focal, profundidad Core) · Infraestructura de dominio (cobertura zonal, Core en varios eslabones) · Proveedor de sustrato (cobertura mínima, profundidad Infraestructura).
@@ -1346,7 +1346,7 @@ AgencyDomain en régimen público que adopta el modelo de ciudadanía agentiva. 
 - **Sandbox** — aislamiento de ejecución de Botlets. Cuatro estrategias: procesos+seccomp, contenedores, WASM, MicroVMs.
 - **Señalética** — dashboards pasivos sin requerir interacción.
 - **SME — subject-matter expert** — experto humano cuyo saber se transfiere al agente en la construcción de Capabilities. Workshop inicial y validación ALFA del Wingtraining.
-- **Sombra** — la manera de delegar un trabajo que pasa entero de personas a entias: las personas lo siguen haciendo como siempre y las entias lo hacen en paralelo y sin efecto; Recursos Cognitivos compara y presenta la evidencia; decide el traspaso quien tiene la autoridad que se delega, y ese día pasa entero. La define *AURA*.
+- **Sombra** — la manera de delegar un trabajo que pasa entero de personas a entias: las personas lo siguen haciendo como siempre y las entias lo hacen en paralelo y sin efecto; Recursos Cognitivos compara y presenta la evidencia; decide el traspaso quien tiene la autoridad que se delega, y ese día pasa entero. Es la compuerta antes de retirar un trabajo humano o de reemplazar un sistema. La define *AURA*.
 - **Space / WorkSpace** — habitat humano. Reservado para humanos.
 
 ### T

@@ -163,6 +163,6 @@ Three active areas of evolution of Trust Infrastructure deserve mention at the c
 
 **Auditable audit** is the first. Cryptographically verifiable protocols that allow an external auditor to verify the log without access to the system. It sits at the intersection with confidential computing technologies and zero-knowledge proofs. When it matures, it will allow external audit without exposing operational data to the auditor.
 
-**Agent trust scoring** is the second. Composite reliability metrics that evolve with the agent's behavior, similar to a credit score. It would give Cognitive Resources a comparable measure for the evidence on which whoever delegates widens or narrows a remit. It decides for no one: the autonomy of an entia is set by whoever delegated to it.
+**Agent trust scoring** is the second. Composite reliability metrics that evolve with the agent's behavior, similar to a credit score. It would give Cognitive Resources a comparable measure, added to the evidence on which a remit is widened or narrowed. It decides for no one: the autonomy of an entia is set by whoever delegated to it.
 
 **Trust Infrastructure federation** is the third. When two AgencyDomains collaborate (federation, see section 1 of this chapter), how their respective Trust Infrastructures recognize and compose. Does AgencyDomain A's policy also apply to AgencyDomain B's invocations? How are contradictory policies reconciled? It is a problem without a general solution in this version of the spec.

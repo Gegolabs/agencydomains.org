@@ -24,11 +24,11 @@ Three possible regimes: **private**, **public**, **hybrid**.
 
 ### Agent
 
-What runs on an AI model and acts. The word covers three things, and the difference between them is a deep one: the entia, the Agentlet, and the loose agent. Where this book says "agent" and nothing more, and asks memory, a remit, or responsibility of it, it speaks of an entia.
+What runs on an AI model and acts. The word covers three things, and the difference between them is a deep one: the entia, the Agentlet, and the agent on its own. Where this book says "agent" and nothing more, and asks memory, a remit, or responsibility of it, it speaks of an entia.
 
 - **Entia** — the AI entity that inhabits the AgencyDomain, with an identity of its own, persistent state, and a history. It receives a remit and carries a responsibility. It operates in two modes: **Assistant**, reactive (Layer 2), and **Autonomous Agent**, proactive (Layer 3).
 - **Agentlet** — a catalog piece of bounded charter (Layer 3), not an inhabitant. It receives no remit: the entia that spawned or adopted it answers for it.
-- **Loose agent** — without identity or memory in the organization. It is a tool, and whoever uses it answers for it.
+- **Agent on its own** — with no identity or memory in the organization. It is a tool, and whoever uses it answers for it.
 
 *See: Chapter 5 §5 (the two modes), §7 (the Agentlet), and §8 (Remit); entry **Entia**.*
 
@@ -425,7 +425,7 @@ Distribution of Layer 3 (Autonomy) to devices near the physical process, to avoi
 
 ### Entia
 
-(plural *entias*) Short form of *AI entity*; a loan from Spanish, pronounced *EN-tee-uh* and written in lowercase. An AI agent with an identity of its own and a history: it has a name and a record of its life that can be verified, it remembers, it learns, and what it does has consequences for it: its remit is reduced, it is reassigned, or it is retired. That is why it can be assigned a responsibility. A loose agent, without identity or memory, is a tool: whoever uses it answers for it. The word does not claim that it thinks, feels, or is a person.
+(plural *entias*) Short form of *AI entity*; a loan from Spanish, pronounced *EN-tee-uh* and written in lowercase. An AI agent with an identity of its own and a history: it has a name and a record of its life that can be verified, it remembers, it learns, and what it does has consequences for it: its remit is reduced, it is reassigned, or it is retired. That is why it can be assigned a responsibility. An agent on its own, with no identity or memory, is a tool: whoever uses it answers for it. The word does not claim that it thinks, feels, or is a person.
 
 In this book it is the inhabitant agent of an AgencyDomain, with an identity of its own, persistent state, and a history, and the only one that receives a remit. A Botlet or an Agentlet is not one: the entia that spawned or adopted it answers for it. Nor is the Botler, which has no agency. The two kinds together are named "people and entias". *Entic* is the adjective of *entia* ("the human and the entic"). It is not a clipping of *agentic* nor a synonym of *agentive*. In Spanish, *entia* (adjective *éntico*; full form, *entidad de IA*). The term is defined by *The Real-Time Organization* (chapter 9).
 
@@ -840,7 +840,7 @@ The human expert whose knowledge is transferred to the agent in the Capability c
 
 ### Shadow
 
-The way of delegating work that passes whole from people to entias. People go on doing it as always; the entias do it in parallel and without effect. Cognitive Resources compares the two results and presents the evidence; whoever holds the authority being delegated decides the handover, and that day the work passes whole. In Spanish, *sombra*. The term is defined by *AURA* ("The Mountain").
+The way of delegating work that passes whole from people to entias. People go on doing it as always; the entias do it in parallel and without effect. Cognitive Resources compares the two results and presents the evidence; whoever holds the authority being delegated decides the handover, and that day the work passes whole. It is the gate before retiring human work or replacing a system. In Spanish, *sombra*. The term is defined by *AURA* ("The Mountain").
 
 *See: Chapter 5 §8; entries **Remit**, **Pair**, **Cognitive Resources**.*
 
