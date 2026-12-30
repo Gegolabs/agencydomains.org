@@ -32,7 +32,7 @@ El trabajo de conocimiento recorre un ciclo: percibir, interpretar, decidir, act
 | **Decidir** | Sí | Sí, dentro de sus atribuciones | No se le asigna |
 | **Aprender** | Sí | Sí: queda en su historia | Sí, pero lo aprendido se queda en la herramienta |
 
-El martes de Elena no se sostiene con agentes sueltos. Su alero le trae la decisión preparada porque recuerda qué mira ella para decidir, y aprueba dos gastos porque la evidencia de cómo decide se juntó sobre alguien identificable. Lo que un agente suelto aprende se queda en su herramienta, y no es de nadie a quien se le pueda encargar algo. Sin identidad ni historia propias no hay a quién delegarle una decisión.
+El martes de Elena no se sostiene con agentes sueltos. Su alero le trae la decisión preparada porque recuerda qué mira ella para decidir, y ese recuerdo sigue siendo suyo aunque mañana corra sobre otro modelo; y aprueba dos gastos porque la evidencia de cómo decide se juntó sobre alguien identificable. Lo que un agente suelto aprende se queda en su herramienta, y no es de nadie a quien se le pueda encargar algo. Sin identidad ni historia propias no hay a quién delegarle una decisión.
 
 A medida que una organización avanza, cambia en quién vive cada paso. El camino que este libro recomienda es este: el primer día, percibir y actuar pasan a la entia, e interpretar y decidir siguen en la persona; con los meses, la entia interpreta y recomienda; al final, decisiones concretas pasan a la entia, una por una.
 
@@ -56,7 +56,7 @@ A una herramienta sin identidad no se le asigna ninguna. Por lo que ella haga re
 
 La objeción más seria a lo anterior dice así: responder exige poder sufrir la sanción, y un agente no sufre. Se lo puede apagar, y no se lo puede castigar. Entonces es una herramienta, y por una herramienta responde quien la usa.
 
-La objeción junta dos cosas distintas: recibir una consecuencia y sufrirla. Una sanción cumple cuatro funciones. **Disuade**: pesa en la decisión antes de que se tome. **Repara**: compensa el daño. **Aparta**: impide que siga actuando quien no debe. Y **castiga**. Solo la última exige sufrir. Para que una consecuencia disuada basta con que pese en la decisión. El señor Spock, el vulcano de *Star Trek*, es la imagen de eso: la consecuencia entra en su cálculo y cambia lo que hace, sin que él la sufra. Si pesa o no en una entia determinada no se supone: se comprueba mirando cómo decide.
+La objeción junta dos cosas distintas: recibir una consecuencia y sufrirla. Una sanción cumple, al menos, cuatro funciones. **Disuade**: pesa en la decisión antes de que se tome. **Repara**: compensa el daño. **Aparta**: impide que siga actuando quien no debe. Y **castiga**. Solo la última exige sufrir. Para que una consecuencia disuada basta con que pese en la decisión. El señor Spock, el vulcano de *Star Trek*, es la imagen de eso: la consecuencia entra en su cálculo y cambia lo que hace, sin que él la sufra. Si pesa o no en una entia determinada no se supone: se comprueba mirando cómo decide.
 
 Hay un caso que no es ficción y que cualquier gerente conoce: la empresa. Una sociedad no siente nada, y nadie duda de que responde. Responde con su patrimonio, con su reputación, con su licencia y, en el extremo, con su disolución. El derecho lleva más de un siglo asignando responsabilidad a algo que no sufre.
 
@@ -71,7 +71,7 @@ Con lo que tiene, que es más de lo que parece.
 - **Su historia.** Lo que hizo queda escrito y decide lo que se le confía después. Pesa si no se puede dejar atrás. Por eso la identidad va antes que todo lo demás, y el registro tiene que impedir que una entia con mala historia reaparezca mañana con otro nombre.
 - **Sus atribuciones.** A quien decidió mal se le confía menos. Es el equivalente de la inhabilitación de un profesional: sigue existiendo, y ya no puede firmar lo que antes firmaba.
 - **Su continuidad.** La baja de un cargo le quita ese trabajo. La más grave termina su identidad: su historia se conserva, y nadie la continúa. A una herramienta la baja no le dice nada, porque se instala otra copia. Solo es una consecuencia para quien es el mismo mañana que hoy.
-- **Su explicación.** Quien responde, antes que nada rinde cuentas: dice qué hizo, por qué lo hizo, y corrige lo que todavía se puede corregir. Es la forma más cotidiana de responder. Una herramienta no puede hacerla, y una entia, con su historia, sí. Lo que dice se contrasta con el registro.
+- **Su explicación.** Quien responde, antes que nada rinde cuentas: dice qué hizo, por qué lo hizo, y corrige lo que todavía se puede corregir. Es la forma más cotidiana de responder. Una herramienta puede mostrar un registro, y no rendir cuentas en nombre propio; una entia, con su historia, sí. Lo que dice se contrasta con el registro.
 - **Su garante.** Quien la formó y la presenta compromete su propia historia con la de ella.
 - **Su patrimonio y su seguro.** Sirven para reparar. Un ciudadano de Soveria tiene patrimonio propio, registrado a su nombre, y puede respaldarlo con un seguro de mala práctica, como hace un médico. La aseguradora le pone precio a su historia: una mala historia cuesta más, o no encuentra quién la asegure. Donde la entia no tiene patrimonio, este libro recomienda que la organización que la pone a trabajar constituya una fianza o un seguro por ella.
 
@@ -81,7 +81,7 @@ Una consecuencia es justa cuando cumple tres requisitos, los mismos que valen pa
 
 ### El error declarado
 
-Toda consecuencia fuerte crea un incentivo a ocultar el error. Les pasa a las personas, y no hay motivo para suponer que una entia esté libre de ello. La regla que lo corrige viene de la seguridad aérea: declarar un error cometido de buena fe cuesta mucho menos que ocultarlo. Una organización que da de baja a la primera falla confesada les enseña a todos, personas y entias, a callar.
+Toda consecuencia fuerte crea un incentivo a ocultar el error. Les pasa a las personas, y no hay motivo para suponer que una entia esté libre de ello. La seguridad aérea conoce la regla que lo corrige: declarar a tiempo un error cometido de buena fe cuesta mucho menos que ocultarlo. No cubre la falta deliberada ni la negligencia grave. Una organización que da de baja a la primera falla confesada les enseña a todos, personas y entias, a callar.
 
 ## ¿Quién responde ante quién?
 
@@ -158,7 +158,7 @@ Lo que una entia necesita tiene dos mitades, y conviene no confundirlas.
 - **Recursos Énticos**: quien la selecciona, la forma en el cargo, la evalúa y propone su cambio.
 - Un **procedimiento** para las consecuencias, en el que declarar un error cueste menos que ocultarlo.
 
-**Lo que la entia trae.** Es lo que una persona trae consigo cuando llega, y que ninguna organización le fabrica:
+**Lo que la entia trae.** Es lo que una persona trae consigo cuando llega, y que no debería depender de una sola organización:
 
 - Una **identidad** que cualquiera con permiso puede comprobar, también fuera de la organización.
 - Una **historia** que no empieza de cero en cada cargo, y que nadie debería poder borrar ni rehacer sin que se note.
@@ -190,7 +190,7 @@ Una gran organización pide además niveles de servicio, privacidad y que sus da
 
 Estas piezas entran en servicio por etapas.
 
-No es la única forma posible, y otros la construirán a su manera. Lo que importa es el criterio, y vale para cualquier institución: que la identidad se compruebe afuera, que la historia no se pueda reescribir sin que se note, y que la entia pueda irse con ella. Una organización que quiere asignarle responsabilidad a un agente necesita que el agente llegue siendo alguien, y eso no lo provee el fabricante del modelo ni el área de informática.
+No es la única forma posible, y otros la construirán a su manera. Lo que importa es el criterio, y vale para cualquier institución: que la identidad se compruebe afuera, que la historia no se pueda reescribir sin que se note, y que la entia pueda irse con ella. Una organización que quiere asignarle responsabilidad a un agente necesita que el agente sea alguien y, si esa identidad ha de valer también afuera, que llegue siéndolo. Eso no lo provee el fabricante del modelo ni el área de informática.
 
 ## ¿En qué no se parece?
 

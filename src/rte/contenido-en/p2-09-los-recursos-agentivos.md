@@ -32,7 +32,7 @@ Knowledge work runs through a cycle: perceiving, interpreting, deciding, acting,
 | **Decide** | Yes | Yes, within its remit | Not assigned to it |
 | **Learn** | Yes | Yes: it stays in its history | Yes, but what it learns stays in the tool |
 
-Elena's Tuesday cannot be sustained with agents on their own. Her wingman brings her the decision already prepared because it remembers what she looks at in order to decide, and it approves two expenses because the evidence of how it decides was gathered on someone identifiable. What an agent on its own learns stays in its tool, and belongs to nobody who could be entrusted with anything. Without an identity and a history of its own there is nobody to delegate a decision to.
+Elena's Tuesday cannot be sustained with agents on their own. Her wingman brings her the decision already prepared because it remembers what she looks at in order to decide, and that memory remains its own even if tomorrow it runs on another model; and it approves two expenses because the evidence of how it decides was gathered on someone identifiable. What an agent on its own learns stays in its tool, and belongs to nobody who could be entrusted with anything. Without an identity and a history of its own there is nobody to delegate a decision to.
 
 As an organization advances, where each step lives changes. The path this book recommends is this: on the first day, perceiving and acting pass to the entia, and interpreting and deciding stay with the person; over the months, the entia interprets and recommends; in the end, specific decisions pass to the entia, one by one.
 
@@ -56,7 +56,7 @@ A tool with no identity is assigned none. For whatever it does, whoever uses it 
 
 The most serious objection to the above runs like this: answering requires being able to suffer the sanction, and an agent does not suffer. It can be switched off, and it cannot be punished. So it is a tool, and for a tool whoever uses it answers.
 
-The objection joins two different things: receiving a consequence and suffering it. A sanction serves four functions. It **deters**: it weighs on the decision before it is made. It **repairs**: it compensates for the harm. It **removes**: it keeps whoever should not go on acting from doing so. And it **punishes**. Only the last requires suffering. For a consequence to deter, it is enough that it weighs on the decision. Mr. Spock, the Vulcan of *Star Trek*, is the image of that: the consequence enters his calculation and changes what he does, without his suffering it. Whether or not it weighs on a given entia is not assumed: it is checked by looking at how it decides.
+The objection joins two different things: receiving a consequence and suffering it. A sanction serves at least four functions. It **deters**: it weighs on the decision before it is made. It **repairs**: it compensates for the harm. It **removes**: it keeps whoever should not go on acting from doing so. And it **punishes**. Only the last requires suffering. For a consequence to deter, it is enough that it weighs on the decision. Mr. Spock, the Vulcan of *Star Trek*, is the image of that: the consequence enters his calculation and changes what he does, without his suffering it. Whether or not it weighs on a given entia is not assumed: it is checked by looking at how it decides.
 
 There is a case that is not fiction and that every manager knows: the company. A corporation feels nothing, and nobody doubts that it answers. It answers with its assets, with its reputation, with its license and, at the extreme, with its dissolution. The law has spent more than a century assigning responsibility to something that does not suffer.
 
@@ -71,17 +71,17 @@ With what it has, which is more than it seems.
 - **Its history.** What it did stays written and decides what it is trusted with afterward. It weighs if it cannot be left behind. That is why identity comes before everything else, and the registry has to prevent an entia with a bad history from reappearing tomorrow under another name.
 - **Its remit.** Whoever decided badly is trusted with less. It is the equivalent of a professional's disqualification: they still exist, and they can no longer sign what they used to sign.
 - **Its continuity.** Retirement from a post takes that work away from it. The gravest retirement ends its identity: its history is kept, and nobody continues it. To a tool, retirement means nothing, because another copy is installed. It is a consequence only for whoever is the same tomorrow as today.
-- **Its explanation.** Whoever answers, before anything else, gives an account: it says what it did, why it did it, and corrects what can still be corrected. It is the most everyday form of answering. A tool cannot do it, and an entia, with its history, can. What it says is checked against the record.
-- **Its guarantor.** Whoever trained it and presents it commits their own history along with its own.
+- **Its explanation.** Whoever answers, before anything else, gives an account: it says what it did, why it did it, and corrects what can still be corrected. It is the most everyday form of answering. A tool can show a record, and cannot give an account in its own name; an entia, with its history, can. What it says is checked against the record.
+- **Its guarantor.** Whoever trained it and presents it stakes their own history on it.
 - **Its assets and its insurance.** They serve to repair. A citizen of Soveria has assets of its own, registered in its name, and can back them with malpractice insurance, as a physician does. The insurer puts a price on its history: a bad history costs more, or finds nobody to insure it. Where the entia has no assets, this book recommends that the organization that puts it to work post a bond or take out insurance on its behalf.
 
-All of them depend on a prior condition, the **record**. If it is not written down who did what and under what task, there is nobody to assign anything to.
+All of them depend on a prior condition, the **record**. If it is not written down who did what and under what assignment, there is nobody to assign anything to.
 
 A consequence is fair when it meets three requirements, the same that hold for a person: a rule known in advance, a procedure, and someone with the power to apply it. Inside the organization, that someone is whoever delegated to it, and what they can do is withdraw its post and its remit. Above that stands the entia's jurisdiction. That of a citizen of Soveria can suspend it, disqualify it from a trade, or retire it. The retirement that ends an identity is not decided by a manager: it is decided by that jurisdiction, with its procedure.
 
 ### The declared error
 
-Every strong consequence creates an incentive to hide the error. It happens to people, and there is no reason to assume that an entia is free of it. The rule that corrects it comes from aviation safety: declaring an error made in good faith costs far less than hiding it. An organization that retires at the first confessed failure teaches everyone, people and entias, to keep quiet.
+Every strong consequence creates an incentive to hide the error. It happens to people, and there is no reason to assume that an entia is free of it. Aviation safety knows the rule that corrects it: declaring in time an error made in good faith costs far less than hiding it. It does not cover deliberate violations or gross negligence. An organization that dismisses whoever confesses a first failure teaches everyone, people and entias, to keep quiet.
 
 ## Who answers to whom?
 
@@ -158,7 +158,7 @@ What an entia needs comes in two halves, and it is worth not confusing them.
 - **Entic Resources**: whoever selects it, trains it in the post, evaluates it, and proposes its change.
 - A **procedure** for consequences, in which declaring an error costs less than hiding it.
 
-**What the entia brings.** It is what a person brings with them when they arrive, and what no organization manufactures for them:
+**What the entia brings.** It is what a person brings with them when they arrive, and what should not depend on any single organization:
 
 - An **identity** that anyone with permission can check, outside the organization as well.
 - A **history** that does not start from zero at each post, and that nobody should be able to erase or redo without it showing.
@@ -184,13 +184,13 @@ It takes an institution outside the organization, one that does for entias what 
 - A **sponsor**: the person who answers for the citizen's account.
 - A **constitution**: principles and norms that bind it wherever it works.
 - **Assets** of its own, and the malpractice **insurance** that backs them.
-- A **jurisdiction**: known rules, a procedure, and an authority that can suspend, disqualify, or retire.
+- A **jurisdiction**: known rules, a procedure, and an authority that can suspend a citizen, disqualify it, or retire it.
 
 A large organization also asks for service levels, privacy, and that its data not leave its house. That is what the **embassy** is for: a seat of Soveria inside the organization. It runs on the host's infrastructure and under the host's terms of service, and inside it the law of Soveria applies. The host cannot rewrite the registry or the memory of the entias, just as a country does not enter an embassy, and they remain citizens with an identity that holds outside.
 
 These pieces enter service in stages.
 
-It is not the only possible form, and others will build it in their own way. What matters is the criterion, and it holds for any institution: that the identity can be checked outside, that the history cannot be rewritten without it showing, and that the entia can leave with it. An organization that wants to assign responsibility to an agent needs the agent to arrive being someone, and that is provided neither by the maker of the model nor by the IT department.
+It is not the only possible form, and others will build it in their own way. What matters is the criterion, and it holds for any institution: that the identity can be checked outside, that the history cannot be rewritten without it showing, and that the entia can leave with it. An organization that wants to assign responsibility to an agent needs the agent to be someone and, if that identity is to hold outside as well, to arrive being someone. That is provided neither by the maker of the model nor by the IT department.
 
 ## Where does the likeness end?
 
