@@ -62,7 +62,7 @@ Un gerente recibe una entia para su área. Mientras funciona, está contento. El
 
 Tiene que haber alguien que responda por las **capacidades cognitivas** de las entias, como Recursos Humanos responde por las de las personas. Esa función es **Recursos Énticos**. Las dos juntas forman un área, **Recursos Cognitivos**, que responde por las capacidades de todos los que trabajan en la organización, personas y entias: de dónde vive cada paso del ciclo, en cada trabajo, y de que quien lo recibe pueda ejercerlo.
 
-Lo que no cambia es de quién es el resultado. El gerente sigue respondiendo por su área, trabaje con personas o con entias, y nadie de afuera le dirige los procesos. Recursos Énticos responde por otra cosa: por que la entia que llega a un cargo tenga con qué ejercerlo, y por cambiarla cuando no lo tiene. Y cuando un trabajo del área va a pasar entero a entias, compara desde afuera lo que ellas preparan con lo que hace la gente: es la sombra, que se cuenta más abajo. Quien formó a la entia sigue respondiendo por su trabajo ante los terceros a quienes la presentó, mientras la patrocine.
+Lo que no cambia es de quién es el resultado. El gerente sigue respondiendo por su área, trabaje con personas o con entias, y nadie de afuera le dirige los procesos. Recursos Énticos responde por otra cosa: por que la entia que llega a un cargo tenga con qué ejercerlo, y por cambiarla cuando no lo tiene. Y cuando un trabajo del área va a pasar entero a entias, alguien de afuera compara lo que ellas preparan con lo que hace la gente: es la sombra, que se cuenta más abajo. Quien formó a la entia sigue respondiendo por su trabajo ante los terceros a quienes la presentó, mientras la patrocine.
 
 ### ¿Por qué no es informática?
 
@@ -91,7 +91,7 @@ La sombra no es ir de a poco. Ir de a poco falla porque la misma persona hace el
 
 ### ¿Dónde vive?
 
-Nace como Recursos Énticos, dentro del primer proyecto: dos o tres personas a tiempo parcial que responden por las entias de ese proyecto. Con el tiempo la organización descubre que el rol no termina cuando el proyecto termina, y lo vuelve permanente. Trabaja en paralelo con Recursos Humanos, que no cambia de nombre ni pierde nada de lo suyo. Cuando la organización lo decide, los dos se reúnen en Recursos Cognitivos. Lo que no conviene es dejar la función sin dueño ni entregársela a informática.
+Nace como Recursos Énticos, dentro del primer proyecto: dos o tres personas a tiempo parcial que responden por las entias de ese proyecto. Con el tiempo la organización descubre que el rol no termina cuando el proyecto termina, y lo vuelve permanente. Trabaja en paralelo con Recursos Humanos, que no cambia de nombre ni pierde nada de lo suyo. Cuando la organización lo decide, las dos funciones se reúnen en Recursos Cognitivos. Lo que no conviene es dejar la función sin dueño ni entregársela a informática.
 
 En el mapa de procesos de cualquier organización hay una caja para Recursos Humanos y otra para tecnología. Esta función tiene que aparecer en ese mapa: primero en una caja propia, al lado de la de Recursos Humanos, y después las dos dentro de la de Recursos Cognitivos.
 
@@ -113,4 +113,4 @@ Y su historia de trabajo se puede auditar, dentro del perímetro que fijó su pe
 > - A una entia se le puede asignar una responsabilidad porque se sabe quién es, qué se le encargó y qué hizo, y porque lo que hizo tiene consecuencia para ella. A una herramienta no: por ella responde quien la usa.
 > - Delegar no descarga a quien delega. Cada eslabón responde ante quien le asignó, y repartir el trabajo no reparte la responsabilidad.
 > - Ante la ley y ante terceros responde hoy la organización y, por ella, personas. Qué actos de una entia la obligan lo fija cada país.
-> - **Recursos Énticos** responde por las capacidades cognitivas de las entias, como Recursos Humanos responde por las de las personas; juntos forman **Recursos Cognitivos**. No es informática: informática asegura que la entia corra, y no dice si sirve para su cargo. El gerente sigue respondiendo por el resultado de su área. Recursos Énticos responde por la entia que le entrega, propone su cambio cuando no sirve, y junta la evidencia con que decide quien tiene la autoridad.
+> - **Recursos Énticos** responde por las capacidades cognitivas de las entias, como Recursos Humanos responde por las de las personas; las dos funciones forman **Recursos Cognitivos**. No es informática: informática asegura que la entia corra, y no dice si sirve para su cargo. El gerente sigue respondiendo por el resultado de su área. Recursos Énticos responde por la entia que le entrega, propone su cambio cuando no sirve, y junta la evidencia con que decide quien tiene la autoridad.

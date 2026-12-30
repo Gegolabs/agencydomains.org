@@ -14,7 +14,7 @@ That fraction is your prize size.
 
 The name of the face comes from military history — from the Prussian corps of officers that, after the catastrophe of 1806, processed the dispatches from the field, kept the maps current, and prepared the options *so that the commander could decide*. The full story of that invention — and of how it became the middle management you inhabit — is told in chapter 8. Here the functional definition suffices: the **General Staff** of this world is the agent performing, for each person and for the whole organization, the trade of processing, coordinating, remembering, and pursuing — leaving judgment and signature with the command, which is where they were.
 
-This trade cannot be handed off by one person alone, because it changes how everyone coordinates. It goes through the shadow: the entias coordinate in parallel, without commanding, until whoever gave the mandate decides the handover; chapter 9 tells how.
+The passing of this trade to entias cannot be done by one person alone, because it changes how everyone coordinates. It goes through the shadow: the entias coordinate in parallel, without commanding, until whoever gave the mandate decides the handover; chapter 9 tells how.
 
 Three mechanisms make up the General Staff.
 

@@ -2,7 +2,7 @@
 
 *In the film: 3:00 p.m. Andrés was at a substation with no signal, exactly where he was supposed to be, and his agent answered for him — with his conditions, and with a limit: "it's a commitment he made, and he wouldn't delegate his word." This chapter explains what maturity makes that scene possible, and who answers for it. It is the fourth face: the agent that stands watch — and speaks for you — so that you can be in just one place at a time.*
 
-## Two interfaces of the same agent
+## Two interfaces of the same entia
 
 The industry's conversation about the agent that represents a person usually imagines two systems: the personal assistant that serves you, and a double that represents you — the second as a future project, separate, to be built "when the technology matures." The thesis of this chapter is that this picture is wrong in its essentials: **they are the same actor with two interfaces**. This book calls it the person's **wingman**: the wing partner of aviation, who flies beside whoever leads the formation and covers what that pilot cannot see. It is not a proper name. It names a trade: working beside someone, taking on what that person delegates to it, and, in time, speaking for them.
 

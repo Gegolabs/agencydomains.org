@@ -27,7 +27,7 @@ PARTE 2 · EL COMENTARIO
   Cap 7 · La puerta           el modo agentivo (transversal)
   Cap 8 · La convergencia     la organización inteligente · la autoridad delegada
   Cap 9 · Recursos            la entia y su responsabilidad · la función
-          Cognitivos          que responde por las entias
+          Cognitivos          que responde por las entias: Recursos Énticos
   Conclusión                  el marco de cuatro caras + la agenda ejecutiva
 Glosario · Referencias
 ```

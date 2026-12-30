@@ -2,7 +2,7 @@
 
 *En la película: las 15:00. Andrés estaba en una subestación sin señal, exactamente donde debía estar, y su agente respondió por él — con sus condiciones, y con un límite: "es un compromiso que él hizo y no delegaría su palabra". Este capítulo explica qué madurez hace posible esa escena, y quién responde por ella. Es la cuarta cara: el agente que monta la guardia — y da la cara — para que tú puedas estar en un solo lugar.*
 
-## Dos interfaces de un mismo agente
+## Dos interfaces de una misma entia
 
 La conversación de la industria sobre el agente que representa a una persona imagina, por lo general, dos sistemas: el asistente personal que te sirve, y un doble que te representa — el segundo como un proyecto futuro, separado, a construir "cuando la tecnología madure". La tesis de este capítulo es que esa imagen está equivocada en lo esencial: **son el mismo actor con dos interfaces**. Este libro lo llama el **alero** de la persona — o la alera, según el agente —: el compañero de ala, el *wingman* de la aviación, que vuela junto a quien lidera la formación y cubre lo que ese piloto no alcanza a ver. No es un nombre propio. Nombra un oficio: el de trabajar al lado de alguien, recibir lo que esa persona le delega y, con el tiempo, dar la cara por ella.
 
