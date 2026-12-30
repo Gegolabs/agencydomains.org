@@ -12,7 +12,7 @@ Six properties.
 
 **Nothing is deleted; it is corrected.** Every correction is a new record that leaves the previous one in view. It is the oldest rule in accounting, the one that requires correcting an entry with another entry, and it is the first to be lost when a system is built quickly on a database that allows overwriting.
 
-**The origin is traceable.** Every record says who made it, when and with what evidence. If the one recording is an entia, it says which one it was and on whose behalf it acted.
+**The origin is traceable.** Every record says who made it, when and with what evidence. If the one recording is an agent, it says which one it was and on whose behalf it acted.
 
 **It is verifiable by a third party.** An auditor can take any figure back to its origin without asking permission or explanations from whoever recorded it.
 

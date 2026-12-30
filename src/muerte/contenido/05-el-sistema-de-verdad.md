@@ -12,7 +12,7 @@ Seis propiedades.
 
 **No se borra; se corrige.** Toda corrección es un registro nuevo que deja a la vista el anterior. Es la regla más antigua de la contabilidad, la que obliga a corregir un asiento con otro asiento, y es la primera que se pierde cuando un sistema se construye rápido sobre una base de datos que permite sobrescribir.
 
-**El origen es trazable.** Cada registro dice quién lo hizo, cuándo y con qué evidencia. Si quien registra es una entia, dice cuál fue y en nombre de quién actuaba.
+**El origen es trazable.** Cada registro dice quién lo hizo, cuándo y con qué evidencia. Si quien registra es un agente, dice cuál fue y en nombre de quién actuaba.
 
 **Es verificable por un tercero.** Un auditor puede llevar cualquier cifra hasta su origen sin pedirle permiso ni explicaciones a quien la registró.
 

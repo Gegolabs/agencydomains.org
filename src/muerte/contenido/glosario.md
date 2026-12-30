@@ -23,7 +23,7 @@ Los términos de este libro, en una línea cada uno. El desarrollo de cada térm
 
 **escalera de tres peldaños** — La forma de ordenar el trabajo del agente por lo que cuesta atenderlo: el Botlet (código, sin modelo), el Agentlet (un modelo dimensionado a la tarea, con presupuesto) y el razonamiento pleno (el modelo de frontera, reservado para lo nuevo). Ordena tres cosas: el costo, el tiempo de respuesta y la dependencia de proveedores ajenos. Dice dónde debería bajar el costo, no cuánto. *(Capítulo 3.)*
 
-**Wingworking** — La práctica de trabajo entre una persona y una entia con que se escribió este libro: la persona fija el problema, decide y juzga; la entia propone, redacta y verifica, como el alero, el *wingman* que vuela junto al líder. *AURA* la describe como el paso de usar la inteligencia artificial como asistente a delegarle trabajo. *(Prefacio y colofón.)*
+**Wingworking** — La práctica de trabajo entre una persona y una entia con que se escribió este libro: la persona fija el problema, decide y juzga; la entia propone, redacta y verifica, como el alero, el *wingman* que vuela junto al líder. *AURA* la describe como el paso de usar la inteligencia artificial como un chatbot a delegarle trabajo. *(Prefacio y colofón.)*
 
 **alero (o alera)** — La entia de una persona: trabaja con ella y recibe lo que ella le delega, con permisos y atribuciones que nunca exceden los suyos. Es el *wingman* de Wingworking. El término es de *La Organización en Tiempo Real*. *(Capítulo 6; prefacio.)*
 
@@ -53,15 +53,19 @@ Los términos de este libro, en una línea cada uno. El desarrollo de cada térm
 
 **la verdad (capa)** — La primera capa de control: el sistema de la verdad, con sus dos garantes, para los registros de los que la organización responde ante otros. Responde si los números y los registros son correctos. *(Capítulo 6.)*
 
-**la identidad y la autoridad (capa)** — La segunda capa de control: cada entia con identidad propia y una historia que la distinguen, permisos y atribuciones explícitos y alguien que le delegó, ante quien responde por lo que recibió; y hoy, ante terceros, cada acto con una persona que responde por él. *(Capítulo 6.)*
+**la identidad y la autoridad (capa)** — La segunda capa de control: pregunta quién recibió cada delegación. Una entia tiene identidad propia y una historia que la distinguen, permisos y atribuciones explícitos y alguien que le delegó, ante quien responde por lo que recibió; un agente suelto o una pieza, sin identidad propia, actúa con la de quien lo usa, que es quien responde. Hoy, ante terceros, cada acto tiene una persona que responde por él. *(Capítulo 6.)*
 
 **el movimiento (capa)** — La tercera capa de control: los agentes y la plataforma en que corren. Pregunta qué hacen y hasta dónde deciden solos: atribuciones escritas, supervisión de quien las delegó y el techo que fija quien gobierna la organización. *(Capítulo 6.)*
 
 **atribuciones** — Lo que una entia puede decidir sola, hasta dónde y en qué casos debe elevar la decisión, fijado como las de un cargo. Con ellas quien gobierna la organización le pone techo a la autonomía de sus entias, y nadie delega más de lo que recibió. No son los permisos, que dicen qué puede tocar, ni las reglas del negocio, que hacen siempre lo mismo. El término es de *AgencyDomains*. *(Capítulo 6.)*
 
-**entia** (f.; pl. *entias*) — Forma breve de *entidad de IA*; se pronuncia EN-tia y se escribe en minúscula. Un agente de IA con identidad propia y con historia: tiene un nombre y un registro de su vida que se pueden comprobar, recuerda, aprende, y lo que hace tiene consecuencia para ella. Por eso se le puede asignar una responsabilidad. Un agente suelto, sin identidad ni memoria, es una herramienta: por él responde quien lo usa. Su adjetivo es *éntico*. La palabra no afirma que piense, sienta ni sea persona. El término es de *La Organización en Tiempo Real*, que lo desarrolla en su capítulo 9. *(Capítulo 6.)*
+**entia** (f.; pl. *entias*) — Forma breve de *entidad de IA*; se pronuncia EN-tia y se escribe en minúscula. Un agente de IA con identidad propia y con historia: tiene un nombre y un registro de su vida que se pueden comprobar, escritos fuera de cualquier herramienta y de cualquier modelo. Por eso sigue siendo la misma si cambian, lo que hace se le puede atribuir y tiene consecuencia para ella, y se le puede asignar una responsabilidad. Puede además tener a su nombre un patrimonio, y un seguro que lo respalde, con que reparar los daños de aquello por lo que responde. Su adjetivo es *éntico*. La palabra no afirma que piense, sienta ni sea persona. El término es de *La Organización en Tiempo Real*, que lo desarrolla en su capítulo 9. *(Capítulos 3 y 6.)*
 
 **entidad de IA** — La forma completa de **entia**. *(Capítulo 6.)*
+
+**agente suelto** — Un agente sin identidad ni historia propias. Puede recordar y aprender, pero eso vive en su herramienta y en su modelo: si se cambian, es otro agente. Lo que hace no se le puede atribuir, y responde quien lo usa. *(Capítulo 6.)*
+
+**chatbot** — Un programa de IA que responde cuando le preguntan; si nadie le pregunta, no pasa nada. Un agente, además, actúa por su cuenta, recuerda y aprende. *(Entrada «Wingworking».)*
 
 **Recursos Cognitivos** — El área que *La Organización en Tiempo Real* propone para responder por las capacidades de todos los que trabajan en la organización, personas y entias. En esa propuesta tiene dos lados, Recursos Humanos y Recursos Énticos; junta y presenta la evidencia con que las decisiones pasan a una entia, y no decide lo que es de otro; mientras el área no existe, evalúa Recursos Énticos. El término es de ese libro, que lo desarrolla en su capítulo 9. *(Capítulo 6.)*
 
