@@ -25,7 +25,7 @@ The chapter goes through it from the bottom up: the figure, the five refuges and
 <!-- standalone -->
 ### The Mountain in AURA
 
-The Mountain is the sixth specification of **AURA** (Agentive Unified Reference Architecture), and the last of the path. The five before it answer three questions: **IRIS** and **MOTOR**, two maturity models, say where an organization stands on the KNOWING axis and on the DOING axis; **Data Canon** and **Wingmap** survey the terrain — governed data and real processes —; **Use Cases** chooses the first step. The Mountain answers the fourth: which way to climb. It can be read on its own, but it takes the names of those five pieces as known.
+The Mountain is the sixth specification of **AURA** (Agentive Unified Reference Architecture), and the last of the path. The five before it answer three questions: **IRIS** and **MOTOR**, two capability models, say where an organization stands on the KNOWING axis and on the DOING axis; **Data Canon** and **Wingmap** survey the terrain — governed data and real processes —; **Use Cases** chooses the first step. The Mountain answers the fourth: which way to climb. It can be read on its own, but it takes the names of those five pieces as known.
 <!-- /standalone -->
 
 ---
@@ -96,10 +96,10 @@ In this refuge the organization creates the capability with which it achieves th
 ### Knowledge · the Refuge of Data
 
 <!-- standalone -->
-In the Knowledge refuge, the organization asks and an agent answers, over data that is gathered, governed and in a single language. The name comes from the Value Pyramid with which AURA opens — data, information, knowledge, action —: the refuge is not considered raised when the data is in order, but when someone who leads can use it without intermediaries. The instrument with which it is built is **Data Canon**: a central canon with semantics adopted from the industry's standards, a quality policy the board answers for, and agents that operate it.
+In the Knowledge refuge, the organization asks and an agent answers, over data that is gathered, governed and in a single language. The name comes from the Value Pyramid with which AURA opens — data, information, knowledge, action —: the refuge is not considered raised when the data is in order, but when someone who leads can use it without intermediaries. The specification with which it is built is **Data Canon**: a central canon with semantics adopted from the industry's standards, a quality policy the board answers for, and agents that operate it.
 <!-- /standalone -->
 <!-- libro
-In the Knowledge refuge, the organization asks and an agent answers, over data that is gathered, governed and in a single language. The name comes from the Value Pyramid with which this book opens — data, information, knowledge, action —: the refuge is not considered raised when the data is in order, but when someone who leads can use it without intermediaries. The instrument with which it is built is **Data Canon**: a central canon with semantics adopted from the industry's standards, a quality policy the board answers for, and agents that operate it.
+In the Knowledge refuge, the organization asks and an agent answers, over data that is gathered, governed and in a single language. The name comes from the Value Pyramid with which this book opens — data, information, knowledge, action —: the refuge is not considered raised when the data is in order, but when someone who leads can use it without intermediaries. The specification with which it is built is **Data Canon**: a central canon with semantics adopted from the industry's standards, a quality policy the board answers for, and agents that operate it.
 /libro -->
 
 <!-- standalone -->
@@ -141,7 +141,7 @@ Lookout and Knowledge are neighboring refuges, and it is easy to confuse them. F
 
 The first: **in each refuge one stays as long as needed, and in the first, in depth.** The first refuge of each trail is the one that answers its pain; there one does not pass straight through. In the others one builds what the climb asks for, which may be little: whoever enters through Delegation needs from the Factory, at first, only the pieces its wingmen use.
 
-The second: **a refuge is not a maturity level.** IRIS and MOTOR measure the organization; the refuge is raised for the process being climbed, to the height the diagnosis allows that day, and it is visited again with the next process. The models say how far one can go today. The itinerary says in what order to go.
+The second: **a refuge is not a capability level.** IRIS and MOTOR measure the organization; the refuge is raised for the process being climbed, to the height the diagnosis allows that day, and it is visited again with the next process. The models say how far one can go today. The itinerary says in what order to go.
 
 ---
 
@@ -149,9 +149,9 @@ The second: **a refuge is not a maturity level.** IRIS and MOTOR measure the org
 
 IRIS and MOTOR say where the organization stands; Data Canon and Wingmap, on what ground it treads; the portfolio, which case to tackle first. The itinerary does not repeat that work.
 
-It puts it in order. The instruments of the terrain turn out to be the instruments of two of the refuges. The maturity models set how high each one can be raised today, and their rules still hold inside: in MOTOR no levels are skipped, and putting autonomous agents on top of an organization without the governance of the lower levels generates risk and not value. This itinerary reads that rule as follows: what MOTOR asks for is the governance of each level, not a season spent in it; that is why its method recommends delegating from the first day, with the workshop standing. The portfolio says which is the first slice. And the itinerary answers the question in the room: where one starts, and where one goes next.
+It puts it in order. The field specifications turn out to be the tools of two of the refuges. The capability models set how high each one can be raised today, and their rules still hold inside: in MOTOR each level includes the foundations of the previous ones, and putting autonomous agents on top of an organization without the governance of the lower levels generates risk and not value. This itinerary reads that rule as follows: what MOTOR asks for is the governance of each level, not a season spent in it; that is why its method recommends delegating from the first day, with the workshop standing. The portfolio says which is the first slice. And the itinerary answers the question in the room: where one starts, and where one goes next.
 
-The itinerary orders. It does not recommend products, investments or timelines: it says what consequences each order has. Choosing the trail is, like choosing the portfolio strategy, an explicit decision of whoever leads, and a revisable one. MOTOR leaves to consulting the order of what is implemented; the itinerary orders something else, the capabilities an organization needs to have standing, and leaves to consulting what is implemented in each.
+The itinerary orders, and recommends a method for climbing. It does not recommend products, investments or timelines: it says what consequences each order has. Choosing the trail is, like choosing the portfolio strategy, an explicit decision of whoever leads, and a revisable one. MOTOR leaves to consulting the order of what is implemented; the itinerary orders something else, the capabilities an organization needs to have standing, and leaves to consulting what is implemented in each.
 
 <!-- standalone -->
 AURA answers four questions: **Where am I?**, **On what ground?**, **What do I do first?** and **Which way do I climb?** The last is that of this specification.
@@ -168,9 +168,9 @@ No one climbs without gear, and the gear is the same on all five trails. It is c
 
 The workshop is a basic factory with the lights on. The agents already build what each refuge needs — the data loads, the pieces of a process, the first pieces of the catalog from which each wingman assembles its tools —, but there are people on the line: someone reviews what the agent did, someone integrates it with the rest, someone puts it into operation. That is usually enough to raise the first refuge of any trail, and the second as well.
 
-The workshop also brings, from the first day, the *Trust Infrastructure* that MOTOR asks for at its level 2 — protection of sensitive data and a trace of everything an agent does —, and with it what *The Death of Software as We Know It* demands of any agent that acts: its own identity, explicit permissions and someone who answers for each act. No trail sets out without it, because without it the first refuge is raised on sand. With an identity of its own the agent's history begins, and the two make it an **AI entity**, an **entia**: it remembers, it learns, and what it does has consequences for it. That is why it can be assigned a responsibility, and why the identity is demanded from the workshop on. From there also comes the second rule of the method: no one acts without being enabled. Before an entia does its work it is also given its own way in to each system that work uses.
+The workshop also brings, from the first day, the *Trust Infrastructure* that MOTOR asks for at its level 2 — protection of sensitive data and a trace of everything an agent does —, and with it what *The Death of Software as We Know It* demands of any agent that acts: its own identity, explicit permissions and someone who answers for each act. No trail sets out without it, because without it the first refuge is raised on sand. With an identity of its own the agent's history begins, and the two make it an **AI entity**, an **entia**: its identity and its history do not depend on the tool or on the model it runs on, and what it does can be attributed to it and has consequences for it. That is why it can be assigned a responsibility, and why the identity is demanded from the workshop on. From there also comes the second rule of the method: no one acts without being enabled. Before an entia does its work it is also given its own way in to each system that work uses.
 
-To that gear the organization adds, from the first project, a function it did not have before: **Entic Resources**. It answers for the capabilities of the organization's entias, as Human Resources answers for those of people: which entia goes to which post, how it is trained, how it is evaluated and when it is changed or retired. It is also the one that evaluates in the *shadow*, which the section on the method explains: it gathers the evidence and presents it to whoever decides. IT makes sure the entia runs, as the medical service makes sure a person is healthy; neither of the two says whether it knows how to do its work. The manager goes on answering for the result of their area.
+To that gear the organization adds, from the first project, a function it did not have before: **Entic Resources**. It answers for the capabilities of the organization's entias, as Human Resources answers for those of people: which entia goes to which post, whether it can exercise it, how it is evaluated and when it is changed or retired. It is also the one that evaluates in the *shadow*, which the section on the method explains: it gathers the evidence and presents it to whoever decides. IT makes sure the entia runs, as the medical service makes sure a person is healthy; neither of the two says whether it knows how to do its work. The manager goes on answering for the result of their area.
 
 Entic Resources is born as a role in the first project, of two or three people part-time, and in time it becomes permanent. It works in parallel with Human Resources, which does not change its name or lose anything of its own: pay, health, rest, labor law and life outside work belong only to people. When the organization decides, the two come together in **Cognitive Resources**, the area that answers for the capabilities of everyone who works in it, people and entias. Chapter 9 of *The Real-Time Organization* develops it. Sherpas can help set it up, and the function belongs to the organization.
 
@@ -315,11 +315,11 @@ Going little by little assumes that one trusts first and delegates afterward. In
 
 **One complete process at a time.** It is the climb in slices, carried down to the post: when what is delegated is the work of people, each post enters complete. If the entia lacks access to a single system, its person goes back to the screen for that, and ends up going back for everything.
 
-The three rest on one distinction: doing is not deciding. The work is delegated from the first day. The decisions that today belong to a post are delegated on the last stretch, one by one and with evidence. And what cannot be undone, such as moving money or closing a contract, is executed by the entia when the person authorizes it, as long as the organization has not delegated that decision too.
+The three rest on one distinction: doing is not deciding. The work is delegated from the first day. Decisions have another rule. Which ones a person hands to their own wingman is for that person to decide, except for what is non-delegable or non-transferable in the remit of their post. Those the organization delegates to entias pass on the last stretch, one by one and with evidence. And what cannot be undone, such as moving money or closing a contract, is executed by the entia when the person authorizes it, as long as that decision has not been delegated to it too.
 
 ### What About Work That Is Not One Person's?
 
-The first rule describes the **pair**: a person and their wingman. It serves for the work of one person. There is work that is not one person's: the coordination of an area, a decision that today belongs to a post, a system that replaces another. For that work, which passes whole from people to entias, the method has a second way of delegating, the **shadow**.
+The first rule describes the **pair**: a person and their wingman. It serves for the work of one person. There is work that is not one person's: the coordination of an area, a system that replaces another, a decision the organization delegates to an entia. For that work, which passes whole from people to entias, the method has a second way of delegating, the **shadow**.
 
 In the shadow, people go on doing the work as always. The entias do it in parallel and without effect: what they prepare is not used. A body other than those who do the work compares the two results, and with that evidence it is decided when execution passes to the entias.
 
@@ -331,7 +331,13 @@ In the shadow, people go on doing the work as always. The entias do it in parall
 
 The shadow is not going little by little either. Going little by little fails because the same person does the work, judges the agent and decides when to let go. In the shadow those three roles are separate. Whoever does the work has no entia in their charge, so they cannot abandon it. Whoever judges does not do the work. And the handover is not gradual: the day it is decided, the work passes whole.
 
-It is used in three places on the mountain. On the governance trail, before coordination passes to the entias. In the Factory, when the new runs alongside the system it is going to replace. And on the last stretch, by any trail, every time a decision passes from a post to an entia.
+Where each way is used is given by the trail chosen by whoever applies the method, and not by a general rule. Each trail uses both in its own order: whoever climbs by Delegation starts with the pair; whoever climbs by Coordination starts with the shadow, before coordination passes to the entias. In the Factory, the shadow is the new running alongside the system it is going to replace. And on the last stretch, by any trail, the decisions the organization delegates to entias go through it.
+
+The method sets only three things:
+
+- What a person hands to their own wingman is for that person to decide, except for what is non-delegable or non-transferable in the remit of their post. There is no shadow there. What is non-delegable is not handed over by the person: if the organization wants an entia to exercise it, it goes through the shadow and whoever gave the authority decides.
+- Where the shadow is used, someone other than whoever does the observed work evaluates, and whoever holds the authority decides.
+- If a job is born done by entias, there is no one to compare with: how it operates is measured directly, and there too one evaluates and another decides.
 
 ### Who Evaluates and Who Decides?
 
@@ -339,11 +345,15 @@ Whoever evaluates is not whoever decides.
 
 Cognitive Resources evaluates: it gathers the evidence and presents it. As long as that area does not exist, Entic Resources does it.
 
-Whoever holds the authority being delegated decides, because no one delegates what is not theirs. When that authority belongs to the same person who does the work, whoever gave it to them decides: the one being observed never decides.
+Whoever holds the authority being delegated decides, because no one delegates what is not theirs. When it is a non-delegable part of the remit of the same person who does the work, whoever gave it to them decides: in the shadow the one being observed never decides.
 
-The evidence is looked at in the digital twin of the operation, where there is one. The shadow gathers it, and the twin shows it.
+The evidence is looked at in the digital twin of the operation, where there is one. The shadow gathers it, and the twin shows it. While there is no digital twin, the evidence is looked at in the record the shadow itself keeps. That record is the beginning of the twin.
 
 The method does not set whether the people observed know that there is a shadow. Whoever applies it decides.
+
+### By What Yardstick Is It Compared?
+
+It depends on what is handed over. In a system that replaces another, such as the one that calculates the invoice, the result has to be the same, and every difference is explained: either it is an error of the new one or it was an error of the old one. In a job or a decision, the result is compared, not the path. In both cases the shadow shows the comparison, and how much is enough is decided by whoever holds the authority.
 
 ### How Does the Pair Work?
 
@@ -379,7 +389,7 @@ Over the months, who speaks first changes. The wingman has already seen how Elen
 
 At first the person instructs. Later they choose, or accept what is recommended to them. **In both stages the person decides and their wingman executes**, and that is why this is not going little by little: what grows is how much the wingman contributes to the decision, and not how much it does.
 
-That is also why the method asks for an entia and does not hold up with an agent on its own. The second stage exists because the wingman remembers how its person decides, and the shadow requires that the evidence accumulate on someone identifiable. An agent that starts from zero on every run does not reach the second stage, and there is no one to delegate a decision to.
+That is also why the method asks for an entia and does not hold up with an agent on its own. What the wingman lived through with its person has to remain its own even if tomorrow it runs on another model, and the evidence of the shadow has to stand in the name of someone identifiable. Both things call for a history that does not depend on the tool. What an agent on its own does cannot be attributed to it, and there is no one to delegate a decision to.
 
 ### The Five Steps
 
@@ -429,7 +439,7 @@ At the high camp everything is seen live, and that is where its place on the mou
 
 From there the summit looks close, and it is the stretch that takes the longest.
 
-The stretch that remains is that of **delegated authority**. Whoever comes from building expects the final stretch to be one of works, and it is one of delegation: the decisions that people used to take pass to entias, one at a time, by type. Each one goes through the shadow: the entia decides in parallel and without effect, Cognitive Resources gathers the evidence and presents it, and whoever holds the authority being delegated decides the handover. That is not accelerated with budget.
+The stretch that remains is that of **delegated authority**. Whoever comes from building expects the final stretch to be one of works, and it is one of delegation: the decisions that people used to take pass to entias, one at a time, by type. Which ones a person hands to their own wingman is for that person to decide. Those the organization delegates go through the shadow: the entia decides in parallel and without effect, Cognitive Resources gathers the evidence and presents it, and whoever holds the authority being delegated decides the handover. That is not accelerated with budget.
 
 ### The Rule and Its Two Corollaries
 
@@ -437,7 +447,7 @@ The whole stretch rests on one rule: **authority is delegated, not transferred**
 
 The first consequence: since authority is delegated, **all of it can be delegated**. Nothing in the nature of an entia places a ceiling on what it can decide or operate. Entias are going to take decisions and operate entire organizations, and an itinerary that stopped short of that would describe a path half-traveled.
 
-The second: since it is not transferred, **whoever delegated it decides how far**. The autonomy of entias has the ceiling set for it by those who govern the organization: its owners and, through them, its board. Beneath that ceiling is the dial, which is how much each entia decides today. The ceiling is set by decision, and it can be set high from the first day. The dial is opened with evidence, never above the ceiling, and it can be closed whenever one wishes. The method recommends opening it decision by decision, with the evidence of the shadow.
+The second: since it is not transferred, **whoever delegated it decides how far**. The autonomy of entias has the ceiling set for it by those who govern the organization: its owners and, through them, its board. Beneath that ceiling is the dial, which is how much each entia decides today. The ceiling is set by decision, and it can be set high from the first day. The dial never goes above the ceiling, and it can be closed whenever one wishes. This book recommends opening it with evidence: decision by decision, with what the shadow gathers.
 
 The tool with which that ceiling is set has a name that organizations already use with their people: **remit**. A post has a remit: what it may decide alone, up to what amount, in which cases it has to consult and whom. An entia's remit is set in the same way, and alongside it the organization's policies apply, just as they apply to anyone who works in it. A remit does not foresee every case. It gives the margin within which the judgment of whoever decides is trusted.
 
@@ -458,10 +468,10 @@ That is the highest ceiling, and not every organization will want to set it ther
 The dial opens decision by decision, and each decision passes whole the day its handover is decided. The stretch has three milestones.
 
 <!-- standalone -->
-The first is **approving only the exceptions**. At the high camp the agents already coordinate and propose, and a group of people approves each thing. With this milestone, the entias decide the routine of the operation within written rules, each type of decision after its shadow, and only what falls outside the expected reaches the people. With this milestone a process crosses into level 4 of MOTOR, the one MOTOR points to as the point of best balance between return, risk and investment.
+The first is **approving only the exceptions**. At the high camp the agents already coordinate and propose, and a group of people approves each thing. With this milestone, the entias decide the routine of the operation within written rules, each type of decision after its shadow, and only what falls outside the expected reaches the people. With this milestone a process crosses into level 4 of MOTOR, which in the author's judgment is the one with the best balance between return, risk and investment; MOTOR does not measure it.
 <!-- /standalone -->
 <!-- libro
-The first is **approving only the exceptions**. At the high camp the agents already coordinate and propose, and a group of people approves each thing. With this milestone, the entias decide the routine of the operation within written rules, each type of decision after its shadow, and only what falls outside the expected reaches the people. With this milestone a process crosses into level 4 of MOTOR, the one this book points to as the point of best balance between return, risk and investment.
+The first is **approving only the exceptions**. At the high camp the agents already coordinate and propose, and a group of people approves each thing. With this milestone, the entias decide the routine of the operation within written rules, each type of decision after its shadow, and only what falls outside the expected reaches the people. With this milestone a process crosses into level 4 of MOTOR, which in the author's judgment is the one with the best balance between return, risk and investment; MOTOR does not measure it.
 /libro -->
 
 The second is **reordering the posts**. The work that was transport ceases to exist, and each person who did it moves to the destination declared to them in advance. No work is withdrawn without having gone through the shadow. In the figure, this milestone lies on the descent from the ridge: the organization loses height before gaining it again. Whoever climbed by the governance trail arrives with this milestone already advanced, because they declared each manager's destination on the first day. Here what *The Real-Time Organization* calls the intelligent organization is reached, in its structure: authority in people, transport in agents, and people at the edge, where the action is.
@@ -480,7 +490,7 @@ MOTOR does not place a ceiling on this summit either. Its level 4 is the high ca
 
 ### What Is Known of This Stretch
 
-That everything can be delegated does not say at what pace it is wise to do so. The ceiling is set by whoever governs the organization and the pace is set by the evidence, and neither skips the other. An organization born today can give itself the highest ceiling from the first day. Reaching it takes as long as the evidence takes, and that is why it does not skip MOTOR's levels either: it goes through them as it opens the dial.
+That everything can be delegated does not say at what pace it is wise to do so. The ceiling is set by whoever governs the organization and the pace is set by the evidence, and neither skips the other. An organization born today can give itself the highest ceiling from the first day. Reaching it takes as long as the evidence takes: it reaches MOTOR's levels as it opens the dial.
 
 There is an early testimony about this stretch, and it comes from the same source that *The Real-Time Organization* cites as independent convergence. In *From Hierarchy to Intelligence*, Jack Dorsey and Roelof Botha write that Block is “*in the early stages*” of replacing what the hierarchy does, and that parts of that attempt “*will likely break before they work*”. Block had cut its workforce at a stroke a few weeks before that essay, and Dorsey later recounted that they had left a reserve of people in case they were wrong, and that they were: “*we built in some buffer in case we made mistakes — which we did*”.
 
@@ -519,7 +529,7 @@ That an entire organization can operate with agents, within the remit set by who
 7. **Delegate from the first day, not little by little.** The person decides and their wingman executes.
 8. **Look before delegating.** Whoever sets out delegating raises the Lookout before going up to the high camp.
 9. **At the high camp, change pace.** The last stretch advances with evidence, and not with budget.
-10. **Set the remit**, and open the dial decision by decision: each one goes through the shadow, is evaluated by Cognitive Resources and is decided by whoever holds the authority being delegated. How far autonomy reaches is decided by whoever governs the organization.
+10. **Set the remit**, and open the dial decision by decision: each decision the organization delegates goes through the shadow, is evaluated by Cognitive Resources and is decided by whoever holds the authority being delegated. How far autonomy reaches is decided by whoever governs the organization.
 
 ---
 
@@ -550,16 +560,17 @@ The summit is the same for all. The trail is each one's own.
 
 ## Chapter Glossary
 
+- **Agent on its own** — an agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is another agent. What it does cannot be attributed to it, and whoever uses it answers.
 - **AI entity** — the full form of *entia*.
 - **Base camp** — the starting point of a trail. It bears the name of a pain.
 - **Ceiling** — how far the autonomy of entias can reach in an organization. It is set by those who govern it, by decision.
 - **Cognitive Resources** — the area that answers for the capabilities of everyone who works in the organization, people and entias: for where each step of the cycle lives, in each job, and for whoever receives it being able to exercise it. It has two sides, Human Resources and Entic Resources, and it is the body that evaluates in the shadow; as long as the area does not exist, Entic Resources evaluates. “Resources” names the function, and not those it attends to. *The Real-Time Organization* defines it.
-- **Delegated authority** — the last stretch: decisions are delegated to entias, one at a time, each one after its shadow, and whoever delegates goes on answering for what they delegated. All of it can be delegated, and whoever delegated it can limit or withdraw it.
-- **Dial** — how much an entia decides today. It is opened with evidence, below the ceiling set by those who govern the organization, and it can be closed whenever one wishes. The method recommends opening it decision by decision, with the evidence of the shadow.
+- **Delegated authority** — the last stretch: decisions are delegated to entias, one at a time, and those the organization delegates, each one after its shadow; whoever delegates goes on answering for what they delegated. All of it can be delegated, and whoever delegated it can limit or withdraw it.
+- **Dial** — how much an entia decides today, below the ceiling set by those who govern the organization. It can be closed whenever one wishes. This book recommends opening it with evidence: decision by decision, with what the shadow gathers.
 - **Digital twin of the operation** — the model of the operation, synchronized in real time, that the agents consult as a source of truth. It is MOTOR's Descriptive Digital Twin; in this itinerary, the five refuges complete it and keep it alive. It names a model of the operation, never an agent.
 - **Enable** — to give an entia, in each system its work uses, its own way in, an identity with permissions that do not exceed those of its person and a record of what it does.
-- **Entia** (pl. *entias*) — short form of *AI entity*, a loan from Spanish (*entidad de IA*); it is pronounced EN-tee-uh and written in lowercase. An AI agent with an identity of its own and with a history: it has a name and a record of its life that can be checked, it remembers, it learns, and what it does has consequences for it. That is why it can be assigned a responsibility. An agent on its own, with no identity or memory, is a tool: whoever uses it answers for it. The word does not claim that it thinks, feels, or is a person. *Entic* is the adjective of *entia* (“the human and the entic”). It is not a clipping of *agentic* nor a synonym of *agentive*. *The Real-Time Organization* defines it.
-- **Entic Resources** — the side of Cognitive Resources that attends to the entias: selection, post, training, evaluation, change and retirement. It is born within the first project and works in parallel with Human Resources.
+- **Entia** (pl. *entias*) — short form of *AI entity*, a loan from Spanish (*entidad de IA*); it is pronounced EN-tee-uh and written in lowercase. An AI agent with an identity of its own and with a history: it has a name and a record of its life that can be checked, written outside any tool and any model. That is why it remains the same if they change, why what it does can be attributed to it and has consequences for it, and why it can be assigned a responsibility. It may also hold assets in its own name, and insurance backing them, with which to repair the harm done by what it answers for. The word does not claim that it thinks, feels, or is a person. *Entic* is the adjective of *entia* (“the human and the entic”). It is not a clipping of *agentic* nor a synonym of *agentive*. *The Real-Time Organization* defines it.
+- **Entic Resources** — the side of Cognitive Resources that attends to the entias: selection, post, evaluation, change and retirement. It does not teach them the trade: it answers for the entia that reaches a post being able to exercise it. It is born within the first project and works in parallel with Human Resources.
 - **Factory** — the organization's agents forging, with no people on the line, the pieces they work with. Seen from the organization, a software factory of its own.
 - **Firebreak** — the stretch from the Lookout to Delegation, shared by four trails: the step from looking at a process to delegating it.
 - **Hazard** — a difficult stretch proper to a trail: of entry, because of the pillar it begins with, or of order, because of the route it chose.

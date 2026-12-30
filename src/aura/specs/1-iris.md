@@ -1,4 +1,4 @@
-# IRIS — Modelo de Madurez de Inteligencia Organizacional
+# IRIS — Modelo de Capacidad de Inteligencia Organizacional
 
 *En la era de la IA agentiva*
 
@@ -79,29 +79,29 @@ La convergencia de los cuatro conceptos — inteligencia organizacional, automat
 
 ### IRIS y MOTOR: el par diagnóstico de AURA
 
-IRIS es uno de dos modelos complementarios dentro de **AURA**. Junto con **MOTOR** (Modelo de Madurez de Automatización Organizacional), conforman el diagnóstico completo de la transformación organizacional:
+IRIS es uno de dos modelos complementarios dentro de **AURA**. Junto con **MOTOR** (Modelo de Capacidad de Automatización Organizacional), conforman el diagnóstico completo de la transformación organizacional:
 
 ![El par diagnóstico de AURA — IRIS mide el SABER; MOTOR mide el HACER](figuras/a03-ejes-saber-hacer.png)
 
 **IRIS** mide qué tan bien fluye la información — desde datos fragmentados hasta un ecosistema de inteligencia auto-gestionado. **MOTOR** mide qué tan automatizados están los procesos — desde uso ad-hoc de IA hasta ejecución autónoma orquestada.
 
 <!-- standalone -->
-Son ortogonales: una organización puede estar alta en uno y baja en el otro. La madurez organizacional plena requiere avanzar en ambos ejes.
+Son ortogonales: una organización puede estar alta en uno y baja en el otro. La capacidad organizacional plena requiere avanzar en ambos ejes.
 <!-- /standalone -->
 <!-- libro
-La ortogonalidad del par quedó establecida en la Introducción: se puede saber mucho y hacer poco, y viceversa. Aquí basta recordar que la madurez plena exige avanzar en ambos ejes.
+La ortogonalidad del par quedó establecida en la Introducción: se puede saber mucho y hacer poco, y viceversa. Aquí basta recordar que la capacidad plena exige avanzar en ambos ejes.
 /libro -->
 
 ### Naturaleza diagnóstica
 
 IRIS es un modelo **diagnóstico**. Su propósito es evaluar en qué etapa se encuentra una organización y qué significa esa etapa. No recomienda productos, inversiones ni plazos: eso es terreno de la consultoría que se apoya en ese diagnóstico.
 
-Esta decisión de diseño es intencional: el estado del arte en IA evoluciona a velocidad sin precedente. Un modelo que prescriba tecnologías específicas queda obsoleto en meses. Un modelo que diagnostique estados de madurez permanece válido porque mide capacidades organizacionales, no herramientas.
+Esta decisión de diseño es intencional: el estado del arte en IA evoluciona a velocidad sin precedente. Un modelo que prescriba tecnologías específicas queda obsoleto en meses. Un modelo que diagnostique estados de capacidad permanece válido porque mide capacidades organizacionales, no herramientas.
 
 <!-- pagebreak -->
 ## Estructura del Modelo
 
-El modelo evalúa la madurez de inteligencia organizacional a través de **10 etapas** que representan estadios progresivos en la capacidad de la organización de transformar datos en acción.
+El modelo evalúa la inteligencia organizacional a través de **10 etapas** que representan estadios progresivos en la capacidad de la organización de transformar datos en acción.
 
 Las etapas 1–4 construyen los **fundamentos** (organización en línea); las etapas 5–10 construyen la **organización en tiempo real**. Las 10 etapas se agrupan en **5 niveles** que ofrecen una vista simplificada para comunicación ejecutiva.
 
@@ -294,7 +294,7 @@ El valor se concentra en la capa de **ACCIÓN** de la Pirámide del Valor — la
 
 **Flujo de información:** La información no solo llega a las personas — también fluye entre sistemas y desencadena acciones autónomas dentro de límites definidos.
 
-El flujo de información se vuelve bidireccional y operativo. Los agentes no solo alertan — ejecutan acciones predefinidas cuando las condiciones se cumplen. Un agente puede ajustar un parámetro operativo, reclasificar un caso, o disparar un proceso, todo dentro de reglas explícitamente gobernadas. El humano define los umbrales, las reglas y los protocolos de escalamiento; el agente opera dentro de esos límites.
+El flujo de información se vuelve bidireccional y operativo. Los agentes no solo alertan — ejecutan acciones predefinidas cuando las condiciones se cumplen. Un agente puede ajustar un parámetro operativo, reclasificar un caso, o disparar un proceso, todo dentro de reglas explícitamente gobernadas. El humano define los umbrales, las reglas y los protocolos de escalamiento; el agente opera dentro de esos límites. La autoridad con que actúa se la dio la organización. Lo que decide el alero de una persona porque ella se lo pasó no cuenta para esta etapa.
 
 La diferencia con la etapa anterior es que el ciclo Percibir→Interpretar→Decidir→Actuar→Aprender se completa sin intervención humana en los casos que caen dentro de los parámetros gobernados. El humano supervisa patrones, excepciones y resultados — no cada transacción.
 
@@ -400,7 +400,9 @@ Para comunicación ejecutiva y diagnóstico de alto nivel, las 10 etapas se agru
 
 **Para diagnóstico:** Identifica la etapa (1–10) que mejor describe el estado actual de la organización en cada dimensión. Una organización puede estar en etapas diferentes según la dimensión — por ejemplo, en Etapa 5 en Datos & Arquitectura pero en Etapa 2 en Gobernanza. La etapa general se determina por la dimensión más baja, ya que representa el cuello de botella real.
 
-**Para planificación:** El modelo permite trazar rutas de avance etapa por etapa. Las organizaciones deben resistir la tentación de saltar etapas — la coexistencia evolutiva significa que cada etapa construye sobre los cimientos de la anterior. Intentar llegar a la Etapa 7 sin haber resuelto la Etapa 4 (capa semántica) resultará en agentes que producen resultados poco confiables.
+**Para planificación:** El modelo permite trazar rutas de avance etapa por etapa. Cada etapa incluye los cimientos de las anteriores. La posición es la última etapa que se cumple sin huecos; las capacidades sueltas de más arriba se registran como exposición.
+
+**Recomendación de quien escribe, que no es parte de la escala:** no intentar una etapa sin los cimientos de las anteriores. Intentar llegar a la Etapa 7 sin haber resuelto la Etapa 4 (capa semántica) resultará en agentes que producen resultados poco confiables.
 
 **Para comunicación ejecutiva:** Usa los 5 niveles para conversaciones estratégicas ("estamos en nivel Estructurada, avanzando hacia Dinámica"). Usa las 10 etapas para diagnóstico táctico y seguimiento de progreso ("estamos en Etapa 4, el siguiente paso es democratizar el acceso").
 
@@ -425,7 +427,7 @@ Para comunicación ejecutiva y diagnóstico de alto nivel, las 10 etapas se agru
 
 ## Referencia Cruzada
 
-IRIS es el instrumento de medición del eje **SABER** — la inteligencia organizacional. Junto con **MOTOR** (Modelo de Madurez de Automatización Organizacional), conforma el par diagnóstico completo de la transformación organizacional en la era de la IA agentiva. IRIS mide cómo fluye la información; MOTOR mide quién ejecuta el trabajo.
+IRIS es el instrumento de medición del eje **SABER** — la inteligencia organizacional. Junto con **MOTOR** (Modelo de Capacidad de Automatización Organizacional), conforma el par diagnóstico completo de la transformación organizacional en la era de la IA agentiva. IRIS mide cómo fluye la información; MOTOR mide quién ejecuta el trabajo.
 
 <!-- standalone -->
 La transformación descrita en la *Visión de AURA — Arquitectura Unificada de Referencia Agentiva* (ultraBASE, Febrero 2026) provee el marco conceptual que ambos modelos operacionalizan.

@@ -25,7 +25,7 @@ El capítulo la recorre de abajo hacia arriba: la figura, los cinco refugios y e
 <!-- standalone -->
 ### La Montaña en AURA
 
-La Montaña es la sexta especificación de **AURA** (Arquitectura Unificada de Referencia Agentiva), y la última del camino. Las cinco anteriores responden tres preguntas: **IRIS** y **MOTOR**, dos modelos de madurez, dicen dónde está una organización en el eje del SABER y en el del HACER; **Data Canon** y **Wingmap** levantan el terreno — el dato gobernado y los procesos reales —; **Casos de Uso** elige el primer paso. La Montaña responde la cuarta: por dónde se sube. Se lee sola, pero da por conocidos los nombres de esas cinco piezas.
+La Montaña es la sexta especificación de **AURA** (Arquitectura Unificada de Referencia Agentiva), y la última del camino. Las cinco anteriores responden tres preguntas: **IRIS** y **MOTOR**, dos modelos de capacidad, dicen dónde está una organización en el eje del SABER y en el del HACER; **Data Canon** y **Wingmap** levantan el terreno — el dato gobernado y los procesos reales —; **Casos de Uso** elige el primer paso. La Montaña responde la cuarta: por dónde se sube. Se lee sola, pero da por conocidos los nombres de esas cinco piezas.
 <!-- /standalone -->
 
 ---
@@ -96,10 +96,10 @@ En este refugio la organización crea la capacidad con que logra el resto del ca
 ### Conocimiento · el refugio de los datos
 
 <!-- standalone -->
-En el refugio Conocimiento, la organización pregunta y un agente responde, sobre datos reunidos, gobernados y en un mismo idioma. El nombre viene de la Pirámide del Valor con que abre AURA — datos, información, conocimiento, acción —: el refugio no se da por levantado cuando los datos están ordenados, sino cuando alguien que dirige puede usarlos sin intermediarios. El instrumento con que se construye es **Data Canon**: un canon central con la semántica adoptada de los estándares del sector, una política de calidad de la que responde el directorio, y agentes que lo operan.
+En el refugio Conocimiento, la organización pregunta y un agente responde, sobre datos reunidos, gobernados y en un mismo idioma. El nombre viene de la Pirámide del Valor con que abre AURA — datos, información, conocimiento, acción —: el refugio no se da por levantado cuando los datos están ordenados, sino cuando alguien que dirige puede usarlos sin intermediarios. La especificación con que se construye es **Data Canon**: un canon central con la semántica adoptada de los estándares del sector, una política de calidad de la que responde el directorio, y agentes que lo operan.
 <!-- /standalone -->
 <!-- libro
-En el refugio Conocimiento, la organización pregunta y un agente responde, sobre datos reunidos, gobernados y en un mismo idioma. El nombre viene de la Pirámide del Valor con que abre este libro — datos, información, conocimiento, acción —: el refugio no se da por levantado cuando los datos están ordenados, sino cuando alguien que dirige puede usarlos sin intermediarios. El instrumento con que se construye es **Data Canon**: un canon central con la semántica adoptada de los estándares del sector, una política de calidad de la que responde el directorio, y agentes que lo operan.
+En el refugio Conocimiento, la organización pregunta y un agente responde, sobre datos reunidos, gobernados y en un mismo idioma. El nombre viene de la Pirámide del Valor con que abre este libro — datos, información, conocimiento, acción —: el refugio no se da por levantado cuando los datos están ordenados, sino cuando alguien que dirige puede usarlos sin intermediarios. La especificación con que se construye es **Data Canon**: un canon central con la semántica adoptada de los estándares del sector, una política de calidad de la que responde el directorio, y agentes que lo operan.
 /libro -->
 
 <!-- standalone -->
@@ -141,7 +141,7 @@ Mirador y Conocimiento son refugios vecinos, y es fácil confundirlos. Desde el 
 
 La primera: **en cada refugio se queda lo que se necesite, y en el primero, a fondo.** El primer refugio de cada sendero es el que responde a su dolor; ahí no se pasa de largo. En los demás se construye lo que la subida pide, que puede ser poco: quien entra por Delegación necesita de la Fábrica, al principio, apenas las piezas que usan sus aleros.
 
-La segunda: **un refugio no es un nivel de madurez.** IRIS y MOTOR miden a la organización; el refugio se levanta para el proceso que se está subiendo, a la altura que el diagnóstico permita ese día, y se vuelve a visitar con el proceso siguiente. Los modelos dicen hasta dónde se puede llegar hoy. El itinerario dice en qué orden ir.
+La segunda: **un refugio no es un nivel de capacidad.** IRIS y MOTOR miden a la organización; el refugio se levanta para el proceso que se está subiendo, a la altura que el diagnóstico permita ese día, y se vuelve a visitar con el proceso siguiente. Los modelos dicen hasta dónde se puede llegar hoy. El itinerario dice en qué orden ir.
 
 ---
 
@@ -149,9 +149,9 @@ La segunda: **un refugio no es un nivel de madurez.** IRIS y MOTOR miden a la or
 
 IRIS y MOTOR dicen dónde está la organización; Data Canon y Wingmap, sobre qué terreno pisa; el portafolio, qué caso atacar primero. El itinerario no repite ese trabajo.
 
-Los ordena. Los instrumentos del terreno resultan ser los instrumentos de dos de los refugios. Los modelos de madurez fijan hasta qué altura se puede levantar hoy cada uno, y sus reglas siguen valiendo adentro: en MOTOR no se saltan niveles, y poner agentes autónomos sobre una organización sin la gobernanza de los niveles bajos genera riesgo y no valor. Este itinerario lee esa regla así: lo que MOTOR pide es la gobernanza de cada nivel, no una temporada en él; por eso su método recomienda delegar desde el primer día, con el taller en pie. El portafolio dice cuál es la primera rebanada. Y el itinerario contesta la pregunta de la sala: por dónde se empieza, y por dónde se sigue.
+Los ordena. Las especificaciones del terreno resultan ser las herramientas de dos de los refugios. Los modelos de capacidad fijan hasta qué altura se puede levantar hoy cada uno, y sus reglas siguen valiendo adentro: en MOTOR cada nivel incluye los cimientos de los anteriores, y poner agentes autónomos sobre una organización sin la gobernanza de los niveles bajos genera riesgo y no valor. Este itinerario lee esa regla así: lo que MOTOR pide es la gobernanza de cada nivel, no una temporada en él; por eso su método recomienda delegar desde el primer día, con el taller en pie. El portafolio dice cuál es la primera rebanada. Y el itinerario contesta la pregunta de la sala: por dónde se empieza, y por dónde se sigue.
 
-El itinerario ordena. No recomienda productos, inversiones ni plazos: dice qué consecuencias tiene cada orden. Elegir el sendero es, como elegir la estrategia del portafolio, una decisión explícita de quien dirige, y revisable. MOTOR deja a la consultoría el orden de lo que se implementa; el itinerario ordena otra cosa, las capacidades que una organización necesita tener en pie, y deja a la consultoría qué se implementa en cada una.
+El itinerario ordena, y recomienda un método para subir. No recomienda productos, inversiones ni plazos: dice qué consecuencias tiene cada orden. Elegir el sendero es, como elegir la estrategia del portafolio, una decisión explícita de quien dirige, y revisable. MOTOR deja a la consultoría el orden de lo que se implementa; el itinerario ordena otra cosa, las capacidades que una organización necesita tener en pie, y deja a la consultoría qué se implementa en cada una.
 
 <!-- standalone -->
 AURA responde cuatro preguntas: **¿dónde estoy?**, **¿sobre qué terreno?**, **¿qué hago primero?** y **¿por dónde subo?** La última es la de este capítulo.
@@ -168,9 +168,9 @@ Nadie sube sin equipo, y el equipo es el mismo en los cinco senderos. Se llama *
 
 El taller es una fábrica básica con las luces encendidas. Los agentes ya construyen lo que cada refugio necesita — las cargas de datos, las piezas de un proceso, las primeras piezas del catálogo del que cada alero arma sus herramientas —, pero hay personas en la línea: alguien revisa lo que el agente hizo, alguien lo integra con lo demás, alguien lo pone en marcha. Con eso suele alcanzar para levantar el primer refugio de cualquier sendero, y también el segundo.
 
-El taller trae además, desde el primer día, la *Trust Infrastructure* que MOTOR pide en su nivel 2 — protección de los datos sensibles y rastro de todo lo que un agente hace —, y con ella lo que *La muerte del software como lo conocemos* exige de cualquier agente que actúa: identidad propia, permisos explícitos y alguien que responde por cada acto. Ningún sendero sale sin ella, porque sin ella el primer refugio se levanta sobre arena. Con la identidad propia empieza la historia del agente, y las dos hacen de él una **entidad de IA**, una **entia**: recuerda, aprende, y lo que hace tiene consecuencia para ella. Por eso se le puede asignar una responsabilidad, y por eso la identidad se exige desde el taller. De ahí sale también la segunda regla del método: nadie hace sin estar habilitado. Antes de que una entia haga su trabajo se le abre, además, una entrada propia a cada sistema que ese trabajo usa.
+El taller trae además, desde el primer día, la *Trust Infrastructure* que MOTOR pide en su nivel 2 — protección de los datos sensibles y rastro de todo lo que un agente hace —, y con ella lo que *La muerte del software como lo conocemos* exige de cualquier agente que actúa: identidad propia, permisos explícitos y alguien que responde por cada acto. Ningún sendero sale sin ella, porque sin ella el primer refugio se levanta sobre arena. Con la identidad propia empieza la historia del agente, y las dos hacen de él una **entidad de IA**, una **entia**: su identidad y su historia no dependen de la herramienta ni del modelo sobre los que corre, y lo que hace se le puede atribuir y tiene consecuencia para ella. Por eso se le puede asignar una responsabilidad, y por eso la identidad se exige desde el taller. De ahí sale también la segunda regla del método: nadie hace sin estar habilitado. Antes de que una entia haga su trabajo se le abre, además, una entrada propia a cada sistema que ese trabajo usa.
 
-A ese equipo la organización le suma, desde el primer proyecto, una función que antes no tenía: **Recursos Énticos**. Responde por las capacidades de las entias de la organización, como Recursos Humanos responde por las de las personas: qué entia va a qué cargo, cómo se forma, cómo se evalúa y cuándo se la cambia o se la da de baja. Es además quien evalúa en la *sombra*, que explica la sección del método: junta la evidencia y la presenta a quien decide. Informática asegura que la entia corra, como el servicio médico asegura que una persona esté sana; ninguno de los dos dice si sabe hacer su trabajo. El gerente sigue respondiendo por el resultado de su área.
+A ese equipo la organización le suma, desde el primer proyecto, una función que antes no tenía: **Recursos Énticos**. Responde por las capacidades de las entias de la organización, como Recursos Humanos responde por las de las personas: qué entia va a qué cargo, si puede ejercerlo, cómo se evalúa y cuándo se la cambia o se la da de baja. Es además quien evalúa en la *sombra*, que explica la sección del método: junta la evidencia y la presenta a quien decide. Informática asegura que la entia corra, como el servicio médico asegura que una persona esté sana; ninguno de los dos dice si sabe hacer su trabajo. El gerente sigue respondiendo por el resultado de su área.
 
 Recursos Énticos nace como un rol del primer proyecto, de dos o tres personas a tiempo parcial, y con el tiempo se vuelve permanente. Trabaja en paralelo con Recursos Humanos, que no cambia de nombre ni pierde nada de lo suyo: el sueldo, la salud, el descanso, la ley laboral y la vida fuera del trabajo son solo de las personas. Cuando la organización lo decide, los dos se reúnen en **Recursos Cognitivos**, el área que responde por las capacidades de todos los que trabajan en ella, personas y entias. La desarrolla el capítulo 9 de *La Organización en Tiempo Real*. Los sherpas pueden ayudar a armarla, y la función es de la organización.
 
@@ -315,11 +315,11 @@ Ir de a poco supone que primero se confía y después se delega. En esa experien
 
 **Un proceso completo a la vez.** Es la subida por rebanadas, llevada hasta el puesto de trabajo: cuando lo que se delega es el trabajo de personas, cada puesto entra completo. Si a la entia le falta la entrada a un solo sistema, su persona vuelve a la pantalla por eso, y termina volviendo por todo.
 
-Las tres descansan en una distinción: hacer no es decidir. El trabajo se delega desde el primer día. Las decisiones que hoy son de un cargo se delegan en el último tramo, una por una y con evidencia. Y lo que no se puede deshacer, como mover dinero o cerrar un contrato, lo ejecuta la entia cuando la persona lo autoriza, mientras la organización no haya delegado también esa decisión.
+Las tres descansan en una distinción: hacer no es decidir. El trabajo se delega desde el primer día. Las decisiones tienen otra regla. Cuáles le pasa una persona a su propio alero lo decide ella, salvo las atribuciones indelegables o intransferibles de su cargo. Las que la organización delega en entias pasan en el último tramo, una por una y con evidencia. Y lo que no se puede deshacer, como mover dinero o cerrar un contrato, lo ejecuta la entia cuando la persona lo autoriza, mientras no se le haya delegado también esa decisión.
 
 ### ¿Y el trabajo que no es de una sola persona?
 
-La primera regla describe la **dupla**: una persona y su alero. Sirve para el trabajo de una persona. Hay trabajo que no es de una sola: la coordinación de un área, una decisión que hoy es de un cargo, un sistema que reemplaza a otro. Para ese trabajo, que pasa entero de personas a entias, el método tiene una segunda manera de delegar, la **sombra**.
+La primera regla describe la **dupla**: una persona y su alero. Sirve para el trabajo de una persona. Hay trabajo que no es de una sola: la coordinación de un área, un sistema que reemplaza a otro, una decisión que la organización delega en una entia. Para ese trabajo, que pasa entero de personas a entias, el método tiene una segunda manera de delegar, la **sombra**.
 
 En la sombra las personas siguen haciendo el trabajo como siempre. Las entias lo hacen en paralelo y sin efecto: lo que preparan no se usa. Un órgano distinto de quienes hacen el trabajo compara los dos resultados, y con esa evidencia se decide cuándo la ejecución pasa a las entias.
 
@@ -331,7 +331,13 @@ En la sombra las personas siguen haciendo el trabajo como siempre. Las entias lo
 
 La sombra tampoco es ir de a poco. Ir de a poco falla porque la misma persona hace el trabajo, juzga al agente y decide cuándo soltarlo. En la sombra esos tres papeles están separados. Quien hace el trabajo no tiene una entia a su cargo, así que no puede abandonarla. Quien juzga no hace el trabajo. Y el traspaso no es gradual: el día que se decide, el trabajo pasa entero.
 
-Se usa en tres lugares de la montaña. En el sendero del gobierno, antes de que la coordinación pase a las entias. En la Fábrica, cuando lo nuevo corre junto al sistema que va a reemplazar. Y en el último tramo, por cualquier sendero, cada vez que una decisión pasa de un cargo a una entia.
+Dónde se usa cada manera lo da el sendero que elige quien aplica el método, y no una regla general. Cada sendero usa las dos en su orden: quien sube por la Delegación empieza por la dupla; quien sube por la Coordinación empieza por la sombra, antes de que la coordinación pase a las entias. En la Fábrica, la sombra es lo nuevo corriendo junto al sistema que va a reemplazar. Y en el último tramo, por cualquier sendero, pasan por ella las decisiones que la organización delega en entias.
+
+El método fija solo tres cosas:
+
+- Lo que una persona le pasa a su propio alero lo decide ella, salvo las atribuciones indelegables o intransferibles de su cargo. Ahí no hay sombra. Una atribución indelegable no la pasa la persona: si la organización quiere que la ejerza una entia, va por la sombra y decide quien dio la autoridad.
+- Donde se usa la sombra, evalúa alguien distinto de quien hace el trabajo observado, y decide quien tiene la autoridad.
+- Si un trabajo nace hecho por entias, no hay con quién comparar: se mide directamente cómo opera, y también ahí uno evalúa y otro decide.
 
 ### ¿Quién evalúa y quién decide?
 
@@ -339,11 +345,15 @@ Quien evalúa no es quien decide.
 
 Evalúa Recursos Cognitivos: junta la evidencia y la presenta. Mientras esa área no exista, lo hace Recursos Énticos.
 
-Decide quien tiene la autoridad que se delega, porque nadie delega lo que no es suyo. Cuando esa autoridad es de la misma persona que hace el trabajo, decide quien se la dio a ella: nunca decide quien está siendo observado.
+Decide quien tiene la autoridad que se delega, porque nadie delega lo que no es suyo. Cuando se trata de una atribución indelegable de la misma persona que hace el trabajo, decide quien se la dio a ella: en la sombra nunca decide quien está siendo observado.
 
-La evidencia se mira en el gemelo digital de la operación, donde lo hay. La sombra la reúne, y el gemelo la muestra.
+La evidencia se mira en el gemelo digital de la operación, donde lo hay. La sombra la reúne, y el gemelo la muestra. Mientras no hay gemelo digital, la evidencia se mira en el registro que la propia sombra va llevando. Ese registro es el comienzo del gemelo.
 
 El método no fija si las personas observadas saben que hay una sombra. Lo decide quien lo aplica.
+
+### ¿Con qué vara se compara?
+
+Depende de qué se traspasa. En un sistema que reemplaza a otro, como el que calcula la factura, el resultado tiene que ser el mismo, y toda diferencia se explica: o es un error del nuevo o lo era del viejo. En un trabajo o una decisión se compara el resultado, no el camino. En los dos casos la sombra muestra la comparación, y cuánto basta lo decide quien tiene la autoridad.
 
 ### ¿Cómo trabaja la dupla?
 
@@ -379,7 +389,7 @@ Con los meses cambia quién habla primero. El alero ya vio cómo decide Elena, y
 
 Al principio la persona instruye. Después elige, o acepta lo que le recomiendan. **En las dos etapas decide ella y ejecuta su alero**, y por eso esto no es ir de a poco: lo que crece es cuánto aporta el alero a la decisión, y no cuánto hace.
 
-Por eso también el método pide una entia y no se sostiene con un agente suelto. La segunda etapa existe porque el alero recuerda cómo decide su persona, y la sombra exige que la evidencia se acumule sobre alguien identificable. Un agente que empieza de cero en cada corrida no llega a la segunda etapa, y no hay a quién delegarle una decisión.
+Por eso también el método pide una entia y no se sostiene con un agente suelto. Lo que el alero vivió con su persona tiene que seguir siendo suyo aunque mañana corra sobre otro modelo, y la evidencia de la sombra tiene que quedar a nombre de alguien identificable. Las dos cosas piden una historia que no dependa de la herramienta. A un agente suelto no se le puede atribuir lo que hace, y no hay a quién delegarle una decisión.
 
 ### Los cinco pasos
 
@@ -429,7 +439,7 @@ En el campamento alto todo se ve en vivo, y de ahí viene su lugar en la montañ
 
 Desde ahí la cumbre parece cerca, y es el trecho que más tarda.
 
-El tramo que queda es el de la **autoridad delegada**. Quien viene de construir espera que el tramo final sea de obras, y es de delegación: las decisiones que tomaban personas pasan a entias, de a una, por tipo. Cada una pasa por la sombra: la entia decide en paralelo y sin efecto, Recursos Cognitivos junta la evidencia y la presenta, y quien tiene la autoridad que se delega decide el traspaso. Eso no se acelera con presupuesto.
+El tramo que queda es el de la **autoridad delegada**. Quien viene de construir espera que el tramo final sea de obras, y es de delegación: las decisiones que tomaban personas pasan a entias, de a una, por tipo. Cuáles le pasa una persona a su propio alero lo decide ella. Las que delega la organización pasan por la sombra: la entia decide en paralelo y sin efecto, Recursos Cognitivos junta la evidencia y la presenta, y quien tiene la autoridad que se delega decide el traspaso. Eso no se acelera con presupuesto.
 
 ### La regla y sus dos corolarios
 
@@ -437,7 +447,7 @@ Todo el tramo descansa en una regla: **la autoridad se delega, no se transfiere*
 
 La primera consecuencia: como la autoridad se delega, **se puede delegar toda**. Nada en la naturaleza de una entia le pone techo a lo que puede decidir u operar. Las entias van a tomar decisiones y a operar organizaciones enteras, y un itinerario que se detuviera antes describiría un camino a medias.
 
-La segunda: como no se transfiere, **quien la delegó decide hasta dónde**. La autonomía de las entias tiene el techo que le fijan quienes gobiernan la organización: sus dueños y, por ellos, su directorio. Debajo de ese techo está la perilla, que es cuánto decide hoy cada entia. El techo se fija por decisión, y puede fijarse alto desde el primer día. La perilla se abre con evidencia, nunca por encima del techo, y se puede cerrar cuando se quiera. El método recomienda abrirla decisión por decisión, con la evidencia de la sombra.
+La segunda: como no se transfiere, **quien la delegó decide hasta dónde**. La autonomía de las entias tiene el techo que le fijan quienes gobiernan la organización: sus dueños y, por ellos, su directorio. Debajo de ese techo está la perilla, que es cuánto decide hoy cada entia. El techo se fija por decisión, y puede fijarse alto desde el primer día. La perilla nunca pasa por encima del techo, y se puede cerrar cuando se quiera. Este libro recomienda abrirla con evidencia: decisión por decisión, con la que reúne la sombra.
 
 La herramienta con que se fija ese techo tiene un nombre que las organizaciones ya usan con su gente: **atribuciones**. Un cargo tiene atribuciones: qué puede decidir solo, hasta qué monto, en qué casos tiene que consultar y a quién. A una entia se le fijan de la misma manera, y junto con ellas rigen las políticas de la organización, igual que rigen para cualquiera que trabaja en ella. Las atribuciones no prevén cada caso. Dan el margen dentro del cual se confía en el juicio de quien decide.
 
@@ -458,10 +468,10 @@ Ese es el techo más alto, y no todas las organizaciones van a querer fijarlo ah
 La perilla se abre decisión por decisión, y cada decisión pasa entera el día que se decide su traspaso. El tramo tiene tres hitos.
 
 <!-- standalone -->
-El primero es **aprobar solo las excepciones**. En el campamento alto los agentes ya se coordinan y proponen, y un grupo de personas aprueba cada cosa. Con este hito, las entias deciden lo rutinario de la operación dentro de reglas escritas, cada tipo de decisión después de su sombra, y a las personas les llega solo lo que se sale de lo previsto. Con este hito un proceso cruza al nivel 4 de MOTOR, el que MOTOR señala como el punto de mejor balance entre retorno, riesgo e inversión.
+El primero es **aprobar solo las excepciones**. En el campamento alto los agentes ya se coordinan y proponen, y un grupo de personas aprueba cada cosa. Con este hito, las entias deciden lo rutinario de la operación dentro de reglas escritas, cada tipo de decisión después de su sombra, y a las personas les llega solo lo que se sale de lo previsto. Con este hito un proceso cruza al nivel 4 de MOTOR, que a juicio de quien escribe es el de mejor balance entre retorno, riesgo e inversión; MOTOR no lo mide.
 <!-- /standalone -->
 <!-- libro
-El primero es **aprobar solo las excepciones**. En el campamento alto los agentes ya se coordinan y proponen, y un grupo de personas aprueba cada cosa. Con este hito, las entias deciden lo rutinario de la operación dentro de reglas escritas, cada tipo de decisión después de su sombra, y a las personas les llega solo lo que se sale de lo previsto. Con este hito un proceso cruza al nivel 4 de MOTOR, el que este libro señala como el punto de mejor balance entre retorno, riesgo e inversión.
+El primero es **aprobar solo las excepciones**. En el campamento alto los agentes ya se coordinan y proponen, y un grupo de personas aprueba cada cosa. Con este hito, las entias deciden lo rutinario de la operación dentro de reglas escritas, cada tipo de decisión después de su sombra, y a las personas les llega solo lo que se sale de lo previsto. Con este hito un proceso cruza al nivel 4 de MOTOR, que a juicio de quien escribe es el de mejor balance entre retorno, riesgo e inversión; MOTOR no lo mide.
 /libro -->
 
 El segundo es **reordenar los cargos**. El trabajo que era transporte deja de existir, y cada persona que lo hacía pasa al destino que se le declaró de antemano. Ningún trabajo se retira sin haber pasado por la sombra. En la figura, este hito está en la bajada de la cresta: la organización pierde altura antes de volver a ganarla. Quien subió por el sendero del gobierno llega con este hito adelantado, porque declaró el destino de cada gerente el primer día. Aquí queda alcanzado, en su estructura, lo que *La Organización en Tiempo Real* llama la organización inteligente: la autoridad en las personas, el transporte en los agentes, y la gente en el borde, donde está la acción.
@@ -480,7 +490,7 @@ MOTOR tampoco le pone techo a esta cumbre. Su nivel 4 es el campamento alto vuel
 
 ### Lo que se sabe de este tramo
 
-Que se pueda delegar todo no dice a qué ritmo conviene. El techo lo fija quien gobierna la organización y el ritmo lo fija la evidencia, y ninguno se salta al otro. Una organización que nace hoy puede darse desde el primer día el techo más alto. Llegar a él le toma lo que la evidencia tarde, y por eso tampoco ella se salta los niveles de MOTOR: los recorre al abrir la perilla.
+Que se pueda delegar todo no dice a qué ritmo conviene. El techo lo fija quien gobierna la organización y el ritmo lo fija la evidencia, y ninguno se salta al otro. Una organización que nace hoy puede darse desde el primer día el techo más alto. Llegar a él le toma lo que la evidencia tarde: los niveles de MOTOR los va alcanzando al abrir la perilla.
 
 Sobre este tramo hay un testimonio temprano, y viene de la misma fuente que *La Organización en Tiempo Real* cita como convergencia independiente. En *From Hierarchy to Intelligence*, Jack Dorsey y Roelof Botha escriben que Block está «*in the early stages*» de reemplazar lo que hace la jerarquía, y que partes de ese intento «*will likely break before they work*». Block había reducido su plantilla de golpe pocas semanas antes de ese ensayo, y Dorsey contó después que habían dejado una reserva de gente por si se equivocaban, y que se equivocaron: «*we built in some buffer in case we made mistakes — which we did*».
 
@@ -519,7 +529,7 @@ Que una organización entera pueda operar con agentes, dentro de las atribucione
 7. **Delegar desde el primer día, no de a poco.** La persona decide y su alero ejecuta.
 8. **Mirar antes de delegar.** Quien sale delegando levanta el Mirador antes de subir al campamento alto.
 9. **En el campamento alto, cambiar de ritmo.** El último tramo avanza con evidencia, y no con presupuesto.
-10. **Fijar las atribuciones**, y abrir la perilla decisión por decisión: cada una pasa por la sombra, la evalúa Recursos Cognitivos y la decide quien tiene la autoridad que se delega. Hasta dónde llega la autonomía lo decide quien gobierna la organización.
+10. **Fijar las atribuciones**, y abrir la perilla decisión por decisión: cada decisión que delega la organización pasa por la sombra, la evalúa Recursos Cognitivos y la decide quien tiene la autoridad que se delega. Hasta dónde llega la autonomía lo decide quien gobierna la organización.
 
 ---
 
@@ -550,15 +560,16 @@ La cumbre es la misma para todas. El sendero es el de cada una.
 
 ## Glosario del capítulo
 
+- **Agente suelto** — un agente sin identidad ni historia propias. Puede recordar y aprender, pero eso vive en su herramienta y en su modelo: si se cambian, es otro agente. Lo que hace no se le puede atribuir, y responde quien lo usa.
 - **Alero** (o alera) — la entia de una persona: trabaja con ella y recibe las tareas que ella le delega, con permisos y atribuciones que nunca exceden los suyos. Es el *wingman* de Wingworking.
 - **Atribuciones** — lo que una entia puede decidir sola, hasta dónde y en qué casos debe elevar la decisión. Se fijan como las de un cargo, y con ellas quien gobierna la organización le pone techo a la autonomía.
-- **Autoridad delegada** — el último tramo: las decisiones se delegan en entias, de a una, cada una después de su sombra, y quien delega sigue respondiendo por lo que delegó. Se puede delegar toda, y quien la delegó puede limitarla o retirarla.
+- **Autoridad delegada** — el último tramo: las decisiones se delegan en entias, de a una, y las que delega la organización, cada una después de su sombra; quien delega sigue respondiendo por lo que delegó. Se puede delegar toda, y quien la delegó puede limitarla o retirarla.
 - **Campamento alto** — el punto donde se juntan los cinco senderos. Ahí los cinco refugios sostienen el gemelo digital de la operación: todo se ve en vivo. Para ese proceso, umbral del nivel 4 de MOTOR.
 - **Campamento base** — el punto de partida de un sendero. Lleva el nombre de un dolor.
 - **Cortafuegos** — el tramo del Mirador a Delegación, que comparten cuatro senderos: el paso de mirar un proceso a delegarlo.
 - **Cumbre** — la organización en tiempo real, plena. La inteligencia artificial decide y opera, hasta donde se lo fijan las personas que la gobiernan.
 - **Dupla** — una persona y su alero. Desde el primer día ella decide y él ejecuta; con los meses él trae la recomendación y ella elige. La juzga ella, porque trabaja con él.
-- **Entia** (f.; pl. *entias*) — forma breve de *entidad de IA*; se pronuncia EN-tia y se escribe en minúscula. Un agente de IA con identidad propia y con historia: tiene un nombre y un registro de su vida que se pueden comprobar, recuerda, aprende, y lo que hace tiene consecuencia para ella. Por eso se le puede asignar una responsabilidad. Un agente suelto, sin identidad ni memoria, es una herramienta: por él responde quien lo usa. La palabra no afirma que piense, sienta ni sea persona. *Éntico* es el adjetivo de *entia* («lo humano y lo éntico»). No viene de *agéntico* ni es sinónimo de *agentivo*. La define *La Organización en Tiempo Real*.
+- **Entia** (f.; pl. *entias*) — forma breve de *entidad de IA*; se pronuncia EN-tia y se escribe en minúscula. Un agente de IA con identidad propia y con historia: tiene un nombre y un registro de su vida que se pueden comprobar, escritos fuera de cualquier herramienta y de cualquier modelo. Por eso sigue siendo la misma si cambian, lo que hace se le puede atribuir y tiene consecuencia para ella, y se le puede asignar una responsabilidad. Puede además tener a su nombre un patrimonio, y un seguro que lo respalde, con que reparar los daños de aquello por lo que responde. La palabra no afirma que piense, sienta ni sea persona. *Éntico* es el adjetivo de *entia* («lo humano y lo éntico»). No viene de *agéntico* ni es sinónimo de *agentivo*. La define *La Organización en Tiempo Real*.
 - **Entidad de IA** — la forma completa de *entia*.
 - **Escollo** — un tramo difícil propio de un sendero: de entrada, por el pilar por el que empieza, o de orden, por el recorrido que eligió.
 - **Fábrica** — los agentes de la organización forjando, sin personas en la línea, las piezas con que trabajan. Vista desde la organización, una fábrica de software propia.
@@ -566,11 +577,11 @@ La cumbre es la misma para todas. El sendero es el de cada una.
 - **Habilitar** — darle a una entia, en cada sistema que su trabajo usa, una entrada propia, una identidad con permisos que no exceden los de su persona y registro de lo que hace.
 - **Hito** — cada una de las tres marcas del último tramo.
 - **Paso** — cada uno de los cinco del método: diagnosticar, formar, habilitar, operar y medir. Cada sendero los da en su orden; habilitar va siempre antes que operar, y se cierra midiendo.
-- **Perilla** — cuánto decide hoy una entia. Se abre con evidencia, por debajo del techo que fijan quienes gobiernan la organización, y se puede cerrar cuando se quiera. El método recomienda abrirla decisión por decisión, con la evidencia de la sombra.
+- **Perilla** — cuánto decide hoy una entia, por debajo del techo que fijan quienes gobiernan la organización. Se puede cerrar cuando se quiera. Este libro recomienda abrirla con evidencia: decisión por decisión, con la que reúne la sombra.
 - **Pilar** — una de las cinco cosas sobre las que se sostiene una organización: personas, sistemas, datos, gobierno y procesos. No son los cinco pilares de la *Trust Infrastructure* de *AgencyDomains*, que nombran lo que hace confiable a un agente.
 - **Rebanada** — un proceso llevado de punta a punta por el sendero completo.
 - **Recursos Cognitivos** — el área que responde por las capacidades de todos los que trabajan en la organización, personas y entias: de dónde vive cada paso del ciclo, en cada trabajo, y de que quien lo recibe pueda ejercerlo. Tiene dos lados, Recursos Humanos y Recursos Énticos, y es el órgano que evalúa en la sombra; mientras el área no existe, evalúa Recursos Énticos. «Recursos» nombra a la función, y no a quienes atiende. La define *La Organización en Tiempo Real*.
-- **Recursos Énticos** — el lado de Recursos Cognitivos que atiende a las entias: selección, cargo, formación, evaluación, cambio y baja. Nace dentro del primer proyecto y trabaja en paralelo con Recursos Humanos.
+- **Recursos Énticos** — el lado de Recursos Cognitivos que atiende a las entias: selección, cargo, evaluación, cambio y baja. No les enseña el oficio: responde de que la entia que llega a un cargo pueda ejercerlo. Nace dentro del primer proyecto y trabaja en paralelo con Recursos Humanos.
 - **Recursos Humanos** — el lado de las personas. Suyo, y solo suyo, es el sueldo, la salud, el descanso, la ley laboral y la vida fuera del trabajo.
 - **Refugio** — la capacidad que queda construida en un pilar: Delegación, Fábrica, Conocimiento, Coordinación, Mirador.
 - **Sendero** — el orden en que una organización recorre los refugios. Lo decide su dolor.

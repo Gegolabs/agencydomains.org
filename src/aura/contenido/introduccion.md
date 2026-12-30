@@ -19,13 +19,13 @@ Las voces más disruptivas de la industria apuestan por el mundo agentivo. Satya
 
 **El indicador de cruce: el porcentaje agentivo.** La Línea Nadella admite un indicador operativo, y conviene instalarlo desde ya porque convierte el paradigma en una medición que cualquier directorio entiende: *¿qué porcentaje de las veces que un empleado necesita hacer algo puede delegarlo por completo a un agente, sin abrir una aplicación?* Entre 0 y 20 por ciento, la organización vive en el mundo agéntico — los agentes son herramientas complementarias. Entre 20 y 50, se aproxima a la línea. Entre 50 y 80, la está cruzando. Sobre 80, habita el mundo agentivo. El indicador complementa a los dos modelos de este libro sin sustituirlos: IRIS y MOTOR miden las **capacidades** internas (saber y hacer); el porcentaje agentivo mide la **posición** de la organización respecto del tránsito. Y no se mueve parejo: las funciones de conocimiento estructurado — finanzas, operaciones, atención — lo suben rápido; las industrias reguladas — salud, banca, gobierno — lo suben lento, por mandato legal antes que por límite técnico. Medirlo por función, no como promedio único, es lo que lo vuelve accionable.
 
-**La transformación que este libro recorre se sitúa en el horizonte agentivo.** Para navegar esa transformación, ultraBASE ha desarrollado **AURA** — una arquitectura empresarial agentiva que organiza la transformación en dos ejes de madurez complementarios:
+**La transformación que este libro recorre se sitúa en el horizonte agentivo.** Para navegar esa transformación, ultraBASE ha desarrollado **AURA** — una arquitectura empresarial agentiva que organiza la transformación en dos ejes de capacidad complementarios:
 
-**IRIS** (Modelo de Madurez de Inteligencia Organizacional) mide el eje **SABER** — la trayectoria de una organización desde datos fragmentados hasta un ecosistema de inteligencia auto-gestionado. Desde la organización en línea — que accede a información actualizada pero depende de humanos para actuar — hasta la organización en tiempo real — donde sistemas inteligentes detectan, interpretan, deciden y actúan autónomamente.
+**IRIS** (Modelo de Capacidad de Inteligencia Organizacional) mide el eje **SABER** — la trayectoria de una organización desde datos fragmentados hasta un ecosistema de inteligencia auto-gestionado. Desde la organización en línea — que accede a información actualizada pero depende de humanos para actuar — hasta la organización en tiempo real — donde sistemas inteligentes detectan, interpretan, deciden y actúan autónomamente.
 
-**MOTOR** (Modelo de Madurez de Automatización Organizacional) mide el eje **HACER** — la trayectoria desde procesos ejecutados por humanos hasta ejecución autónoma orquestada mediante agentes de IA.
+**MOTOR** (Modelo de Capacidad de Automatización Organizacional) mide el eje **HACER** — la trayectoria desde procesos ejecutados por humanos hasta ejecución autónoma orquestada mediante agentes de IA.
 
-Ambos modelos son **diagnósticos**: evalúan en qué nivel se encuentra una organización y qué significa ese nivel. No recomiendan productos, inversiones ni plazos — eso corresponde a la consultoría especializada. Son ortogonales: una organización puede estar alta en uno y baja en el otro. La madurez organizacional plena requiere avanzar en ambos ejes. AURA integra ambos ejes en una arquitectura de referencia que permite diagnosticar el estado completo de la transformación, y la completa con un itinerario que la ordena.
+Ambos modelos son **diagnósticos**: evalúan en qué nivel se encuentra una organización y qué significa ese nivel. No recomiendan productos, inversiones ni plazos — eso corresponde a la consultoría especializada. Son ortogonales: una organización puede estar alta en uno y baja en el otro. La capacidad organizacional plena requiere avanzar en ambos ejes. AURA integra ambos ejes en una arquitectura de referencia que permite diagnosticar el estado completo de la transformación, y la completa con un itinerario que la ordena.
 
 > El mundo al otro lado de esta transición está retratado en *La Organización en Tiempo Real*, y su arquitectura formal especificada en *AgencyDomains* — los volúmenes II y IV de esta trilogía.
 
@@ -71,7 +71,7 @@ La IA agentiva invierte ese flujo: **"la inteligencia va hacia las personas — 
 
 [Tableau](https://www.tableau.com/agentic-analytics) lo articula como el paso de BI tradicional a "agentic analytics", donde la IA no solo visualiza datos sino que los activa. [Cube](https://cube.dev/blog/why-agentic-analytics-is-the-new-modern-analytics) lo declara abiertamente: *"The modern data stack is beginning to show its age."* [BCG](https://www.bcg.com/publications/2025/agentic-ai-industrial-goods-driving-change) lo lleva al plano operativo, describiendo cómo la IA agentiva orquesta acciones en toda la cadena de valor, "closing the loop between insight and execution."
 
-> La IA agentiva no es una mejora incremental al stack de analytics — es un cambio de modelo operativo. Medir madurez en este contexto requiere evaluar no solo la tecnología, sino la capacidad de la organización de operar en un paradigma fundamentalmente distinto.
+> La IA agentiva no es una mejora incremental al stack de analytics — es un cambio de modelo operativo. Medir el avance en este contexto requiere evaluar no solo la tecnología, sino la capacidad de la organización de operar en un paradigma fundamentalmente distinto.
 
 ### Cambios de paradigma
 | Antes | Después |
@@ -104,7 +104,7 @@ Percibir → Interpretar → Decidir → Actuar → Aprender ──┘
 
 **El cambio crítico:** el paso de "Prescriptive" a acción ya no es una recomendación que un humano evalúa. Es una decisión que un agente ejecuta, monitorea el resultado, y ajusta. La organización deja de "hacer analytics" para *ser* un sistema inteligente.
 
-El ciclo completo ocurre en dos lugares: en las personas y en las entidades de IA, las **entias**, que tienen identidad, memoria e historia. Un agente suelto percibe, interpreta y actúa en cada corrida; no se le asigna una decisión, y no aprende, porque cada corrida empieza de cero. A medida que la organización sube cambia en quién vive cada paso. En el método que propone *La Montaña*, el primer día percibir y actuar pasan a la entia, e interpretar y decidir siguen en la persona. Con los meses, la entia interpreta y recomienda. En el último tramo, decisiones concretas pasan a la entia, una por una.
+El ciclo completo ocurre en dos lugares: en las personas y en las entidades de IA, las **entias**, que tienen identidad propia y una historia que no dependen de la herramienta ni del modelo sobre los que corren. En este libro, el agente al que se le encarga algo es una entia. Un agente suelto también percibe, interpreta, actúa y aprende, pero lo que aprende se queda en su herramienta y en su modelo; lo que hace no se le puede atribuir, y por eso no se le asigna una decisión. A medida que la organización sube cambia en quién vive cada paso. En el método que propone *La Montaña*, el primer día percibir y actuar pasan a la entia, e interpretar y decidir siguen en la persona. Con los meses, la entia interpreta y recomienda. En el último tramo, decisiones concretas pasan a la entia, una por una.
 
 **Lo que dice la industria:**
 
@@ -237,10 +237,10 @@ Cuatro conceptos convergen en AURA:
 
 AURA es la arquitectura que unifica estos cuatro conceptos en un marco de referencia accionable.
 
-![AURA, el mapa del camino — dos ejes de madurez, dos instrumentos de terreno, un marco de decisión y un itinerario](figuras/a01-camino-aura.png)
+![AURA, el mapa del camino — dos ejes de capacidad, dos especificaciones de terreno, un marco de decisión y un itinerario](figuras/a01-camino-aura.png)
 
 ### Declaración de visión
-> **El tránsito va de la organización en línea — donde personas usan herramientas para acceder y entender datos — a la organización en tiempo real — donde personas diseñan y gobiernan sistemas inteligentes que autónomamente detectan, interpretan, deciden y actúan sobre la información del negocio. AURA diagnostica ese tránsito en dos ejes — IRIS mide la trayectoria del SABER (inteligencia organizacional); MOTOR, la del HACER (automatización organizacional) — y lo ordena en un itinerario, La Montaña, que lleva a la organización en tiempo real plena. AURA diagnostica y ordena; no recomienda productos, inversiones ni plazos.**
+> **El tránsito va de la organización en línea — donde personas usan herramientas para acceder y entender datos — a la organización en tiempo real — donde personas diseñan y gobiernan sistemas inteligentes que autónomamente detectan, interpretan, deciden y actúan sobre la información del negocio. AURA diagnostica ese tránsito en dos ejes — IRIS mide la trayectoria del SABER (inteligencia organizacional); MOTOR, la del HACER (automatización organizacional) — y lo ordena en un itinerario, La Montaña, que lleva a la organización en tiempo real plena. AURA diagnostica, ordena y recomienda un método; no recomienda productos, inversiones ni plazos.**
 
 AURA integra en una arquitectura unificada lo que múltiples actores de la industria están planteando por separado: Tableau y Cube en analytics agentivo, Salesforce y AtScale en arquitectura semántica para agentes, McKinsey y BCG en transformación de roles humanos, Gartner y WEF en gobernanza de autonomía, y Deloitte e Informatica en readiness de datos para agentes.
 

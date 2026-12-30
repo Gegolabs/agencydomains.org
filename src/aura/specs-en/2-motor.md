@@ -1,9 +1,9 @@
-# MOTOR — Organizational Automation Maturity Model
+# MOTOR — Organizational Automation Capability Model
 
 *In the era of agentive AI*
 
 <!-- standalone -->
-> **Version note.** v3 incorporates elements recovered from the historical AOMM lineage (*Autonomous Organization Maturity Model*, ultraBASE · December 2025) that had not migrated to MOTOR v2: the visual image of the maturity model (the "Structure of the Model" section, now redesigned with the MOTOR nomenclature) and two glossary terms (*Quick Win*, *Sweet Spot*). The body of the model and its diagnostic nature remain intact with respect to v2. AOMM v2 is preserved in the archive as a lineage reference.
+> **Version note.** v3 incorporates elements recovered from the historical AOMM lineage (*Autonomous Organization Maturity Model*, ultraBASE · December 2025) that had not migrated to MOTOR v2: the visual image of the model (the "Structure of the Model" section, now redesigned with the MOTOR nomenclature) and two glossary terms (*Quick Win*, *Sweet Spot*). The body of the model and its diagnostic nature remain intact with respect to v2. AOMM v2 is preserved in the archive as a lineage reference.
 <!-- /standalone -->
 <!-- libro
 With the KNOWING axis measured, the path calls for its symmetric counterpart: who executes the work? This chapter models that second trajectory — organizational automation — in seven levels.
@@ -17,21 +17,21 @@ Organizations are automating their processes through artificial intelligence at 
 
 MOTOR measures that trajectory. Its fundamental question is: **who executes the work in your organization — humans, assisted humans, or autonomous agents?**
 
-The model describes 7 maturity levels that range from unmanaged AI use (Shadow AI) to organizations where agents hold strategic and operational authority. The axis it measures is **DOING** — the degree of automation of organizational processes through AI.
+The model describes 7 capability levels that range from unmanaged AI use (Shadow AI) to organizations where agents hold strategic and operational authority. The axis it measures is **DOING** — the degree of automation of organizational processes through AI.
 
 ### MOTOR and IRIS: AURA's diagnostic pair
 
 <!-- standalone -->
-MOTOR is one of two complementary models within **AURA** (Agentive Unified Reference Architecture). Together with **IRIS** (Organizational Intelligence Maturity Model), they form the complete diagnosis of organizational transformation:
+MOTOR is one of two complementary models within **AURA** (Agentive Unified Reference Architecture). Together with **IRIS** (Organizational Intelligence Capability Model), they form the complete diagnosis of organizational transformation:
 
 ![AURA's diagnostic pair — IRIS measures KNOWING; MOTOR measures DOING](figuras/a03-ejes-saber-hacer.png)
 
 **IRIS** measures how well information flows — from fragmented data to a self-managed intelligence ecosystem. **MOTOR** measures how automated processes are — from ad-hoc AI use to orchestrated autonomous execution.
 
-They are orthogonal: an organization can be high on one and low on the other. Full organizational maturity requires advancing along both axes.
+They are orthogonal: an organization can be high on one and low on the other. Full organizational capability requires advancing along both axes.
 <!-- /standalone -->
 <!-- libro
-The diagnostic pair was presented at the opening of Part I: IRIS measures KNOWING, MOTOR measures DOING, they are orthogonal, and full maturity demands advancing along both. Here the second axis goes to work.
+The diagnostic pair was presented at the opening of Part I: IRIS measures KNOWING, MOTOR measures DOING, they are orthogonal, and full capability demands advancing along both. Here the second axis goes to work.
 /libro -->
 
 ### Diagnostic nature
@@ -39,7 +39,7 @@ The diagnostic pair was presented at the opening of Part I: IRIS measures KNOWIN
 MOTOR is a **diagnostic** model. Its purpose is to assess what level an organization is at and what that level means. It does not recommend products, investments, or timelines — that is no longer diagnosis: it is the consulting that draws on it.
 
 <!-- standalone -->
-This design decision is intentional: the state of the art in AI evolves at unprecedented speed. A model that prescribes specific technologies becomes obsolete in months. A model that diagnoses maturity states remains valid because it measures organizational capabilities, not tools.
+This design decision is intentional: the state of the art in AI evolves at unprecedented speed. A model that prescribes specific technologies becomes obsolete in months. A model that diagnoses capability states remains valid because it measures organizational capabilities, not tools.
 <!-- /standalone -->
 <!-- libro
 The design rationale is the same one that sustains IRIS: what gets diagnosed are organizational capabilities, not tools — which is why the model doesn't age with the state of the art.
@@ -54,7 +54,7 @@ The specific prescription — implementation enablers, investments, timelines, R
 <!-- pagebreak -->
 ## Structure of the Model
 
-The model assesses organizational automation maturity through **7 levels** that represent progressive stages in the degree of autonomy of processes.
+The model assesses organizational automation through **7 levels** that represent progressive stages in the degree of autonomy of processes.
 
 ![The MOTOR map — the 7 levels of the DOING axis, their transitions, and the evolution of Digital Twins](figuras/a05-motor-niveles.png)
 
@@ -62,7 +62,7 @@ The model assesses organizational automation maturity through **7 levels** that 
 
 **Focus on process automation, not technology adoption.** Each level is defined by who executes the work and with what degree of autonomy — not by which AI tools are used. Technology is the enabler, not the object of measurement.
 
-**Sequentiality.** Levels cannot be skipped. Each level builds on the foundations of the previous one. An organization that tries to operate at Level 4 without having resolved Level 2 governance will generate risk, not value. Sequentiality governs the route, not the ceiling: how far agents are allowed to go is set by the remit each receives from whoever governs the organization (see "Delegated Authority"), and no high ceiling exempts anyone from the foundations of the levels below it.
+**Accumulation.** Each level includes the foundations of the previous ones. The position is the last level that is met without gaps; loose capabilities from higher up are recorded as exposure. An organization that shows Level 4 capabilities without Level 2 governance is at Level 1. Accumulation says how the position is read, not what the ceiling is: how far agents are allowed to go is set by the remit each receives from whoever governs the organization (see "Delegated Authority"), and no high ceiling exempts anyone from the foundations of the levels below it.
 
 **Evolutionary coexistence.** Each level subsumes the previous one. An organization at Level 4 did not eliminate the human-AI collaboration of Level 3 — it integrated it into a broader system where agents operate autonomously in the processes they already mastered as collaborators.
 
@@ -163,7 +163,7 @@ Processes are still executed by humans, but now with governed assistance. AI ope
 ## Level 3 · Collaborator
 ### Humans delegate complete tasks to AI agents
 
-The qualitative leap: humans stop using AI as an assistant and begin delegating complete, end-to-end tasks to it. The pattern that defines this level is **Wingworking**.
+The qualitative leap: humans stop using AI as a chatbot and begin delegating complete, end-to-end tasks to an agent. The pattern that defines this level is **Wingworking**.
 
 ### Wingworking
 
@@ -183,7 +183,7 @@ Wingworking is the way of working of a person and their **wingman** — develope
 
 Wingworking marks the transition from "using AI" to "working with AI." The difference is fundamental: at Level 2, the human asks for targeted help ("summarize this email"); at Level 3, the person delegates the complete result ("generate the monthly sales report, analyze deviations vs forecast, and send it to the team").
 
-Agents are integrated with enterprise systems (ERP, CRM, databases) through standardized protocols. But they operate with pre-defined workflows: the process is deterministic and repeatable. The agent makes no autonomous decisions — it executes an approved plan.
+Agents are integrated with enterprise systems (ERP, CRM, databases) through standardized protocols. The level is recognized by who decides, and not by the shape of the flow: the agent executes complete tasks and a person decides, case by case or with a flow they set. It is also Level 3 if the person handed their own wingman some decision of theirs.
 
 **Observable characteristics:**
 
@@ -191,7 +191,7 @@ Agents are integrated with enterprise systems (ERP, CRM, databases) through stan
 - Agents integrated with enterprise systems
 - Structured collaborative flows: human defines → agent proposes → human approves → agent executes
 - The human validates results before final execution
-- The agent follows pre-defined workflows; it does not decide autonomously
+- A person decides, case by case or with a flow they set, or their own wingman in what they handed it
 - Significant time reduction in delegated tasks (from days to hours)
 - Delegation matrices: what may be delegated according to risk level
 
@@ -200,8 +200,8 @@ Agents are integrated with enterprise systems (ERP, CRM, databases) through stan
 - Level 3: AI executes *the complete task* — the human defines and validates, the AI produces the result end-to-end
 
 **Critical differentiator vs Level 4:**
-- Level 3: **Pre-defined** workflow, repeatable process, no digital model, human approves each plan
-- Level 4: **Agentive autonomy** with a Descriptive Digital Twin, dynamic decisions without human approval
+- Level 3: **a person decides**, case by case or with a flow they set, or their own wingman in what they handed it; no digital model
+- Level 4: **the agents decide**, with authority the organization gave them; they operate 24/7, coordinated and with a Descriptive Digital Twin
 
 **Typical examples:**
 
@@ -220,7 +220,7 @@ Agents are integrated with enterprise systems (ERP, CRM, databases) through stan
 
 Multiple self-coordinated agents operate continuously without human intervention. The human steps in only on exceptions — more than 95% of operational decisions are made by agents within defined rules. The organization has a **Descriptive Digital Twin**: a digital model synchronized in real time that agents consult as the source of truth.
 
-The difference from the previous level is fundamental: at Level 3, the human approves each plan; at Level 4, agents decide and execute autonomously based on intelligent rules and analysis of Digital Twin data. They do not predict or simulate — they react intelligently to the current state.
+The difference from the previous level is fundamental: at Level 3 a person decides, or their own wingman in what they handed it; at Level 4, agents decide the operation with authority the organization gave them, and execute autonomously based on intelligent rules and analysis of Digital Twin data. They do not predict or simulate — they react intelligently to the current state.
 
 **Observable characteristics:**
 
@@ -234,8 +234,8 @@ The difference from the previous level is fundamental: at Level 3, the human app
 - No predictive capability (that is Level 5)
 
 **Critical differentiator vs Level 3:**
-- Level 3: AI executes **tasks** with a fixed workflow, no digital model, human approves each plan
-- Level 4: AI makes autonomous **decisions** using a Descriptive DT as its foundation, operates 24/7
+- Level 3: AI executes **tasks** and a person decides, or their own wingman in what they handed it; no digital model
+- Level 4: AI makes **decisions** with authority the organization gave it, using a Descriptive DT as its foundation, operates 24/7
 
 **Critical differentiator vs Level 5:**
 - Level 4: Decisions based on rules + analysis of the current state, **without simulation**
@@ -487,7 +487,7 @@ The identity and the history of an entia can here also be verified from outside 
 
 ## Digital Twins as a Diagnostic Dimension
 
-Digital Twins emerge as a cross-cutting maturity indicator that evolves progressively. Their presence and sophistication are a powerful diagnostic signal of the level of automation.
+Digital Twins emerge as a cross-cutting capability indicator that evolves progressively. Their presence and sophistication are a powerful diagnostic signal of the level of automation.
 
 ```
   Level    Type of Digital Twin              Scope
@@ -549,7 +549,7 @@ The construction of Digital Twins varies radically depending on the maturity of 
 
 ## Delegated Authority
 
-From Level 4 on, MOTOR's entias decide, and at Levels 6 and 7 they assign work, manage budgets, and take part in strategy. The model describes those states as observable capabilities; this section says where the authority with which an entia decides comes from, because how each level is governed depends on it.
+From Level 4 on, MOTOR's agents decide, and at Levels 6 and 7 they assign work, manage budgets, and take part in strategy. The model describes those states as observable capabilities; this section says where the authority with which an entia decides comes from, because how each level is governed depends on it.
 
 ### The Rule
 
@@ -559,7 +559,7 @@ From Level 4 on, MOTOR's entias decide, and at Levels 6 and 7 they assign work, 
 
 **All the authority can be delegated.** Nothing in an entia's nature puts a ceiling on what it can decide or operate. Levels 6 and 7 are delegated authority, and an organization can carry delegation all the way to its complete management.
 
-**Whoever delegated it decides how far.** The ceiling on the entias' autonomy is set by those who govern the organization, by decision, and they can set it high from the first day. What opens on evidence is how much each entia decides today below that ceiling, and it can be closed at any time. How to gather that evidence is proposed by *The Mountain* (the shadow).
+**Whoever delegated it decides how far.** The ceiling on the entias' autonomy is set by those who govern the organization, by decision, and they can set it high from the first day. How much each entia decides today is always below that ceiling, and it can be closed at any time. *The Mountain* recommends opening it with evidence, and proposes how to gather it (the shadow).
 
 ### Remit
 
@@ -577,13 +577,13 @@ What was delegated can be withdrawn in whole or in part, and withdrawing it does
 
 **Delegating does not discharge whoever delegates**: they go on answering for what they delegated, to whoever delegated it to them. Whoever receives answers to whoever delegated to them for what they received, even if they divide the work among other entias or carry it out with tools. An entia that is assigned a budget at Level 6 answers for that budget to whoever assigned it, and whoever assigned it goes on answering for it.
 
-An agent can be assigned a responsibility when it is an **AI entity**, an **entia**: it has an identity of its own and a history — the record of what was entrusted to it and of what it did —, it remembers, and it learns. Of an entia it is known who it is, what was entrusted to it, and what it did, and what it did has consequences for it: its remit is reduced, it is reassigned, or it is retired, and that stays in its history. An agent on its own, with no identity or memory, is a tool: whoever uses it answers for it. That is why an identity of its own and a history are a condition from the moment a responsibility is assigned, at any level of this model. Level 7 adds that this identity can also be verified from outside the organization.
+An agent can be assigned a responsibility when it is an **AI entity**, an **entia**: it has an identity of its own and a history — the record of what was entrusted to it and of what it did —, written outside any tool and any model. Of an entia it is known who it is, what was entrusted to it, and what it did, and what it did has consequences for it: its remit is reduced, it is reassigned, or it is retired, and that stays in its history. An agent on its own has no identity or history of its own: it can remember and learn, but that lives in its tool and in its model, what it does cannot be attributed to it, and whoever uses it answers for it. That is why an identity of its own and a history are a condition from the moment a responsibility is assigned, at any level of this model. Level 7 adds that this identity can also be verified from outside the organization.
 
 Before the law, before customers, and before the regulator, the organization answers today and, through it, people: those who govern it or those they appoint. Which acts of an entia bind the organization before third parties is set by each country. That "today" describes the state of the law. The full development is in chapter 9 of *The Real-Time Organization*, "Cognitive Resources: the entia and its responsibility".
 
 ### The Ceiling and the Pace
 
-The ceiling is set by whoever governs the organization and the pace by evidence, and neither skips the other. An organization born today can give itself the highest ceiling from the first day; reaching it takes as long as the evidence takes. This model's sequentiality holds below any ceiling: an entia with a Level 6 remit over an organization without Level 2 governance still generates risk and not value, even if whoever governs it has allowed it to go that far. What the organization born today has in its favor is that it can lay those foundations from the start.
+The ceiling is set by whoever governs the organization and the pace by evidence, and neither skips the other. An organization born today can give itself the highest ceiling from the first day; reaching it takes as long as the evidence takes. This model's accumulation holds below any ceiling: an entia with a Level 6 remit over an organization without Level 2 governance still generates risk and not value, even if whoever governs it has allowed it to go that far. What the organization born today has in its favor is that it can lay those foundations from the start.
 
 *The Mountain* travels this authority as the last stretch of its itinerary, with the complete case of an organization operated by entias.
 
@@ -616,9 +616,9 @@ The ceiling is set by whoever governs the organization and the pace by evidence,
 - ~50% at Level 4 (Analyst) ← The new competitive standard
 - ~10% at Level 5+ (industry leaders; within this group, <0.1% at Level 7, experimental)
 
-Level 4 (Analyst) will be the market's new baseline by 2030 — the minimum required to compete. Speed of arrival determines competitive advantage. Level 5 (Specialist) will be the sustainable differentiator for those with proprietary data and the capacity to invest.
+In the author's judgment, Level 4 (Analyst) will be the market's new baseline by 2030 — the minimum required to compete —, and speed of arrival will determine competitive advantage; Level 5 (Specialist) will be the sustainable differentiator for those with proprietary data and the capacity to invest.
 
-These estimates are referential and based on observation of the market at the time of publication.
+These estimates are referential and based on observation of the market at the time of publication. They are the author's opinion: MOTOR does not measure them.
 
 ---
 
@@ -635,8 +635,8 @@ These estimates are referential and based on observation of the market at the ti
 3. **Is Trust Infrastructure in place (tokenization, audit trails)?**
    No → Level 1 · Yes → Level 2+
 
-4. **Do you delegate complete end-to-end tasks to agents?**
-   No → Level 2 · Yes, with a fixed workflow → Level 3 · Yes, with autonomy → Level 4+
+4. **Do you delegate complete end-to-end tasks to agents? If so, who decides?**
+   No delegation → Level 2 · A person decides, or their own wingman in what they handed it → Level 3 · The agents decide, with authority given by the organization → Level 4+
 
 5. **Do you have a Descriptive Digital Twin of infrastructure/operations?**
    No → Level 3 or below · Yes, complete and real-time → Level 4+
@@ -663,6 +663,8 @@ These estimates are referential and based on observation of the market at the ti
 **For planning:** The model makes it possible to identify gaps and prioritize. If the organization is at Level 3 in operations but at Level 1 in governance, governance is the bottleneck — no amount of automation matters if there is no governance to sustain it. The specific prescription of what to implement in each capability, and in what order it is implemented, is a task for the consulting engagement that starts from this diagnosis. The order in which an organization builds the capabilities themselves is another matter, and *The Mountain* proposes it, in Part IV.
 /libro -->
 
+**The author's recommendation, which is not part of the scale:** do not attempt a level without the foundations of the previous ones. An organization that tries to operate at Level 4 without having resolved Level 2 governance generates risk, not value.
+
 **For executive communication:** The 7 levels offer a shared vocabulary. "We are at Level 2, moving toward Level 3" is a sentence a board understands — one that enables strategic decisions on investment and priority.
 
 **Together with IRIS:** The complete diagnosis of organizational transformation requires both models. IRIS assesses the KNOWING axis (organizational intelligence). MOTOR assesses the DOING axis (process automation). An organization with high IRIS and low MOTOR knows everything but does little. One with high MOTOR and low IRIS automates blindly. The upper-right quadrant — high intelligence, high automation — is the destination.
@@ -673,29 +675,37 @@ These estimates are referential and based on observation of the market at the ti
 
 *Quick-lookup table; the detail of each level lives in its section.*
 
-| # | Name | In one sentence | Who executes | Next transition |
+| # | Name | In one sentence | Who executes? | Next transition |
 |---|---|---|---|---|
 | 1 | Invisible | AI without governance or visibility | Humans (AI is a hidden risk) | → Trust Infrastructure |
 | 2 | Trusted | Governed AI as copilot | Humans with controlled assistance | → Wingworking |
-| 3 | Collaborator | Delegation of complete tasks | Humans delegate, agents execute under approval | → Agentic Infra + Descriptive DT |
+| 3 | Collaborator | Delegation of complete tasks | Humans delegate and decide; agents execute | → Agentic Infra + Descriptive DT |
 | 4 | Analyst | Autonomous 24/7 operation with a Descriptive DT | Agents (human only on exceptions) | → Marketplace + Predictive DT |
 | 5 | Specialist | Proprietary predictive capabilities (moat) | Specialist agents with simulation | → Autonomous Org + Organizational DT |
-| 6 | Manager | Organizational authority with a complete DT | Entias, with delegated authority, manage humans and resources | → Social Agentic + Ecosystem DT |
-| 7 | Authority | Strategic partner with an ecosystem view | Entias, with delegated authority, in leadership and inter-org networks | — |
+| 6 | Manager | Organizational authority with a complete DT | Agents, with delegated authority, manage humans and resources | → Social Agentic + Ecosystem DT |
+| 7 | Authority | Strategic partner with an ecosystem view | Agents, with delegated authority, in leadership and inter-org networks | — |
 
 ---
 
 ## Glossary
 
+**Agent on its own.** An agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is another agent. What it does cannot be attributed to it, and whoever uses it answers.
+
 **Agentic Infrastructure.** The set of protocols and services that allow multiple AI agents to communicate, coordinate, and execute tasks autonomously. Diagnostic signal of the 3→4 transition.
 
 **AI entity.** The full form of *entia*.
+
+**Assistant.** A role: that of the agent that helps a person or a team with what they ask of it, without speaking for them before others. It says nothing about how much autonomy it has.
 
 **Autopilot.** An operating mode in which agents execute tasks autonomously 24/7 without real-time human supervision, with intervention only on exceptions. Defining characteristic of Level 4.
 
 **BYOA (Bring Your Own Agent).** Observable pattern of Level 1 in which each employee chooses and uses their own AI tool without organizational coordination.
 
+**Chatbot.** An AI program that answers when it is asked; if nobody asks, nothing happens. An agent also acts on its own, remembers, and learns.
+
 **Cognitive Resources.** The area that answers for the capabilities of everyone who works in the organization, people and entias, and the body that evaluates in the shadow. It has two sides, Human Resources and Entic Resources; as long as the area does not exist, Entic Resources evaluates. *The Real-Time Organization* defines the term.
+
+**Copilot.** The agent that assists the manipulation a person performs in an application.
 
 **Delegated authority.** The authority with which an entia decides: it is delegated, not transferred. Whoever delegates it can review and withdraw it, and goes on answering for what they delegated. Whoever receives it answers to whoever delegated it. Before the law and before third parties the organization answers today and, through it, people. It is the authority of Levels 6 and 7.
 
@@ -709,7 +719,7 @@ These estimates are referential and based on observation of the market at the ti
 
 **Ecosystem DT.** A Digital Twin that models the complete ecosystem (competition, regulators, market, external forces). Diagnostic signal of Level 7.
 
-**Entia** (pl. *entias*). Short form of *AI entity*, a loan from Spanish (*entidad de IA*); it is pronounced EN-tee-uh and written in lowercase. An AI agent with an identity of its own and with a history: it has a name and a record of its life that can be checked, it remembers, it learns, and what it does has consequences for it. That is why it can be assigned a responsibility. An agent on its own, with no identity or memory, is a tool: whoever uses it answers for it. Its adjective is *entic*. The word does not claim that it thinks, feels, or is a person. *The Real-Time Organization* defines the term.
+**Entia** (pl. *entias*). Short form of *AI entity*, a loan from Spanish (*entidad de IA*); it is pronounced EN-tee-uh and written in lowercase. An AI agent with an identity of its own and with a history: it has a name and a record of its life that can be checked, written outside any tool and any model. That is why it remains the same if they change, why what it does can be attributed to it and has consequences for it, and why it can be assigned a responsibility. It may also hold assets in its own name, and insurance backing them, with which to repair the harm done by what it answers for. Its adjective is *entic*. The word does not claim that it thinks, feels, or is a person. *The Real-Time Organization* defines the term.
 
 **Moat (Sustainable Competitive Advantage).** A proprietary capability that is hard to replicate. In MOTOR, it emerges at Level 5 when proprietary data (5-10 years) feeds specialist agents with predictive capability.
 
@@ -727,11 +737,11 @@ These estimates are referential and based on observation of the market at the ti
 
 **Agent Marketplace.** An ecosystem in which agent capabilities are acquired, shared, or traded between organizations. Diagnostic signal of the 4→5 transition: the organization stops building every capability internally and starts composing with specialized capabilities from the market.
 
-**Sweet Spot.** The maturity level that maximizes the balance among return, risk, and investment. In MOTOR, the Sweet Spot is at Level 4 (Analyst): it is the point where the organization captures most of the economic value of operational autonomy without taking on the cost and complexity of Levels 5-7. By 2030, Level 4 will be the market's new competitive baseline.
+**Sweet Spot.** The capability level that maximizes the balance among return, risk, and investment. In the author's judgment, Level 4 (Analyst) is the one with the best balance; MOTOR does not measure it. It is, in that opinion, the point where the organization captures most of the economic value of operational autonomy without taking on the cost and complexity of Levels 5-7, and the one that by 2030 will be the market's new competitive baseline.
 
-**Trust Infrastructure.** The set of technologies (tokenization, anti-prompt injection, audit trails, automated compliance) that make it possible to use AI in a governed, auditable way. Diagnostic signal of the 1→2 transition. It is the same primitive that *AgencyDomains* specifies formally in its canon; here it is used as a maturity threshold, not as a spec.
+**Trust Infrastructure.** The set of technologies (tokenization, anti-prompt injection, audit trails, automated compliance) that make it possible to use AI in a governed, auditable way. Diagnostic signal of the 1→2 transition. It is the same primitive that *AgencyDomains* specifies formally in its canon; here it is used as a capability threshold, not as a spec.
 
-**Wingman.** A person's entia: it works with them and receives the complete tasks they delegate to it, with permissions and a remit that never exceed theirs. It is the companion of Wingworking. *The Real-Time Organization* defines the term. It is not equated with the Botler, which is a runtime, nor with the Assistant, which is a mode: both are *AgencyDomains* terms.
+**Wingman.** A person's entia: it works with them and receives the complete tasks they delegate to it, with permissions and a remit that never exceed theirs. It is the companion of Wingworking. *The Real-Time Organization* defines the term. It is not equated with the Botler, which is an *AgencyDomains* runtime, nor with assistant, which is a role.
 
 **Wingworking.** The way of working of a person and their **wingman**: the person holds the strategic decisions and the validation, and the wingman, the delegated tactical execution. An original ultraBASE practice. Diagnostic signal of the 2→3 transition and defining characteristic of Level 3.
 
@@ -739,7 +749,7 @@ These estimates are referential and based on observation of the market at the ti
 
 ## Cross-Reference
 
-MOTOR is the measurement instrument of the DOING axis — organizational automation through AI. Together with **IRIS** (Organizational Intelligence Maturity Model), it forms the diagnostic pair of **AURA** — ultraBASE's agentive enterprise architecture.
+MOTOR is the measurement instrument of the DOING axis — organizational automation through AI. Together with **IRIS** (Organizational Intelligence Capability Model), it forms the diagnostic pair of **AURA** — ultraBASE's agentive enterprise architecture.
 
 <!-- standalone -->
 The specific prescription of enablers, investments, timelines, ROI, and roadmaps is developed in the companion document: *MOTOR in Practice — Implementation Guide* (ultraBASE, February 2026).

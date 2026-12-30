@@ -7,7 +7,7 @@
 
 ### Diecisiete preguntas para situar a una organización en los dos ejes
 
-Este libro diagnostica y ordena, y no recomienda productos, inversiones ni plazos: dice dónde está una organización, qué significa estar ahí y en qué orden le conviene recorrer lo que le falta, y deja la prescripción al trabajo de consultoría que se apoya en ese diagnóstico. Este anexo es la consecuencia práctica de la primera mitad de esa decisión — **el instrumento con que el diagnóstico se toma**.
+Este libro diagnostica, ordena y recomienda un método, y no recomienda productos, inversiones ni plazos: dice dónde está una organización, qué significa estar ahí, en qué orden le conviene recorrer lo que le falta y con qué método subir, y deja qué comprar, qué proyecto ejecutar y con quién al trabajo de consultoría que se apoya en ese diagnóstico. Este anexo es la consecuencia práctica de la primera parte de esa decisión — **el instrumento con que el diagnóstico se toma**.
 
 Condensa en forma aplicable lo que los capítulos *IRIS* y *MOTOR* desarrollan con su fundamento: las preguntas diagnósticas de cada etapa y cada nivel, la regla para situarse, y la lectura del par. No sustituye a esos capítulos —el porqué de cada etapa vive allá— pero permite usarlos sin haberlos leído enteros.
 
@@ -19,11 +19,11 @@ Condensa en forma aplicable lo que los capítulos *IRIS* y *MOTOR* desarrollan c
 
 **Los dos ejes se responden por separado.** Son ortogonales: una organización puede saber mucho y hacer poco, o al revés. Medirlos juntos, o promediarlos, borra exactamente el hallazgo que el par existe para producir.
 
-**Cada eje se recorre en orden, desde su primera pregunta.** Los niveles no se saltan: cada uno se apoya en los cimientos del anterior. Una organización que opera en un nivel sin haber resuelto los anteriores no está adelantada — está expuesta. Y cuando las respuestas difieran según el área —o según la dimensión que se mire: arquitectura, gobernanza, cultura—, **manda la más baja**: los capítulos lo desarrollan, y la razón es que la dimensión rezagada es el cuello de botella real.
+**Cada eje se recorre en orden, desde su primera pregunta.** Cada nivel incluye los cimientos de los anteriores: una organización que opera en un nivel sin haber resuelto los anteriores no está adelantada — está expuesta. Y cuando las respuestas difieran según el área —o según la dimensión que se mire: arquitectura, gobernanza, cultura—, **manda la más baja**: los capítulos lo desarrollan, y la razón es que la dimensión rezagada es el cuello de botella real.
 
 **La posición es la última pregunta respondida «sí» sin dudar — y la primera pregunta de cada eje se lee al revés.** La etapa 1 del saber y el nivel 1 del hacer no describen una capacidad instalada sino un estado del que se sale: por eso sus preguntas sondean la salida, y un «no» rotundo a la pregunta 1 *es* el diagnóstico — ahí termina el recorrido de ese eje. Desde la pregunta 2, cada «sí» con evidencia avanza la posición; el primer *«más o menos»*, *«en algunas áreas»* o *«estamos en eso»* marca la frontera, y ahí está el diagnóstico. Los síes que vengan después de esa frontera son **islas, no etapas**: capacidades sin los cimientos que las sostienen. Se registran —porque nombran exposición, no posición— y son lo primero que la lectura del par debe explicar.
 
-**Un «sí» exige evidencia, no intención.** Si no se puede mostrar funcionando hoy, es un no. Los modelos de madurez no se arruinan por severidad sino por optimismo, y el optimismo tiene una firma reconocible: se responde por lo que la organización sabe hacer *en su mejor día*, o por lo que un área hace y las demás no.
+**Un «sí» exige evidencia, no intención.** Si no se puede mostrar funcionando hoy, es un no. Los modelos de capacidad no se arruinan por severidad sino por optimismo, y el optimismo tiene una firma reconocible: se responde por lo que la organización sabe hacer *en su mejor día*, o por lo que un área hace y las demás no.
 
 ## Eje del SABER — ¿cómo fluye la información?
 
@@ -51,9 +51,10 @@ Aquí terminan los **fundamentos**. Una organización en la etapa 4 tiene su cas
 
 **Notas para responder este eje.** Son las que evitan los errores frecuentes; cada una nombra qué cuenta como evidencia.
 
-- **Etapa 1.** Se responde pensando en los **indicadores oficiales** del negocio. Un «sí» pleno —cualquier indicador, cualquier par de áreas— anticipa la etapa 4; para salir de la etapa 1 basta con que los oficiales coincidan. Si ni siquiera esos coinciden, la organización está en la etapa 1.
-- **Etapa 3.** Si «data warehouse» no le dice nada a quien responde: *¿hay un lugar central donde los datos de todas las áreas se consolidan, con tableros que la gente de negocio consulta de verdad?* La palabra no importa — lakehouse, capa semántica en la nube o warehouse clásico cuentan igual.
-- **Etapa 5.** Es la pregunta que decide de qué lado del Salto Cuántico queda la organización, y por eso lleva su propio guardarraíl: el «sí» exige además que **dos gerentes que hagan la misma pregunta obtengan la misma respuesta**. Sin eso, lo que hay es un copiloto sobre datos sin gobernar, no la etapa 5.
+- **Etapa 1.** Se responde pensando en los **indicadores oficiales** del negocio. Un «sí» pleno —cualquier indicador, cualquier par de áreas— anticipa la etapa 4; para salir de la etapa 1 basta con que los oficiales coincidan. Si ni siquiera esos coinciden, la organización está en la etapa 1. Los dos números se piden con la misma fecha de corte. Si no se pueden pedir así, se anota y no cuenta como «sí». Si con la misma fecha difieren, se anota por qué, si alguien lo sabe.
+- **Etapa 3.** Si «data warehouse» no le dice nada a quien responde: *¿hay un lugar central donde los datos de todas las áreas se consolidan, con tableros que la gente de negocio consulta de verdad?* La palabra no importa — lakehouse, capa semántica en la nube o warehouse clásico cuentan igual. El «sí» se muestra con dos fechas de un tablero oficial: la del dato más reciente que trae y la de la última vez que lo abrió alguien del negocio, no del equipo que lo construyó. La primera se lee contra la frecuencia con que ese tablero dice actualizarse. Que la carga haya terminado sin error no prueba que haya llegado un dato nuevo.
+- **Etapa 4.** La evidencia son tres métricas oficiales. De cada una se muestra la definición escrita, el nombre de quien responde por ella y un cálculo que alguien que no la definió hizo con los datos reales, y que llega al mismo número que se publica. Una definición aprobada que todavía nadie ha podido calcular no cuenta como evidencia.
+- **Etapa 5.** Es la pregunta que decide de qué lado del Salto Cuántico queda la organización, y por eso lleva su propio guardarraíl: el «sí» exige además que **dos gerentes que hagan la misma pregunta obtengan la misma respuesta**, y que esa respuesta sea correcta: llegar rápido y ser igual para los dos no lo prueba. La evidencia de que es correcta son algunas preguntas reales del negocio cuya respuesta ya se conocía, revisadas por alguien distinto de quien construyó el sistema. Se anota cuántas salieron bien, a medias, mal o sin respuesta. Sin esas dos condiciones, lo que hay es un copiloto sobre datos sin gobernar, no la etapa 5.
 - **Etapa 6.** La evidencia son **dos casos concretos** de respuestas que trajeron contexto que nadie pidió, no la capacidad declarada del proveedor.
 - **Etapa 7.** La evidencia es una alerta real **con su porqué** —«X bajó *porque* Y, y eso afecta Z»—, no el correo automático de un dashboard cuando se cruza un umbral.
 
@@ -97,9 +98,9 @@ El diagnóstico no es una etapa ni un nivel: **es el par**. Ahí está el hallaz
 
 | El par | ¿Qué significa? | ¿Dónde está el cuello? |
 |---|---|---|
-| **Saber alto · hacer bajo** | Dashboards impecables y decisiones embotelladas. La organización *ve* y no *actúa*: la información llega, y todavía hace falta que alguien mire, interprete y ordene. | En el eje del hacer — la gobernanza antes que la delegación. Los datos dejaron de ser la excusa. |
+| **Saber alto · hacer bajo** | Dashboards impecables y decisiones embotelladas. La organización *ve* y no *actúa*: la información llega, y todavía hace falta que alguien mire, interprete y ordene. | En el eje del hacer. Los datos dejaron de ser la excusa. |
 | **Hacer alto · saber bajo** | Automatización ciega: procesos veloces sobre datos que nadie gobierna. Es el par que más rápido produce daño, porque escala los errores con eficiencia. | En el saber: sin la etapa 4 —definiciones únicas y gobernadas— cada proceso autónomo escala errores en lugar de resultados. |
-| **Ambos bajos** | El punto de partida honesto de la mayoría. No es mala noticia: es la única posición desde la cual se puede planificar sin autoengaño. | En los fundamentos, en paralelo — etapas 1 a 4 del saber, y en el hacer el paso del nivel 1 al 2: la gobernanza. Ningún piloto de agentes antes de eso. |
+| **Ambos bajos** | El punto de partida honesto de la mayoría. No es mala noticia: es la única posición desde la cual se puede planificar sin autoengaño. | En los fundamentos de los dos ejes — etapas 1 a 4 del saber, y en el hacer el paso del nivel 1 al 2: la gobernanza. |
 | **Ambos altos** | Organización en tiempo real en operación. La ventaja ya no es tecnológica: es de coordinación y de gobierno. | En la arquitectura y en la confianza — el terreno de *AgencyDomains*. |
 
 Y una lectura que conviene decir en voz alta ante el comité: **una brecha grande entre los dos ejes casi siempre nombra un problema organizacional, no técnico** — un área que compró autonomía sin gobernanza, o un equipo de datos impecable al que nadie le compró la acción.
@@ -119,11 +120,13 @@ El par sitúa; estas cuatro medidas cuantifican lo que está en juego. Vienen de
 
 ## ¿Qué sigue al diagnóstico?
 
-El resultado abre caminos distintos según dónde haya quedado el cuello, y cada uno tiene su instrumento en este mismo libro:
+El resultado abre caminos distintos según dónde haya quedado el cuello, y cada uno tiene su capítulo en este mismo libro:
 
 - **Si el problema es el gobierno del dato** — quién manda sobre el dato cuando quienes lo consumen son agentes y no personas —: el capítulo *Data Canon*.
 - **Si no se sabe cómo opera realmente la organización**, porque los procesos reales viven en la cabeza de la gente y no en la documentación: *Wingmap*, que los reconstruye desde los rastros digitales que la operación ya genera, sin entrevistas.
 - **Si hay que convertir el diagnóstico en un plan**: el capítulo *Casos de Uso* — de diagnóstico a cartera priorizada, con el marco por beneficiario y las dos estrategias canónicas de arranque, ilustrado con el inventario del Anexo B.
 - **Si hay que decidir en qué orden levantar todo lo demás**: *La Montaña* — el sendero que corresponde al dolor con que parte la organización, los cinco refugios en ese orden y el último tramo, el de la autoridad delegada.
+
+**Una recomendación, aparte del resultado.** Recomendamos no poner agentes a trabajar antes de tener la gobernanza: identidad propia, permisos y registro. Los datos no hace falta ordenarlos antes, salvo que el sendero empiece por ellos.
 
 Lo que ninguno de ellos entrega es la voluntad de cruzar. Esa se construye en la conversación de dirección, y para eso está *La Organización en Tiempo Real*, el segundo libro de la serie.
