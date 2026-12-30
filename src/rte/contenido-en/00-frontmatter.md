@@ -4,10 +4,10 @@
 
 **Author:** César Obach-Renner
 **Publisher:** Soveria Press
-**Edition:** Second edition · December 2026 · v2.0
+**Edition:** Second edition · December 2026 · v2.1
 **License:** GNU Free Documentation License v1.3
 
-> **A note on this version.** This second edition (v2.0) presents the book by its
+> **A note on this version.** This second edition (v2.1) presents the book by its
 > complete thesis: the **real-time organization** and the four faces in which it
 > is lived — The Quantum Leap · Postchat · The General Staff · The Watch —,
 > with the intelligent organization as their convergence and delegated
@@ -15,7 +15,7 @@
 > The protagonist and her organization are fictional composites.
 
 **How to cite:**
-Obach-Renner, César. *The Real-Time Organization: Agentive World*. Second edition v2.0. Soveria Press, 2026.
+Obach-Renner, César. *The Real-Time Organization: Agentive World*. Second edition v2.1. Soveria Press, 2026.
 
 ## The Trilogy
 

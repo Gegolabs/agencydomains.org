@@ -4,10 +4,10 @@
 
 **Autor:** César Obach-Renner
 **Editor:** Soveria Press
-**Edición:** Segunda edición · Diciembre 2026 · v2.0
+**Edición:** Segunda edición · Diciembre 2026 · v2.1
 **Licencia:** GNU Free Documentation License v1.3
 
-> **Nota sobre la versión.** Esta segunda edición (v2.0) presenta el libro por su tesis
+> **Nota sobre la versión.** Esta segunda edición (v2.1) presenta el libro por su tesis
 > completa: la **organización en tiempo real** y las cuatro caras en que se vive —
 > El salto cuántico · Postchat · El Estado Mayor · La guardia —, con la
 > organización inteligente como su convergencia y la autoridad delegada como lo
@@ -15,7 +15,7 @@
 > La protagonista y su organización son composiciones ficticias.
 
 **Cómo citar:**
-Obach-Renner, César. *La Organización en Tiempo Real: Mundo Agentivo*. Segunda edición v2.0. Soveria Press, 2026.
+Obach-Renner, César. *La Organización en Tiempo Real: Mundo Agentivo*. Segunda edición v2.1. Soveria Press, 2026.
 
 ## La trilogía
 
