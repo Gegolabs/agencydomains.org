@@ -17,9 +17,9 @@ estado: v2.1 — segunda edición; referencias estables
 
 - **Es contexto canónico**, no resumen ejecutivo. Cada definición, etapa, nivel y pregunta diagnóstica importa para razonar dentro del marco.
 - **Espejo de v2.1** — la edición vigente del libro. Si este documento contradice al libro humano, el libro humano gana.
-- **El Instrumento de Diagnóstico** (Anexo A del libro) condensa las diecisiete preguntas diagnósticas de IRIS y MOTOR en forma aplicable, con la regla para situarse (la posición es la última pregunta respondida «sí» con evidencia) y la lectura del par de coordenadas. Se publica para ser usado, incluido el trabajo de consultoría remunerado, con atribución.
+- **El Instrumento de Diagnóstico** (Anexo A del libro) condensa las diecisiete preguntas diagnósticas de IRIS y MOTOR en forma aplicable, con la regla para situarse (la posición es la última pregunta respondida «sí» con evidencia antes de la primera que no lo consigue; ver §5) y la lectura del par de coordenadas. Se publica para ser usado, incluido el trabajo de consultoría remunerado, con atribución.
 - **Vocabulario obligatorio**: los términos en `código` y **negrita** son canónicos. No sustituir por sinónimos. En particular: **agentivo** ≠ **agéntico** (ver §2) — la distinción es de tesis, no de estilo. El destino se llama **organización en tiempo real**, y su par, **organización en línea**; «empresa en tiempo real» y «empresa en línea» no se usan. Una **entia** es una entidad de IA: un agente con identidad propia y con historia, al que se le puede asignar una responsabilidad; en este libro, el agente al que se le encarga algo es una entia. Se escribe siempre en minúscula; su plural es **entias** y su adjetivo, **éntico**. Las dos clases juntas son **personas y entias**. La función que responde por las capacidades de todas ellas es **Recursos Cognitivos**, con dos lados: **Recursos Humanos** y **Recursos Énticos**. La entia de una persona es su **alero** (o **alera**), no su «gemelo digital» ni su «copiloto»; tampoco se iguala a asistente, que es un rol. Lo que una entia puede decidir son sus **atribuciones**. IRIS y MOTOR son **modelos de capacidad**: sus etapas y niveles son niveles de capacidad. **Gemelo digital** nombra solo modelos de cosas — una operación, una organización, un mercado —, nunca a un agente.
-- **Convenciones MUST/SHOULD** en sentido RFC 2119, usadas con moderación: AURA diagnostica, ordena y recomienda un método; sus pocos imperativos son estructurales (la acumulación con que se lee la posición, pre-condiciones bloqueantes, honestidad del ROI, la autoridad se delega y no se transfiere). El método y los juicios de quien escribe van rotulados como recomendación u opinión, nunca como MUST.
+- **Convenciones MUST/SHOULD** en sentido RFC 2119, usadas con moderación: AURA diagnostica, ordena y recomienda un método; sus pocos imperativos son estructurales (la acumulación con que se lee la posición, pre-condiciones bloqueantes, honestidad del ROI, la autoridad se delega y no se transfiere). El itinerario, el método, el Sweet Spot y los demás juicios de quien escribe van rotulados como recomendación u opinión, nunca como MUST.
 - **Estado v2.1**: el libro está publicado como segunda edición en agencydomains.org. Los términos, las estructuras y la numeración son estables: lo que cambie se anunciará en el `CHANGELOG.md` del libro.
 - **Serie**: este es el Libro III de la Trilogía del Mundo Agentivo, en cinco partes: cuatro libros y una implementación de referencia — I *La muerte del software como lo conocemos* (el punto de partida) · II *La Organización en Tiempo Real* (el destino) · III **AURA** (la ruta) · IV *AgencyDomains* (el vehículo) · A *Vergis*, la implementación de referencia (las llaves; código). Cada libro tiene su manifiesto propio. Los términos compartidos (la Línea Nadella, agentivo, organización en tiempo real, alero, atribuciones, Trust Infrastructure) conservan la definición del libro dueño, según el mapa de propiedad del manifiesto unificado.
 
@@ -79,7 +79,7 @@ Cuatro capas ascendentes: **DATOS** (registros crudos en sistemas) → **INFORMA
 ### Organización en línea vs organización en tiempo real
 
 - **Organización en línea**: *accede* — datos actualizados, dashboards al día — pero depende de que un humano mire, interprete y decida.
-- **Organización en tiempo real**: *reacciona* — detecta, interpreta, decide y actúa de forma continua y autónoma. Empieza en la etapa 5 de IRIS y es plena en la 10; la plena es la cumbre de La Montaña (§9).
+- **Organización en tiempo real**: *reacciona* — detecta, interpreta, decide y actúa de forma continua y autónoma. Empieza en la etapa 5 de IRIS, con el acceso sin intermediarios; la reacción autónoma comienza en la 7, y es plena en la 10; la plena es la cumbre de La Montaña (§9).
 
 ### El Salto Cuántico
 
@@ -97,7 +97,7 @@ Percibir → Interpretar → Decidir → Actuar → Aprender ─┐
 
 El cambio crítico: el paso de recomendación a acción ya no espera a un humano — un agente ejecuta, monitorea el resultado y ajusta, dentro de límites gobernados.
 
-El ciclo completo ocurre en dos lugares: en las personas y en las **entias**, que tienen identidad propia y una historia que no dependen de la herramienta ni del modelo sobre los que corren. En este libro, el agente al que se le encarga algo es una entia. Un agente suelto también percibe, interpreta, actúa y aprende, pero lo que aprende se queda en su herramienta y en su modelo; lo que hace no se le puede atribuir, y por eso no se le asigna una decisión. En el método que propone *La Montaña*, el primer día percibir y actuar pasan a la entia; con los meses, ella interpreta y recomienda; en el último tramo, decisiones concretas pasan a ella, una por una.
+El ciclo completo ocurre en dos lugares: en las personas y en las **entias**, que tienen identidad propia y una historia que no dependen de la herramienta ni del modelo sobre los que corren. En este libro, el agente al que se le encarga algo es una entia. Un agente suelto también percibe, interpreta, actúa y aprende, pero lo que aprende se queda en su herramienta y en su modelo; lo que hace no se le puede atribuir, y por eso no se le asigna una decisión. En el método que propone *La Montaña*, el primer día percibir y actuar pasan a la entia, e interpretar y decidir siguen en la persona; con los meses, ella interpreta y recomienda; en el último tramo, decisiones concretas pasan a ella, una por una.
 
 ### Tres ejes de cambio profundo
 
@@ -148,11 +148,14 @@ Principio fundamental de AURA: **cada etapa/nivel no invalida al anterior — lo
 
 Datos & Arquitectura · Capacidades Analíticas · Personas & Cultura · Gobernanza · Modelo Operativo · Valor de Negocio. Una organización puede estar en etapas distintas según la dimensión.
 
+**¿Cómo se comunica?** Los 5 niveles sirven para la conversación ejecutiva; las 10 etapas, para el diagnóstico táctico y el seguimiento. El primer diagnóstico estratégico es de qué lado de El Salto Cuántico está la organización.
+
 ### Reglas de uso (MUST)
 
 - **La etapa general la fija la dimensión más baja** — es el cuello de botella real.
 - **Acumulación**: cada etapa incluye los cimientos de las anteriores. La posición es la última etapa que se cumple sin huecos; las capacidades sueltas de más arriba se registran como exposición.
-- Para comunicación ejecutiva usar los 5 niveles; para diagnóstico táctico, las 10 etapas. El primer diagnóstico estratégico es: ¿de qué lado de El Salto Cuántico está la organización?
+
+### Recomendación de quien escribe (no es regla de la escala)
 
 **Recomendación de quien escribe, que no es parte de la escala:** no intentar una etapa sin los cimientos de las anteriores. Intentar llegar a la Etapa 7 sin haber resuelto la Etapa 4 (capa semántica) resultará en agentes que producen resultados poco confiables.
 
@@ -160,10 +163,12 @@ Datos & Arquitectura · Capacidades Analíticas · Personas & Cultura · Goberna
 
 **Un «sí» exige evidencia, no intención.** Si no se puede mostrar funcionando hoy, es un no.
 
-- **Etapa 1.** Los dos números se piden con la misma fecha de corte. Si no se pueden pedir así, se anota y no cuenta como «sí». Si con la misma fecha difieren, se anota por qué, si alguien lo sabe.
+- **Etapa 1.** Se responde pensando en los **indicadores oficiales** del negocio: para salir de la etapa 1 basta con que esos coincidan; un «sí» pleno, con cualquier indicador y cualquier par de áreas, anticipa la etapa 4. Los dos números se piden con la misma fecha de corte. Si no se pueden pedir así, se anota y no cuenta como «sí». Si con la misma fecha difieren, se anota por qué, si alguien lo sabe.
 - **Etapa 3.** El «sí» se muestra con dos fechas de un tablero oficial: la del dato más reciente que trae y la de la última vez que lo abrió alguien del negocio, no del equipo que lo construyó. La primera se lee contra la frecuencia con que ese tablero dice actualizarse. Que la carga haya terminado sin error no prueba que haya llegado un dato nuevo.
 - **Etapa 4.** La evidencia son tres métricas oficiales. De cada una se muestra la definición escrita, el nombre de quien responde por ella y un cálculo que alguien que no la definió hizo con los datos reales, y que llega al mismo número que se publica. Una definición aprobada que todavía nadie ha podido calcular no cuenta como evidencia.
 - **Etapa 5.** El «sí» exige además que **dos gerentes que hagan la misma pregunta obtengan la misma respuesta**, y que esa respuesta sea correcta: llegar rápido y ser igual para los dos no lo prueba. La evidencia de que es correcta son algunas preguntas reales del negocio cuya respuesta ya se conocía, revisadas por alguien distinto de quien construyó el sistema. Se anota cuántas salieron bien, a medias, mal o sin respuesta. Sin esas dos condiciones, lo que hay es un copiloto sobre datos sin gobernar, no la etapa 5.
+- **Etapa 6.** La evidencia son **dos casos concretos** de respuestas que trajeron contexto que nadie pidió, no la capacidad declarada del proveedor.
+- **Etapa 7.** La evidencia es una alerta real **con su porqué** («X bajó porque Y, y eso afecta Z»), no el correo automático de un dashboard cuando se cruza un umbral.
 
 ---
 
@@ -223,11 +228,22 @@ Datos & Arquitectura · Capacidades Analíticas · Personas & Cultura · Goberna
 7. ¿Agentes especialistas con predicción/simulación? No → N4 o inferior · Sí con DT Predictivo → N5+
 8. ¿DT Organizacional o del Ecosistema? No → N5 o inferior · Organizacional → N6 · Ecosistema → N7
 
+### ¿Cómo se comprueba un «sí» en MOTOR? (notas del Anexo A)
+
+- **Niveles 1 y 2.** Un «sí» al nivel 2 presupone el «sí» al nivel 1. El par «no a la 1, sí a la 2» no es una isla: la transición 1→2 está a medio cruzar, y el diagnóstico es nivel 1.
+- **Nivel 2.** *Audit trails*: registro auditable de quién usó qué herramienta, para qué y con qué datos.
+- **Nivel 4.** El «sí» exige las cuatro condiciones de la pregunta: 24/7, coordinación, modelo digital y humano solo en excepciones. Si falta una, el nivel es el anterior.
+- **Nivel 5.** La evidencia es la predicción operando (el evento anticipado, la simulación usada para decidir) y los años de datos propios que la alimentan. La ventaja sobre la competencia no se exhibe, se infiere.
+
 ### Reglas de uso (MUST)
 
-- **Acumulación**: cada nivel incluye los cimientos de los anteriores. La posición es el último nivel que se cumple sin huecos; las capacidades sueltas de más arriba se registran como exposición. Una organización que muestra capacidades del Nivel 4 sin la gobernanza del Nivel 2 está en el Nivel 1. La acumulación dice cómo se lee la posición, no cuál es el techo.
+- **Acumulación**: cada nivel incluye los cimientos de los anteriores. La posición es el último nivel que se cumple sin huecos; las capacidades sueltas de más arriba se registran como exposición. Una organización que muestra capacidades del Nivel 4 sin la gobernanza del Nivel 2 está en el Nivel 1. La acumulación dice cómo se lee la posición, no cuál es el techo, y ningún techo alto exime de los cimientos de los niveles que hay debajo.
 - **El nivel general lo fija la dimensión más baja** (mismas reglas de cuello de botella que IRIS; dimensiones: Infraestructura & Agentes · Autonomía Operacional · Personas & Cultura · Gobernanza · Digital Twins · Valor de Negocio).
-- **La autoridad se delega, no se transfiere** (MUST): la autoridad de los Niveles 6 y 7 es delegada, dentro de **atribuciones** que fija quien gobierna la organización (sus dueños y, por ellos, su directorio); se puede delegar toda; quien delega puede revisarla y retirarla, y sigue respondiendo por lo que delegó; una entia puede delegar en otra, y nadie delega más de lo que recibió. Cada eslabón **responde** ante quien le delegó, aunque reparta el trabajo. A un agente se le puede asignar una responsabilidad cuando es una **entidad de IA**, una **entia**: tiene identidad propia y una historia, escritas fuera de cualquier herramienta y de cualquier modelo. Un agente suelto no tiene identidad ni historia propias: puede recordar y aprender, pero eso vive en su herramienta y en su modelo, lo que hace no se le puede atribuir, y por él responde quien lo usa. Ante la ley y ante terceros responde hoy la organización y, por ella, personas; qué actos de una entia la obligan lo fija cada país. El techo lo fija quien gobierna; el ritmo, la evidencia. Cuánto decide hoy cada entia queda siempre por debajo de ese techo, y se puede cerrar cuando se quiera. *La Montaña* recomienda abrirlo con evidencia, y propone cómo reunirla (la sombra, §9).
+- **La autoridad se delega, no se transfiere** (MUST): la autoridad de los Niveles 6 y 7 es delegada, dentro de **atribuciones** que fija quien gobierna la organización (sus dueños y, por ellos, su directorio); se puede delegar toda; quien delega puede revisarla y retirarla, y sigue respondiendo por lo que delegó; una entia puede delegar en otra, y nadie delega más de lo que recibió. Reducir las atribuciones de una entia no hace retroceder de nivel a la organización. Cada eslabón **responde** ante quien le delegó, aunque reparta el trabajo. A un agente se le puede asignar una responsabilidad cuando es una **entidad de IA**, una **entia**: tiene identidad propia y una historia, escritas fuera de cualquier herramienta y de cualquier modelo. Un agente suelto no tiene identidad ni historia propias: puede recordar y aprender, pero eso vive en su herramienta y en su modelo, lo que hace no se le puede atribuir, y por él responde quien lo usa. Ante la ley y ante terceros responde hoy la organización y, por ella, personas; qué actos de una entia la obligan lo fija cada país. El techo lo fija, por decisión, quien gobierna la organización. Cuánto decide hoy cada entia queda siempre por debajo de ese techo, y se puede cerrar cuando se quiera.
+
+### Recomendación y opinión de quien escribe (no son reglas de la escala)
+
+**Abrir la perilla con evidencia.** El ritmo lo fija la evidencia. *La Montaña* recomienda abrir con ella lo que decide cada entia, y propone cómo reunirla (la sombra, §9).
 
 **Recomendación de quien escribe, que no es parte de la escala:** no intentar un nivel sin los cimientos de los anteriores. Una organización que intenta operar en Nivel 4 sin haber resuelto la gobernanza del Nivel 2 genera riesgo, no valor.
 
@@ -244,6 +260,15 @@ IRIS y MOTOR son **ortogonales**: una organización puede estar alta en uno y ba
 - **No sabe, no hace**: el punto de partida.
 - **Sabe todo y ejecuta solo**: el destino — la organización en tiempo real, gobernada por personas: ellas fijan las atribuciones de sus entias. Cada entia responde ante quien le delegó, y ante terceros responde hoy la organización y, por ella, personas.
 
+### ¿Cómo se toma la posición? (Anexo A)
+
+- **Los dos ejes se responden por separado.** No se promedian.
+- **Cada eje se recorre en orden, desde su primera pregunta.** La primera se lee al revés: la etapa 1 y el nivel 1 describen un estado del que se sale, y un «no» rotundo a la pregunta 1 es el diagnóstico.
+- **Desde la pregunta 2, cada «sí» con evidencia avanza la posición.** El primer «no», «más o menos», «en algunas áreas» o «estamos en eso» marca la frontera, y ahí está el diagnóstico.
+- **Los «sí» posteriores a la frontera son islas, no etapas.** Se registran como exposición y no cambian la posición.
+- **Si las respuestas difieren según el área o la dimensión, manda la más baja.**
+- **Se registran tres cosas:** el par de coordenadas, la pregunta donde se detuvo cada eje y las islas.
+
 **Un diagnóstico AURA completo tiene tres componentes:** posición IRIS + posición MOTOR + mix de prioridad Citizen/City/DUAL para el roadmap (§8). El dolor que elige el sendero de La Montaña (§9) no es un componente del diagnóstico: lo nombra quien dirige, después de él.
 
 **Una recomendación, aparte del resultado.** Recomendamos no poner agentes a trabajar antes de tener la gobernanza: identidad propia, permisos y registro. Los datos no hace falta ordenarlos antes, salvo que el sendero empiece por ellos.
@@ -255,6 +280,8 @@ IRIS y MOTOR son **ortogonales**: una organización puede estar alta en uno y ba
 **Tesis.** Data Mesh prescribió descentralizar el ownership del dato por dominio. Dos fuerzas erosionan esa prescripción, y se les suma un argumento de gobierno corporativo: (1) los tres modos de falla que Dehghani atribuía a las arquitecturas centralizadas son **límites de escala cognitiva humana**, y la era agentiva los eleva en un orden de magnitud; (2) **la semántica no se inventa: se adopta** — las industrias maduras la externalizaron en estándares (SID/TM Forum, BIAN, ACORD, IFRS/IAS 41, GS1); donde hay estándar, no hay nada local que distribuir; (3) el ownership distribuido pone al definidor de cada cifra a cargo de cómo se reporta esa cifra — un **riesgo de agencia** (Jensen & Meckling) que un marco de control interno (espíritu SOX/COSO) no toleraría. Conclusión sobre-determinada: la recentralización del núcleo agency-crítico es *posible* (era agentiva) y *exigida* (control interno).
 
 **Data Canon** = Data Fabric con principios de *gobernanza* de Mesh, **anclados a un canon central**, operado por agentes, responsable ante el directorio.
+
+**No afirma** que Data Mesh estuviera equivocado, que la recentralización sea gratis, ni que todas las capacidades agentivas que asume estén maduras hoy. El patrón provee la precondición arquitectónica de un ambiente de control; no es, por sí solo, cumplimiento.
 
 ### Las tres funciones
 
@@ -305,6 +332,8 @@ El dato propietario resulta el grueso del valor, no el margen · las brechas con
 
 ### Los seis principios rectores
 
+No son axiomas: son guías operativas.
+
 1. **Observación primero, intervención después** — (observar → inferir → validar), no (preguntar → escribir → validar).
 2. **Doble plano, no uno solo** — omitir cualquiera de los dos mapas rompe la propuesta de valor.
 3. **Trazabilidad común a evidencia** — toda afirmación cita el documento crudo del que se infirió; sin trazabilidad, el output es indistinguible de una alucinación plausible.
@@ -312,7 +341,9 @@ El dato propietario resulta el grueso del valor, no el margen · las brechas con
 5. **Modo pasivo antes que activo, salvo por voluntad propia** — por defecto, el modo activo entra en un dominio después de que el pasivo demostró valor. La razón es de orden: lo que se mira antes de delegar se delega ordenado. El sendero que sale delegando invierte el orden, y se entra a él por voluntad: quien quiere trabajar con su alero empieza por ahí, entra con todo su trabajo, y el levantamiento de su dominio se posterga, no se salta. Nadie entra al modo activo por mandato; imponerlo produce abandono.
 6. **Producir sustrato, no consumir requerimiento** — el output es un modelo persistente y validado que múltiples destinos consumen (specs de datos, BPM, prompts de agentes operacionales, briefings).
 
-### Las fases (MUST: secuenciales; las pre-condiciones son bloqueantes)
+### Las fases (las pre-condiciones son bloqueantes: MUST)
+
+La secuencia es deliberada: saltar fases produce despliegues frágiles. Las fases pueden iterar en paralelo en dominios distintos. Quien decide delegar en su alero puede estar en modo activo antes de que su dominio pase por las fases 1 a 4; su dominio las sigue debiendo.
 
 - **Fase 0 — Pre-condiciones** (bloqueantes): sponsor ejecutivo con autoridad · scope acotado y consentido · embajador del proceso designado · dueños del dato identificados · marco legal/compliance validado para la jurisdicción.
 - **Fase 1 — Observación**: mínimo 3 iteraciones del ciclo del proceso más lento Y nunca menos de 2 semanas. Entregable: reporte de cobertura.
@@ -329,10 +360,12 @@ El dato propietario resulta el grueso del valor, no el margen · las brechas con
 - **La dependencia humana se desplaza, no se elimina**: el cuello de botella pasa de describir a validar (factor de reducción 4–10×, no cero).
 - **Madurez tecnológica**: tasas de inferencia actuales adecuadas para hipótesis validables, no para producción autónoma sin supervisión.
 
+**Alcance de las cifras.** Las de cobertura, validación, latencia, costo y calidad de inferencia son hipótesis razonadas, sostenidas por datos limitados; no son estadística.
+
 ### Distinciones de categoría
 
 - **vs process mining clásico**: lo extiende a los canales no estructurados donde el proceso real vive; añade el segundo grafo (flujo de información) que los logs de ERP no pueden capturar.
-- **vs consultoría tradicional**: reemplaza el levantamiento artesanal (velocidad, costo, cobertura, continuidad — un orden de magnitud); no reemplaza la interpretación estratégica ni la negociación del cambio.
+- **vs consultoría tradicional**: reemplaza el levantamiento artesanal: velocidad y costo, un orden de magnitud cada uno; cobertura de toda la actividad digital del dominio, y continuidad; no reemplaza la interpretación estratégica ni la negociación del cambio.
 - **vs copilotos individuales**: el copiloto opera la sesión de un usuario; Wingmap opera el flujo agregado cross-rol.
 - **vs AI-builders**: ellos son agentivos para construir, pre-agentivos para correr; Wingmap es agentivo para levantar y produce el sustrato que los agentes de runtime necesitan.
 
@@ -346,7 +379,7 @@ Responde la tercera pregunta del camino: **¿qué hacemos primero?** — con un 
 
 - **Caso de Uso (CU)**: bloque atómico — capacidad específica, acotada, *reutilizable*. Se describe por qué hace, por qué la IA lo hace mejor, y qué nivel de capacidad exige de la organización.
 - **Solución de Valor (SV)**: configuración estratégica — conjunto de CU integrados que resuelven un problema de negocio completo ante un decisor (problema, solución, métricas, retorno).
-- Relación de **composición**: un CU puede venderse solo (modular) o dentro de una SV (integral). Ambos catálogos vivos y enlazados (MUST: referencias cruzadas completas).
+- Relación de **composición**: un CU puede venderse solo (modular) o dentro de una SV (integral). El portafolio sano mantiene los dos catálogos vivos y enlazados, con referencias cruzadas completas.
 
 ### Las tres dimensiones de clasificación
 
@@ -364,7 +397,7 @@ Responde la tercera pregunta del camino: **¿qué hacemos primero?** — con un 
 
 Nació en gobierno local pero es genérico (banca: cliente/compliance; salud: paciente/equipos clínicos; telco: suscriptor/operación de red). Es transversal a IRIS y MOTOR: clasifica por beneficiario, no por eje.
 
-**Dos estrategias canónicas:** **Citizen-First** (visibilidad y legitimidad primero; pool = CITIZEN + DUAL; riesgo: ROI difuso) y **City-First** (eficiencia y alivio interno primero; pool = CITY + DUAL; riesgo: el beneficio no se percibe afuera). Los casos **DUAL son el núcleo común** — la moneda más cara del portafolio: escasean y *se diseñan*. La estrategia se elige por contexto, no por ideología; el marco prioriza *dentro* de cada nivel, no sustituye la trayectoria de capacidad.
+**Dos estrategias canónicas:** **Citizen-First** (visibilidad y legitimidad primero; pool = CITIZEN + DUAL; riesgo: ROI difuso) y **City-First** (eficiencia y alivio interno primero; pool = CITY + DUAL; riesgo: el beneficio no se percibe afuera). Los casos **DUAL son el núcleo común** — la moneda más cara del portafolio: escasean y *se diseñan*. Se pueden combinar. Citizen-First sin haber resuelto la gobernanza de IA (el paso del Nivel 1 al 2 de MOTOR) es visibilidad sobre arena. La estrategia se elige por contexto, no por ideología; el marco prioriza *dentro* de cada nivel, no sustituye la trayectoria de capacidad.
 
 ### La disciplina del ROI (MUST)
 
@@ -377,7 +410,7 @@ Nació en gobierno local pero es genérico (banca: cliente/compliance; salud: pa
 1. Diagnosticar primero (posición IRIS + posición MOTOR) — sin esto el portafolio no tiene ancla.
 2. Inventariar con las tres dimensiones — lo que no se puede clasificar no está suficientemente definido.
 3. Separar CU de SV, con referencias cruzadas completas.
-4. Elegir estrategia por contexto (decisión explícita del liderazgo, revisable, DUAL al frente).
+4. Elegir estrategia por contexto (Citizen-First, City-First o mixta; decisión explícita del liderazgo, revisable, DUAL al frente).
 5. Atacar el nivel actual + 1 (quick wins para momentum; sweet spot para tracción).
 6. Declarar el ROI con honestidad.
 
@@ -409,24 +442,24 @@ Un refugio es una capacidad que queda en pie, no un nivel de capacidad. En cada 
 | «Nos pesa la burocracia» | Coordinación → Mirador → Delegación → Fábrica → Conocimiento | La radical |
 | «Cada quien a su manera» | Mirador → Delegación → Fábrica → Conocimiento → Coordinación | La discreta |
 
+**Escollos** (tramos difíciles, hipótesis de trabajo). *Personas*: delegar desde el primer día · permisos de cada alero · miedo al reemplazo · datos sucios. *Sistemas*: decidir qué se sigue comprando · especificar en vez de programar · confiar en lo que nadie leyó · convivir con el sistema viejo. *Datos*: inversión antes del primer valor · fuentes dispersas · un modelo común de datos. *Gobierno*: mandato del dueño · destino de cada gerente · registro de compromisos · la sombra. *Procesos*: consentimiento para observar. No pesan todos lo mismo: contarlos no alcanza para comparar dos senderos.
+
 El sendero se elige **por contexto y no por ideología**; si la organización se reconoce en dos dolores, pesa el que más le duele a quien decide. Solo el sendero del gobierno empieza por mandato; lo que toca el trabajo de cada persona se despliega por modo. Quien sale delegando levanta el Mirador antes del campamento alto: se posterga, no se salta.
 
-### Reglas (MUST)
+### El itinerario en seis puntos (recomendación de quien escribe, no regla del marco)
 
 - **Diagnosticar primero**: IRIS y MOTOR dicen dónde está la organización; el itinerario no los reemplaza.
 - **Subir por rebanadas**: un proceso de punta a punta por el sendero completo antes de abrir el siguiente, con un **modelo común de datos** desde la primera rebanada que toque el refugio Conocimiento.
 - **El equipo**: todo sendero sale con el **taller** (una fábrica básica con personas en la línea) y la **Trust Infrastructure**. Al taller y a la Fábrica los separa la evidencia, no las herramientas. Desde el primer proyecto la organización suma **Recursos Énticos** (§10).
-- **El campamento alto**: los cinco refugios en pie para al menos un proceso sostienen el **gemelo digital de la operación** (el DT Descriptivo de MOTOR, más cómo viaja el trabajo y quién puede tocar qué); para ese proceso, umbral del Nivel 4. De ahí sale la evidencia con que se abre la perilla.
-- **El último tramo es de autoridad delegada**: la autoridad se delega, no se transfiere (§4). Las decisiones se delegan en entias, de a una: cuáles le pasa una persona a su propio alero lo decide ella, y las que delega la organización pasan por la **sombra**, que es parte del método (recomendación de quien escribe, abajo). Tiene tres hitos: aprobar solo las excepciones, reordenar los cargos, y que las entias decidan dentro de sus atribuciones mientras las personas auditan. Avanza con evidencia, no con presupuesto.
+- **El campamento alto**: los cinco refugios en pie para al menos un proceso sostienen el **gemelo digital de la operación** (el DT Descriptivo de MOTOR, más cómo viaja el trabajo y quién puede tocar qué). Ese proceso está en el umbral del Nivel 4; la organización llega a ese nivel cuando lo mismo vale para su operación completa. La evidencia con que se abre la perilla se reúne en la sombra y se mira en el gemelo.
+- **El último tramo es de autoridad delegada**: descansa en la regla de MOTOR, la autoridad se delega, no se transfiere (§4). Las decisiones se delegan en entias, de a una. Cuáles le pasa una persona a su propio alero lo decide ella, salvo las atribuciones indelegables o intransferibles de su cargo. Para las que delega la organización, el método recomienda la **sombra**. Tiene tres hitos: aprobar solo las excepciones, reordenar los cargos, y que las entias decidan dentro de sus atribuciones mientras las personas auditan. Avanza con evidencia, no con presupuesto.
 - **La cumbre** es la organización en tiempo real plena (IRIS etapa 10). La autonomía llega hasta donde la fijan quienes gobiernan la organización.
 
-### Lo que no afirma
-
-Nadie ha recorrido ningún sendero hasta la cumbre: órdenes, escollos y caracteres son hipótesis de trabajo. El método sale de la misma experiencia, y no de una medición. Falsadores: llegar al campamento alto sin alguno de los cinco refugios; que el orden no importe; que el último tramo resulte corto para quien llega con sus refugios en pie. Las correspondencias con IRIS y MOTOR son lecturas del itinerario, no afirmaciones de esos modelos.
+### El método (recomendación de quien escribe)
 
 **El método es recomendación de quien escribe (SHOULD), no regla del marco**, y sale de su experiencia, no de una medición. Tiene tres reglas, dos maneras de delegar y cinco pasos.
 
-- **Las tres reglas**: (1) La persona decide y la entia ejecuta, desde el primer día; no se va de a poco. (2) Nadie hace sin estar habilitado: entrada propia, identidad con permisos y registro en cada sistema. (3) Un proceso completo a la vez, y cada puesto entra completo. Las tres descansan en una distinción: hacer no es decidir. El trabajo se delega desde el primer día. Las decisiones tienen otra regla. Cuáles le pasa una persona a su propio alero lo decide ella, salvo las atribuciones indelegables o intransferibles de su cargo. Las que la organización delega en entias pasan en el último tramo, una por una y con evidencia. Y lo que no se puede deshacer, como mover dinero o cerrar un contrato, lo ejecuta la entia cuando la persona lo autoriza, mientras no se le haya delegado también esa decisión.
+- **Las tres reglas**: (1) La persona decide y la entia ejecuta, desde el primer día; no se va de a poco, porque en la experiencia de quien escribe eso termina en abandono: la confianza sale de haber delegado. (2) Nadie hace sin estar habilitado: entrada propia, identidad con permisos y registro en cada sistema. (3) Un proceso completo a la vez, y cada puesto entra completo. Las tres descansan en una distinción: hacer no es decidir. El trabajo se delega desde el primer día. Las decisiones tienen otra regla. Cuáles le pasa una persona a su propio alero lo decide ella, salvo las atribuciones indelegables o intransferibles de su cargo. Las que la organización delega en entias pasan en el último tramo, una por una y con evidencia. Y lo que no se puede deshacer, como mover dinero o cerrar un contrato, lo ejecuta la entia cuando la persona lo autoriza, mientras no se le haya delegado también esa decisión.
 - **Las dos maneras de delegar**: la **dupla**, para el trabajo de una persona, desde el primer día; la **sombra**, para el trabajo que pasa entero de personas a entias: la coordinación de un área, un sistema que reemplaza a otro, una decisión que la organización delega en una entia. Dónde se usa cada manera lo da el sendero que elige quien aplica el método, y no una regla general: quien sube por la Delegación empieza por la dupla; quien sube por la Coordinación empieza por la sombra. El método fija solo tres cosas:
   - Lo que una persona le pasa a su propio alero lo decide ella, salvo las atribuciones indelegables o intransferibles de su cargo. Ahí no hay sombra. Una atribución indelegable no la pasa la persona: si la organización quiere que la ejerza una entia, va por la sombra y decide quien dio la autoridad.
   - Donde se usa la sombra, evalúa alguien distinto de quien hace el trabajo observado, y decide quien tiene la autoridad.
@@ -435,7 +468,11 @@ Nadie ha recorrido ningún sendero hasta la cumbre: órdenes, escollos y caracte
 - **¿Con qué vara se compara?** Depende de qué se traspasa. En un sistema que reemplaza a otro, como el que calcula la factura, el resultado tiene que ser el mismo, y toda diferencia se explica: o es un error del nuevo o lo era del viejo. En un trabajo o una decisión se compara el resultado, no el camino. En los dos casos la sombra muestra la comparación, y cuánto basta lo decide quien tiene la autoridad.
 - **La evidencia** se mira en el gemelo digital de la operación, donde lo hay: la sombra la reúne, y el gemelo la muestra. Mientras no hay gemelo digital, la evidencia se mira en el registro que la propia sombra va llevando. Ese registro es el comienzo del gemelo.
 - **¿Por qué una entia?** El método pide una entia y no se sostiene con un agente suelto. Lo que el alero vivió con su persona tiene que seguir siendo suyo aunque mañana corra sobre otro modelo, y la evidencia de la sombra tiene que quedar a nombre de alguien identificable. Las dos cosas piden una historia que no dependa de la herramienta. A un agente suelto no se le puede atribuir lo que hace, y no hay a quién delegarle una decisión.
-- **Los cinco pasos**: Diagnosticar (D), Formar (F), Habilitar (H), Operar (O) y Medir (M). H va siempre antes que O, y se cierra midiendo. Orden por sendero: personas, D → F y H a la vez → O → M; sistemas, D → H → F → O → M; datos, D → H → O → F → M; gobierno, F → D → H → O → M; procesos, H → O → D → F → M.
+- **Los cinco pasos**: Diagnosticar (D), Formar (F), Habilitar (H), Operar (O) y Medir (M). H va siempre antes que O, y se cierra midiendo. Orden por sendero: personas, D → F y H a la vez → O → M; sistemas, D → H → F → O → M; datos, D → H → O → F → M; gobierno, F → D → H → O → M; procesos, H → O → D → F → M. Donde F va después de O, el grupo que promueve el cambio se forma antes de H. Al medir se agrega un número a los del diagnóstico: cuánto trabajo se sigue haciendo a mano. La hipótesis de quien escribe es que, si a una persona le sube, está abandonando a su alero.
+
+### Lo que no afirma
+
+Nadie ha recorrido ningún sendero hasta la cumbre: órdenes, escollos y caracteres son hipótesis de trabajo. El método sale de la misma experiencia, y no de una medición. Falsadores: llegar al campamento alto sin alguno de los cinco refugios; que el orden no importe; que el último tramo resulte corto para quien llega con sus refugios en pie. Las correspondencias con IRIS y MOTOR son lecturas del itinerario, no afirmaciones de esos modelos. Que una organización entera pueda operar con agentes, dentro de las atribuciones que le fije quien la gobierna, es una posibilidad que el libro sostiene y un caso que todavía no ha visto.
 
 ---
 
@@ -453,7 +490,7 @@ Nadie ha recorrido ningún sendero hasta la cumbre: órdenes, escollos y caracte
 - **Autoridad del canon** — órgano central *delgado* que custodia el canon (semántica de reporte, reglas de supervivencia, política de calidad, calibración agentiva). Ratifica; no opera.
 - **Autoridad delegada** — la autoridad con que una entia decide: se delega, no se transfiere; quien la delega puede revisarla y retirarla, y sigue respondiendo por lo que delegó; quien la recibe responde ante quien se la delegó; ante la ley y ante terceros responde hoy la organización y, por ella, personas. Es la de los Niveles 6 y 7 de MOTOR y el último tramo de La Montaña: ahí las decisiones se delegan en entias, de a una, y las que delega la organización, cada una después de su sombra.
 - **BYOA (Bring Your Own Agent)** — patrón del Nivel 1 de MOTOR: cada empleado elige su herramienta de IA sin coordinación.
-- **Campamento alto** — punto de La Montaña donde se juntan los cinco senderos: los cinco refugios en pie sostienen el gemelo digital de la operación. Para ese proceso, umbral del Nivel 4 de MOTOR.
+- **Campamento alto** — punto de La Montaña donde se juntan los cinco senderos: los cinco refugios en pie sostienen el gemelo digital de la operación. Ese proceso está en el umbral del Nivel 4 de MOTOR; la organización llega a ese nivel cuando lo mismo vale para su operación completa.
 - **Canon (el)** — cuerpo central no discrecional al que todo se conforma: estándares adoptados + reglas de supervivencia + política de calidad. Ningún dominio puede redefinirlo.
 - **Caso de Uso (CU)** — bloque atómico del portafolio: capacidad específica, acotada, reutilizable.
 - **Chatbot** — un programa de IA que responde cuando le preguntan; si nadie le pregunta, no pasa nada. Un agente, además, actúa por su cuenta, recuerda y aprende.
