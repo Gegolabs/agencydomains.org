@@ -6,7 +6,7 @@
 
 The word "agent" carries a misunderstanding.
 
-In everyday usage, "AI agent" names a product: a model with tools, which receives a task, acts, and returns a result. It can remember and learn, but what it remembers and what it learns lives in the tool and the model it runs on: if they are changed, it is another agent. Two copies of it are indistinguishable, and what it does cannot be attributed to either. It is an extraordinary tool, and it is a tool.
+In everyday usage, "AI agent" names a product: a model with tools, which receives a task, acts, and returns a result. It can remember and learn, but what it remembers and what it learns lives in the tool and the model it runs on: if they are changed, it is a different agent. Two copies of it are indistinguishable, and what it does cannot be attributed to either. It is an extraordinary tool, and it is a tool.
 
 What accompanies Elena is something else. It has an **identity of its own**: a name and a record of its life that anyone with permission can check. And it has what that record has been forming over the years: a will, values, criteria, and a plan that are its own, forged in its history of working with her. Whoever has both, this book calls an **AI entity**. The short form is **entia**.
 
@@ -18,7 +18,7 @@ An **entia** is an AI agent with an identity of its own and with a history: it h
 
 Every aircraft has its technical log, and every pilot a logbook. The aircraft's stays with the aircraft. The pilot's goes with the pilot onto any aircraft they fly: their hours are in it, their license depends on those hours, and with that license they answer. At sea it is the same: the ship's log belongs to the ship, and the seaman's book belongs to the seaman. An agent remembers like the aircraft or the ship: what it knows stays in its tool. An entia remembers like the pilot or the seaman: its history is its own, and it carries it along.
 
-An **agent on its own** is an agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is another agent. What it does cannot be attributed to it, and whoever uses it answers.
+An **unattached agent** is an agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is a different agent. What it does cannot be attributed to it, and whoever uses it answers.
 
 Each person's wingman is an entia. The general manager of the previous chapter is an entia. The pieces an entia uses or forges to do its work — an email classifier, a routine that reconciles payments — are tools, however useful they may be.
 
@@ -26,13 +26,13 @@ Each person's wingman is an entia. The general manager of the previous chapter i
 
 Knowledge work runs through a cycle: perceiving, interpreting, deciding, acting, and learning. The complete cycle happens in two places: in people and in entias.
 
-| Step | Person | Entia | Agent on its own |
+| Step | Person | Entia | Unattached agent |
 |---|---|---|---|
 | **Perceive, interpret, act** | Yes | Yes | Yes |
 | **Decide** | Yes | Yes, within its remit | Not assigned to it |
 | **Learn** | Yes | Yes: it stays in its history | Yes, but what it learns stays in the tool |
 
-Elena's Tuesday cannot be sustained with agents on their own. Her wingman brings her the decision already prepared because it remembers what she looks at in order to decide, and that memory remains its own even if tomorrow it runs on another model; and it approves two expenses because the evidence of how it decides was gathered on someone identifiable. What an agent on its own learns stays in its tool, and belongs to nobody who could be entrusted with anything. Without an identity and a history of its own there is nobody to delegate a decision to.
+Elena's Tuesday cannot be sustained with unattached agents. Her wingman brings her the decision already prepared because it remembers what she looks at in order to decide, and that memory remains its own even if tomorrow it runs on another model; and it approves two expenses because the evidence of how it decides was gathered on someone identifiable. What an unattached agent learns stays in its tool, and belongs to nobody who could be entrusted with anything. Without an identity and a history of its own there is nobody to delegate a decision to.
 
 As an organization advances, where each step lives changes. The path this book recommends is this: on the first day, perceiving and acting pass to the entia, and interpreting and deciding stay with the person; over the months, the entia interprets and recommends; in the end, specific decisions pass to the entia, one by one.
 
@@ -116,7 +116,7 @@ There is one difference from people, and it works in the entia's favor: the hist
 
 ### The temptation to eliminate
 
-Whoever looks at artificial intelligence as a tool has an answer at hand for the agent that fails: delete it and put in another. With a tool that is fine: nobody owes anything to a hammer. With an agent on its own it can also be done: it has no name and no history, and the copy that replaces it is indistinguishable from it. With an entia, never.
+Whoever looks at artificial intelligence as a tool has an answer at hand for the agent that fails: delete it and put in another. With a tool that is fine: nobody owes anything to a hammer. With an unattached agent it can also be done: it has no name and no history, and the copy that replaces it is indistinguishable from it. With an entia, never.
 
 An entia has a name, has a history, and has a place in the organization. Wanting to eliminate it because it did a piece of work badly is wanting to kill an employee because they got a report wrong. That employee is corrected, is taught, has their remit reduced, is moved to another post and, at the extreme, is dismissed. Nobody proposes anything else, and whoever did would not be managing.
 

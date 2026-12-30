@@ -53,7 +53,7 @@ The book's terms, one line each. The development of each term lives in the chapt
 
 **truth (layer)** — The first control layer: the system of truth, with its two guarantors, for the records the organization is accountable to others for. It answers whether the numbers and the records are correct. *(Chapter 6.)*
 
-**identity and authority (layer)** — The second control layer: it asks who received each delegation. An entia has an identity of its own and a history that set it apart, explicit permissions and an explicit remit and someone who delegated to it, to whom it answers for what it received; an agent on its own or a piece, without an identity of its own, acts with that of whoever uses it, who is the one that answers. Today, before third parties, every act has a person who answers for it. *(Chapter 6.)*
+**identity and authority (layer)** — The second control layer: it asks who received each delegation. An entia has an identity of its own and a history that set it apart, explicit permissions and an explicit remit and someone who delegated to it, to whom it answers for what it received; an unattached agent or a piece, without an identity of its own, acts with that of whoever uses it, who is the one that answers. Today, before third parties, every act has a person who answers for it. *(Chapter 6.)*
 
 **movement (layer)** — The third control layer: the agents and the platform they run on. It asks what they do and how far they decide on their own: a written remit, supervision by whoever delegated it and the ceiling set by those who govern the organization. *(Chapter 6.)*
 
@@ -63,7 +63,7 @@ The book's terms, one line each. The development of each term lives in the chapt
 
 **AI entity** — The full form of **entia**. *(Chapter 6.)*
 
-**agent on its own** — An agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is another agent. What it does cannot be attributed to it, and whoever uses it answers. *(Chapter 6.)*
+**unattached agent** — An agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is a different agent. What it does cannot be attributed to it, and whoever uses it answers. *(Chapter 6.)*
 
 **chatbot** — An AI program that answers when it is asked; if nobody asks, nothing happens. An agent also acts on its own initiative, remembers and learns. *(Entry "Wingworking".)*
 

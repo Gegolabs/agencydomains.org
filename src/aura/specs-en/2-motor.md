@@ -577,7 +577,7 @@ What was delegated can be withdrawn in whole or in part, and withdrawing it does
 
 **Delegating does not discharge whoever delegates**: they go on answering for what they delegated, to whoever delegated it to them. Whoever receives answers to whoever delegated to them for what they received, even if they divide the work among other entias or carry it out with tools. An entia that is assigned a budget at Level 6 answers for that budget to whoever assigned it, and whoever assigned it goes on answering for it.
 
-An agent can be assigned a responsibility when it is an **AI entity**, an **entia**: it has an identity of its own and a history — the record of what was entrusted to it and of what it did —, written outside any tool and any model. Of an entia it is known who it is, what was entrusted to it, and what it did, and what it did has consequences for it: its remit is reduced, it is reassigned, or it is retired, and that stays in its history. An agent on its own has no identity or history of its own: it can remember and learn, but that lives in its tool and in its model, what it does cannot be attributed to it, and whoever uses it answers for it. That is why an identity of its own and a history are a condition from the moment a responsibility is assigned, at any level of this model. Level 7 adds that this identity can also be verified from outside the organization.
+An agent can be assigned a responsibility when it is an **AI entity**, an **entia**: it has an identity of its own and a history — the record of what was entrusted to it and of what it did —, written outside any tool and any model. Of an entia it is known who it is, what was entrusted to it, and what it did, and what it did has consequences for it: its remit is reduced, it is reassigned, or it is retired, and that stays in its history. An unattached agent has no identity or history of its own: it can remember and learn, but that lives in its tool and in its model, what it does cannot be attributed to it, and whoever uses it answers for it. That is why an identity of its own and a history are a condition from the moment a responsibility is assigned, at any level of this model. Level 7 adds that this identity can also be verified from outside the organization.
 
 Before the law, before customers, and before the regulator, the organization answers today and, through it, people: those who govern it or those they appoint. Which acts of an entia bind the organization before third parties is set by each country. That "today" describes the state of the law. The full development is in chapter 9 of *The Real-Time Organization*, "Cognitive Resources: the entia and its responsibility".
 
@@ -689,7 +689,7 @@ These estimates are referential and based on observation of the market at the ti
 
 ## Glossary
 
-**Agent on its own.** An agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is another agent. What it does cannot be attributed to it, and whoever uses it answers.
+**Unattached agent.** An agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is a different agent. What it does cannot be attributed to it, and whoever uses it answers.
 
 **Agentic Infrastructure.** The set of protocols and services that allow multiple AI agents to communicate, coordinate, and execute tasks autonomously. Diagnostic signal of the 3→4 transition.
 

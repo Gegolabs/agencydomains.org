@@ -22,11 +22,11 @@ The terms of this world, one line each — for the reader arriving from any page
 
 **chatbot** — An AI program that answers when it is asked; if nobody asks, nothing happens. It is the first of three classes: an agent also acts on its own, remembers, and learns; an entia also has an identity of its own and a history that do not depend on the tool or on the model. *(Chapter 9.)*
 
-**agent** — Whoever mediates the work of a person or of the organization. An agent on its own has no identity or history of its own, and whoever uses it answers for it. The agents of this book are entias: they have an identity and a history, and they decide within the remit they received. The book calls a person's agent their wingman, which is the name of its trade. *(Preface; chapters 2 through 9.)*
+**agent** — Whoever mediates the work of a person or of the organization. An unattached agent has no identity or history of its own, and whoever uses it answers for it. The agents of this book are entias: they have an identity and a history, and they decide within the remit they received. The book calls a person's agent their wingman, which is the name of its trade. *(Preface; chapters 2 through 9.)*
 
 **entia** (pl. *entias*) — Short form of *AI entity*, a loan from Spanish (*entidad de IA*); it is pronounced EN-tee-uh and written in lowercase. An AI agent with an identity of its own and with a history: it has a name and a record of its life that can be checked, written outside any tool and any model. That is why it remains the same if they change, why what it does can be attributed to it and has consequences for it, and why it can be assigned a responsibility. It may also hold assets in its own name, and insurance backing them, with which to repair the harm done by what it answers for. Its adjective is *entic*. The word does not claim that it thinks, feels, or is a person. *(Chapter 9.)*
 
-**agent on its own** — An agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is another agent. What it does cannot be attributed to it, and whoever uses it answers. *(Chapter 9.)*
+**unattached agent** — An agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is a different agent. What it does cannot be attributed to it, and whoever uses it answers. *(Chapter 9.)*
 
 **AI entity** — The full form of *entia*: see **entia**. It keeps "AI" because it runs on a model and does not hide it. *(Chapter 9.)*
 

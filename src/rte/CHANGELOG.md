@@ -22,7 +22,7 @@ Historial de versiones del libro *La Organización en Tiempo Real · Mundo Agent
 - **Figuras**: f04 (el espectro de la representación) se rehace con los textos nuevos de los cuatro estadios; f06 (el mapa de los marcos) lleva la medida de la primera cara. En español y en inglés.
 - **Manifiesto**: §5 lleva la tabla nueva del espectro y el rol de asistente; §6 presenta los escalones como recomendación; §7 separa el techo de la recomendación de abrir la perilla con evidencia y desarrolla el capítulo 9 (las tres clases, el estado de responsabilidad, el principio de equivalencia, Recursos Cognitivos, la dupla y la sombra, y la nota al margen sobre Soveria); §8 y §9 siguen esos cambios, y entra una regla sobre el principio de equivalencia.
 - **Colofón**: llama entia a Simón Alero.
-- **Edición inglesa** a la par: *rule of responsibility*, *principle of equivalence*, *agent on its own*, *pair* y *shadow*, *Cognitive Resources* y *Entic Resources*; la cuarta cara se escribe *the Watch* en todo el libro.
+- **Edición inglesa** a la par: *rule of responsibility*, *principle of equivalence*, *unattached agent*, *pair* y *shadow*, *Cognitive Resources* y *Entic Resources*; la cuarta cara se escribe *the Watch* en todo el libro.
 
 ## v2.0 — Diciembre 2026
 

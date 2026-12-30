@@ -20,7 +20,7 @@ Historial de versiones del libro *AURA · Camino Agentivo*.
 - **«Instrumento» para lo que mide.** IRIS, MOTOR y el Anexo A son instrumentos. Data Canon y Wingmap pasan a llamarse especificaciones de terreno, y el libro tiene seis especificaciones autónomas.
 - **Figuras.** La figura a01 dice «dos ejes de capacidad, dos especificaciones de terreno»; la a06 rotula «Escollo: un tramo difícil» y «decisión por decisión». Las dos, en español y en inglés.
 - **Manifiesto para agentes.** Declara lo mismo que el libro: el lema, los nombres de IRIS y MOTOR, la acumulación en lugar de la secuencialidad, la regla para situarse, el Nivel 3 por quién decide, las notas de evidencia de IRIS y de MOTOR, el método con su alcance y su vara, y las entradas nuevas del glosario. El itinerario, el método y las demás recomendaciones van rotulados como recomendación u opinión, fuera de las reglas MUST.
-- **Edición inglesa.** Espejo completo: *capability model*, *agent on its own*, *pair*, *shadow*, *dial*, *Cognitive Resources* y *Entic Resources*.
+- **Edición inglesa.** Espejo completo: *capability model*, *unattached agent*, *pair*, *shadow*, *dial*, *Cognitive Resources* y *Entic Resources*.
 
 ## v2.0 — Diciembre 2026
 

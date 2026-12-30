@@ -389,7 +389,7 @@ Over the months, who speaks first changes. The wingman has already seen how Elen
 
 At first the person instructs. Later they choose, or accept what is recommended to them. **In both stages the person decides and their wingman executes**, and that is why this is not going little by little: what grows is how much the wingman contributes to the decision, and not how much it does.
 
-That is also why the method asks for an entia and does not hold up with an agent on its own. What the wingman lived through with its person has to remain its own even if tomorrow it runs on another model, and the evidence of the shadow has to stand in the name of someone identifiable. Both things call for a history that does not depend on the tool. What an agent on its own does cannot be attributed to it, and there is no one to delegate a decision to.
+That is also why the method asks for an entia and does not hold up with an unattached agent. What the wingman lived through with its person has to remain its own even if tomorrow it runs on another model, and the evidence of the shadow has to stand in the name of someone identifiable. Both things call for a history that does not depend on the tool. What an unattached agent does cannot be attributed to it, and there is no one to delegate a decision to.
 
 ### The Five Steps
 
@@ -560,7 +560,7 @@ The summit is the same for all. The trail is each one's own.
 
 ## Chapter Glossary
 
-- **Agent on its own** — an agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is another agent. What it does cannot be attributed to it, and whoever uses it answers.
+- **Unattached agent** — an agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is a different agent. What it does cannot be attributed to it, and whoever uses it answers.
 - **AI entity** — the full form of *entia*.
 - **Base camp** — the starting point of a trail. It bears the name of a pain.
 - **Ceiling** — how far the autonomy of entias can reach in an organization. It is set by those who govern it, by decision.

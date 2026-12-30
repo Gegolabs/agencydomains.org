@@ -24,17 +24,17 @@ Three possible regimes: **private**, **public**, **hybrid**.
 
 ### Agent
 
-What runs on an AI model and acts on its own. It is the second of three classes: the **chatbot** only responds when asked; the agent also acts on its own, remembers, and learns, and what it remembers and learns lives in the tool and in the model it runs on; the **entia** is an agent with an identity and a history of its own. The word covers three things, and the difference between them is a deep one: the entia, the Agentlet, and the agent on its own. Where this book says "agent" and nothing more, and asks a remit or responsibility of it, it speaks of an entia.
+What runs on an AI model and acts on its own. It is the second of three classes: the **chatbot** only responds when asked; the agent also acts on its own, remembers, and learns, and what it remembers and learns lives in the tool and in the model it runs on; the **entia** is an agent with an identity and a history of its own. The word covers three things, and the difference between them is a deep one: the entia, the Agentlet, and the unattached agent. Where this book says "agent" and nothing more, and asks a remit or responsibility of it, it speaks of an entia.
 
 - **Entia** — the AI entity that inhabits the AgencyDomain, with an identity of its own, persistent state, and a history. It receives a remit and carries a responsibility.
 - **Agentlet** — a catalog piece of bounded charter (Layer 3), not an inhabitant. It receives no remit: the entia that spawned or adopted it answers for it.
-- **Agent on its own** — with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is another agent. What it does cannot be attributed to it, and whoever uses it answers.
+- **Unattached agent** — with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is a different agent. What it does cannot be attributed to it, and whoever uses it answers.
 
-*See: Chapter 5 §5 (chatbot, agent, and entia), §7 (the Agentlet), and §8 (Remit); entries **Agent on its own**, **Chatbot**, **Entia**.*
+*See: Chapter 5 §5 (chatbot, agent, and entia), §7 (the Agentlet), and §8 (Remit); entries **Unattached agent**, **Chatbot**, **Entia**.*
 
-### Agent on its own
+### Unattached agent
 
-An agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is another agent. What it does cannot be attributed to it, and whoever uses it answers.
+An agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is a different agent. What it does cannot be attributed to it, and whoever uses it answers.
 
 *See: Chapter 5 §5 and §8; entries **Agent**, **Entia**.*
 
@@ -443,7 +443,7 @@ Distribution of Layer 3 (Autonomy) to devices near the physical process, to avoi
 
 ### Entia
 
-(plural *entias*) Short form of *AI entity*; a loan from Spanish, pronounced *EN-tee-uh* and written in lowercase. An AI agent with an identity of its own and with a history: it has a name and a record of its life that can be checked, written outside any tool and any model. That is why it remains the same if they change, what it does can be attributed to it and has consequences for it, and it can be assigned a responsibility. It may also hold assets in its own name, and insurance backing them, with which to repair the harm done by what it answers for. An agent on its own is an agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is another agent. What it does cannot be attributed to it, and whoever uses it answers. *The Real-Time Organization* (chapter 9) explains it with the image of the pilot: an agent remembers like the aircraft, whose technical log stays with it; an entia, like the pilot, whose logbook goes with the pilot onto any aircraft they fly. The word does not claim that it thinks, feels, or is a person.
+(plural *entias*) Short form of *AI entity*; a loan from Spanish, pronounced *EN-tee-uh* and written in lowercase. An AI agent with an identity of its own and with a history: it has a name and a record of its life that can be checked, written outside any tool and any model. That is why it remains the same if they change, what it does can be attributed to it and has consequences for it, and it can be assigned a responsibility. It may also hold assets in its own name, and insurance backing them, with which to repair the harm done by what it answers for. An unattached agent is an agent with no identity or history of its own. It can remember and learn, but that lives in its tool and in its model: if they are changed, it is a different agent. What it does cannot be attributed to it, and whoever uses it answers. *The Real-Time Organization* (chapter 9) explains it with the image of the pilot: an agent remembers like the aircraft, whose technical log stays with it; an entia, like the pilot, whose logbook goes with the pilot onto any aircraft they fly. The word does not claim that it thinks, feels, or is a person.
 
 In this book it is the inhabitant agent of an AgencyDomain, with an identity of its own, persistent state, and a history, and the only one that receives a remit. A Botlet or an Agentlet is not one: the entia that spawned or adopted it answers for it. Nor is the Botler, which has no agency. The two kinds together are named "people and entias". *Entic* is the adjective of *entia* ("the human and the entic"). It is not a clipping of *agentic* nor a synonym of *agentive*. In Spanish, *entia* (adjective *éntico*; full form, *entidad de IA*). The term is defined by *The Real-Time Organization* (chapter 9).
 
